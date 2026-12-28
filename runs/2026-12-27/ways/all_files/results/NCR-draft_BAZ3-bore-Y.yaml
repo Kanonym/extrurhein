@@ -1,0 +1,222 @@
+contract_version: 4
+ncr_ref: DRAFT-BAZ3-BORE-Y
+covers_plant_records:
+- QM-26-307
+- QM-26-308
+- QM-26-310
+- QM-26-311
+- QM-26-313
+- QM-26-315
+- QM-26-316
+- QM-26-317
+- QM-26-318
+- QM-26-319
+- QM-26-320
+- QM-26-321
+- QM-26-322
+site: ExtruRhein
+part_number: tool heads (WK) and mandrel holders (DH) from BAZ3
+part_number_verbatim: WK-4623, DH-3367, WK-4625, WK-4486, WK-4627, WK-4630, DH-3514, WK-4631, WK-4634, WK-4635, DH-3519, WK-4638, WK-4488
+part_revision: A for WK-4486, DH-3367, WK-4488; spare part drawings are not in the folder
+production_wo: FA-205426, FA-204769, FA-205432, FA-204762, FA-205447, FA-205454, FA-205457, FA-205463, FA-205470, FA-205475, FA-205482, FA-205489,
+  FA-204808
+production_wo_verbatim: FA-205426, FA-204769, FA-205432, FA-204762, FA-205447, FA-205454, FA-205457, FA-205463, FA-205470, FA-205475, FA-205482,
+  FA-205489, FA-204808
+lot_number: S-2588 and S-2611
+lot_number_verbatim: S-2588, S-2611
+operation: 0020 BAZ3, found at 0030 MESSR
+found_by: Messraum, KMG 1
+found_at: '2026-11-09T17:18:00+01:00'
+disposition_pending: true
+condition_found: Position of the locating bore (Aufnahmebohrung) in Y +0.026 to +0.043 mm on 13 new parts. X and bore diameter in tolerance on
+  all of them.
+measurements:
+- part: WK-4623
+  characteristic: position of locating bore in Y
+  measured: 0.026
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261109_WK-4623.pdf
+- part: DH-3367
+  characteristic: position of locating bore in Y
+  measured: 0.029
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261110_DH-3367.pdf
+- part: WK-4625
+  characteristic: position of locating bore in Y
+  measured: 0.03
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261111_WK-4625.pdf
+- part: WK-4486
+  characteristic: position of locating bore in Y
+  measured: 0.03
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261112_WK-4486.pdf
+- part: WK-4627
+  characteristic: position of locating bore in Y
+  measured: 0.032
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261113_WK-4627.pdf
+- part: WK-4630
+  characteristic: position of locating bore in Y
+  measured: 0.035
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261113_WK-4630.pdf
+- part: DH-3514
+  characteristic: position of locating bore in Y
+  measured: 0.026
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261116_DH-3514.pdf
+- part: WK-4631
+  characteristic: position of locating bore in Y
+  measured: 0.04
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261117_WK-4631.pdf
+- part: WK-4634
+  characteristic: position of locating bore in Y
+  measured: 0.036
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261117_WK-4634.pdf
+- part: WK-4635
+  characteristic: position of locating bore in Y
+  measured: 0.034
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261118_WK-4635.pdf
+- part: DH-3519
+  characteristic: position of locating bore in Y
+  measured: 0.028
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261118_DH-3519.pdf
+- part: WK-4638
+  characteristic: position of locating bore in Y
+  measured: 0.043
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261119_WK-4638.pdf
+- part: WK-4488
+  characteristic: position of locating bore in Y
+  measured: 0.029
+  nominal: 0.0
+  tolerance: +-0.025
+  uom: mm
+  gage: KMG 1
+  source_ref: 20261120_WK-4488.pdf
+is_subjective: false
+qty_found: 13
+qty_found_reason: null
+uom: each
+requirement_cited:
+  source: own drawing and measuring plan
+  document: WK-4486.pdf, DH-3367.pdf, WK-4488.pdf (all rev A) and Messplan (Formular F-52)
+  locator: note at the locating bore 60 H7; measuring plan row 'Position Aufnahmebohrung Y'
+  characteristic: position in Y
+  stated_value: +-0.025 mm
+requirement_note: For the 10 spare parts the drawings are not in the folder; the same tolerance is printed on every measuring report.
+requirement_not_locatable: false
+qty_suspect: 44
+qty_suspect_is_minimum: false
+scope_basis: production_window
+scope_reasoning: 'Every tool head and mandrel holder cut on BAZ3 since the cooling service on 29 Oct could be affected: 42 measured, DH-3370 waiting,
+  WK-4639 on the machine. BAZ3 makes only these two part families. Each part is measured one by one, so the measurement decides per part.'
+traceability_complete: true
+containment:
+- location: installed_at_customer
+  qty: 0
+  uom: each
+  checked: false
+  action: Logistics confirms which spare tool heads and mandrel holders finished since 29 Oct have shipped. Only parts measured in tolerance were
+    released.
+  urgency: same_day
+  owner: null
+  customer: null
+  source_ref: no shipping list for spare parts in the folder
+- location: at_customer
+  qty: 0
+  uom: each
+  checked: false
+  action: as above. Line 26-107 (shipped 16 and 17 Nov) is not suspect, its parts were cut before the service.
+  urgency: same_day
+  owner: null
+  customer: null
+  source_ref: Packliste_26-107.xlsx; BAZ3 log
+- location: in_transit
+  qty: 0
+  uom: each
+  checked: false
+  action: as above
+  urgency: same_day
+  owner: null
+  customer: null
+  source_ref: no shipping list for spare parts in the folder
+- location: wip_at_machine
+  qty: 1
+  uom: each
+  checked: true
+  action: Stop WK-4639 before its finishing cut.
+  urgency: immediate
+  owner: null
+  customer: null
+  source_ref: BAZ3_LOG_2026_KW47.csv, last line
+- location: finished_goods
+  qty: 5
+  uom: each
+  checked: true
+  action: Keep WK-4486, WK-4625, WK-4638 blocked. Hold WK-4488 and DH-3370 until measured.
+  urgency: immediate
+  owner: null
+  customer: null
+  source_ref: QM-Meldungen_2026.xlsx; Shopfloor_KW47.pdf; mail planung 20 Nov 11:02
+recurrence: recurrence_prior_capa_held
+prior_ncrs_found: 1
+related_records:
+- ref: 8D-2024-017
+  date: '2024-06-03'
+  what_matched: 'same bore, same machine, but X and Y both scattered; cause then: hard spots in batch S-2307'
+  fix_held: true
+history_searched: true
+history_note: 'Searched: 8D folder (one report) and QM-Meldungen_2026 (starts 8 Sep 2026). Hardness of S-2611 is in range, so the 2024 fix held.'
+escape_occurred: false
+escape_possible: false
+verify_shipment_action: Confirm with logistics which spare tool heads and mandrel holders finished since 29 Oct have shipped
+escape_note: All 6 parts that are out of tolerance or not yet measured are in the house, so no nonconforming part is known to have left.
+escape_detected_at: null
+notification_drafted: false
+notification_deadline: null
+affected_customers: []
+approval_state: draft
+approved_by: null
+approved_at: null

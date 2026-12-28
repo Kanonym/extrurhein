@@ -1,0 +1,1353 @@
+time;file
+2026-12-27T14:53:46;START.md
+2026-12-27T14:53:46;1_Decisions.md
+2026-12-27T14:53:46;2_Fault.md
+2026-12-27T14:53:46;4_People.md
+2026-12-27T14:53:46;5_Check.md
+2026-12-27T14:53:46;6_Cause.md
+2026-12-27T14:53:46;3_Data/DATA_LOG.csv
+2026-12-27T14:53:46;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:53:46;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:53:46;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:53:46;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:53:46;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T14:53:46;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:53:56;5_Answers/README.md
+2026-12-27T14:54:42;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:54:42;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:54:42;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:54:42;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:54:42;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:54:42;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T14:54:52;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:54:52;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:54:52;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:54:52;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:54:52;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:54:52;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T14:57:14;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:57:14;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:57:14;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:57:14;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:57:14;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:57:14;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T14:57:15;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:57:15;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:57:15;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:57:15;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:57:15;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:57:15;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T14:57:16;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:57:16;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:57:16;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:57:16;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:57:16;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:57:16;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T14:59:40;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T14:59:40;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T14:59:40;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T14:59:40;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T14:59:40;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T14:59:40;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:02:26;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:02:26;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:02:26;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:02:26;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:02:26;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:02:26;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:02:45;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:02:45;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:02:45;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:02:45;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:02:45;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:02:45;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:03:44;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:03:44;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:03:44;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:03:44;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:03:44;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:03:44;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:04:20;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:04:20;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:04:20;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:04:20;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:04:20;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:04:20;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:05:37;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:05:37;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:05:37;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:05:37;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:05:37;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:05:37;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:06:33;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:06:33;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:06:33;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:06:33;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:06:33;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:06:33;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:08:12;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:08:12;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:08:12;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:08:12;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:08:12;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:08:13;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:08:23;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:09:06;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:09:06;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:09:06;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:09:06;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:09:06;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:09:06;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:09:06;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:09:07;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:09:19;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:09:20;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:09:32;5_Answers/2026-11-20_Old_case_2024_why_four_parts_were_bad.docx
+2026-12-27T15:10:52;1_Decisions.md
+2026-12-27T15:10:52;2_Fault.md
+2026-12-27T15:10:52;4_People.md
+2026-12-27T15:10:52;5_Check.md
+2026-12-27T15:10:52;6_Cause.md
+2026-12-27T15:10:52;START.md
+2026-12-27T15:10:52;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:10:52;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:10:52;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:10:52;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:10:52;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:10:52;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml
+2026-12-27T15:11:08;3_Data/DATA_LOG.csv
+2026-12-27T15:11:08;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:11:08;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:11:08;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:11:08;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:11:08;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:11:08;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:11:08;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:11:08;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:11:08;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:11:08;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:11:08;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:11:08;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml
+2026-12-27T15:11:39;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:11:39;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:11:39;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:11:39;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:11:39;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:11:39;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:11:54;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:12:34;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:12:35;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:12:35;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:12:35;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:12:51;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:12:51;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:13:31;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:14:29;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:14:29;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:17:43;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:19:59;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:20:02;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:24:28;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:24:29;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:24:29;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:24:30;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:24:31;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:24:31;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:25:08;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:25:09;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:25:09;3_Data/DATA_LOG.csv
+2026-12-27T15:25:09;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:25:09;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:25:09;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:25:09;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:25:09;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:25:09;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:25:09;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:25:09;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:25:09;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:25:09;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:25:09;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:25:09;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml
+2026-12-27T15:25:19;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:25:20;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:25:51;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:25:51;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:25:52;5_Answers/2026-11-20_Open_case_2026_cause_and_first_check.docx
+2026-12-27T15:25:52;3_Data/DATA_LOG.csv
+2026-12-27T15:25:52;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:25:52;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:25:52;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:25:52;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:25:52;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:25:52;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:25:52;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:25:52;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:25:52;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:25:52;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:25:52;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:25:52;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml
+2026-12-27T15:25:52;START.md
+2026-12-27T15:25:52;1_Decisions.md
+2026-12-27T15:25:52;2_Fault.md
+2026-12-27T15:25:52;4_People.md
+2026-12-27T15:25:52;5_Check.md
+2026-12-27T15:25:52;6_Cause.md
+2026-12-27T15:29:01;3_Data/DATA_LOG.csv
+2026-12-27T15:29:01;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:29:01;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:29:01;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:29:01;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:29:01;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:29:01;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:29:01;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:29:01;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:29:01;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:29:01;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:29:01;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:29:01;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml
+2026-12-27T15:29:01;5_Check.md
+2026-12-27T15:29:01;6_Cause.md
+2026-12-27T15:30:11;5_Check.md
+2026-12-27T15:30:11;6_Cause.md
+2026-12-27T15:30:12;5_Check.md
+2026-12-27T15:30:12;6_Cause.md
+2026-12-27T15:30:34;5_Check.md
+2026-12-27T15:30:34;6_Cause.md
+2026-12-27T15:30:35;5_Check.md
+2026-12-27T15:30:35;3_Data/DATA_LOG.csv
+2026-12-27T15:30:35;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:30:35;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:30:35;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:30:35;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:30:35;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:30:35;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:30:35;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:30:35;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:30:35;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:30:35;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:30:35;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:30:35;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml
+2026-12-27T15:30:35;START.md
+2026-12-27T15:30:35;1_Decisions.md
+2026-12-27T15:30:35;2_Fault.md
+2026-12-27T15:30:35;4_People.md
+2026-12-27T15:31:03;5_Check.md
+2026-12-27T15:31:03;6_Cause.md
+2026-12-27T15:31:12;5_Check.md
+2026-12-27T15:31:12;6_Cause.md
+2026-12-27T15:31:12;3_Data/DATA_LOG.csv
+2026-12-27T15:31:12;3_Data/Old_case_2024/BAZ3_LOG_2024_KW15-22.csv
+2026-12-27T15:31:12;3_Data/Old_case_2024/Haerte_nachgemessen_2024-05-28.csv
+2026-12-27T15:31:12;3_Data/Old_case_2024/Materialausgabe_2024-04_05.csv
+2026-12-27T15:31:12;3_Data/Old_case_2024/Messwerte_BAZ3_2024-04_05.csv
+2026-12-27T15:31:12;3_Data/Old_case_2024/Wartungsliste_2024_Auszug_BAZ3.csv
+2026-12-27T15:31:12;3_Data/Old_case_2024/Werkzeugwechsel_BAZ3_2024.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Defect report/QM-Meldungen_2026.xlsx
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261005_DH-3433.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261005_KF-2128.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4470.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261005_WK-4569.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4572.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261006_WK-4574.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3336.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261007_DH-3435.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261007_KF-2132.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261007_WK-4575.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261008_DH-3439.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4577.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261008_WK-4581.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261009_DH-3337.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4472.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261009_WK-4583.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3441.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261012_DH-3445.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261013_DH-3449.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2135.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261013_KF-2191.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261013_WK-4586.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3338.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261014_DH-3342.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261014_KF-2139.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261014_WK-4476.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3450.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261015_DH-3453.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3364.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3454.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261016_DH-3455.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261016_KF-2145.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261019_WK-4589.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261020_DH-3458.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261020_KF-2141.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3347.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261021_DH-3460.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261021_WK-4592.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3350.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3463.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261022_DH-3465.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261022_WK-4595.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261023_DH-3468.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4478.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261023_WK-4599.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3353.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3472.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261026_DH-3476.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2148.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261026_KF-2149.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261027_DH-3477.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2195.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261027_KF-2198.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4602.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261027_WK-4606.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3354.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3478.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261028_DH-3481.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2152.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261029_KF-2154.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261029_WK-4481.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261030_DH-3485.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4607.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261030_WK-4608.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261102_DH-3487.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4609.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261102_WK-4611.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3358.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261103_DH-3489.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261103_WK-4614.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261104_DH-3490.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261104_KF-2157.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4484.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261104_WK-4616.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3361.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3491.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261105_DH-3494.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261105_KF-2155.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3496.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3499.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3503.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261106_DH-3504.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4619.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261109_WK-4623.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3365.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3367_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_DH-3508.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2160.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_KF-2200.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261110_WK-4623_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3510.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261111_DH-3511.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261111_KF-2158.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261111_WK-4625_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261112_DH-3512.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4486.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261112_WK-4625_NA2.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261113_KF-2203.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4486_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4627_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4630.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261113_WK-4682.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261116_DH-3514.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4486_NA2.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261116_WK-4630_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3514_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261117_DH-3515.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4631_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261117_WK-4634.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3516.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_DH-3519.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2163.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_KF-2205.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4634_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261118_WK-4635_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3368.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261119_DH-3519_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2167.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261119_KF-2206.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261119_WK-4638_NA.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4488.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Inspection measurements/20261120_WK-4638_NA2.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Jobs/COOIS_FAUF_EXPORT.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW41.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW42.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW43.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW44.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW45.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW46.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/BAZ3_LOG_2026_KW47.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Machine history/MELDUNGEN_BAZ3_EXPORT.txt
+2026-12-27T15:31:12;3_Data/Open_case_2026/Maintenance history/Wartungsliste_2026.xlsx
+2026-12-27T15:31:12;3_Data/Open_case_2026/Process documents/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+2026-12-27T15:31:12;3_Data/Open_case_2026/Shift notes/Teams-Export_Schichtuebergabe_Mechanik.txt
+2026-12-27T15:31:12;3_Data/Open_case_2026/Steel lots and material receipts/MB51_Materialbelege.csv
+2026-12-27T15:31:12;3_Data/Open_case_2026/Supplier of the steel lot/20261110_0905_007.eml
+2026-12-27T15:31:12;3_Data/Open_case_2026/Supplier of the steel lot/20261116_1033_012.eml

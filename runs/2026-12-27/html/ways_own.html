@@ -1,0 +1,403 @@
+<p><strong>What is going wrong</strong></p>
+<p>You have one new fault, and it comes from one machine. On BAZ3, the Ø 60 bore in tool heads (Werkzeugköpfe) and mandrel holders (Dornhalter) ends up too far to the plus side in Y. It accounts for 13 of your 37 quality notifications since September, and all 13 came since 9 November. The other 24 are small defects that arrive at the same rate as before, about two a week.</p>
+<p>The time of day decides whether a part is good. Since 9 November, counting every new part and every rework:</p>
+<table>
+<tr>
+<td>Bore finished</td>
+<td>Out of tolerance</td>
+<td>Tool heads only</td>
+</tr>
+<tr>
+<td>by 11:00</td>
+<td>0 of 11</td>
+<td>0 of 7</td>
+</tr>
+<tr>
+<td>after 11:00</td>
+<td>19 of 26</td>
+<td>16 of 16</td>
+</tr>
+</table>
+<p>BAZ3 is accurate in the morning and drifts as the day goes on. In October it did not do that. The first raised value is from 30 October, and the drift has grown every week since. So the most likely cause is BAZ3 itself or something right around it. The steel and your people are much less likely. What changed there is not in your files.</p>
+<p>This rests on 128 measuring reports up to today, 10:31, and the FLS bookings up to today, 13:51.</p>
+<p><strong>What to do</strong></p>
+<ol>
+<li><strong>Today: hold WK-4639.</strong> It has been on BAZ3 since 11:02. If the final cut of the bore is still to come, ask production not to make it this afternoon. It can wait until Monday morning; SAP has the part due on 8 December.</li>
+<li><strong>Until the cause is fixed: final cuts and reworks of this bore only in the early morning, done by 09:00.</strong> Don't use 11:00 as the limit. WK-4631 was finished at 09:51 on 17 November and came out exactly at 0.025 mm.</li>
+<li><strong>Ask production whether BAZ1 can make this cut.</strong> The mornings alone won't be enough: a rework takes 2.3 hours on average, so there is room for about one part a day, and BAZ3 finishes about 13 new parts a week. BAZ1 makes the same bore in the flanges (Kopfflansche), and all 23 measured flanges are within 0.010 mm.</li>
+<li><strong>Keep WK-4486, WK-4625 and WK-4638 blocked, but don't scrap them yet.</strong> All six of their reworks were started at 10:00 or later. If design allows a third rework, do it first thing in the morning and start with WK-4486. Order 26-111 needs it, and assembly was planned from 12 November.</li>
+<li><strong>On Monday: test the machine.</strong> Fix a ring gauge at the edge of the BAZ3 table and read its position every hour from 06:00 to 14:00. The details are under &quot;Cheapest discriminating test&quot; below.</li>
+<li><strong>Ask Maintenance and IT/OT what changed at BAZ3 in the last week of October.</strong> No part was booked on it from 28 October, 21:08, to 29 October, 16:12. IT/OT was in the hall that month for the new station PCs (mail of 26 October). Both may be coincidence. The maintenance and alarm log since 1 October would help me most.</li>
+<li><strong>Don't block batch S-2611 again, and don't treat this as a training problem.</strong> Both batches are equally affected, and the drift began before 9 November.</li>
+</ol>
+<p>For management: what helped here was a small step, your measuring reports next to your booking times, for one fault on one machine. A simple control limit on Y would have warned you on 2 November, a week before the first bad part. I would close this fault before choosing the next topic.</p>
+<p><strong>What I need from you</strong></p>
+<p>The 8D report is blocked for now, because there is no approved nonconformance report (NCR) for this fault, only 13 single notifications. The NCR would say:</p>
+<ul>
+<li>Finding: 13 new parts since 9 November have the bore 0.026 to 0.043 mm off centre in Y.</li>
+<li>Requirement: ± 0.025 mm in X and Y (drawing and measuring plan F-52, for example WK-4486). For 10 of the 13 parts neither is in the folder, but their reports show the same tolerance.</li>
+<li>Affected: all 43 parts with this bore that were on BAZ3 since 30 October. DH-3370, WK-4639 and the rework of WK-4488 are not measured yet.</li>
+<li>Where the 13 are: 3 are blocked, 9 are reworked and finished in SAP, and WK-4488 is waiting for its measurement.</li>
+</ul>
+<p>My two questions:</p>
+<ol>
+<li>Shall I write this report in full, so that you can check and approve it?</li>
+<li>Has any of the 9 reworked parts left the house? Your files hold no shipping data. I also found no release for the bushing that the rework puts into the bore.</li>
+</ol>
+<p>Everything below is the evidence, for when you want to check it.</p>
+<p><strong>Possible causes, ranked (draft)</strong></p>
+<p><strong>1. BAZ3 itself drifts in Y while it runs (leading)</strong></p>
+<p>Something changed at BAZ3 in the last week of October. Since then the machine drifts to the plus side in Y during the day and is back the next morning. The final cut then puts the bore off centre, in new parts and in reworks.</p>
+<ul>
+<li>Link 1: Something changed at BAZ3 in the last week of October.
+<ul>
+<li>For: WK-4609, finished on 30 October, is the first part above the control limit (0.017 mm against 0.0154 mm). From then on the drift grew week by week. (measuring reports, FLS)</li>
+<li>Against: This is the weak point of the chain. No file says what changed, and there is no maintenance, cooling or alarm record for BAZ3.</li>
+</ul>
+</li>
+<li>Link 2: The machine drifts during the day and recovers overnight.
+<ul>
+<li>For: After 11:00 the average was 0.015 mm in the week of 2 November, then 0.027 mm, then 0.031 mm. The 13 runs finished by 09:10 since 30 October are all at 0.010 mm or less. (measuring reports, FLS)</li>
+<li>Against: Nobody has measured the machine itself. It normally starts with the early shift, so running time and time of day cannot be told apart.</li>
+</ul>
+</li>
+<li>Link 3: The drift ends up in the bore.
+<ul>
+<li>For: Only Y is off, and in new parts since 30 October never to the minus side. X and the diameter are as good as in October. (measuring reports)</li>
+<li>Against: Mandrel holders drift less than tool heads: 3 of 10 late runs failed, against 16 of 16. The files do not explain the difference.</li>
+</ul>
+</li>
+<li>Link 4: The same part passes or fails depending on the hour.
+<ul>
+<li>For: WK-4630 was at 0.035 mm when finished at 14:54, and at 0.000 mm after a rework finished at 07:35. All 7 reworks finished by 11:00 passed, 6 of 8 later ones failed. (measuring reports, FLS)</li>
+<li>Against: Two late reworks did pass, DH-3367 and DH-3514, both mandrel holders.</li>
+</ul>
+</li>
+<li>Confirm: A ring gauge fixed on BAZ3 moves by about 0.03 mm in Y between 06:00 and 14:00, while X stays.</li>
+<li>Rule out: The ring gauge does not move, or a tool head finished before 09:00 comes out above 0.025 mm.</li>
+</ul>
+<p><strong>2. The surroundings of BAZ3, such as hall temperature, heating or an open door (possible)</strong></p>
+<p>The hall around BAZ3 gets warmer or colder during the day. That bends the machine in Y, with the same result.</p>
+<ul>
+<li>Link 1: The surroundings change over the day.
+<ul>
+<li>For: Nothing in the files. This is the weak point of the chain.</li>
+<li>Against: BAZ1 shows no such effect: 23 flanges with the same bore tolerance are all within 0.010 mm. (measuring reports)</li>
+</ul>
+</li>
+<li>Link 2: That bends the machine in Y.
+<ul>
+<li>For: The time pattern fits as well as in cause 1. (measuring reports, FLS)</li>
+<li>Against: There is no record of the hall temperature.</li>
+</ul>
+</li>
+<li>Confirm: With BAZ3 standing still, the ring gauge still moves as the hall temperature changes.</li>
+<li>Rule out: With BAZ3 standing still, the ring gauge does not move.</li>
+</ul>
+<p><strong>3. The steel: hard spots in the blank, as in 2024 (unlikely)</strong></p>
+<p>The blank has hard spots, the tool is pushed aside, and the bore ends up off centre.</p>
+<ul>
+<li>Link 1: The blanks have hard spots.
+<ul>
+<li>For: The first bad part came from the new batch S-2611. (mail of 10 November)</li>
+<li>Against: Three blanks of S-2611 measured 298 to 306 HB, inside the 280 to 325 HB allowed. (mail of 10 November, 8D-2024-017)</li>
+</ul>
+</li>
+<li>Link 2: The tool is pushed aside.
+<ul>
+<li>For: Nothing in the files. This is the weak point of the chain.</li>
+<li>Against: After 11:00 both batches are off by the same amount, S-2588 by 0.029 mm and S-2611 by 0.030 mm, and S-2588 was fine on 26 and 27 October. In 2024 the bore scattered in X and Y; now only Y is off. (route cards, measuring reports, 8D-2024-017)</li>
+</ul>
+</li>
+<li>Confirm: The hardness next to the bore of a blocked head is outside 280 to 325 HB.</li>
+<li>Rule out: The fault appears in a cut that does not touch the blank. That has already happened: in a rework the final cut goes through a new bushing, and 6 of 8 late reworks still failed.</li>
+</ul>
+<p><strong>4. People: the new colleague or the late shift (unlikely)</strong></p>
+<p>Someone with less practice sets up or machines the part wrongly, and the bore ends up off centre.</p>
+<ul>
+<li>Link 1: The fault belongs to the new colleague or to the late shift.
+<ul>
+<li>For: The new colleague has worked alone since 9 November, the day of the first bad part (slide of 17 November). In the late shift 15 of 20 runs failed, in the early shift 4 of 17.</li>
+<li>Against: The drift began on 30 October, before that date. Within the early shift it depends on the hour as well: 0 of 11 failed by 11:00, 4 of 6 after. (measuring reports, FLS)</li>
+</ul>
+</li>
+<li>Link 2: The part is set up or machined wrongly.
+<ul>
+<li>For: Nothing in the files. This is the weak point of the chain.</li>
+<li>Against: A handling error would also show in the morning and in X. It does not. (measuring reports)</li>
+</ul>
+</li>
+<li>Confirm: A part finished in the late shift on a cold machine, for example after a standstill, is out of tolerance.</li>
+<li>Rule out: Early-shift parts finished after 11:00 fail as well. That has already happened, 4 of 6.</li>
+</ul>
+<p>Causes 1 and 2 fit the time pattern equally well. Cause 1 ranks first only because BAZ1 shows no such effect.</p>
+<p><strong>Cheapest discriminating test:</strong> On Monday at 06:00, fix a ring gauge at the edge of the BAZ3 table and read its position in X and Y. Repeat the reading every hour until 14:00 while the machine runs as usual, and note the hall, coolant and spindle temperature each time. If Y moves by about 0.03 mm, causes 3 and 4 are out, because neither steel nor handling plays a part in the reading. The temperatures then show whether the drift follows the machine (1) or the hall (2).</p>
+<p>A first check costs nothing: DH-3370 was finished at 08:47 today and has been in the measuring room since 13:03. If the pattern holds, its Y value will be around 0.010 mm or less. Mandrel holders finished after 11:00 came out at 0.014 to 0.029 mm.</p>
+<p><strong>How solid is this?</strong></p>
+<ul>
+<li>Clocks: the measuring PC and FLS agree to the minute, also after the change to winter time. They match for 104 of 128 reports; 22 were booked later in the evening and 2 not at all. All times here are local time.</li>
+<li>Finish times: 37 of 107 end bookings on BAZ3 were late or missing. There I used the start of the next part, or the evening before. With the untouched bookings alone the result is the same: 0 of 11 by 11:00, 7 of 12 after.</li>
+<li>The line at 11:00 was read off the data afterwards. It is not a physical limit.</li>
+<li>Working hours: I took 06:00 to 14:00 and 14:00 to 22:00 from the bookings. Please correct me if that is wrong.</li>
+</ul>
+<p>Checked, and not the cause:</p>
+<ul>
+<li>Measuring room: KMG 1 was checked on 13 November (under 2 µm, mail), and the flanges measured on it are fine. The room stayed between 19.6 and 20.3 °C. Where the bookings show it, parts rested at least 4.2 hours before measuring. Late parts measured the next day or later were off by as much as those measured the same day (0.030 against 0.027 mm).</li>
+<li>Program, zero point or worn tool: a wrong program or zero point would also show in the morning, and a worn tool in the bore diameter. Neither is the case.</li>
+<li>The fault from 2024: 8D-2024-017 describes a bore that scattered in X and Y in both shifts. This is a different pattern, so nothing here shows that the fix from 2024 failed.</li>
+<li>The bar chart of 17 November: the old batch looks worse there (5 of 8 against 3 of 23) because it was only used again from 11 November, when the drift was already large.</li>
+</ul>
+<p>Not checked:</p>
+<ul>
+<li>Operators: left out on purpose, because of the works council (your mail of 12 November).</li>
+<li>Maintenance, cooling, machine temperature, alarms and tool changes: no records in the folder.</li>
+<li>Anything before 5 October: no measuring reports in the folder.</li>
+</ul>
+<p>Also worth knowing:</p>
+<ul>
+<li>Five parts passed right at the limit, at 0.024 or 0.025 mm: WK-4619, DH-3365, DH-3512, WK-4631 and DH-3516.</li>
+<li>Three records look wrong. Two reports have swapped digits in the drawing number: WK-4682 of 13 November is WK-4628, and DH-3364 of 16 October is DH-3346. WK-4625 was booked on BAZ1 on 10 November although it ran on BAZ3. I counted them that way and changed nothing in your files.</li>
+<li>I raised no supplier claim, because the steel ranks third.</li>
+<li>The Quality Register was not updated: there is no approved NCR yet, and this session works only in your folder.</li>
+</ul>
+<p><strong>Figures</strong></p>
+<table>
+<tr>
+<td>Figure</td>
+<td>Value</td>
+<td>Source and filter</td>
+</tr>
+<tr>
+<td>Data up to: last measuring report / last FLS booking</td>
+<td>20 Nov 10:31 / 13:51</td>
+<td>measuring reports, FLS</td>
+</tr>
+<tr>
+<td>First / last booking of a day, whole plant</td>
+<td>06:01 / 21:59</td>
+<td>FLS; taken as shifts 06:00 to 14:00 and 14:00 to 22:00</td>
+</tr>
+<tr>
+<td>On BAZ3 now</td>
+<td>WK-4639, started 20 Nov 11:02</td>
+<td>FLS, start without an end</td>
+</tr>
+<tr>
+<td>DH-3370: finished / in the measuring room since</td>
+<td>08:47 / 13:03</td>
+<td>FLS, 20 Nov</td>
+</tr>
+<tr>
+<td>BAZ3 without a booked part</td>
+<td>28 Oct 21:08 to 29 Oct 16:12</td>
+<td>FLS; a longer gap on 19 Oct was followed by normal parts</td>
+</tr>
+<tr>
+<td>Quality notifications since 8 September: all / bore position / other</td>
+<td>37 / 13 / 24</td>
+<td>QM-Meldungen_2026.xlsx, &quot;Bohrungslage&quot;</td>
+</tr>
+<tr>
+<td>Other notifications per week: before 9 Nov / since</td>
+<td>2.3 / 2.0</td>
+<td>same list, all other defects</td>
+</tr>
+<tr>
+<td>New parts out of tolerance since 9 Nov, and range of Y</td>
+<td>13 of 23, 0.026 to 0.043 mm</td>
+<td>measuring reports, first measurement</td>
+</tr>
+<tr>
+<td>Parts made on BAZ3 since 30 Oct / of these not measured yet</td>
+<td>43 / 2 (DH-3370, WK-4639)</td>
+<td>FLS, measuring reports</td>
+</tr>
+<tr>
+<td>Parts reworked, in tolerance and finished in SAP / still blocked</td>
+<td>9 / 3</td>
+<td>measuring reports, SAP status RÜCK GLFT</td>
+</tr>
+<tr>
+<td>Of the 13: drawing and measuring plan in the folder</td>
+<td>3 of 13</td>
+<td>search for the part number in ZNG and MESS</td>
+</tr>
+<tr>
+<td>Runs out of tolerance since 9 Nov: by 11:00 / after 11:00</td>
+<td>0 of 11 / 19 of 26 (p below 0.0001)</td>
+<td>measuring reports, FLS, new parts and reworks, Fisher test</td>
+</tr>
+<tr>
+<td>Tool heads only: by 11:00 / after 11:00</td>
+<td>0 of 7 / 16 of 16</td>
+<td>same runs, WK</td>
+</tr>
+<tr>
+<td>Mandrel holders only: by 11:00 / after 11:00</td>
+<td>0 of 4 / 3 of 10 (0.014 to 0.029 mm)</td>
+<td>same runs, DH</td>
+</tr>
+<tr>
+<td>Same split, only end bookings I did not correct</td>
+<td>0 of 11 / 7 of 12</td>
+<td>FLS</td>
+</tr>
+<tr>
+<td>Average Y in October: by 11:00 / after 11:00</td>
+<td>0.000 / 0.001 mm</td>
+<td>measuring reports, FLS, 48 new parts</td>
+</tr>
+<tr>
+<td>Average Y after 11:00, weeks of 2 / 9 / 16 Nov</td>
+<td>0.015 / 0.027 / 0.031 mm</td>
+<td>measuring reports, FLS, 11 / 16 / 10 runs</td>
+</tr>
+<tr>
+<td>Runs finished by 09:10 since 30 Oct / highest Y</td>
+<td>13 / 0.010 mm</td>
+<td>measuring reports, FLS</td>
+</tr>
+<tr>
+<td>Control chart: centreline</td>
+<td>0.0010 mm</td>
+<td>mean of the basis</td>
+</tr>
+<tr>
+<td>Control chart: UCL</td>
+<td>0.0154 mm</td>
+<td>centreline + 3 sigma, from the moving range</td>
+</tr>
+<tr>
+<td>Control chart: LCL</td>
+<td>-0.0135 mm</td>
+<td>centreline − 3 sigma, from the moving range</td>
+</tr>
+<tr>
+<td>Control chart: basis</td>
+<td>individuals chart, 48 parts</td>
+<td>Y of new parts finished 5 to 29 Oct</td>
+</tr>
+<tr>
+<td>Control chart: run rule, 9 in a row on one side</td>
+<td>fires at DH-3489, finished 3 Nov; longest run 17</td>
+<td>same chart</td>
+</tr>
+<tr>
+<td>New parts above the UCL since 30 Oct / the first one</td>
+<td>23 of 41 / WK-4609, 0.017 mm, measured 2 Nov 10:01</td>
+<td>measuring reports</td>
+</tr>
+<tr>
+<td>First part out of tolerance</td>
+<td>WK-4623, 0.026 mm, measured 9 Nov 17:18</td>
+<td>measuring reports</td>
+</tr>
+<tr>
+<td>Largest X deviation: October / since 30 Oct</td>
+<td>0.010 / 0.011 mm</td>
+<td>measuring reports, new parts</td>
+</tr>
+<tr>
+<td>Average bore diameter above 60 mm: October / since 30 Oct</td>
+<td>0.015 / 0.016 mm</td>
+<td>measuring reports, new parts</td>
+</tr>
+<tr>
+<td>New parts with a minus sign in Y since 30 Oct</td>
+<td>0 of 41</td>
+<td>measuring reports</td>
+</tr>
+<tr>
+<td>Reworks out of tolerance: by 11:00 / after 11:00</td>
+<td>0 of 7 / 6 of 8</td>
+<td>measuring reports, FLS</td>
+</tr>
+<tr>
+<td>Reworks of the three blocked heads / earliest start</td>
+<td>6 / 10:00</td>
+<td>FLS</td>
+</tr>
+<tr>
+<td>WK-4630: new part / after rework</td>
+<td>0.035 mm at 14:54 / 0.000 mm at 07:35</td>
+<td>measuring reports, FLS, 13 and 16 Nov</td>
+</tr>
+<tr>
+<td>Highest value finished by 11:00</td>
+<td>WK-4631, 0.025 mm, finished 17 Nov 09:51</td>
+<td>measuring reports, FLS</td>
+</tr>
+<tr>
+<td>Average time for one rework / new parts per week on BAZ3</td>
+<td>2.3 h / 13</td>
+<td>FLS</td>
+</tr>
+<tr>
+<td>Average Y after 11:00 since 9 Nov: S-2588 / S-2611</td>
+<td>0.029 (7 parts) / 0.030 mm (11 parts)</td>
+<td>measuring reports, route cards, new parts</td>
+</tr>
+<tr>
+<td>Batch S-2588 on 26 and 27 Oct, highest Y</td>
+<td>0.002 mm (4 parts)</td>
+<td>measuring reports, route cards</td>
+</tr>
+<tr>
+<td>Slide of 17 Nov, bad parts: S-2588 / S-2611</td>
+<td>5 of 8 / 3 of 23</td>
+<td>measuring reports, route cards, counted again</td>
+</tr>
+<tr>
+<td>Shift since 9 Nov: early by 11:00 / early after 11:00 / late</td>
+<td>0 of 11 / 4 of 6 / 15 of 20</td>
+<td>measuring reports, FLS</td>
+</tr>
+<tr>
+<td>Flanges from BAZ1, largest Y deviation</td>
+<td>0.010 mm (23 parts)</td>
+<td>measuring reports</td>
+</tr>
+<tr>
+<td>Clock check: same minute / booked later / no booking</td>
+<td>104 / 22 / 2 of 128 reports</td>
+<td>measuring reports against FLS</td>
+</tr>
+<tr>
+<td>Finish times on BAZ3 that I corrected</td>
+<td>37 of 107</td>
+<td>FLS</td>
+</tr>
+<tr>
+<td>Shortest rest before measuring</td>
+<td>4.2 h (65 runs)</td>
+<td>FLS, only end bookings I did not correct</td>
+</tr>
+<tr>
+<td>Average Y after 11:00 since 9 Nov: measured the same day / later</td>
+<td>0.027 (11 runs) / 0.030 mm (15 runs)</td>
+<td>measuring reports, FLS</td>
+</tr>
+<tr>
+<td>Measuring room temperature</td>
+<td>19.6 to 20.3 °C</td>
+<td>measuring reports</td>
+</tr>
+<tr>
+<td>Passed parts right at the limit, 0.024 or 0.025 mm</td>
+<td>5: WK-4619, DH-3365, DH-3512, WK-4631, DH-3516</td>
+<td>measuring reports</td>
+</tr>
+<tr>
+<td>Maintenance, cooling or alarm records for BAZ3</td>
+<td>0 found</td>
+<td>word search in all 613 files: Kühl, Wartung, Instandhalt, Kompens, Störung, Alarm, Spindel, Reparatur</td>
+</tr>
+<tr>
+<td>Release for the bushing used in reworks</td>
+<td>0 found</td>
+<td>word search in all 613 files: Buchse, Freigabe, Sonderfreigabe, Abweicherlaubnis</td>
+</tr>
+</table>
+<p>Sources: 128 measuring reports and the FLS bookings (both 5 October to 20 November), 52 route cards, the SAP order list, QM-Meldungen_2026.xlsx, Qualitaetsrunde_KW47.pdf, 8D-2024-017, drawings and measuring plans, the order sheet of EL-111, and 16 mails.</p>
+<p>The Excel file has the chart for Tuesday's quality round, every single run with the finish time I used, and the causes as a table:
+/srv/extru_way_a1/results/BAZ3_bore_position_evidence.xlsx</p>

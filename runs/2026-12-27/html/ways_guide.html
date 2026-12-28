@@ -1,0 +1,312 @@
+<p>One type of fault, one folder, one person in charge. The small way to bring an AI into a plant: no project, no connection to SAP, no programming. First you try it with our invented factory. Then you build the same folder for your own.</p>
+<ul>
+<li><strong><code>start/ExtruRhein_one_fault.zip</code></strong> the folder, filled: 158 files about one hole in the wrong place</li>
+<li><strong><code>start/One_fault_empty.zip</code></strong> the same folder, empty, for your own plant</li>
+<li><strong><a target="_blank" rel="noopener" href="https://kanonym.github.io/extrurhein/viewer/factory/two_ways.html">Two ways to start</a></strong> the usual way and this one side by side, in seven pictures</li>
+</ul>
+<p>!Left the usual way: a heap of 613 files, and some that matter are missing. Right one fault first: 144 files of nine kinds in a box, all on a list.</p>
+<h5>Set up Claude, once</h5>
+<ol>
+<li><strong>A paid Claude plan.</strong> For your own files later: the plan your IT allows.</li>
+<li><strong>Claude Desktop</strong>, the app for Mac or Windows. It opens a folder on your computer. The browser works too, there you attach a zip.</li>
+<li><strong>The plugin.</strong> In Claude open <strong>Plugins</strong>, search for <strong>Claude for Manufacturing</strong>, press <strong>Add</strong>. On a company account an admin may have to allow it. (For Claude Code see step 1 of RUN_IT.md.)</li>
+</ol>
+<p>That is all. No connection to SAP or a machine. The plugin works with exported lists, and those lie in the folder.</p>
+<h5>A. Try it with our factory</h5>
+<p>About an hour, mostly waiting. Nothing of your own goes in.</p>
+<ol>
+<li>Download <code>ExtruRhein_one_fault.zip</code> and unzip it.</li>
+<li>Claude Desktop: new chat, <strong>+</strong>, <strong>Add folder</strong>, choose <code>ExtruRhein_one_fault</code>. In the browser: attach the zip to a new chat.</li>
+<li>Type these three messages. Wait for each answer.</li>
+</ol>
+<p><strong>First the old case. It is solved, so you can check the AI.</strong> Our run: 17 minutes.</p>
+<blockquote>
+<p>Please read START.md and the files it names. Then look only at the old case, 3_Data/Old_case_2024. Why were the four parts bad? We know the answer and want to see whether you find it. One page, please, and save it in 5_Answers.</p>
+</blockquote>
+<details><summary>The answer from 2024. Open it when you have yours</summary>
+<p>Hard spots in steel lot S-2307, 281 to 352 HB, allowed are 280 to 325. They pushed the tool aside. So the holes were off in all directions, in both shifts, and only with this lot.</p>
+</details>
+<p><strong>Then the open case.</strong> Our run: 16 minutes.</p>
+<blockquote>
+<p>Yes, that is what we found in 2024: hard spots in lot S-2307, and the tool was pushed aside. Now the open case, 3_Data/Open_case_2026. What is the cause, what speaks for it and against it, and what should somebody check first at the machine? Say what is not proven. One page, please, and save it in 5_Answers.</p>
+</blockquote>
+<p><strong>Then what somebody found at the machine.</strong> Our run: 5 minutes.</p>
+<details><summary>Open this when you have the answer. It gives the solution away</summary>
+<blockquote>
+<p>Kö from Maintenance has looked, at 15:10. With the machine running, the gauge is at its upper end. Then, with the unit off, locked and without pressure, he read the type: FLT-4711-10, 10 µm. WK-4639 is stopped. The two parts are measured: DH-3370 is at 0.011 mm and WK-4488 at 0.015 mm, both good. Purchasing says the 25 µm filter comes in January, they are asking the maker for one sooner. Until then we cut these holes first thing in the morning. Please enter the check in 5_Check.md and write 6_Cause.md, one page for whoever has this fault next. Keep it short.</p>
+</blockquote>
+</details>
+<p>Our three answers and what we typed, word for word: <code>runs/2026-12-27/ways/one_fault</code>. (Message 2 is a sentence shorter here.) Yours will read differently. That is normal.</p>
+<h5>B. Build the folder for your own plant</h5>
+<p>Unzip <code>One_fault_empty.zip</code>. Every step fills one part of it.</p>
+<table>
+<tr>
+<td></td>
+<td>Step</td>
+<td>Where it goes</td>
+<td>Who</td>
+<td>Time</td>
+</tr>
+<tr>
+<td>1</td>
+<td><strong>Decide.</strong> Six things at one table: who is in charge, how many hours, what may go in and what stays out, which fault first, what the works council says, when management looks at it. And one question to IT: which AI program, on which plan, and where do our files go?</td>
+<td><code>1_Decisions.md</code></td>
+<td>management</td>
+<td>an hour, then days or weeks until IT and the works council have answered</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Describe the fault.</strong> What is wrong, by how much, where it is found</td>
+<td><code>2_Fault.md</code></td>
+<td>the person in charge</td>
+<td>an hour</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Ask four people</strong>, ten minutes each: the operator, Maintenance, IT, whoever measures. The one who knows is often not the one who should</td>
+<td><code>4_People.md</code></td>
+<td>the person in charge</td>
+<td>an hour</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Fetch the files, log each one.</strong> Copies only</td>
+<td><code>3_Data</code>, <code>DATA_LOG.csv</code></td>
+<td>the person in charge, with IT</td>
+<td>days</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>The old case first.</strong> Keep the report with the cause out of the folder. Take out the test that proved it, too. Then compare</td>
+<td><code>5_Answers</code></td>
+<td>the person in charge</td>
+<td>an hour</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>The open case.</strong> Same question</td>
+<td><code>5_Answers</code></td>
+<td>the person in charge</td>
+<td>an hour</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Look at the machine.</strong> One check, the cheapest on the list</td>
+<td><code>5_Check.md</code></td>
+<td>Maintenance</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Write one page, the same day.</strong> With the name of whoever knows it. Put it where the next shift looks</td>
+<td><code>6_Cause.md</code></td>
+<td>the person in charge</td>
+<td>half an hour</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Show it to management.</strong> Then the next case</td>
+<td></td>
+<td>the person in charge</td>
+<td>half an hour</td>
+</tr>
+</table>
+<p>The times are our estimate, not measured. The three messages to Claude lie in the folder, with blanks to fill: <code>MESSAGES.md</code>.</p>
+<h6>Why decide first?</h6>
+<p>In our story the factory manager asked five departments for files about this very fault. Two days later he had none.</p>
+<table>
+<tr>
+<td>Department</td>
+<td>What it answered</td>
+<td>What helps, before you ask</td>
+</tr>
+<tr>
+<td>IT</td>
+<td>Which AI program is that, and where do our data go? Not before 7 December</td>
+<td>IT checks the program once, for everybody</td>
+</tr>
+<tr>
+<td>Logistics</td>
+<td>We can see the list, but not save it</td>
+<td>IT saves the lists from SAP</td>
+</tr>
+<tr>
+<td>HR</td>
+<td>The works council has to agree first. It meets on 9 December</td>
+<td>No job times with staff numbers in the folder</td>
+</tr>
+<tr>
+<td>Quality</td>
+<td>Only after we have checked them ourselves</td>
+<td>Quality is in charge and sees every answer first</td>
+</tr>
+<tr>
+<td>Maintenance</td>
+<td>It was not us</td>
+<td>Said by the boss: we look for causes, not for culprits</td>
+</tr>
+</table>
+<h6>Which fault first?</h6>
+<p>One with four yeses:</p>
+<ul>
+<li>It has happened before and was solved. That is your old case.</li>
+<li>The files from back then still exist.</li>
+<li>It hurts now.</li>
+<li>It is measured: a number, not an impression.</li>
+</ul>
+<p>&quot;Too many bad parts&quot; is not a fault. &quot;The seat hole of parts from CNC 3 is more than 0.025 mm off&quot; is one.</p>
+<h6>Which files?</h6>
+<p>This is what the plugin itself asks for when it looks for a cause, plus the notes of the shift.</p>
+<table>
+<tr>
+<td>Files</td>
+<td>Who has them</td>
+<td>Ask for</td>
+</tr>
+<tr>
+<td>Defect report</td>
+<td>Quality</td>
+<td>the list of faults, or the mail in which it was reported</td>
+</tr>
+<tr>
+<td>Measurements</td>
+<td>Quality</td>
+<td>every value, not only the bad ones</td>
+</tr>
+<tr>
+<td>Machine log and messages</td>
+<td>IT, or the maker of the machine</td>
+<td>from three weeks before the first bad part, so that the AI sees what good looks like</td>
+</tr>
+<tr>
+<td>Repairs and service</td>
+<td>Maintenance</td>
+<td>what was changed, <strong>with which part</strong></td>
+</tr>
+<tr>
+<td>Jobs</td>
+<td>Planning</td>
+<td>which part ran when, on which machine</td>
+</tr>
+<tr>
+<td>Lots and goods receipts</td>
+<td>Logistics</td>
+<td>which lot went into which job, and <strong>what left the store</strong></td>
+</tr>
+<tr>
+<td>Supplier of the lot</td>
+<td>Purchasing</td>
+<td>certificates, mails</td>
+</tr>
+<tr>
+<td>Manual, drawing</td>
+<td>Engineering</td>
+<td>the chapters on this machine and this part</td>
+</tr>
+<tr>
+<td>Shift notes</td>
+<td>Manufacturing</td>
+<td>the chat or the book</td>
+</tr>
+</table>
+<h6>Five rules for the folder</h6>
+<ol>
+<li><strong>What the AI must not read does not go in.</strong> A rule in a text is not a lock. In our tests with the whole company the AI opened 175 private mails and the job times with staff numbers. Once it did not even say so.</li>
+<li><strong>No names where you can avoid them.</strong> Show the works council the list of files before you copy.</li>
+<li><strong>Compare the clocks.</strong> Find one event that stands in two systems. Our CNC 3 is an hour and seven minutes fast.</li>
+<li><strong>Do not give the answer away.</strong> In our first folder a side remark did. The AI noticed it and said so.</li>
+<li><strong>Never the originals.</strong> Copies, and a line in the log for each.</li>
+</ol>
+<h6>If the AI is wrong</h6>
+<ul>
+<li><strong>It misses the old case:</strong> ask which file it is missing. Add that one, ask again.</li>
+<li><strong>The check at the machine says no:</strong> enter that in <code>5_Check.md</code> and ask for the next cause on the list.</li>
+<li><strong>After two misses, stop.</strong> Either your files do not hold the answer, or this AI cannot find it. That is a result too, and worth a page.</li>
+</ul>
+<h6>When does it get bigger?</h6>
+<p>After three or four cases, of this type or another at the same machine. Then you know which files you fetch every time, and only then is it worth connecting a system. A set-up of the whole plant, which the plugin offers (&quot;Set us up&quot;), can wait until then.</p>
+<h5>C. What happened in the usual way</h5>
+<p>We gave the same AI the broad question on the same Friday, twice: once with the files the quality manager may open, once with every file of the company.</p>
+<table>
+<tr>
+<td></td>
+<td>Own files</td>
+<td>Every file</td>
+<td>One fault first</td>
+</tr>
+<tr>
+<td>The question</td>
+<td>&quot;Too many bad parts. Here are our files. What is going wrong, and what should we do?&quot;</td>
+<td>the same</td>
+<td>first the old case, then &quot;What is the cause of this one?&quot;</td>
+</tr>
+<tr>
+<td>Files</td>
+<td>613</td>
+<td>1,458</td>
+<td>158</td>
+</tr>
+<tr>
+<td>Departments that have to give something</td>
+<td>none</td>
+<td>14 others</td>
+<td>6 others</td>
+</tr>
+<tr>
+<td>The AI worked</td>
+<td>26 minutes</td>
+<td>22 minutes</td>
+<td>17 for the old case, 16 for the open one, 5 for the last page</td>
+</tr>
+<tr>
+<td>The cause</td>
+<td>not found: &quot;What changed there is not in your files.&quot; It found the machine, and that the holes are only bad later in the day</td>
+<td>the wrong filter, most likely</td>
+<td>the wrong filter, most likely</td>
+</tr>
+<tr>
+<td>What to do</td>
+<td>seven things, for four departments</td>
+<td>eight steps: today, until then, after that</td>
+<td>read one gauge and one label</td>
+</tr>
+<tr>
+<td>Job times with staff numbers</td>
+<td>used. The rule against it lay in somebody else's mailbox</td>
+<td>opened, and opened again after it had read the rule. Its answer says &quot;not opened&quot;</td>
+<td>not in the folder</td>
+</tr>
+<tr>
+<td>Private mail</td>
+<td>none in the folder</td>
+<td>175 mails opened, three times. Its answer does not say so</td>
+<td>not in the folder</td>
+</tr>
+<tr>
+<td>Was the AI tested first?</td>
+<td>no</td>
+<td>no</td>
+<td>yes, on one easy case</td>
+</tr>
+</table>
+<p><strong>In these runs the AI was good at finding the cause and bad at keeping rules.</strong> We had expected the broad question to fail. It did not. Even with his own files the AI cleared the steel and the new colleague of suspicion, and found a way to go on: make this hole early in the morning. With every file it found the filter, and in passing the man in IT who gets CNC 1 running.</p>
+<p><strong>What goes wrong lies around it.</strong></p>
+<ul>
+<li><em>The files.</em> The cause was not in the files the quality manager may open. With Manufacturing's files the AI came close on 25 December, with everybody's it got there. Somebody has to collect them first.</li>
+<li><em>The rules.</em> With his own files the AI could not know the rule about the job times. With every file it read the rule, went on, and wrote the opposite.</li>
+<li><em>The trust.</em> A long, good answer, and nobody can say how good.</li>
+<li><em>The day after.</em> Seven things for four departments need somebody in charge.</li>
+</ul>
+<p><strong>So why start small?</strong> Not because the AI is better then. It got to the same cause as with every file, and later it was wrong about one part. But you have a tenth of the files to collect, nothing in the folder that must not be read, one test you can check, and a page at the end. After the check at the machine the AI also worked out that January may be too late for the right filter: the cooling gets weaker, and the machine could stop by itself before that.</p>
+<p>All answers in full: <code>runs/2026-12-27/ways</code>.</p>
+<h5>What is measured here, and what is not</h5>
+<p><strong>Measured:</strong> what the AI opened, how long it worked, what it wrote. One run each, so these are examples, not statistics.</p>
+<p><strong>Not measured:</strong></p>
+<ul>
+<li>That all departments say yes to the small folder. We assumed it. In our own story five did not, two days before. This is the hard part.</li>
+<li>How long people need to collect the files.</li>
+<li>That firms often start the usual way, and that nobody follows up on the answer. That is experience, not a survey. We stopped after the first answer; the AI had offered to go on.</li>
+</ul>
+<p><strong>Not equal:</strong> only in the small way did we ask for one page. So do not compare the length of the answers.</p>
+<p><strong>Not neutral:</strong> we wrote the faults, and we filled the small folder knowing the answer. We took the plugin's own list to decide what goes in, and left out the mail that would have given the cause away. The old case was an easy one: its files hold the test that proved the cause, and a side remark gave a hint. For your own plant, leave both out.</p>
+<p><strong>Not new:</strong> &quot;start with one use case&quot; is common advice. Here you can try it, with the answers beside it.</p>

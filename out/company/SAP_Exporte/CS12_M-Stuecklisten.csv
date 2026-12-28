@@ -1,0 +1,201 @@
+Material;Verwendung;Komponente;Kurztext;Menge;ME;Beschaffung
+EL-107;ENDM;AZ-2112;Abzugsrahmen;1,000;ST;E
+EL-107;ENDM;GR-2128;Grundrahmen;1,000;ST;E
+EL-107;ENDM;GR-2130;Grundrahmen;1,000;ST;E
+EL-107;ENDM;GX-60;Extrudergetriebe GX-60;1,000;ST;F
+EL-107;ENDM;HB-60-8-400;Heizbandsatz ER 60-36, 8 Zonen, 400 V;1,000;ST;F
+EL-107;ENDM;KT-2133;Kalibriertank;1,000;ST;E
+EL-107;ENDM;KT-2136;Kalibriertank;1,000;ST;E
+EL-107;ENDM;NA-110;Hauptmotor 110 kW, am Umrichter;1,000;ST;F
+EL-107;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-107;ENDM;SV-2147;Schutzverkleidung;1,000;ST;E
+EL-107;ENDM;SV-2151;Schutzverkleidung;1,000;ST;E
+EL-107;ENDM;SV-2153;Schutzverkleidung;1,000;ST;E
+EL-107;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-107;VORM;DH-3342;Dornhalter;1,000;ST;E
+EL-107;VORM;DH-3346;Dornhalter;1,000;ST;E
+EL-107;VORM;KF-2135;Kopfflansch;1,000;ST;E
+EL-107;VORM;KF-2139;Kopfflansch;1,000;ST;E
+EL-107;VORM;SN-2121;Schnecke;1,000;ST;E
+EL-107;VORM;WK-4476;Werkzeugkopf;1,000;ST;E
+EL-107;VORM;ZY-2112;Zylinder;1,000;ST;E
+EL-108;ENDM;AZ-2113;Abzugsrahmen;1,000;ST;E
+EL-108;ENDM;GR-2131;Grundrahmen;1,000;ST;E
+EL-108;ENDM;GR-2134;Grundrahmen;1,000;ST;E
+EL-108;ENDM;GX-75;Extrudergetriebe GX-75;1,000;ST;F
+EL-108;ENDM;HB-75-8-400;Heizbandsatz ER 75-36, 8 Zonen, 400 V;1,000;ST;F
+EL-108;ENDM;KT-2140;Kalibriertank;1,000;ST;E
+EL-108;ENDM;KT-2142;Kalibriertank;1,000;ST;E
+EL-108;ENDM;NA-160;Hauptmotor 160 kW, am Umrichter;1,000;ST;F
+EL-108;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-108;ENDM;SV-2156;Schutzverkleidung;1,000;ST;E
+EL-108;ENDM;SV-2160;Schutzverkleidung;1,000;ST;E
+EL-108;ENDM;SV-2162;Schutzverkleidung;1,000;ST;E
+EL-108;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-108;VORM;DH-3347;Dornhalter;1,000;ST;E
+EL-108;VORM;DH-3350;Dornhalter;1,000;ST;E
+EL-108;VORM;KF-2141;Kopfflansch;1,000;ST;E
+EL-108;VORM;KF-2145;Kopfflansch;1,000;ST;E
+EL-108;VORM;SN-2125;Schnecke;1,000;ST;E
+EL-108;VORM;WK-4478;Werkzeugkopf;1,000;ST;E
+EL-108;VORM;ZY-2116;Zylinder;1,000;ST;E
+EL-109;ENDM;AZ-2116;Abzugsrahmen;1,000;ST;E
+EL-109;ENDM;GR-2138;Grundrahmen;1,000;ST;E
+EL-109;ENDM;GR-2142;Grundrahmen;1,000;ST;E
+EL-109;ENDM;GX-45;Extrudergetriebe GX-45;1,000;ST;F
+EL-109;ENDM;HB-45-8-400;Heizbandsatz ER 45-36, 8 Zonen, 400 V;1,000;ST;F
+EL-109;ENDM;KT-2143;Kalibriertank;1,000;ST;E
+EL-109;ENDM;KT-2146;Kalibriertank;1,000;ST;E
+EL-109;ENDM;NA-75;Hauptmotor 75 kW, am Umrichter;1,000;ST;F
+EL-109;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-109;ENDM;SV-2165;Schutzverkleidung;1,000;ST;E
+EL-109;ENDM;SV-2169;Schutzverkleidung;1,000;ST;E
+EL-109;ENDM;SV-2173;Schutzverkleidung;1,000;ST;E
+EL-109;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-109;VORM;DH-3353;Dornhalter;1,000;ST;E
+EL-109;VORM;DH-3354;Dornhalter;1,000;ST;E
+EL-109;VORM;KF-2148;Kopfflansch;1,000;ST;E
+EL-109;VORM;KF-2149;Kopfflansch;1,000;ST;E
+EL-109;VORM;SN-2129;Schnecke;1,000;ST;E
+EL-109;VORM;WK-4481;Werkzeugkopf;1,000;ST;E
+EL-109;VORM;ZY-2117;Zylinder;1,000;ST;E
+EL-110;ENDM;AZ-2117;Abzugsrahmen;1,000;ST;E
+EL-110;ENDM;GR-2146;Grundrahmen;1,000;ST;E
+EL-110;ENDM;GR-2149;Grundrahmen;1,000;ST;E
+EL-110;ENDM;GX-75;Extrudergetriebe GX-75;1,000;ST;F
+EL-110;ENDM;HB-75-8-400;Heizbandsatz ER 75-36, 8 Zonen, 400 V;1,000;ST;F
+EL-110;ENDM;KT-2150;Kalibriertank;1,000;ST;E
+EL-110;ENDM;KT-2151;Kalibriertank;1,000;ST;E
+EL-110;ENDM;NA-160;Hauptmotor 160 kW, am Umrichter;1,000;ST;F
+EL-110;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-110;ENDM;SV-2175;Schutzverkleidung;1,000;ST;E
+EL-110;ENDM;SV-2178;Schutzverkleidung;1,000;ST;E
+EL-110;ENDM;SV-2179;Schutzverkleidung;1,000;ST;E
+EL-110;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-110;VORM;DH-3358;Dornhalter;1,000;ST;E
+EL-110;VORM;DH-3361;Dornhalter;1,000;ST;E
+EL-110;VORM;KF-2152;Kopfflansch;1,000;ST;E
+EL-110;VORM;KF-2154;Kopfflansch;1,000;ST;E
+EL-110;VORM;SN-2132;Schnecke;1,000;ST;E
+EL-110;VORM;WK-4484;Werkzeugkopf;1,000;ST;E
+EL-110;VORM;ZY-2118;Zylinder;1,000;ST;E
+EL-111;ENDM;AZ-2120;Abzugsrahmen;1,000;ST;E
+EL-111;ENDM;GR-2152;Grundrahmen;1,000;ST;E
+EL-111;ENDM;GR-2154;Grundrahmen;1,000;ST;E
+EL-111;ENDM;GX-75;Extrudergetriebe GX-75;1,000;ST;F
+EL-111;ENDM;HB-75-8-400;Heizbandsatz ER 75-36, 8 Zonen, 400 V;1,000;ST;F
+EL-111;ENDM;KT-2155;Kalibriertank;1,000;ST;E
+EL-111;ENDM;KT-2159;Kalibriertank;1,000;ST;E
+EL-111;ENDM;NA-160;Hauptmotor 160 kW, am Umrichter;1,000;ST;F
+EL-111;ENDM;SP-1500-UL;Steuerungspaket S7-1500 mit Bedienpult, UL 508A;1,000;ST;F
+EL-111;ENDM;SV-2181;Schutzverkleidung;1,000;ST;E
+EL-111;ENDM;SV-2183;Schutzverkleidung;1,000;ST;E
+EL-111;ENDM;SV-2184;Schutzverkleidung;1,000;ST;E
+EL-111;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-111;VORM;DH-3365;Dornhalter;1,000;ST;E
+EL-111;VORM;DH-3367;Dornhalter;1,000;ST;E
+EL-111;VORM;KF-2155;Kopfflansch;1,000;ST;E
+EL-111;VORM;KF-2157;Kopfflansch;1,000;ST;E
+EL-111;VORM;SN-2134;Schnecke;1,000;ST;E
+EL-111;VORM;WK-4486;Werkzeugkopf;1,000;ST;E
+EL-111;VORM;ZY-2120;Zylinder;1,000;ST;E
+EL-112;ENDM;AZ-2122;Abzugsrahmen;1,000;ST;E
+EL-112;ENDM;GR-2156;Grundrahmen;1,000;ST;E
+EL-112;ENDM;GR-2158;Grundrahmen;1,000;ST;E
+EL-112;ENDM;GX-90;Extrudergetriebe GX-90;1,000;ST;F
+EL-112;ENDM;HB-90-8-400;Heizbandsatz ER 90-36, 8 Zonen, 400 V;1,000;ST;F
+EL-112;ENDM;KT-2163;Kalibriertank;1,000;ST;E
+EL-112;ENDM;KT-2164;Kalibriertank;1,000;ST;E
+EL-112;ENDM;NA-250;Hauptmotor 250 kW, am Umrichter;1,000;ST;F
+EL-112;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-112;ENDM;SV-2186;Schutzverkleidung;1,000;ST;E
+EL-112;ENDM;SV-2190;Schutzverkleidung;1,000;ST;E
+EL-112;ENDM;SV-2191;Schutzverkleidung;1,000;ST;E
+EL-112;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-112;VORM;DH-3368;Dornhalter;1,000;ST;E
+EL-112;VORM;DH-3370;Dornhalter;1,000;ST;E
+EL-112;VORM;KF-2158;Kopfflansch;1,000;ST;E
+EL-112;VORM;KF-2160;Kopfflansch;1,000;ST;E
+EL-112;VORM;SN-2135;Schnecke;1,000;ST;E
+EL-112;VORM;WK-4488;Werkzeugkopf;1,000;ST;E
+EL-112;VORM;ZY-2123;Zylinder;1,000;ST;E
+EL-113;ENDM;AZ-2125;Abzugsrahmen;1,000;ST;E
+EL-113;ENDM;GR-2160;Grundrahmen;1,000;ST;E
+EL-113;ENDM;GR-2163;Grundrahmen;1,000;ST;E
+EL-113;ENDM;GX-60;Extrudergetriebe GX-60;1,000;ST;F
+EL-113;ENDM;HB-60-8-400;Heizbandsatz ER 60-36, 8 Zonen, 400 V;1,000;ST;F
+EL-113;ENDM;KT-2165;Kalibriertank;1,000;ST;E
+EL-113;ENDM;KT-2166;Kalibriertank;1,000;ST;E
+EL-113;ENDM;NA-110;Hauptmotor 110 kW, am Umrichter;1,000;ST;F
+EL-113;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-113;ENDM;SV-2193;Schutzverkleidung;1,000;ST;E
+EL-113;ENDM;SV-2196;Schutzverkleidung;1,000;ST;E
+EL-113;ENDM;SV-2197;Schutzverkleidung;1,000;ST;E
+EL-113;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-113;VORM;DH-3372;Dornhalter;1,000;ST;E
+EL-113;VORM;DH-3373;Dornhalter;1,000;ST;E
+EL-113;VORM;KF-2163;Kopfflansch;1,000;ST;E
+EL-113;VORM;KF-2167;Kopfflansch;1,000;ST;E
+EL-113;VORM;SN-2139;Schnecke;1,000;ST;E
+EL-113;VORM;WK-4492;Werkzeugkopf;1,000;ST;E
+EL-113;VORM;ZY-2124;Zylinder;1,000;ST;E
+EL-114;ENDM;AZ-2128;Abzugsrahmen;1,000;ST;E
+EL-114;ENDM;GR-2164;Grundrahmen;1,000;ST;E
+EL-114;ENDM;GR-2166;Grundrahmen;1,000;ST;E
+EL-114;ENDM;GX-75;Extrudergetriebe GX-75;1,000;ST;F
+EL-114;ENDM;HB-75-8-400;Heizbandsatz ER 75-36, 8 Zonen, 400 V;1,000;ST;F
+EL-114;ENDM;KT-2168;Kalibriertank;1,000;ST;E
+EL-114;ENDM;KT-2171;Kalibriertank;1,000;ST;E
+EL-114;ENDM;NA-160;Hauptmotor 160 kW, am Umrichter;1,000;ST;F
+EL-114;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-114;ENDM;SV-2198;Schutzverkleidung;1,000;ST;E
+EL-114;ENDM;SV-2199;Schutzverkleidung;1,000;ST;E
+EL-114;ENDM;SV-2201;Schutzverkleidung;1,000;ST;E
+EL-114;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-114;VORM;DH-3374;Dornhalter;1,000;ST;E
+EL-114;VORM;DH-3376;Dornhalter;1,000;ST;E
+EL-114;VORM;KF-2169;Kopfflansch;1,000;ST;E
+EL-114;VORM;KF-2172;Kopfflansch;1,000;ST;E
+EL-114;VORM;SN-2142;Schnecke;1,000;ST;E
+EL-114;VORM;WK-4495;Werkzeugkopf;1,000;ST;E
+EL-114;VORM;ZY-2125;Zylinder;1,000;ST;E
+EL-115;ENDM;AZ-2131;Abzugsrahmen;1,000;ST;E
+EL-115;ENDM;GR-2170;Grundrahmen;1,000;ST;E
+EL-115;ENDM;GR-2172;Grundrahmen;1,000;ST;E
+EL-115;ENDM;GX-60;Extrudergetriebe GX-60;1,000;ST;F
+EL-115;ENDM;HB-60-8-400;Heizbandsatz ER 60-36, 8 Zonen, 400 V;1,000;ST;F
+EL-115;ENDM;KT-2174;Kalibriertank;1,000;ST;E
+EL-115;ENDM;KT-2176;Kalibriertank;1,000;ST;E
+EL-115;ENDM;NA-110;Hauptmotor 110 kW, am Umrichter;1,000;ST;F
+EL-115;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-115;ENDM;SV-2205;Schutzverkleidung;1,000;ST;E
+EL-115;ENDM;SV-2208;Schutzverkleidung;1,000;ST;E
+EL-115;ENDM;SV-2212;Schutzverkleidung;1,000;ST;E
+EL-115;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-115;VORM;DH-3378;Dornhalter;1,000;ST;E
+EL-115;VORM;DH-3381;Dornhalter;1,000;ST;E
+EL-115;VORM;KF-2173;Kopfflansch;1,000;ST;E
+EL-115;VORM;KF-2177;Kopfflansch;1,000;ST;E
+EL-115;VORM;SN-2145;Schnecke;1,000;ST;E
+EL-115;VORM;WK-4499;Werkzeugkopf;1,000;ST;E
+EL-115;VORM;ZY-2126;Zylinder;1,000;ST;E
+EL-116;ENDM;AZ-2135;Abzugsrahmen;1,000;ST;E
+EL-116;ENDM;GR-2173;Grundrahmen;1,000;ST;E
+EL-116;ENDM;GR-2176;Grundrahmen;1,000;ST;E
+EL-116;ENDM;GX-90;Extrudergetriebe GX-90;1,000;ST;F
+EL-116;ENDM;HB-90-8-400;Heizbandsatz ER 90-36, 8 Zonen, 400 V;1,000;ST;F
+EL-116;ENDM;KT-2177;Kalibriertank;1,000;ST;E
+EL-116;ENDM;KT-2181;Kalibriertank;1,000;ST;E
+EL-116;ENDM;NA-250;Hauptmotor 250 kW, am Umrichter;1,000;ST;F
+EL-116;ENDM;SP-1500;Steuerungspaket S7-1500 mit Bedienpult, CE;1,000;ST;F
+EL-116;ENDM;SV-2216;Schutzverkleidung;1,000;ST;E
+EL-116;ENDM;SV-2217;Schutzverkleidung;1,000;ST;E
+EL-116;ENDM;SV-2218;Schutzverkleidung;1,000;ST;E
+EL-116;ENDM;VP-55;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;1,000;ST;F
+EL-116;VORM;DH-3384;Dornhalter;1,000;ST;E
+EL-116;VORM;DH-3386;Dornhalter;1,000;ST;E
+EL-116;VORM;KF-2179;Kopfflansch;1,000;ST;E
+EL-116;VORM;KF-2183;Kopfflansch;1,000;ST;E
+EL-116;VORM;SN-2147;Schnecke;1,000;ST;E
+EL-116;VORM;WK-4501;Werkzeugkopf;1,000;ST;E
+EL-116;VORM;ZY-2130;Zylinder;1,000;ST;E

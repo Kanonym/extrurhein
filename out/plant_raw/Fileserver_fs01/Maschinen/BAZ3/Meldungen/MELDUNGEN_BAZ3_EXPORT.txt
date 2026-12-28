@@ -1,0 +1,135 @@
+BAZ3 MELDEARCHIV   EXPORT 20.11.2026
+------------------------------------------------------------------------------
+20261006 090716  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261007 172333  3204  HINWEIS  Spaenefoerderer Fuellstand
+20261008 151355  5204  HINWEIS  Palette nicht verriegelt, Vorgang wiederholt
+20261008 162718  3204  HINWEIS  Spaenefoerderer Fuellstand
+20261009 182745  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261013 122355  5204  HINWEIS  Palette nicht verriegelt, Vorgang wiederholt
+20261014 193933  5204  HINWEIS  Palette nicht verriegelt, Vorgang wiederholt
+20261015 110834  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261016 152750  5110  HINWEIS  Tuer Beladeplatz offen
+20261020 123852  3310  HINWEIS  Schmierstoff Fuehrungen nachfuellen
+20261021 124037  3310  HINWEIS  Schmierstoff Fuehrungen nachfuellen
+20261021 190126  5204  HINWEIS  Palette nicht verriegelt, Vorgang wiederholt
+20261022 092327  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261026 074323  5110  HINWEIS  Tuer Beladeplatz offen
+20261026 100027  5110  HINWEIS  Tuer Beladeplatz offen
+20261028 105012  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261028 183406  5110  HINWEIS  Tuer Beladeplatz offen
+20261029 111709  9000  INFO     Servicemodus EIN
+20261029 132729  9001  INFO     Servicemodus AUS
+20261102 095048  5204  HINWEIS  Palette nicht verriegelt, Vorgang wiederholt
+20261102 113833  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261102 135036  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261102 160051  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261102 165207  3207  HINWEIS  Kuehlschmierstoff Fuellstand Haupttank
+20261102 173414  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261102 185232  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261102 210538  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261103 080714  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261103 091622  5110  HINWEIS  Tuer Beladeplatz offen
+20261103 113819  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261103 132554  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261103 162130  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261103 180641  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261103 201946  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261104 083245  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261104 121410  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261104 160418  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261104 184414  3204  HINWEIS  Spaenefoerderer Fuellstand
+20261104 210856  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261104 214548  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261105 093449  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261105 093933  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261105 124130  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261105 160529  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261105 172558  5110  HINWEIS  Tuer Beladeplatz offen
+20261105 201420  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261105 205302  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 072017  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 083415  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 094707  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 132725  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 135448  3310  HINWEIS  Schmierstoff Fuehrungen nachfuellen
+20261106 152306  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 164058  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 182058  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261106 202440  5204  HINWEIS  Palette nicht verriegelt, Vorgang wiederholt
+20261106 214243  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261109 091345  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261109 122610  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261109 153024  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261109 162050  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261109 173706  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261109 211313  3310  HINWEIS  Schmierstoff Fuehrungen nachfuellen
+20261109 213229  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261110 083726  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261110 092044  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261110 114555  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261110 160134  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261110 174858  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261110 220350  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261111 100016  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261111 113058  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261111 122340  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261111 160302  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261111 181035  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261111 220913  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 084530  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 095205  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 124950  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 161509  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 165410  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 180007  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 180533  5110  HINWEIS  Tuer Beladeplatz offen
+20261112 190038  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261112 191713  5110  HINWEIS  Tuer Beladeplatz offen
+20261112 195608  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen
+20261112 201116  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 074240  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 091219  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 100046  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 114339  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 133920  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 141303  3204  HINWEIS  Spaenefoerderer Fuellstand
+20261113 151130  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 160235  5110  HINWEIS  Tuer Beladeplatz offen
+20261113 182417  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 190520  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261113 222729  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261116 092909  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261116 105041  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261116 131631  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261116 171441  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261116 212556  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261116 221409  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 080636  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 102311  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 113555  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 123750  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 160217  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 170036  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 183427  3207  HINWEIS  Kuehlschmierstoff Fuellstand Haupttank
+20261117 190248  3310  HINWEIS  Schmierstoff Fuehrungen nachfuellen
+20261117 191958  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261117 195905  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 072656  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 104942  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 133031  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 174540  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 200134  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 213450  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261118 221406  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 071043  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 081909  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 091715  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 114931  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 122718  3310  HINWEIS  Schmierstoff Fuehrungen nachfuellen
+20261119 153046  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 174733  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 201034  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261119 230159  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261120 104618  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261120 123235  7041  HINWEIS  Durchfluss Spindelkuehlung niedrig
+20261120 143015  6002  WARNUNG  Werkzeugstandzeit T14 abgelaufen

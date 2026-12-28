@@ -1,0 +1,6 @@
+time;skill;step;found
+2026-12-27T07:47:05;onboarding;Looked for an earlier set-up of this plant;There is none, so this is the first set-up and nothing gets overwritten.
+2026-12-27T07:48:01;onboarding;Noted which computer systems the plant runs, from the facts sheet;SAP for orders, FLS on the shop floor, an Excel list for repairs, SharePoint and mail for documents. None is connected, so everything is read from copied files.
+2026-12-27T07:48:27;onboarding;Sorted all 1,458 files by what they are, reading only the first lines;Nine export lists from SAP and FLS, a repair list, a fault list, measuring reports, machine logs, quotes, purchase orders and 655 mails. Two files say nothing because access is closed.
+2026-12-27T07:51:57;onboarding;Read the mails about systems and access;HR wrote that an AI tool may not read the shift bookings before the works council agrees on 9 December, and IT wants to check any tool first. This goes to the person as a question.
+2026-12-27T07:53:37;onboarding;Cleaned my own notes;Took out personnel numbers, the initials of the people who measure, and the four personal mailboxes. None of that is needed for the set-up.

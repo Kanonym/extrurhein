@@ -1,0 +1,13 @@
+# notes for the owner, not for the public
+HANDOVER.md
+WEBSITE.md
+VIDEO.md
+# the older page
+viewer/index.html
+viewer/make_page.py
+viewer/template.html
+# made by the programs
+__pycache__/
+*.pyc
+site/
+.DS_Store

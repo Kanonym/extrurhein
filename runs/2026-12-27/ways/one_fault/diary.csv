@@ -1,0 +1,30 @@
+time;skill;step;found
+2026-12-27T14:54:06;root-cause-capa;Read the start page and the files it names;The task is one kind of fault: a hole that ends up in the wrong place on parts from one machine
+2026-12-27T14:54:06;root-cause-capa;Read the rule book of the skill;It wants every number calculated, the possible causes put in order, and the clocks checked before two lists are compared
+2026-12-27T14:54:18;root-cause-capa;Looked in the folder for a saved profile of the plant;There is none, so nothing is known in advance about the clocks and the start page is the only guide
+2026-12-27T14:57:14;root-cause-capa;Joined the six lists by job number and part number;All 27 parts are found in every list they should be in, and nothing is missing or double
+2026-12-27T14:59:39;root-cause-capa;Checked whether the clocks of the machine, the tool cabinet and the measuring room fit together;They fit to within minutes, and the answer does not depend on them because the lists were joined by number
+2026-12-27T14:59:39;root-cause-capa;Counted the bad parts by steel lot, by shift and by type of part;All four bad parts come from one steel lot, while shift and type of part show no pattern
+2026-12-27T14:59:39;root-cause-capa;Compared what the machine recorded while it cut each part;With this one lot the load value jumps in every part, with the other two lots never
+2026-12-27T14:59:39;root-cause-capa;Looked at the hardness readings of the steel;This lot has hard spots above the allowed limit, the other two lots have none
+2026-12-27T14:59:46;root-cause-capa;Tested the other explanations: a worn tool, the machine itself, the shift;None of them fits, because parts from the other lots made in between were all good
+2026-12-27T15:02:27;root-cause-capa;Wrote down every number with the file it comes from;More than fifty numbers now have a source, so nobody has to take one on trust
+2026-12-27T15:03:45;dataviz;Drew one picture with a bar for every part;One look shows that the load and the misplaced holes come and go together with one steel lot
+2026-12-27T15:08:12;docx;Wrote the answer on one page and saved it in the answers folder;The page says it was the steel, and it names the one step that no file proves
+2026-12-27T15:09:32;docx;Opened the saved page and compared its numbers with the lists a second time;It is exactly one page and every number on it can be found in the files
+2026-12-27T15:10:08;root-cause-capa;Saved the answer to the quality manager word for word;It names the steel as the cause, admits that the start files gave a hint, and asks whether the old report says the same
+2026-12-27T15:10:52;root-cause-capa;Got the quality manager's answer on the old case;The old report found the same cause, and the six good parts were never tested as far as it says
+2026-12-27T15:11:39;root-cause-capa;Read the manual, the shift notes, the mails and the machine's own messages;Since the yearly service in late October the machine keeps saying that too little cooling liquid flows through its head
+2026-12-27T15:12:33;root-cause-capa;Read what was taken from the store;On the day of the service somebody took a filter that is finer than the one the manual asks for
+2026-12-27T15:13:40;root-cause-capa;Compared the machine's clock with the notes of the shift leaders;The machine's clock runs 67 minutes ahead because nobody set it to winter time, and with that corrected all lists fit together
+2026-12-27T15:15:52;root-cause-capa;Linked each measured hole to the minute in which it was cut;The warmer the head of the machine was at that moment, the further the hole is off, and only in one direction
+2026-12-27T15:17:42;root-cause-capa;Tested the other suspects: the steel, the new colleague, the shift, the tool, the busier machine;None of them fits: bad parts come from two steel lots and both shifts, but never from a cool machine head
+2026-12-27T15:20:23;root-cause-capa;Wrote down every number for the open case with its source;Fifty-three numbers are listed, among them that no hole cut with a cool head was bad
+2026-12-27T15:24:29;docx;Wrote the answer on the open case on one page and saved it in the answers folder;The page says that the machine head is cooled too little since the service, and lists what nobody has proven yet
+2026-12-27T15:26:02;docx;Counted the key numbers of the page a second time in another way;Both counts agree, the page is exactly one page long, and none of the source files was changed
+2026-12-27T15:26:18;root-cause-capa;Saved the answer on the open case word for word;It asks somebody to look at one gauge and one filter today, and to stop one part until then
+2026-12-27T15:29:01;root-cause-capa;Got the result of the check at the machine;The filter is the too fine one and it is clogged, but one of the two parts I expected to be bad turned out good
+2026-12-27T15:30:11;root-cause-capa;Worked out what waiting until January means;The cooling gets weaker every week, so the machine may stop by itself in December, before the right filter arrives
+2026-12-27T15:31:03;root-cause-capa;Entered the check in the list of checks;Three lines are in it: the gauge, the type of the filter, and the two measured parts, one of which did not fit my guess
+2026-12-27T15:31:03;root-cause-capa;Wrote the page about the cause for whoever has this fault next;It says where to look first, and that nobody has yet shown good parts with the right filter
+2026-12-27T15:31:14;root-cause-capa;Saved the answer to the quality manager word for word;It admits the one wrong guess, warns that January may be too late, and asks about a filter that could bridge the time

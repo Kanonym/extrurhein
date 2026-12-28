@@ -1,0 +1,183 @@
+<p>Follow your plant's lockout procedure before anyone works on this machine. This is not a safety assessment.</p>
+<p><strong>Safety first.</strong> With fault 4417 the machine gets no signal that the part is clamped. Treat the part as loose until someone has checked it. The clamp works at 120 to 140 bar, and the pressure must be let out before anyone works on it. Nobody may bypass the lock that stops the machine (manual, 9.1).</p>
+<p><strong>Who can fix it:</strong> Jens Wolter from IT/OT, room 114. Call him now, because it is Friday afternoon. Yesterday he was at CNC 1 for two minutes and it ran again. It did not last, so the real repair is still open. If you cannot reach him, ask IT/OT for a colleague.</p>
+<p><strong>What to check first, while you wait:</strong> the clamping pressure. Read it while the fault is still on, and write it down before anyone resets the fault.</p>
+<ul>
+<li><strong>120 to 140 bar:</strong> probably only the signal is missing. That is the case for Jens Wolter.</li>
+<li><strong>Outside that range:</strong> something is wrong with the clamping itself, and the part may be loose. Nobody resets the fault. Call maintenance.</li>
+</ul>
+<p>Do not change the switch a third time. Maintenance did that on 5 and 13 November, and the fault came back.</p>
+<p>You can start with that. The reasons follow.</p>
+<h5>Why him</h5>
+<p>You are right about the hour and a half. But the fault is older than November, and it does not come more often. Only the stops got longer.</p>
+<table>
+<tr>
+<td>Period</td>
+<td>Stops</td>
+<td>How long</td>
+</tr>
+<tr>
+<td>5 to 30 October</td>
+<td>8</td>
+<td>7 took about 2 minutes, one lasted from 21:07 until 07:03 the next morning</td>
+</tr>
+<tr>
+<td>2 to 19 November</td>
+<td>4</td>
+<td>89 to 103 minutes, 95 on average</td>
+</tr>
+</table>
+<p>From 5 to 30 October Jens Wolter had his desk in the foreman's office of your shop. On 2 November he moved back to room 114 (HR's mail of 26 October, in the Fertigung mailbox). Since then every stop has been a long one. On 10 November it ran after someone from IT had come by. On 13 November your colleagues asked maintenance, planning, design and the maker. IT is not on that list.</p>
+<p>This is a strong hint, not proof. The shift note says only &quot;Jens&quot;, and he is the only Jens in the files I could open. No file says who ended the short stops, or what he does. The October stops are in no repair list and no shift note, so it was easy to miss that someone knows what to do.</p>
+<h5>When he is at the machine</h5>
+<p>The fault came back after both visits from IT that the shift notes name. So use this visit for more than the restart.</p>
+<ol>
+<li>Watch where he works: screen, cabinet, plug or clamp. This is the quickest test, because the place shows the cause.</li>
+<li>Let one colleague from your shift and one from maintenance watch, and write down each step.</li>
+<li>Ask him if the clamping signal is real again or was set by hand. If it was set by hand, the machine must not run like that.</li>
+<li>Check that the part sits tight before the restart.</li>
+</ol>
+<h5>Possible causes, most likely first</h5>
+<p><strong>1. The part is clamped, but the signal does not arrive</strong> (likely, not proven)</p>
+<ul>
+<li><strong>Evidence:</strong> Two new switches did not end it (5 and 13 November). After the first one the repair list says &quot;läuft wieder&quot;, but the shift note says that it did not help. Pressure and cable were checked on 10 November, nothing found. On 19 November it ran after two minutes, and the list names no spare part.</li>
+<li><strong>First check:</strong> The pressure is in range and the fault stays on. Then see where Jens Wolter works.</li>
+<li><strong>Expected fix and repair path:</strong> Maintenance repairs that place, for example a loose plug or an input of the control. Otherwise it is the maker's job. The maker's technician comes in week 50 at the earliest, so from 7 December.</li>
+</ul>
+<p><strong>2. The switch does not see the clamp, for example because of chips</strong> (a guess)</p>
+<ul>
+<li><strong>Evidence:</strong> None in the files. It would fit a fault that comes at irregular times and goes without a spare part.</li>
+<li><strong>First check:</strong> Many of these switches have a small light. If you can see it from outside and it is off, the switch does not see the clamp.</li>
+<li><strong>Expected fix and repair path:</strong> After lockout, maintenance cleans the place and sets the distance of the switch.</li>
+</ul>
+<p><strong>3. The pressure drops for a moment</strong> (less likely)</p>
+<ul>
+<li><strong>Evidence:</strong> The check on 10 November found nothing. On CNC 2 a clamping cylinder lost pressure (28 September), but that is another machine.</li>
+<li><strong>First check:</strong> The pressure while the fault is on.</li>
+<li><strong>Expected fix and repair path:</strong> Maintenance checks pump, valve and seals before anyone restarts.</li>
+</ul>
+<h5>Draft for the maintenance planner</h5>
+<p>This is a proposal. I have changed nothing in any list.</p>
+<ul>
+<li>Is there a fixed interval today for the clamping on BAZ1? I found none in the files.</li>
+<li>Every stop with 4417 gets a line in the repair list, even if it lasts only two minutes: time, pressure, place, what helped.</li>
+<li>At the start of each shift, clamp once, read the pressure and write it down. A slow loss of pressure shows there first.</li>
+<li>The maker's technician gets these notes before he comes. At the present rate, about 4 more stops come before that.</li>
+<li>The lasting interval depends on the cause, so it has to wait until you know what Jens Wolter did.</li>
+</ul>
+<h5>Where the numbers come from</h5>
+<table>
+<tr>
+<td>Figure</td>
+<td>Value</td>
+<td>From</td>
+<td>Counted by</td>
+</tr>
+<tr>
+<td>Stops with 4417, 5 to 30 October</td>
+<td>8</td>
+<td>BAZ1 message list</td>
+<td>4417 KOMMT before 2 November</td>
+</tr>
+<tr>
+<td>of these, over within the same shift</td>
+<td>7, 1:27 to 2:42 min, average 1:58 min</td>
+<td>BAZ1 message list</td>
+<td>KOMMT to GEHT on the same day</td>
+</tr>
+<tr>
+<td>of these, over night</td>
+<td>1, 20 Oct 21:07 to 21 Oct 07:03</td>
+<td>BAZ1 message list</td>
+<td>GEHT on a later day</td>
+</tr>
+<tr>
+<td>Stops, 2 to 19 November</td>
+<td>4</td>
+<td>BAZ1 message list</td>
+<td>4417 KOMMT from 2 November, today is not in the list</td>
+</tr>
+<tr>
+<td>Length of these</td>
+<td>89 to 103 min, average 95 min, together 6 h 18 min</td>
+<td>BAZ1 message list</td>
+<td>KOMMT to GEHT</td>
+</tr>
+<tr>
+<td>How often</td>
+<td>October every 2.5 working days, November every 3.0</td>
+<td>message list, plus today</td>
+<td>20 working days / 8 stops, 15 working days / 5 stops</td>
+</tr>
+<tr>
+<td>Stops to expect before week 50</td>
+<td>about 4</td>
+<td>estimate</td>
+<td>10 working days to 4 December, one stop per 2.7 working days so far</td>
+</tr>
+<tr>
+<td>New switches</td>
+<td>2 (05.11.26, 13.11.26)</td>
+<td>Wartungsliste_2026.xlsx</td>
+<td>Anlage = BAZ1, work says 'gewechselt' or 'neu'</td>
+</tr>
+<tr>
+<td>Remarks 'läuft wieder' and 'läuft' in the repair list</td>
+<td>same text on 2 machines (BAZ1, BAZ3), not specific to this machine</td>
+<td>Wartungsliste_2026.xlsx</td>
+<td>remarks grouped by exact text</td>
+</tr>
+<tr>
+<td>Lines about the October stops</td>
+<td>repair list 0, shift notes 0</td>
+<td>both lists</td>
+<td>same words, October only</td>
+</tr>
+<tr>
+<td>Fault 4417 on CNC 3</td>
+<td>0 of 133 messages</td>
+<td>BAZ3 message list</td>
+<td>code = 4417</td>
+</tr>
+<tr>
+<td>Files that describe the two-minute fix</td>
+<td>0, not found by search</td>
+<td>1,202 open files</td>
+<td>words: 4417, Jens, Wolter, Spannung, Spanndruck, Näherungsschalter</td>
+</tr>
+</table>
+<p>CNC 1 has no sensor recording in the files, only its message list. That ends yesterday at 20:15, so I know today's stop only from you. I did not open the FLS shift bookings and four personal mailboxes, because your plant has closed them to AI tools.</p>
+<h5>Saved in your folder</h5>
+<ul>
+<li><code>/srv/extru_run_g/ExtruRhein/results/BAZ1_4417_2026-11-20.html</code>: all of this as a page. The first printed sheet has the steps and a form for the machine.</li>
+<li><code>/srv/extru_run_g/ExtruRhein/results/diagnoses/BAZ1_2026-11-20.yaml</code>: the record of this stop for the next morning report.</li>
+</ul>
+<table>
+<tr>
+<td>Field in the record</td>
+<td>Value</td>
+</tr>
+<tr>
+<td><code>started_at</code></td>
+<td>missing, see question 1</td>
+</tr>
+<tr>
+<td><code>duration_minutes</code></td>
+<td>open, the machine is still down</td>
+</tr>
+<tr>
+<td><code>safety_flagged</code></td>
+<td>true</td>
+</tr>
+<tr>
+<td><code>diagnosis_state</code>, <code>technician_step</code></td>
+<td>advisory, pending: no technician has confirmed the cause</td>
+</tr>
+</table>
+<h5>One more thing for the call with IT</h5>
+<p>The laser is standing too. The production team wrote to IT at 13:57 that it cannot find the program GR2172. The file lies in the folder of order 26-108, but it belongs to order 26-115. If you tell them, they do not have to search.</p>
+<h5>I need two things from you</h5>
+<ol>
+<li>At what time did CNC 1 stop today, and which job is clamped? The week plan names FA-204912 for today.</li>
+<li>When Jens Wolter has been there: what did he do? Tell me in your own words, German is fine. Then I write the instruction for the machine, so that the next shift knows it too.</li>
+</ol>

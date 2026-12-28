@@ -1,0 +1,28 @@
+# Downtime record for the next morning report, written by breakdown-diagnosis on 2026-11-20, updated at 14:25 (+01:00).
+# Start, end, job, pressure and cause were told by the shift leader of the late shift at 14:25. The machine's own message list does not cover 20 November yet.
+# The stop began at 13:48, so it belongs to the early shift. It ended in the late shift.
+contract_version: 3
+site: ExtruRhein
+asset_id: BAZ1
+asset_id_verbatim: "CNC 1 (BAZ1)"
+started_at: 2026-11-20T13:48:00+01:00
+ended_at: 2026-11-20T14:21:00+01:00
+duration_minutes: 33
+reason_code: "4417"
+reason_text: "Werkstueckspannung nicht bestaetigt, Vorschub gesperrt"
+production_wo: FA-204912
+production_wo_verbatim: "FA-204912"
+shift: early
+production_day: 2026-11-20
+source_system: breakdown_diagnosis
+source_ref: "late shift, chat messages of 2026-11-20 14:06 and 14:25"
+diagnosis_ref: "results/BAZ1_4417_2026-11-20.html"
+leading_cause: "The small network box behind the flap at the rear left froze. It carries the signal of the clamping switch. Restarting it ended the stop"
+leading_cause_confidence: high
+cited_work_orders: ["Wartungsliste 05.11.26", "Wartungsliste 10.11.26", "Wartungsliste 13.11.26", "Wartungsliste 19.11.26"]
+safety_flagged: true
+safety_reason: "The box was restarted, not repaired, so the fault can come again. It shows its green light while the machine is locked out, so there may still be power behind the flap. The clamp works at 120 to 140 bar (manual, chapter 9)"
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: technician_confirmed
+technician_step: confirmed

@@ -1,0 +1,42 @@
+time;skill;step;found
+2026-12-27T07:47:05;onboarding;Looked for an earlier set-up of this plant;There is none, so this is the first set-up and nothing gets overwritten.
+2026-12-27T07:48:01;onboarding;Noted which computer systems the plant runs, from the facts sheet;SAP for orders, FLS on the shop floor, an Excel list for repairs, SharePoint and mail for documents. None is connected, so everything is read from copied files.
+2026-12-27T07:48:27;onboarding;Sorted all 1,458 files by what they are, reading only the first lines;Nine export lists from SAP and FLS, a repair list, a fault list, measuring reports, machine logs, quotes, purchase orders and 655 mails. Two files say nothing because access is closed.
+2026-12-27T07:51:57;onboarding;Read the mails about systems and access;HR wrote that an AI tool may not read the shift bookings before the works council agrees on 9 December, and IT wants to check any tool first. This goes to the person as a question.
+2026-12-27T07:53:37;onboarding;Cleaned my own notes;Took out personnel numbers, the initials of the people who measure, and the four personal mailboxes. None of that is needed for the set-up.
+2026-12-27T07:57:28;onboarding;Worked out what each list is from its column names;Seventeen sources are named, with the days they cover. All 150 jobs known on the shop floor also exist in SAP. The person still has to confirm the names.
+2026-12-27T07:57:28;onboarding;Compared the clocks of the systems on events that two of them recorded;The shop-floor system and the measuring room agree to the minute. The milling machine BAZ3 did not go back to winter time on 25 October, so its clock runs about one hour ahead.
+2026-12-27T07:57:28;onboarding;Checked on which day SAP books finished work;Work measured after about five in the afternoon gets the next working day's date in SAP. A daily report that uses SAP dates would put it on the wrong day.
+2026-12-27T07:59:12;onboarding;Collected the plant's own words from the facts sheet;One word needs care. Auftrag means a job in the SAP lists, but a customer order in the shop-floor lists.
+2026-12-27T07:59:12;onboarding;Noted that there is one plant;One set of rules for shifts and words covers everything.
+2026-12-27T07:59:12;onboarding;Looked up what the plant can make, from 150 drawings and 128 measuring reports;Five kinds of steel, parts up to about four metres long. The hole position was good on all 67 new parts until 6 November, then on only 10 of 23.
+2026-12-27T07:59:12;onboarding;Looked for standards, supplier rules and approved suppliers;No certificate and no list of approved suppliers. Each of the five bought-in parts always came from one and the same supplier.
+2026-12-27T07:59:12;onboarding;Looked for templates;One old 8D report can serve as the pattern for the next one. There is no form for a defect report. Ten customer quotes show a layout that nobody has confirmed yet.
+2026-12-27T07:59:12;onboarding;Checked whether any cost rates are on file;None are given, and the person asked to leave them open. So prices and the cost of a machine stop stay blank for now.
+2026-12-27T08:01:02;onboarding;Wrote the draft of the plant's profile and tested it with the plugin's checker;The draft passes the check. It is not saved yet, because the person must read it, answer three questions and say yes first.
+2026-12-27T08:05:47;onboarding;Read the person's answers to the draft;The data of the milling machine BAZ3 may be used for this test, but the shift bookings stay closed.
+2026-12-27T08:05:47;onboarding;Checked the clock of BAZ3 again without the shift bookings;Its log now ends at 23:06 each evening although everybody goes home at 22:00, so the clock is still about 67 minutes ahead.
+2026-12-27T08:05:58;onboarding;Saved the plant's profile in the folder after the person's yes;Two files are saved, one with the plant's rules and one for cost rates that is still blank.
+2026-12-27T08:06:32;onboarding;Listed what is still open;Ten points are open, and the closed shift bookings and the blank cost rates limit the most.
+2026-12-27T08:08:32;ncr-writeup;Loaded the skill for writing up bad parts and read the plant's profile;The report has to say what was found, against which rule, how many parts are affected and where they are.
+2026-12-27T08:12:28;ncr-writeup;Collected every measured hole position from the measuring reports;Thirteen new parts from CNC 3 were out since 9 November, always in the same direction and by up to 0.043 millimetres.
+2026-12-27T08:15:35;ncr-writeup;Looked up the rule the parts must meet;The drawing allows the hole to be off by at most 0.025 millimetres in each direction.
+2026-12-27T08:15:35;ncr-writeup;Counted how many parts could be affected;Twenty parts are in doubt and not only thirteen, because four sit exactly on the limit and three have no measurement of their own.
+2026-12-27T08:15:35;ncr-writeup;Looked for the place of every doubtful part;Eight parts could be placed in the plant, but no list says where twelve finished spare parts are.
+2026-12-27T08:15:35;ncr-writeup;Searched older reports for the same fault;The same fault came up on the same machine in 2024, and hard spots in the steel were the cause then.
+2026-12-27T08:19:17;ncr-writeup;Wrote the report on the bad parts and compared every line of its main table with the data;All thirteen lines match, and the report waits for the person's approval.
+2026-12-27T08:19:17;ncr-writeup;Drafted a notice for the one customer known by name;It may only go out if the part has really left the plant.
+2026-12-27T08:20:44;ncr-writeup;Received the approval and the answer from shipping;All twelve spare parts are still in the plant and are blocked now, so no customer needs to be told.
+2026-12-27T08:22:38;root-cause-capa;Looked up what was changed on CNC 3 before the trouble began;At the yearly service on 29 October a finer filter than the maker asks for was taken from the warehouse, because the right one was sold out.
+2026-12-27T08:23:14;root-cause-capa;Checked that the machine's clock and the shift notes tell the same story;All sixteen notes that count a warning on CNC 3 match the machine's own list once the clock is corrected.
+2026-12-27T08:23:14;root-cause-capa;Drew a control chart of the hole position by calculation;The chart would have warned on 2 November, a week and seventeen parts before the first bad one.
+2026-12-27T08:25:20;root-cause-capa;Compared the heat of the machine head with the position of every hole;The hotter the head gets above normal, the further the hole moves, and with less than three extra degrees no hole was out.
+2026-12-27T08:25:20;root-cause-capa;Tested the other explanations: steel, people, tool, measuring and the restart;None of them fits, and the later shift only looks worse because the machine is hotter by then.
+2026-12-27T08:27:41;ncr-writeup;Put the approval and the answers into the report on the bad parts;All twenty doubtful parts are accounted for, and the report is final.
+2026-12-27T08:41:52;root-cause-capa;Tested the link between heat and hole position on parts it had not been built from;It put 14 of 17 later parts on the right side of the limit, so it is more than a coincidence.
+2026-12-27T08:41:52;root-cause-capa;Ranked the possible causes;The wrong filter comes first, another fault in the cooling second, and the data speak against the other four.
+2026-12-27T08:41:52;root-cause-capa;Wrote the 8D report and checked its numbers against the original files;All 38 checks pass, and the fields for the proof and the closing stay empty until somebody has tried the fix.
+2026-12-27T08:42:40;root-cause-capa;Brought the list of open quality cases in the folder up to date;It now shows one open case with the likely cause, marked as not proven yet.
+2026-12-27T08:45:25;root-cause-capa;Wrote the answer to the person, with the full report in it;Three things are needed from them now: a look into the filter housing, a source for the right filter, and names and dates for the work.
+2026-12-27T08:49:54;root-cause-capa;Compared the two new measurements with my forecast;One fits and one does not, so the heat shows the risk for many parts but cannot judge a single one.
+2026-12-27T08:53:18;root-cause-capa;Updated the 8D report with the news from the filter housing and the two measurements;The wrong filter is now confirmed in the machine, and the report also says openly where my forecast was wrong.

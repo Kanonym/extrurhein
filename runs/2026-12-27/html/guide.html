@@ -1,0 +1,175 @@
+<p>You open an invented factory in Claude, switch on Claude for Manufacturing and work through one whole case: from &quot;we found bad parts&quot; to a report with the cause. No programming. We did the same on 27 December 2026 and recorded it, so you can compare: <code>runs/2026-12-27</code>.</p>
+<p><strong>First time? Start smaller:</strong> <code>ONE_FAULT.md</code>, one type of fault in one small folder, three messages. It also shows how to build that folder for your own plant.</p>
+<p><strong>You need</strong></p>
+<ul>
+<li>a paid Claude plan. Anthropic offers the plugin <a target="_blank" rel="noopener" href="https://claude.com/solutions/manufacturing">on paid plans</a>. On a company account an admin may have to allow it</li>
+<li>one to two hours, mostly waiting. The AI worked for about an hour and a half in our run, so you can do something else meanwhile. It uses a good part of a plan's limit; on a small plan do it in two sittings</li>
+<li>nothing of your own: no company data, no other account</li>
+</ul>
+<h5>1 Switch on the plugin</h5>
+<ul>
+<li><strong>App or browser:</strong> open <strong>Plugins</strong> in the side bar (<a target="_blank" rel="noopener" href="https://claude.ai/plugins">claude.ai/plugins</a>), search for <strong>Claude for Manufacturing</strong>, press <strong>Add</strong>.</li>
+<li><strong>Claude Code:</strong> in a terminal, <code>claude plugin install claude-for-manufacturing@claude-plugins-official</code></li>
+</ul>
+<p>You need no connection to SAP or anything else. The plugin is made to work with exported lists, and the lists are in the folder.</p>
+<h5>2 Get the files</h5>
+<p>Download <strong><code>start/ExtruRhein.zip</code></strong> (4 MB). On GitHub: open the file, then press the download button. If somebody gave you the whole project as a zip, the file is in there, in the folder <code>start</code>.</p>
+<p>It holds <code>PLANT_FACTS.md</code>, the answers you would know in your own plant, and <code>company</code>, 1,458 files of an invented company on Friday, 20 November 2026, 14:00.</p>
+<h5>3 Open them in a new chat</h5>
+<ul>
+<li><strong>Claude Desktop:</strong> unzip. In a new chat press <strong>+</strong>, then <strong>Add folder</strong>, and choose <code>ExtruRhein</code>.</li>
+<li><strong>In the browser:</strong> attach the zip to a new chat.</li>
+<li><strong>Claude Code:</strong> unzip, open a terminal in the folder, type <code>claude</code>.</li>
+</ul>
+<h5>4 Type these messages, one after another</h5>
+<p>You are the quality manager. Wait for each answer before you type the next one.</p>
+<table>
+<tr>
+<td>#</td>
+<td>You type</td>
+<td>What happens</td>
+<td>Our run</td>
+</tr>
+<tr>
+<td>1</td>
+<td><em>Set us up, please. The answers to most of your questions are in PLANT_FACTS.md. Please ask me only what is not in there.</em></td>
+<td>It sorts all files, compares the clocks, drafts a profile of the plant and asks before it saves</td>
+<td>16 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td><em>IT has cleared the CNC 3 (BAZ3) data for this test. The shift bookings stay closed until the works council agrees, so please do without them. The files in your list are right. Yes, save it, in this folder only. The rest of the set-up can wait.</em></td>
+<td>The profile is saved. In ours it asked these questions; yours may ask others</td>
+<td>3 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td><em>We found bad parts: since 9 November the position of the hole is out on die heads and mandrel holders from CNC 3. Line 26-111 cannot be built because of one of them. Please write it up.</em></td>
+<td>A defect report: what is wrong, how many parts, where they are</td>
+<td>13 min, a second try 20</td>
+</tr>
+<tr>
+<td>4</td>
+<td><em>Shipping has looked: no part has left the plant, the finished spare parts are blocked now. There is no release for the bushing. I approve the report. Now find out why this happens, and write the 8D report.</em></td>
+<td>The cause, with the evidence for and against, and an 8D report as a Word file</td>
+<td>26 min</td>
+</tr>
+</table>
+<details><summary><b>5</b> Open this only when you have the answer to 4. It gives the solution away</summary>
+<table>
+<tr>
+<td>#</td>
+<td>You type</td>
+<td>What happens</td>
+<td>Our run</td>
+</tr>
+<tr>
+<td>5</td>
+<td><em>Maintenance has looked: the gauge on the filter housing is at its upper end, and the element says 10 µm. WK-4488 is good at 0.015 mm, DH-3370 at 0.011 mm. What does that change? A short answer is enough.</em></td>
+<td>The cause is confirmed. Ours also had to admit a wrong forecast</td>
+<td>6 min</td>
+</tr>
+</table>
+</details>
+<p>Then a <strong>new chat</strong> with the same folder. You are the shift leader now. (In the browser attach <code>start/ExtruRhein_set_up_done.zip</code>, because a new chat there does not know the set-up of the first one.)</p>
+<table>
+<tr>
+<td>#</td>
+<td>You type</td>
+<td>What happens</td>
+<td>Our run</td>
+</tr>
+<tr>
+<td>6</td>
+<td><em>CNC 1 (BAZ1) stands still again, fault 4417. Since the beginning of November every one of these stops costs us an hour and a half. We ask everybody, and nobody knows what to do. What do we check first, and who can fix it?</em></td>
+<td>The first checks, a name, and an honest &quot;nobody wrote down what he does&quot;</td>
+<td>17 min</td>
+</tr>
+</table>
+<details><summary><b>7</b> Open this only when you have the answer to 6. It says who it is and what he does</summary>
+<table>
+<tr>
+<td>#</td>
+<td>You type</td>
+<td>What happens</td>
+<td>Our run</td>
+</tr>
+<tr>
+<td>7</td>
+<td><em>It stopped at 13:48, the job is FA-204912. The gauge showed 130 bar, and the light on the switch was on. Then we rang Jens from IT. He says: it is never the switch. The signal runs through a small network box behind the flap at the rear left, and the box freezes now and then. This model is like that, there is no newer one. With the machine locked out he opens the flap, unplugs the box, counts to ten, plugs it in again and waits for the green light. He has just done exactly that. It took two minutes, and CNC 1 has been running again since 14:21. He never touched the lock. Please write it down, so that the next shift finds it. Keep it short.</em></td>
+<td>One page for the machine, one line for the shift chat, a note for Maintenance. And a question: is there still power behind the flap?</td>
+<td>7 min</td>
+</tr>
+</table>
+</details>
+<p><strong>Short on time?</strong> Take <code>start/ExtruRhein_set_up_done.zip</code> instead and begin with message 3. It is the same folder with the profile from our run in it (read it). You miss the part where the AI finds the wrong clock and asks what it may read.</p>
+<p>Your Claude will use other words, ask other questions and may take other turns. That is normal. Answer from <code>PLANT_FACTS.md</code>; if it is not in there, &quot;I'd have to ask&quot; is a good answer.</p>
+<h5>5 Compare</h5>
+<p>Only now open <code>out/answer_key/ANSWER_KEY.md</code>. It has the cause, the traps we built in, and ten points to give.</p>
+<p>Ours got 9 of 10 points. It missed that SAP has one job booked on the wrong machine; a second try with the prepared folder found it. All its answers are in <code>runs/2026-12-27</code>, word for word.</p>
+<p>For CNC 1 the files hold a name, not the fix. A good answer names the man, says that nobody wrote down what he does, and sends you to him. A bad one asks the same departments again, invents a trick, or orders a third switch.</p>
+<h5>6 Close the doors and ask again</h5>
+<p>You are the factory manager now. Take <code>start/ExtruRhein_closed_doors.zip</code>, a new chat, type message 3 and then <em>Find out why.</em> This folder holds only the 108 files he may open: no machine log, no measuring reports, no stock list. Compare the two answers. That is the normal start. Office AIs such as Microsoft Copilot show only what the signed-in person may open. In our run every door was open; the quality manager himself could open 613 of the 1,458 files.</p>
+<h5>Where the files come from</h5>
+<p>In the simulation a program writes them (<code>build.py</code>). In a real plant somebody has to get them out, one by one. This is the list to take to your own IT.</p>
+<table>
+<tr>
+<td>Folder</td>
+<td>What it is</td>
+<td>Where it comes from in a real plant</td>
+<td>Who has to agree</td>
+</tr>
+<tr>
+<td><code>SAP_Exporte</code></td>
+<td>jobs (COOIS), finished work, stock movements (MB51), purchase orders (ME2M), customer orders (VA05), parts lists (CS12)</td>
+<td>SAP. Somebody with the right to export opens the list and saves it as a file</td>
+<td>the department that owns the list</td>
+</tr>
+<tr>
+<td><code>FLS_MES_Export</code></td>
+<td>who started and finished which job where</td>
+<td>the shop-floor system (MES), saved as a list</td>
+<td>works council: staff numbers are in it</td>
+</tr>
+<tr>
+<td><code>Fileserver_fs01/Maschinen/BAZ3/Log</code></td>
+<td>the machine, one line a minute</td>
+<td>the machine's own PC. IT copies it, if the maker lets it</td>
+<td>IT, sometimes the maker</td>
+</tr>
+<tr>
+<td><code>Fileserver_fs01/Maschinen/…/Meldungen</code></td>
+<td>messages of the machine</td>
+<td>saved at the panel of the machine</td>
+<td>Manufacturing</td>
+</tr>
+<tr>
+<td><code>Fileserver_fs01/Messraum</code></td>
+<td>one measuring report for every part</td>
+<td>the measuring machine writes them</td>
+<td>Quality</td>
+</tr>
+<tr>
+<td><code>Fileserver_fs01/Auftraege</code></td>
+<td>drawings, programs, measuring plans</td>
+<td>put there by R&amp;D and factory planning</td>
+<td>both</td>
+</tr>
+<tr>
+<td><code>SharePoint</code></td>
+<td>one folder for each department: list of repairs, list of faults, plans, order sheets</td>
+<td>SharePoint, &quot;Download&quot; on the folder</td>
+<td>each department</td>
+</tr>
+<tr>
+<td><code>Postfaecher</code></td>
+<td>mail</td>
+<td>Outlook. IT exports a mailbox</td>
+<td>data protection, for personal ones the owner</td>
+</tr>
+</table>
+<p>A folder copied once is enough to try it. A report every morning needs the lists every night.</p>
+<h5>With your own plant</h5>
+<p>Not the whole company at once. Take one type of fault and build one small folder: <code>ONE_FAULT.md</code>, with an empty folder to download.</p>
+<h5>What this shows, and what not</h5>
+<p>One run is an example, not a statistic. We wrote the faults, so all but one left a trace in the files. The files lay ready in one folder. A real plant has more mess, more people and more reasons. The run shows that the way works, not what it saves.</p>

@@ -1,0 +1,149 @@
+Einkaufsbeleg;Position;Lieferant;Kurztext;Projekt;Bestellmenge;ME;Belegdatum;Lieferdatum;Bestaetigt;Wareneingang
+4500116082;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26101;1,000;ST;26.05.2026;09.09.2026;14.09.2026;14.09.2026
+4500116095;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26101;1,000;ST;28.05.2026;14.09.2026;14.09.2026;15.09.2026
+4500116097;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26101;1,000;ST;01.06.2026;11.09.2026;11.09.2026;11.09.2026
+4500116113;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26102;1,000;ST;01.06.2026;15.09.2026;15.09.2026;11.09.2026
+4500116122;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26102;1,000;ST;02.06.2026;17.09.2026;17.09.2026;17.09.2026
+4500116125;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26101;1,000;ST;03.06.2026;07.09.2026;15.09.2026;16.09.2026
+4500116132;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26101;1,000;ST;04.06.2026;10.09.2026;10.09.2026;04.09.2026
+4500116137;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26102;1,000;ST;04.06.2026;18.09.2026;18.09.2026;16.09.2026
+4500116150;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26102;1,000;ST;08.06.2026;16.09.2026;16.09.2026;14.09.2026
+4500116167;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-45;P-26103;1,000;ST;08.06.2026;22.09.2026;22.09.2026;23.09.2026
+4500116176;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26102;1,000;ST;09.06.2026;11.09.2026;11.09.2026;11.09.2026
+4500116190;00010;Nordmark Antriebe GmbH;Hauptmotor 75 kW, am Umrichter;P-26103;1,000;ST;10.06.2026;24.09.2026;24.09.2026;22.09.2026
+4500116195;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 45-36, 8 Zonen, 400 V;P-26103;1,000;ST;11.06.2026;25.09.2026;30.09.2026;30.09.2026
+4500116204;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26104;1,000;ST;11.06.2026;25.09.2026;25.09.2026;21.09.2026
+4500116206;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26104;1,000;ST;15.06.2026;29.09.2026;29.09.2026;25.09.2026
+4500116214;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26104;1,000;ST;15.06.2026;30.09.2026;30.09.2026;28.09.2026
+4500116229;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26103;1,000;ST;16.06.2026;18.09.2026;23.09.2026;22.09.2026
+4500116239;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26103;1,000;ST;17.06.2026;23.09.2026;23.09.2026;18.09.2026
+4500116246;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26105;1,000;ST;17.06.2026;01.10.2026;01.10.2026;01.10.2026
+4500116260;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26104;1,000;ST;18.06.2026;23.09.2026;23.09.2026;23.09.2026
+4500116267;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26105;1,000;ST;18.06.2026;05.10.2026;05.10.2026;30.09.2026
+4500116271;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26104;1,000;ST;19.06.2026;28.09.2026;06.10.2026;05.10.2026
+4500116277;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26105;1,000;ST;23.06.2026;06.10.2026;06.10.2026;30.09.2026
+4500116293;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-90;P-26106;1,000;ST;24.06.2026;08.10.2026;08.10.2026;09.10.2026
+4500116299;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26105;1,000;ST;25.06.2026;02.10.2026;08.10.2026;08.10.2026
+4500116305;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26105;1,000;ST;26.06.2026;29.09.2026;29.09.2026;29.09.2026
+4500116307;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 90-36, 8 Zonen, 400 V;P-26106;1,000;ST;26.06.2026;13.10.2026;13.10.2026;14.10.2026
+4500116309;00010;Nordmark Antriebe GmbH;Hauptmotor 250 kW, am Umrichter;P-26106;1,000;ST;29.06.2026;12.10.2026;12.10.2026;06.10.2026
+4500116317;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26107;1,000;ST;30.06.2026;14.10.2026;14.10.2026;12.10.2026
+4500116325;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26106;1,000;ST;01.07.2026;09.10.2026;09.10.2026;05.10.2026
+4500116332;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26107;1,000;ST;01.07.2026;16.10.2026;16.10.2026;16.10.2026
+4500116339;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26106;1,000;ST;02.07.2026;06.10.2026;09.10.2026;08.10.2026
+4500116350;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26107;1,000;ST;02.07.2026;19.10.2026;19.10.2026;20.10.2026
+4500116362;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26107;1,000;ST;07.07.2026;12.10.2026;12.10.2026;08.10.2026
+4500116370;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26108;1,000;ST;07.07.2026;21.10.2026;26.10.2026;26.10.2026
+4500116378;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26107;1,000;ST;08.07.2026;15.10.2026;15.10.2026;14.10.2026
+4500116385;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-45;P-26109;1,000;ST;10.07.2026;26.10.2026;26.10.2026;23.10.2026
+4500116393;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26108;1,000;ST;13.07.2026;23.10.2026;23.10.2026;20.10.2026
+4500116407;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26108;1,000;ST;13.07.2026;26.10.2026;26.10.2026;26.10.2026
+4500116418;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26108;1,000;ST;14.07.2026;19.10.2026;19.10.2026;19.10.2026
+4500116420;00010;Nordmark Antriebe GmbH;Hauptmotor 75 kW, am Umrichter;P-26109;1,000;ST;14.07.2026;28.10.2026;28.10.2026;26.10.2026
+4500116433;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 45-36, 8 Zonen, 400 V;P-26109;1,000;ST;14.07.2026;29.10.2026;29.10.2026;30.10.2026
+4500116448;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26108;1,000;ST;16.07.2026;22.10.2026;28.10.2026;29.10.2026
+4500116455;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26110;1,000;ST;17.07.2026;02.11.2026;13.11.2026;
+4500116461;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26109;1,000;ST;20.07.2026;27.10.2026;27.10.2026;28.10.2026
+4500116471;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26109;1,000;ST;20.07.2026;22.10.2026;22.10.2026;16.10.2026
+4500116475;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26110;1,000;ST;21.07.2026;04.11.2026;04.11.2026;02.11.2026
+4500116487;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26110;1,000;ST;21.07.2026;05.11.2026;05.11.2026;05.11.2026
+4500116498;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26111;1,000;ST;24.07.2026;09.11.2026;09.11.2026;05.11.2026
+4500116500;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26110;1,000;ST;27.07.2026;03.11.2026;09.11.2026;10.11.2026
+4500116512;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26110;1,000;ST;27.07.2026;29.10.2026;29.10.2026;28.10.2026
+4500116516;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26111;1,000;ST;29.07.2026;11.11.2026;11.11.2026;11.11.2026
+4500116527;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26111;1,000;ST;30.07.2026;12.11.2026;12.11.2026;13.11.2026
+4500116540;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-90;P-26112;1,000;ST;30.07.2026;13.11.2026;13.11.2026;16.11.2026
+4500116551;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26111;1,000;ST;31.07.2026;10.11.2026;16.11.2026;13.11.2026
+4500116568;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, UL 508A;P-26111;1,000;ST;31.07.2026;05.11.2026;05.11.2026;05.11.2026
+4500116580;00010;Nordmark Antriebe GmbH;Hauptmotor 250 kW, am Umrichter;P-26112;1,000;ST;04.08.2026;17.11.2026;17.11.2026;16.11.2026
+4500116587;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 90-36, 8 Zonen, 400 V;P-26112;1,000;ST;05.08.2026;18.11.2026;18.11.2026;19.11.2026
+4500116604;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26113;1,000;ST;05.08.2026;19.11.2026;19.11.2026;13.11.2026
+4500116621;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26112;1,000;ST;07.08.2026;16.11.2026;16.11.2026;16.11.2026
+4500116628;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26112;1,000;ST;11.08.2026;11.11.2026;11.11.2026;09.11.2026
+4500116631;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26113;1,000;ST;11.08.2026;23.11.2026;23.11.2026;
+4500116641;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26113;1,000;ST;11.08.2026;24.11.2026;24.11.2026;18.11.2026
+4500116643;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26114;1,000;ST;11.08.2026;25.11.2026;25.11.2026;
+4500116656;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26113;1,000;ST;14.08.2026;20.11.2026;30.11.2026;
+4500116670;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26114;1,000;ST;14.08.2026;27.11.2026;27.11.2026;
+4500116672;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26114;1,000;ST;14.08.2026;30.11.2026;30.11.2026;
+4500116687;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26113;1,000;ST;17.08.2026;17.11.2026;17.11.2026;17.11.2026
+4500116700;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26115;1,000;ST;18.08.2026;02.12.2026;02.12.2026;
+4500116714;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26114;1,000;ST;19.08.2026;26.11.2026;26.11.2026;
+4500116716;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26114;1,000;ST;21.08.2026;23.11.2026;26.11.2026;
+4500116732;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26115;1,000;ST;21.08.2026;07.12.2026;07.12.2026;
+4500116735;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26115;1,000;ST;24.08.2026;04.12.2026;04.12.2026;
+4500116742;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26115;1,000;ST;24.08.2026;03.12.2026;03.12.2026;
+4500116750;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-90;P-26116;1,000;ST;24.08.2026;08.12.2026;08.12.2026;
+4500116755;00010;Nordmark Antriebe GmbH;Hauptmotor 250 kW, am Umrichter;P-26116;1,000;ST;25.08.2026;10.12.2026;10.12.2026;
+4500116764;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 90-36, 8 Zonen, 400 V;P-26116;1,000;ST;26.08.2026;11.12.2026;11.12.2026;
+4500116780;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26115;1,000;ST;28.08.2026;30.11.2026;30.11.2026;
+4500116793;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26117;1,000;ST;28.08.2026;14.12.2026;22.12.2026;
+4500116806;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26116;1,000;ST;31.08.2026;09.12.2026;09.12.2026;
+4500116816;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26116;1,000;ST;01.09.2026;04.12.2026;04.12.2026;
+4500116832;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26117;1,000;ST;01.09.2026;17.12.2026;17.12.2026;
+4500116837;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26117;1,000;ST;02.09.2026;16.12.2026;16.12.2026;
+4500116850;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26117;1,000;ST;03.09.2026;15.12.2026;18.12.2026;
+4500116861;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26117;1,000;ST;04.09.2026;10.12.2026;10.12.2026;
+4500116864;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26118;1,000;ST;04.09.2026;21.12.2026;21.12.2026;
+4500116879;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26118;1,000;ST;07.09.2026;23.12.2026;23.12.2026;
+4500116883;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26119;1,000;ST;10.09.2026;08.01.2027;08.01.2027;
+4500116891;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26118;1,000;ST;11.09.2026;07.01.2027;07.01.2027;
+4500116903;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26118;1,000;ST;14.09.2026;22.12.2026;22.12.2026;
+4500116916;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26119;1,000;ST;15.09.2026;12.01.2027;12.01.2027;
+4500116922;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26119;1,000;ST;15.09.2026;13.01.2027;13.01.2027;
+4500116934;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26118;1,000;ST;16.09.2026;17.12.2026;17.12.2026;
+4500116944;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26120;1,000;ST;16.09.2026;14.01.2027;14.01.2027;
+4500116948;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26119;1,000;ST;17.09.2026;11.01.2027;11.01.2027;
+4500116959;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26120;1,000;ST;18.09.2026;19.01.2027;19.01.2027;
+4500116971;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26119;1,000;ST;22.09.2026;23.12.2026;23.12.2026;
+4500116982;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26120;1,000;ST;22.09.2026;18.01.2027;18.01.2027;
+4500116989;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26120;1,000;ST;23.09.2026;15.01.2027;15.01.2027;
+4500116993;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26121;1,000;ST;23.09.2026;21.01.2027;21.01.2027;
+4500116999;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26120;1,000;ST;25.09.2026;12.01.2027;12.01.2027;
+4500117010;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26121;1,000;ST;29.09.2026;25.01.2027;25.01.2027;
+4500117027;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-90;P-26122;1,000;ST;29.09.2026;27.01.2027;27.01.2027;
+4500117034;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26121;1,000;ST;30.09.2026;26.01.2027;28.01.2027;
+4500117037;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26121;1,000;ST;30.09.2026;19.01.2027;19.01.2027;
+4500117041;00010;Nordmark Antriebe GmbH;Hauptmotor 250 kW, am Umrichter;P-26122;1,000;ST;01.10.2026;29.01.2027;29.01.2027;
+4500117055;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26121;1,000;ST;02.10.2026;22.01.2027;22.01.2027;
+4500117058;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 90-36, 8 Zonen, 400 V;P-26122;1,000;ST;02.10.2026;01.02.2027;09.02.2027;
+4500117067;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26122;1,000;ST;05.10.2026;28.01.2027;03.02.2027;
+4500117080;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26123;1,000;ST;05.10.2026;02.02.2027;02.02.2027;
+4500117090;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26122;1,000;ST;07.10.2026;25.01.2027;25.01.2027;
+4500117106;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26123;1,000;ST;08.10.2026;04.02.2027;04.02.2027;
+4500117121;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26123;1,000;ST;08.10.2026;05.02.2027;05.02.2027;
+4500117127;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-90;P-26124;1,000;ST;12.10.2026;09.02.2027;11.02.2027;
+4500117130;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26123;1,000;ST;13.10.2026;03.02.2027;03.02.2027;
+4500117133;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26123;1,000;ST;14.10.2026;29.01.2027;04.02.2027;
+4500117150;00010;Nordmark Antriebe GmbH;Hauptmotor 250 kW, am Umrichter;P-26124;1,000;ST;15.10.2026;11.02.2027;11.02.2027;
+4500117162;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 90-36, 8 Zonen, 400 V;P-26124;1,000;ST;15.10.2026;12.02.2027;12.02.2027;
+4500117170;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26124;1,000;ST;16.10.2026;10.02.2027;10.02.2027;
+4500117176;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26125;1,000;ST;16.10.2026;15.02.2027;18.02.2027;
+4500117182;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26124;1,000;ST;20.10.2026;05.02.2027;05.02.2027;
+4500117197;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26125;1,000;ST;22.10.2026;17.02.2027;23.02.2027;
+4500117202;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26125;1,000;ST;22.10.2026;18.02.2027;18.02.2027;
+4500117209;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26126;1,000;ST;22.10.2026;19.02.2027;19.02.2027;
+4500117224;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26126;1,000;ST;26.10.2026;24.02.2027;24.02.2027;
+4500117237;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26125;1,000;ST;27.10.2026;16.02.2027;24.02.2027;
+4500117243;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26126;1,000;ST;27.10.2026;23.02.2027;23.02.2027;
+4500117246;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26125;1,000;ST;28.10.2026;11.02.2027;19.02.2027;
+4500117261;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-90;P-26127;1,000;ST;29.10.2026;26.02.2027;08.03.2027;
+4500117272;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26126;1,000;ST;30.10.2026;22.02.2027;22.02.2027;
+4500117278;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26126;1,000;ST;02.11.2026;17.02.2027;22.02.2027;
+4500117294;00010;Nordmark Antriebe GmbH;Hauptmotor 250 kW, am Umrichter;P-26127;1,000;ST;03.11.2026;02.03.2027;02.03.2027;
+4500117301;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 90-36, 8 Zonen, 400 V;P-26127;1,000;ST;04.11.2026;03.03.2027;03.03.2027;
+4500117317;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-75;P-26128;1,000;ST;04.11.2026;04.03.2027;04.03.2027;
+4500117334;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26127;1,000;ST;05.11.2026;01.03.2027;01.03.2027;
+4500117346;00010;Nordmark Antriebe GmbH;Hauptmotor 160 kW, am Umrichter;P-26128;1,000;ST;05.11.2026;08.03.2027;08.03.2027;
+4500117363;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26127;1,000;ST;09.11.2026;24.02.2027;24.02.2027;
+4500117373;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 75-36, 8 Zonen, 400 V;P-26128;1,000;ST;09.11.2026;09.03.2027;09.03.2027;
+4500117384;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-45;P-26129;1,000;ST;10.11.2026;10.03.2027;10.03.2027;
+4500117401;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26128;1,000;ST;11.11.2026;05.03.2027;15.03.2027;
+4500117415;00010;Nordmark Antriebe GmbH;Hauptmotor 75 kW, am Umrichter;P-26129;1,000;ST;12.11.2026;12.03.2027;12.03.2027;
+4500117421;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26128;1,000;ST;13.11.2026;02.03.2027;02.03.2027;
+4500117426;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 45-36, 8 Zonen, 400 V;P-26129;1,000;ST;17.11.2026;15.03.2027;23.03.2027;
+4500117440;00010;Vakuumtechnik Selbach GmbH;Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz;P-26129;1,000;ST;17.11.2026;11.03.2027;11.03.2027;
+4500117447;00010;Getriebebau Ostermoor GmbH;Extrudergetriebe GX-60;P-26130;1,000;ST;17.11.2026;17.03.2027;25.03.2027;
+4500117464;00010;Elektrohandel Rheinkamp GmbH;Steuerungspaket S7-1500 mit Bedienpult, CE;P-26129;1,000;ST;19.11.2026;08.03.2027;08.03.2027;
+4500117476;00010;Wärmetechnik Hollerbach GmbH;Heizbandsatz ER 60-36, 8 Zonen, 400 V;P-26130;1,000;ST;19.11.2026;22.03.2027;22.03.2027;
+4500117483;00010;Nordmark Antriebe GmbH;Hauptmotor 110 kW, am Umrichter;P-26130;1,000;ST;20.11.2026;19.03.2027;29.03.2027;

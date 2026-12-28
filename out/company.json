@@ -1,0 +1,2075 @@
+{
+ "depts": [
+  {
+   "k": "sales",
+   "n": "Sales",
+   "people": 20,
+   "sites": [
+    {
+     "n": "Vertrieb",
+     "files": 21,
+     "open": 1
+    },
+    {
+     "n": "Projekte",
+     "files": 38,
+     "open": 8
+    }
+   ],
+   "boxes": [
+    {
+     "n": "vertrieb",
+     "mails": 19
+    },
+    {
+     "n": "t.vogt",
+     "mails": 31
+    },
+    {
+     "n": "s.adler",
+     "mails": 23
+    },
+    {
+     "n": "m.reuter",
+     "mails": 19
+    }
+   ],
+   "tools": [
+    "Quote tool",
+    "SAP"
+   ],
+   "opens": 5
+  },
+  {
+   "k": "eng",
+   "n": "R&D and engineering",
+   "people": 36,
+   "sites": [
+    {
+     "n": "Konstruktion",
+     "files": 30,
+     "open": 6
+    }
+   ],
+   "boxes": [
+    {
+     "n": "konstruktion",
+     "mails": 40
+    }
+   ],
+   "tools": [
+    "CAD store",
+    "TIA Portal",
+    "SAP"
+   ],
+   "opens": 5
+  },
+  {
+   "k": "rough",
+   "n": "Rough planning",
+   "people": 3,
+   "sites": [
+    {
+     "n": "Auftragsplanung",
+     "files": 11,
+     "open": 6
+    }
+   ],
+   "boxes": [
+    {
+     "n": "auftragsplanung",
+     "mails": 33
+    }
+   ],
+   "tools": [
+    "SAP"
+   ],
+   "opens": 3
+  },
+  {
+   "k": "buy",
+   "n": "Purchasing",
+   "people": 6,
+   "sites": [
+    {
+     "n": "Einkauf",
+     "files": 61,
+     "open": 3
+    }
+   ],
+   "boxes": [
+    {
+     "n": "einkauf",
+     "mails": 71
+    },
+    {
+     "n": "a.lorenz",
+     "mails": 102
+    }
+   ],
+   "tools": [
+    "SAP"
+   ],
+   "opens": 2
+  },
+  {
+   "k": "fin",
+   "n": "Finance",
+   "people": 7,
+   "sites": [
+    {
+     "n": "Finanzen",
+     "files": 3,
+     "open": 3
+    }
+   ],
+   "boxes": [
+    {
+     "n": "finanzen",
+     "mails": 66
+    }
+   ],
+   "tools": [
+    "SAP"
+   ],
+   "opens": 1
+  },
+  {
+   "k": "fine",
+   "n": "Factory planning",
+   "people": 9,
+   "sites": [
+    {
+     "n": "Werksplanung",
+     "files": 11,
+     "open": 7
+    }
+   ],
+   "boxes": [
+    {
+     "n": "planung",
+     "mails": 53
+    }
+   ],
+   "tools": [
+    "SAP",
+    "MES",
+    "File server"
+   ],
+   "opens": 7
+  },
+  {
+   "k": "it",
+   "n": "IT and OT",
+   "people": 6,
+   "sites": [
+    {
+     "n": "IT",
+     "files": 3,
+     "open": 1
+    }
+   ],
+   "boxes": [
+    {
+     "n": "it",
+     "mails": 18
+    }
+   ],
+   "tools": [
+    "MES",
+    "File server",
+    "SAP"
+   ],
+   "opens": 15
+  },
+  {
+   "k": "log",
+   "n": "Logistics",
+   "people": 14,
+   "sites": [
+    {
+     "n": "Logistik",
+     "files": 3,
+     "open": 4
+    }
+   ],
+   "boxes": [
+    {
+     "n": "lager",
+     "mails": 30
+    }
+   ],
+   "tools": [
+    "SAP",
+    "MES"
+   ],
+   "opens": 3
+  },
+  {
+   "k": "make",
+   "n": "Manufacturing",
+   "people": 68,
+   "sites": [
+    {
+     "n": "Fertigung",
+     "files": 1,
+     "open": 4
+    },
+    {
+     "n": "Team-Schichtuebergabe-Mechanik",
+     "files": 1,
+     "open": 4
+    }
+   ],
+   "boxes": [
+    {
+     "n": "fertigung",
+     "mails": 37
+    }
+   ],
+   "tools": [
+    "MES",
+    "File server"
+   ],
+   "opens": 5
+  },
+  {
+   "k": "qual",
+   "n": "Quality",
+   "people": 8,
+   "sites": [
+    {
+     "n": "Qualitaet",
+     "files": 3,
+     "open": 5
+    }
+   ],
+   "boxes": [
+    {
+     "n": "qualitaet",
+     "mails": 15
+    },
+    {
+     "n": "messraum",
+     "mails": 1
+    }
+   ],
+   "tools": [
+    "Measuring software",
+    "MES",
+    "SAP"
+   ],
+   "opens": 2
+  },
+  {
+   "k": "asm",
+   "n": "Assembly and test",
+   "people": 42,
+   "sites": [
+    {
+     "n": "Montage",
+     "files": 15,
+     "open": 4
+    }
+   ],
+   "boxes": [
+    {
+     "n": "montage",
+     "mails": 38
+    }
+   ],
+   "tools": [
+    "MES"
+   ],
+   "opens": 3
+  },
+  {
+   "k": "service",
+   "n": "Service",
+   "people": 13,
+   "sites": [
+    {
+     "n": "Service",
+     "files": 7,
+     "open": 4
+    },
+    {
+     "n": "Team-Inbetriebnahme",
+     "files": 1,
+     "open": 2
+    }
+   ],
+   "boxes": [
+    {
+     "n": "service",
+     "mails": 13
+    }
+   ],
+   "tools": [
+    "SAP"
+   ],
+   "opens": 5
+  },
+  {
+   "k": "maint",
+   "n": "Maintenance",
+   "people": 7,
+   "sites": [
+    {
+     "n": "Instandhaltung",
+     "files": 1,
+     "open": 4
+    }
+   ],
+   "boxes": [
+    {
+     "n": "instandhaltung",
+     "mails": 11
+    }
+   ],
+   "tools": [],
+   "opens": 2
+  },
+  {
+   "k": "lead",
+   "n": "Factory management",
+   "people": 4,
+   "sites": [
+    {
+     "n": "Werkleitung",
+     "files": 1,
+     "open": 4
+    }
+   ],
+   "boxes": [
+    {
+     "n": "leitung",
+     "mails": 21
+    }
+   ],
+   "tools": [
+    "MES"
+   ],
+   "opens": 9
+  },
+  {
+   "k": "mgmt",
+   "n": "Management and HR",
+   "people": 7,
+   "sites": [
+    {
+     "n": "Geschaeftsfuehrung",
+     "files": 1,
+     "open": 1
+    },
+    {
+     "n": "Personal",
+     "files": 1,
+     "open": 1
+    }
+   ],
+   "boxes": [
+    {
+     "n": "gf",
+     "mails": 7
+    },
+    {
+     "n": "personal",
+     "mails": 7
+    }
+   ],
+   "tools": [
+    "SAP"
+   ],
+   "opens": 5
+  }
+ ],
+ "flows": [
+  {
+   "a": "out",
+   "b": "sales",
+   "w": "Order",
+   "h": "mail",
+   "f": "Postfaecher/vertrieb/Posteingang"
+  },
+  {
+   "a": "sales",
+   "b": "out",
+   "w": "Order confirmation",
+   "h": "mail",
+   "f": "Postfaecher/t.vogt/Gesendet"
+  },
+  {
+   "a": "sales",
+   "b": "srv",
+   "w": "Customer order and project",
+   "h": "hand",
+   "f": "SAP_Exporte/VA05_Kundenauftraege.csv",
+   "s": "SAP"
+  },
+  {
+   "a": "sales",
+   "b": "eng",
+   "w": "Order sheet",
+   "h": "mail",
+   "f": "Postfaecher/konstruktion/Posteingang"
+  },
+  {
+   "a": "sales",
+   "b": "rough",
+   "w": "Order sheet",
+   "h": "mail",
+   "f": "Postfaecher/auftragsplanung/Posteingang"
+  },
+  {
+   "a": "sales",
+   "b": "buy",
+   "w": "Order sheet",
+   "h": "mail",
+   "f": "Postfaecher/einkauf/Posteingang"
+  },
+  {
+   "a": "sales",
+   "b": "fine",
+   "w": "Order sheet",
+   "h": "mail",
+   "f": "Postfaecher/planung/Posteingang"
+  },
+  {
+   "a": "sales",
+   "b": "asm",
+   "w": "Order sheet",
+   "h": "mail",
+   "f": "Postfaecher/montage/Posteingang"
+  },
+  {
+   "a": "sales",
+   "b": "fin",
+   "w": "Order sheet",
+   "h": "mail",
+   "f": "Postfaecher/finanzen/Posteingang"
+  },
+  {
+   "a": "eng",
+   "b": "buy",
+   "w": "Parts to order early",
+   "h": "mail",
+   "f": "Postfaecher/konstruktion/Gesendet"
+  },
+  {
+   "a": "eng",
+   "b": "srv",
+   "w": "Parts list",
+   "h": "hand",
+   "f": "SAP_Exporte/CS12_M-Stuecklisten.csv",
+   "s": "SAP"
+  },
+  {
+   "a": "eng",
+   "b": "service",
+   "w": "Wiring plan",
+   "h": "mail",
+   "f": "Postfaecher/konstruktion/Gesendet"
+  },
+  {
+   "a": "rough",
+   "b": "sales",
+   "w": "Delivery week",
+   "h": "mail",
+   "f": "Postfaecher/t.vogt/Posteingang"
+  },
+  {
+   "a": "rough",
+   "b": "fine",
+   "w": "Dates of the rough plan",
+   "h": "mail",
+   "f": "Postfaecher/planung/Posteingang"
+  },
+  {
+   "a": "rough",
+   "b": "buy",
+   "w": "Dates of the rough plan",
+   "h": "mail",
+   "f": "Postfaecher/einkauf/Posteingang"
+  },
+  {
+   "a": "buy",
+   "b": "out",
+   "w": "Purchase order",
+   "h": "mail",
+   "f": "SharePoint/Einkauf/Bestellungen"
+  },
+  {
+   "a": "out",
+   "b": "buy",
+   "w": "Date of delivery",
+   "h": "mail",
+   "f": "Postfaecher/a.lorenz/Posteingang"
+  },
+  {
+   "a": "buy",
+   "b": "srv",
+   "w": "Date of delivery",
+   "h": "hand",
+   "f": "SAP_Exporte/ME2M_Bestellungen.csv",
+   "s": "SAP"
+  },
+  {
+   "a": "fin",
+   "b": "out",
+   "w": "Invoice",
+   "h": "mail",
+   "f": "Postfaecher/finanzen/Gesendet"
+  },
+  {
+   "a": "out",
+   "b": "fin",
+   "w": "Supplier's invoice",
+   "h": "mail",
+   "f": "Postfaecher/finanzen/Posteingang"
+  },
+  {
+   "a": "srv",
+   "b": "fin",
+   "w": "Costs per project",
+   "h": "night",
+   "f": "SharePoint/Finanzen/Nachkalkulation",
+   "s": "SAP"
+  },
+  {
+   "a": "fin",
+   "b": "sales",
+   "w": "Money has arrived",
+   "h": "mail",
+   "f": "Postfaecher/t.vogt/Posteingang"
+  },
+  {
+   "a": "fin",
+   "b": "mgmt",
+   "w": "Monthly figures",
+   "h": "mail",
+   "f": "Postfaecher/gf/Posteingang"
+  },
+  {
+   "a": "srv",
+   "b": "fine",
+   "w": "New jobs",
+   "h": "night",
+   "f": "SAP_Exporte/COOIS_FAUF_EXPORT.csv",
+   "s": "SAP"
+  },
+  {
+   "a": "fine",
+   "b": "srv",
+   "w": "Folder for the stations",
+   "h": "hand",
+   "f": "Fileserver_fs01/Auftraege",
+   "s": "File server"
+  },
+  {
+   "a": "fine",
+   "b": "make",
+   "w": "Order released",
+   "h": "mail",
+   "f": "Postfaecher/fertigung/Posteingang"
+  },
+  {
+   "a": "fine",
+   "b": "log",
+   "w": "Order released",
+   "h": "mail",
+   "f": "Postfaecher/lager/Posteingang"
+  },
+  {
+   "a": "fine",
+   "b": "make",
+   "w": "Week plan",
+   "h": "mail",
+   "f": "Postfaecher/fertigung/Posteingang"
+  },
+  {
+   "a": "fine",
+   "b": "asm",
+   "w": "Week plan",
+   "h": "mail",
+   "f": "Postfaecher/montage/Posteingang"
+  },
+  {
+   "a": "fine",
+   "b": "log",
+   "w": "Week plan",
+   "h": "mail",
+   "f": "Postfaecher/lager/Posteingang"
+  },
+  {
+   "a": "it",
+   "b": "srv",
+   "w": "Orders from SAP to the MES",
+   "h": "night",
+   "f": "Fileserver_fs01/FLS_Import/Protokoll",
+   "s": "SAP, MES"
+  },
+  {
+   "a": "make",
+   "b": "it",
+   "w": "Question: a file does not load",
+   "h": "mail",
+   "f": "Postfaecher/it/Posteingang"
+  },
+  {
+   "a": "it",
+   "b": "make",
+   "w": "Answer: it loads again",
+   "h": "mail",
+   "f": "Postfaecher/it/Gesendet"
+  },
+  {
+   "a": "srv",
+   "b": "make",
+   "w": "Program and drawing",
+   "h": "auto",
+   "f": "Fileserver_fs01/Auftraege",
+   "s": "File server"
+  },
+  {
+   "a": "srv",
+   "b": "asm",
+   "w": "Assembly instruction",
+   "h": "auto",
+   "f": "SharePoint/IT/Stationen_und_Anlagen_2026.xlsx",
+   "s": "File server"
+  },
+  {
+   "a": "srv",
+   "b": "qual",
+   "w": "Measuring plan",
+   "h": "auto",
+   "f": "SharePoint/IT/Stationen_und_Anlagen_2026.xlsx",
+   "s": "File server"
+  },
+  {
+   "a": "qual",
+   "b": "srv",
+   "w": "Measuring report",
+   "h": "auto",
+   "f": "Fileserver_fs01/Messraum/Protokolle",
+   "s": "File server"
+  },
+  {
+   "a": "make",
+   "b": "srv",
+   "w": "Start and end of a job",
+   "h": "hand",
+   "f": "FLS_MES_Export/FLS_Buchungen_20261005_20261120.csv",
+   "s": "MES"
+  },
+  {
+   "a": "asm",
+   "b": "srv",
+   "w": "Start and end of a job",
+   "h": "hand",
+   "f": "FLS_MES_Export/FLS_Buchungen_20261005_20261120.csv",
+   "s": "MES"
+  },
+  {
+   "a": "log",
+   "b": "srv",
+   "w": "Start and end of a job",
+   "h": "hand",
+   "f": "FLS_MES_Export/FLS_Buchungen_20261005_20261120.csv",
+   "s": "MES"
+  },
+  {
+   "a": "qual",
+   "b": "srv",
+   "w": "Start and end of a job",
+   "h": "hand",
+   "f": "FLS_MES_Export/FLS_Buchungen_20261005_20261120.csv",
+   "s": "MES"
+  },
+  {
+   "a": "log",
+   "b": "srv",
+   "w": "Goods received",
+   "h": "hand",
+   "f": "SharePoint/Logistik/Wareneingang_2026.xlsx",
+   "s": "SAP"
+  },
+  {
+   "a": "log",
+   "b": "asm",
+   "w": "List of ready parts",
+   "h": "hand",
+   "f": "SharePoint/Logistik/Stellplaetze_Teilelager.xlsx"
+  },
+  {
+   "a": "qual",
+   "b": "make",
+   "w": "Part blocked or free",
+   "h": "mail",
+   "f": "Postfaecher/qualitaet/Gesendet"
+  },
+  {
+   "a": "asm",
+   "b": "buy",
+   "w": "Missing parts",
+   "h": "mail",
+   "f": "Postfaecher/einkauf/Posteingang"
+  },
+  {
+   "a": "asm",
+   "b": "service",
+   "w": "Test report",
+   "h": "hand",
+   "f": "SharePoint/Montage/Probelauf"
+  },
+  {
+   "a": "out",
+   "b": "service",
+   "w": "Spare part wanted",
+   "h": "mail",
+   "f": "Postfaecher/service/Posteingang"
+  },
+  {
+   "a": "service",
+   "b": "fine",
+   "w": "Spare part order",
+   "h": "mail",
+   "f": "Postfaecher/service/Gesendet"
+  },
+  {
+   "a": "make",
+   "b": "maint",
+   "w": "Machine is down",
+   "h": "mail",
+   "f": "Postfaecher/instandhaltung/Posteingang"
+  },
+  {
+   "a": "srv",
+   "b": "lead",
+   "w": "Bookings of the week",
+   "h": "hand",
+   "f": "SharePoint/Werkleitung",
+   "s": "MES"
+  },
+  {
+   "a": "lead",
+   "b": "mgmt",
+   "w": "Weekly board",
+   "h": "hand",
+   "f": "SharePoint/Werkleitung"
+  }
+ ],
+ "how": {
+  "hand": "by hand",
+  "mail": "by e-mail",
+  "night": "at night",
+  "auto": "by itself"
+ },
+ "rights": {
+  "SharePoint/Vertrieb": {
+   "sales": "W",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Projekte": {
+   "sales": "W",
+   "eng": "W",
+   "rough": "W",
+   "buy": "",
+   "fin": "",
+   "fine": "W",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "W",
+   "maint": "",
+   "lead": "R",
+   "mgmt": "R"
+  },
+  "SharePoint/Konstruktion": {
+   "sales": "R",
+   "eng": "W",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "R",
+   "asm": "",
+   "service": "R",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Auftragsplanung": {
+   "sales": "R",
+   "eng": "R",
+   "rough": "W",
+   "buy": "",
+   "fin": "",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "SharePoint/Einkauf": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "W",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "R",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Finanzen": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "W",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "R",
+   "mgmt": "R"
+  },
+  "SharePoint/Werksplanung": {
+   "sales": "",
+   "eng": "",
+   "rough": "R",
+   "buy": "",
+   "fin": "",
+   "fine": "W",
+   "it": "R",
+   "log": "R",
+   "make": "R",
+   "qual": "",
+   "asm": "R",
+   "service": "",
+   "maint": "",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "SharePoint/IT": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "W",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Logistik": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "R",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "W",
+   "make": "",
+   "qual": "",
+   "asm": "R",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Fertigung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "W",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "SharePoint/Team-Schichtuebergabe-Mechanik": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "W",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "R",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Qualitaet": {
+   "sales": "",
+   "eng": "R",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "",
+   "make": "R",
+   "qual": "W",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "SharePoint/Montage": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "W",
+   "service": "R",
+   "maint": "",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "SharePoint/Service": {
+   "sales": "R",
+   "eng": "R",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "W",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Team-Inbetriebnahme": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "W",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SharePoint/Instandhaltung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "",
+   "make": "R",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "W",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "SharePoint/Werkleitung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "W",
+   "mgmt": "R"
+  },
+  "SharePoint/Geschaeftsfuehrung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": "W"
+  },
+  "SharePoint/Personal": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": "W"
+  },
+  "Fileserver_fs01/Auftraege": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "W",
+   "it": "W",
+   "log": "",
+   "make": "R",
+   "qual": "R",
+   "asm": "R",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Fileserver_fs01/Maschinen": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "W",
+   "log": "",
+   "make": "R",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Fileserver_fs01/Messraum": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "W",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Fileserver_fs01/FLS_Import": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "W",
+   "it": "W",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SAP_Exporte/VA05_Kundenauftraege.csv": {
+   "sales": "W",
+   "eng": "",
+   "rough": "R",
+   "buy": "",
+   "fin": "R",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": "R"
+  },
+  "SAP_Exporte/CS12_M-Stuecklisten.csv": {
+   "sales": "",
+   "eng": "W",
+   "rough": "",
+   "buy": "R",
+   "fin": "",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SAP_Exporte/COOIS_FAUF_EXPORT.csv": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "W",
+   "it": "R",
+   "log": "R",
+   "make": "",
+   "qual": "R",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SAP_Exporte/MB51_Materialbelege.csv": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "R",
+   "fin": "R",
+   "fine": "",
+   "it": "R",
+   "log": "W",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SAP_Exporte/ME2M_Bestellungen.csv": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "W",
+   "fin": "R",
+   "fine": "",
+   "it": "R",
+   "log": "R",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "SAP_Exporte/CO_Rueckmeldungen.csv": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "W",
+   "fine": "R",
+   "it": "R",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "FLS_MES_Export": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "R",
+   "it": "W",
+   "log": "R",
+   "make": "R",
+   "qual": "R",
+   "asm": "R",
+   "service": "",
+   "maint": "",
+   "lead": "R",
+   "mgmt": ""
+  },
+  "Postfaecher/vertrieb": {
+   "sales": "W",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/t.vogt": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/s.adler": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/m.reuter": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/konstruktion": {
+   "sales": "",
+   "eng": "W",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/auftragsplanung": {
+   "sales": "",
+   "eng": "",
+   "rough": "W",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/einkauf": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "W",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/a.lorenz": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/finanzen": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "W",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/planung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "W",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/it": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "W",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/lager": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "W",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/fertigung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "W",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/qualitaet": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "W",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/messraum": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "W",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/montage": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "W",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/service": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "W",
+   "maint": "",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/instandhaltung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "W",
+   "lead": "",
+   "mgmt": ""
+  },
+  "Postfaecher/leitung": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "W",
+   "mgmt": ""
+  },
+  "Postfaecher/gf": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": "W"
+  },
+  "Postfaecher/personal": {
+   "sales": "",
+   "eng": "",
+   "rough": "",
+   "buy": "",
+   "fin": "",
+   "fine": "",
+   "it": "",
+   "log": "",
+   "make": "",
+   "qual": "",
+   "asm": "",
+   "service": "",
+   "maint": "",
+   "lead": "",
+   "mgmt": "W"
+  }
+ },
+ "doors": {
+  "sales": "Postfaecher/einkauf/Posteingang/20261118_1605_615.eml",
+  "buy": "Postfaecher/einkauf/Posteingang/20261118_1115_619.eml",
+  "qual": "Postfaecher/leitung/Posteingang/20261118_1035_623.eml",
+  "it": "Postfaecher/leitung/Posteingang/20261118_1320_627.eml",
+  "maint": "Postfaecher/leitung/Posteingang/20261118_1205_631.eml",
+  "log": "Postfaecher/leitung/Posteingang/20261118_0940_635.eml",
+  "mgmt": "Postfaecher/leitung/Posteingang/20261119_0925_639.eml"
+ },
+ "sites": 19,
+ "files": 1458,
+ "mails": 655,
+ "firms": {
+  "weserland.example": "Weserland Rohrtechnik GmbH",
+  "halden-ror.example": "Halden Rør AS",
+  "brabant-leidingen.example": "Brabant Leidingen B.V.",
+  "tubos-alcarria.example": "Tubos Alcarria S.L.",
+  "moravia-potrubi.example": "Moravia Potrubí s.r.o.",
+  "fenland-pipe.example": "Fenland Pipe Systems Ltd",
+  "tamarack-pipe.example": "Tamarack Pipe Works Inc.",
+  "getriebebau-ostermoor.example": "Getriebebau Ostermoor GmbH",
+  "nordmark-antriebe.example": "Nordmark Antriebe GmbH",
+  "hollerbach.example": "Wärmetechnik Hollerbach GmbH",
+  "selbach-vakuum.example": "Vakuumtechnik Selbach GmbH",
+  "rheinkamp.example": "Elektrohandel Rheinkamp GmbH",
+  "schmiede-bergfeld.example": "Schmiede Bergfeld",
+  "spedition-auermann.example": "Spedition Auermann"
+ },
+ "sheet": {
+  "no": "26-111",
+  "rev": "C",
+  "date": "12.10.2026",
+  "rows": [
+   {
+    "b": "Auftrag",
+    "de": "Auftragsnummer",
+    "en": "Order number",
+    "v": "26-111",
+    "who": "Vertrieb",
+    "src": "SAP",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Bezeichnung",
+    "en": "Machine",
+    "v": "PE-Rohrlinie 32 bis 110 mm",
+    "who": "Vertrieb",
+    "src": "Angebot",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Kunde",
+    "en": "Customer",
+    "v": "Tamarack Pipe Works Inc.",
+    "who": "Vertrieb",
+    "src": "SAP",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Kundennummer",
+    "en": "Customer no.",
+    "v": "10256",
+    "who": "Vertrieb",
+    "src": "SAP",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Bestellung des Kunden",
+    "en": "Customer's order",
+    "v": "PO-77120 vom 06.07.2026",
+    "who": "Vertrieb",
+    "src": "E-Mail des Kunden",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Aufstellort",
+    "en": "Goes to",
+    "v": "USA",
+    "who": "Vertrieb",
+    "src": "E-Mail des Kunden",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Angebot",
+    "en": "Quote",
+    "v": "AN-26-0231, Rev 2",
+    "who": "Vertrieb",
+    "src": "Angebotsprogramm (PDF)",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Zahlung",
+    "en": "Payment",
+    "v": "3 Raten: 30 / 60 / 10 %",
+    "who": "Vertrieb",
+    "src": "Angebot",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Lieferung",
+    "en": "Delivery",
+    "v": "FCA Werk",
+    "who": "Vertrieb",
+    "src": "Angebot",
+    "hot": false
+   },
+   {
+    "b": "Auftrag",
+    "de": "Projektleitung",
+    "en": "Project manager",
+    "v": "T. Vogt",
+    "who": "Vertrieb",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Rohrwerkstoff",
+    "en": "Pipe material",
+    "v": "PE 100",
+    "who": "Vertrieb",
+    "src": "Angebot",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Rohrdurchmesser",
+    "en": "Pipe diameter",
+    "v": "32 bis 110 mm",
+    "who": "Vertrieb",
+    "src": "Änderung vom 19.08.2026",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Ausstoß",
+    "en": "Output",
+    "v": "max. 650 kg/h",
+    "who": "Vertrieb",
+    "src": "Angebot",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Extruder",
+    "en": "Extruder",
+    "v": "ER 75-36",
+    "who": "Konstruktion",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Netzspannung",
+    "en": "Mains voltage",
+    "v": "480 V, 60 Hz",
+    "who": "Konstruktion",
+    "src": "E-Mail des Kunden vom 08.10.2026",
+    "hot": true
+   },
+   {
+    "b": "Technik",
+    "de": "Vorschriften Elektrik",
+    "en": "Electrical rules",
+    "v": "UL 508A, NFPA 79",
+    "who": "Konstruktion",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Steuerung",
+    "en": "Control",
+    "v": "S7-1500, TIA V18",
+    "who": "Konstruktion",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Farbe",
+    "en": "Colour",
+    "v": "RAL 6018",
+    "who": "Vertrieb",
+    "src": "Angebot",
+    "hot": false
+   },
+   {
+    "b": "Technik",
+    "de": "Sprache der Bedienung",
+    "en": "Screen language",
+    "v": "Englisch",
+    "who": "Vertrieb",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Termine",
+    "de": "Auftragseingang",
+    "en": "Order received",
+    "v": "06.07.2026",
+    "who": "Vertrieb",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Termine",
+    "de": "Konstruktion fertig",
+    "en": "Drawings ready",
+    "v": "16.10.2026",
+    "who": "Auftragsplanung",
+    "src": "Grobplan",
+    "hot": false
+   },
+   {
+    "b": "Termine",
+    "de": "Teilestart",
+    "en": "Parts start",
+    "v": "22.10.2026",
+    "who": "Auftragsplanung",
+    "src": "Grobplan",
+    "hot": false
+   },
+   {
+    "b": "Termine",
+    "de": "Montagestart",
+    "en": "Assembly starts",
+    "v": "12.11.2026",
+    "who": "Auftragsplanung",
+    "src": "Grobplan",
+    "hot": false
+   },
+   {
+    "b": "Termine",
+    "de": "Probelauf",
+    "en": "Test run",
+    "v": "03.12.2026",
+    "who": "Auftragsplanung",
+    "src": "Grobplan",
+    "hot": false
+   },
+   {
+    "b": "Termine",
+    "de": "Versand zugesagt",
+    "en": "Promised to ship",
+    "v": "10.12.2026",
+    "who": "Vertrieb",
+    "src": "Grobplan",
+    "hot": false
+   },
+   {
+    "b": "Nummern",
+    "de": "SAP-Projekt",
+    "en": "SAP project",
+    "v": "P-26111",
+    "who": "Vertrieb",
+    "src": "SAP",
+    "hot": false
+   },
+   {
+    "b": "Nummern",
+    "de": "Zeichnungssatz",
+    "en": "Drawing set",
+    "v": "EL-111",
+    "who": "Konstruktion",
+    "src": "CAD-Ablage",
+    "hot": false
+   },
+   {
+    "b": "Nummern",
+    "de": "Fertigungsauftrag Linie",
+    "en": "Assembly job",
+    "v": "FA-208911",
+    "who": "Werksplanung",
+    "src": "SAP",
+    "hot": false
+   },
+   {
+    "b": "Nummern",
+    "de": "Stationsdatei",
+    "en": "Station file",
+    "v": "26111.ORD",
+    "who": "Werksplanung",
+    "src": "fs01",
+    "hot": false
+   },
+   {
+    "b": "Nummern",
+    "de": "Maschinennummer",
+    "en": "Machine number",
+    "v": "M-26111",
+    "who": "Service",
+    "src": "",
+    "hot": false
+   },
+   {
+    "b": "Nummern",
+    "de": "Steuerungsprogramm",
+    "en": "Control program",
+    "v": "EL111_V14.ap18",
+    "who": "Konstruktion",
+    "src": "liegt lokal auf PC KON-E04",
+    "hot": false
+   }
+  ],
+  "copies": [
+   "SharePoint/Auftragsplanung/Auftragsblaetter/26-111_Auftragsblatt_RevC.xlsx",
+   "SharePoint/Einkauf/Auftragsblaetter/Auftragsblatt 26-111.xlsx",
+   "SharePoint/Konstruktion/Auftraege/EL-111/EL-111_Auftragsblatt_Kopie.xlsx",
+   "SharePoint/Montage/Auftraege/26-111/Auftragsblatt.xlsx",
+   "SharePoint/Projekte/26-111 Tamarack Pipe/01 Auftrag/26-111_Auftragsblatt.xlsx",
+   "SharePoint/Werksplanung/Auftragsblaetter/26-111_Auftragsblatt.xlsx"
+  ],
+  "old": [
+   "SharePoint/Einkauf/Auftragsblaetter/Auftragsblatt 26-111.xlsx",
+   "SharePoint/Montage/Auftraege/26-111/Auftragsblatt.xlsx"
+  ]
+ },
+ "names": [
+  [
+   "Vertrieb",
+   "SharePoint/Projekte/26-111 Tamarack Pipe",
+   "26-111"
+  ],
+  [
+   "Vertrieb, Angebot",
+   "SharePoint/Vertrieb/Angebote 2026/AN-26-0231 Tamarack",
+   "AN-26-0231"
+  ],
+  [
+   "Konstruktion",
+   "SharePoint/Konstruktion/Auftraege/EL-111",
+   "EL-111"
+  ],
+  [
+   "Auftragsplanung",
+   "SharePoint/Auftragsplanung/Grobplan_2026.xlsx",
+   "26-111"
+  ],
+  [
+   "Einkauf",
+   "SharePoint/Einkauf/Bestellungen",
+   "4500116498 und weitere"
+  ],
+  [
+   "Finanzen",
+   "SAP, Projekt",
+   "P-26111"
+  ],
+  [
+   "Werksplanung",
+   "Fileserver_fs01/Auftraege/26-111",
+   "FA-208911"
+  ],
+  [
+   "Fertigung",
+   "Fileserver_fs01/Auftraege/26-111",
+   "26111.ORD"
+  ],
+  [
+   "Montage",
+   "SharePoint/Montage/Auftraege/26-111",
+   "26-111"
+  ],
+  [
+   "Service",
+   "SharePoint/Service/Maschinenakten (nach dem Versand)",
+   "M-26111"
+  ],
+  [
+   "Kunde",
+   "",
+   "PO-77120"
+  ]
+ ],
+ "facts": {
+  "gear": "4500116455",
+  "heat": "Heizbandsatz ER 75-36, 8 Zonen, 400 V",
+  "heatpo": "4500116527",
+  "heatgot": "13.11.2026",
+  "nc": "GR2172.nc",
+  "ncorder": "26-115",
+  "ncjob": 204935,
+  "nctime": "13:51",
+  "squares": [
+   [
+    "Stellplatz",
+    "Auftrag",
+    "Teile da",
+    "Es fehlt"
+   ],
+   [
+    "T01",
+    "26-111",
+    "14 von 15",
+    "WK-4486 (gesperrt)"
+   ],
+   [
+    "T02",
+    "26-112",
+    "13 von 15",
+    "WK-4488, DH-3370"
+   ],
+   [
+    "T03",
+    "26-113",
+    "10 von 15",
+    "SN-2139, WK-4492, DH-3372, DH-3373, SV-2197"
+   ],
+   [
+    "T04",
+    "26-114",
+    "3 von 15",
+    "12 Teile"
+   ],
+   [
+    "T05",
+    "26-115",
+    "0 von 15",
+    "15 Teile"
+   ],
+   [
+    "T06",
+    "26-116",
+    "0 von 15",
+    "15 Teile"
+   ]
+  ]
+ }
+}

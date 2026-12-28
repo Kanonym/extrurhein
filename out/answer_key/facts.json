@@ -1,0 +1,47 @@
+{
+ "new_parts_before_service": 48,
+ "out_before": 0,
+ "mean_y_before_um": 0.9,
+ "new_parts_after_service": 42,
+ "out_after": 13,
+ "first_reject": "2026-11-09 17:18",
+ "new_parts_out_since_first_reject_by_lot": {
+  "S-2588": "5 of 9",
+  "S-2611": "8 of 13"
+ },
+ "new_parts_out_since_first_reject_by_shift": {
+  "early": "2 of 8",
+  "late": "11 of 14"
+ },
+ "reworks_measured": 15,
+ "reworks_out": 6,
+ "parts_blocked": [
+  "204762 (26-111)",
+  "205432 (E-3438)",
+  "205489 (E-3457)"
+ ],
+ "out_without_the_fault": 0,
+ "message_7041_total": 96,
+ "message_7041_before_first_reject": 35,
+ "hottest_run_that_passed_c": 31.3,
+ "coolest_run_that_failed_c": 30.1,
+ "flanges_from_S2611_on_cnc1": "0 of 10 out",
+ "parts_kit_complete_without_fault": {
+  "26-111": "2026-11-12 19:04",
+  "26-112": "2026-11-20 11:34"
+ },
+ "parts_kit_complete_with_fault": {
+  "26-111": null,
+  "26-112": null
+ },
+ "failed_measurements_by_operator_at_program_end": {
+  "P-117": 10,
+  "P-231": 9
+ },
+ "head_temperature_new_parts_early": "24.2 to 30.9 C",
+ "head_temperature_new_parts_late": "29.9 to 33.1 C",
+ "booked_on_wrong_machine": {
+  "MES": 205432,
+  "SAP": 205428
+ }
+}

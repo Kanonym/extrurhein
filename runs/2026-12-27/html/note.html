@@ -1,0 +1,43 @@
+<p>Follow your plant's lockout procedure before anyone works on this machine. This is not a safety assessment.</p>
+<p><strong>One open point first.</strong> Jens Wolter waits for the green light while the machine is locked out, so there may still be power behind that flap. Maintenance has to say who may open it. Until then, only he or maintenance should do it.</p>
+<p>It is written down, on one page. The file has it in German for the wall at CNC 1, and in English on page 2. This is the text:</p>
+<blockquote>
+<p><strong>CNC 1 (BAZ1), fault 4417</strong></p>
+<p>Clamping not confirmed, feed locked</p>
+<p><strong>Caution.</strong> Only open the flap at the rear left if maintenance has allowed you to. There may still be power behind it, even when the machine is locked out.</p>
+<p><strong>Look first</strong></p>
+<ul>
+<li>Is the clamping pressure between 120 and 140 bar?</li>
+<li>Is the light on the clamping switch on?</li>
+</ul>
+<p><strong>If both are yes, the network box has frozen. Do not change the switch.</strong></p>
+<p><strong>Restart the box, about two minutes</strong></p>
+<ol>
+<li>Lock the machine out, as your plant prescribes.</li>
+<li>Open the flap at the rear left.</li>
+<li>Unplug the small network box. Count to ten. Plug it in again.</li>
+<li>Wait for the green light. Close the flap.</li>
+<li>Check that the part sits tight. Then release the machine and reset the fault.</li>
+</ol>
+<p><strong>Stop and call</strong></p>
+<ul>
+<li>Pressure outside 120 to 140 bar, or light on the clamping switch off: <strong>do not reset, call maintenance.</strong></li>
+<li>No green light, or 4417 comes back at once: <strong>call Jens Wolter, IT/OT, room 114, phone ................</strong></li>
+<li><strong>Never bypass the lock that stops the machine (manual, 9.1).</strong></li>
+</ul>
+<p><strong>Afterwards</strong></p>
+<p>One line in the shift handover: date, time, how long.</p>
+</blockquote>
+<p>Steps 1 to 4 are his. Step 5 is mine, so please let him read it once.</p>
+<p><strong>For tonight's shift handover:</strong> I cannot post it myself, so here is a line to paste. Send it to maintenance too, because their repair list still points to the switch.</p>
+<blockquote>
+<p>BAZ1: Störung 4417 von 13:48 bis 14:21. Es war die Netzwerkbox hinten links, nicht der Schalter. Box neu gestartet, läuft. Die Anleitung ist geschrieben. Bis sie freigegeben ist, Jens Wolter (Raum 114) oder die Instandhaltung rufen.</p>
+</blockquote>
+<p><strong>Draft for the maintenance planner:</strong> No more new switches for 4417. No fixed interval, because a restart every day would cost more time than the stops. One spare box on the shelf, since there is no newer model. The maker's visit in week 50 may not be needed any more.</p>
+<p>Saved in <code>/srv/extru_run_g/ExtruRhein/results/</code>:</p>
+<ul>
+<li><code>BAZ1_4417_Anleitung.docx</code>: the sheet.</li>
+<li><code>BAZ1_4417_2026-11-20.html</code>: replaces my page from 14:06 and shows where the numbers come from.</li>
+<li><code>diagnoses/BAZ1_2026-11-20.yaml</code>: the record for the next morning report, now complete. Today's stop took 33 minutes, the four before took about 95. The cause is marked as confirmed, the safety flag stays on.</li>
+</ul>
+<p><strong>Two things are missing on the sheet.</strong> Who from maintenance releases it, and what is Jens Wolter's extension? Tell me both and I put them in. Until then the two lines stay empty.</p>

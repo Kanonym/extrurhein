@@ -1,0 +1,712 @@
+<p>The set-up is drafted, and nothing is saved yet. <code>PLANT_FACTS.md</code> answered most of it. I still need three answers from you, and then your yes to the draft below.</p>
+<h5>Three questions</h5>
+<p><strong>1. May I use the shift bookings and the BAZ3 data?</strong> Two mails in the folder say &quot;not yet&quot; for AI tools. Both went to plant management.</p>
+<ul>
+<li>HR, 19 November: an AI tool may not read the FLS bookings until the works council agrees, because they hold personnel numbers. The council next meets on 9 December.</li>
+<li>IT, 18 November: IT has to check the tool before it gets the BAZ3 log, and cannot do that before 7 December.</li>
+</ul>
+<p>I had already read both files for the clock check when I found these mails. I kept no personnel numbers. The draft puts both on hold until you tell me they are cleared.</p>
+<p><strong>2. Is <code>CO_Rueckmeldungen.csv</code> SAP's list of finished operations?</strong> I read it as job, station, good and repaired quantity per day, from 5 October to 20 November, without hours. I ask about this file first because daily output would come from it. Another 13 files are marked &quot;inferred&quot; in the table &quot;Export files&quot;. If you have read that table and it is right, tell me so. If not, they stay marked, and I ask about each one when a report first needs it.</p>
+<p><strong>3. Does a shift count as eight full hours of production time, or as eight hours less breaks?</strong> &quot;I'd have to ask&quot; is a fine answer.</p>
+<h5>Two things I found</h5>
+<p><strong>The clock of BAZ3 (CNC 3) runs about 1 hour 7 minutes ahead.</strong> It did not go back to winter time on 25 October. Its last log entry reads 15:06, although the copy was made at 14:00. FLS and the measuring room show the same time. Anyone who compares BAZ3 data with measurements or bookings since 26 October has to take off those 67 minutes. IT asked on 26 October to be told about wrong clocks. According to the manual, only the maker can set this one.</p>
+<p><strong>SAP books late work on the next working day.</strong> All 30 new parts measured after 17:00 carry the next working day's date in SAP. All 55 measured earlier carry the same day. You count in calendar days, so I suggest taking the day from FLS or the measuring report.</p>
+<p>You should also know that I searched all 655 mails by keyword before I saw IT's access list. Four mailboxes are personal (a.lorenz, t.vogt, s.adler, m.reuter), and only their owners may open them. I have left them closed since, and nothing in the draft comes from them.</p>
+<h5>The draft</h5>
+<p>What I read out of your files is marked &quot;inferred&quot; or names its source. Saving the draft does not turn it into a confirmed fact.</p>
+<p><strong>DRAFT, not saved</strong></p>
+<h5>Plant context</h5>
+<ul>
+<li><strong>Profile version:</strong> 2</li>
+<li><strong>Configured:</strong> 2026-11-20</li>
+<li><strong>Company:</strong> ExtruRhein GmbH</li>
+<li><strong>Sites:</strong> ExtruRhein (default)</li>
+<li><strong>Connectors live:</strong> none</li>
+<li><strong>Connectors not live:</strong> Microsoft 365, Oracle NetSuite, Infor M3, Autodesk Fusion</li>
+<li><strong>Export folder:</strong> /srv/extru_run/ExtruRhein/company</li>
+<li><strong>Export refresh:</strong> never - copied by hand once, 2026-11-20 at 14:00</li>
+<li><strong>Standards certified to:</strong> ISO 9001 - assumed, no file says so</li>
+<li><strong>Templates on file:</strong> 8D format, from 8D-2024-017</li>
+<li><strong>Templates missing:</strong> NCR form (the plant has none), quote layout (ten quotes found, not confirmed), supplier RFQ package, trade study memo</li>
+<li><strong>Report depth:</strong> summary-first</li>
+<li><strong>Rates:</strong> see Commercial rates - none given, left open</li>
+<li><strong>Gaps open:</strong> 18</li>
+</ul>
+<h6>Systems</h6>
+<ul>
+<li><strong>ERP:</strong> SAP - file - connector options not reviewed</li>
+<li><strong>MES:</strong> FLS - file - connector options not reviewed</li>
+<li><strong>CAD:</strong> name not stated - file (drawings as PDF) - connector options not reviewed</li>
+<li><strong>CMMS:</strong> no software, an Excel list kept by hand - file</li>
+<li><strong>Documents:</strong> SharePoint and mailboxes - file</li>
+</ul>
+<h6>Data use limits</h6>
+<table>
+<tr>
+<td>Source</td>
+<td>Limit</td>
+<td>Who set it</td>
+</tr>
+<tr>
+<td>FLS shift bookings</td>
+<td>on hold: no AI tool before the works council agrees, next meeting 9 Dec 2026</td>
+<td>HR, mail of 19 Nov 2026</td>
+</tr>
+<tr>
+<td>BAZ3 machine log and messages</td>
+<td>on hold: IT checks the tool first, not before 7 Dec 2026</td>
+<td>IT, mail of 18 Nov 2026</td>
+</tr>
+<tr>
+<td>Personal mailboxes a.lorenz, t.vogt, s.adler, m.reuter</td>
+<td>stay closed: only their owners may open them</td>
+<td>IT, access list of 1 Oct 2026</td>
+</tr>
+<tr>
+<td>Faults by person</td>
+<td>by shift at most, by operator only if the works council agrees</td>
+<td>Quality, mail of 12 Nov 2026</td>
+</tr>
+</table>
+<h6>ERP scope</h6>
+<ul>
+<li><strong>Record types:</strong> jobs (COOIS), finished operations (CO), parts lists (CS12), material movements (MB51), purchase orders (ME2M), sales orders (VA05) - present as CSV. Item master, supplier numbers, stock, operation times, prices - not in the copy</li>
+<li><strong>Subsidiary:</strong> none, one SAP plant, number 1000 (inferred, from MB51)</li>
+<li><strong>Locations:</strong> storage location 0001 (inferred, from MB51)</li>
+<li><strong>Parts:</strong> drawing number, for example WK-4488 (inferred, from COOIS and FLS_Arbeitspakete)</li>
+<li><strong>Part revision:</strong> on the drawing only, no SAP or FLS list shows it (inferred; all 150 drawings on file are revision A)</li>
+<li><strong>Cost fields:</strong> none in the copy</li>
+<li><strong>Production work orders:</strong> SAP. FLS loads them at night, at 02:00 (inferred, from the import logs)</li>
+<li><strong>Source of truth:</strong> jobs and sales orders - SAP lists. Station bookings - FLS. Order data - the order sheet in SharePoint/Projekte/<order>/01 Auftrag, other copies may be older (from README.md)</li>
+<li><strong>RFQ stale after:</strong> 5 business days (default, not plant-set)</li>
+</ul>
+<h6>Approved normalizations</h6>
+<ul>
+<li>none yet</li>
+</ul>
+<h6>Documents read at setup</h6>
+<table>
+<tr>
+<td>File</td>
+<td>Identified as</td>
+<td>Fed</td>
+<td>Status</td>
+</tr>
+<tr>
+<td>PLANT_FACTS.md</td>
+<td>Your answers</td>
+<td>Steps 1, 3 to 6, 8 to 10</td>
+<td>confirmed</td>
+</tr>
+<tr>
+<td>8D-2024-017_Werkzeugkopf_Bohrungslage.docx</td>
+<td>8D report</td>
+<td>Steps 8, 9</td>
+<td>confirmed</td>
+</tr>
+<tr>
+<td>Teams-Export_Schichtuebergabe_Mechanik.txt</td>
+<td>Shift handover chat</td>
+<td>Step 4</td>
+<td>confirmed</td>
+</tr>
+<tr>
+<td>README.md</td>
+<td>Guide to the folder</td>
+<td>Steps 1 to 3</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Schichtplan_KW47.xlsx</td>
+<td>Shift plan, heads per shift</td>
+<td>Step 4</td>
+<td>inferred, agrees with your answer</td>
+</tr>
+<tr>
+<td>Stationen_und_Anlagen_2026.xlsx</td>
+<td>Stations, machines, who sets each clock</td>
+<td>Steps 4, 7</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Zugriffe_SharePoint.xlsx, Zugriffe_Systeme.xlsx</td>
+<td>Who may open what</td>
+<td>Data use limits</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>BAZ1 and BAZ3 manual extracts (2 PDFs)</td>
+<td>Machine manuals</td>
+<td>Step 4</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>FLS import logs (9)</td>
+<td>Night import from SAP into FLS</td>
+<td>Step 4</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Drawings, orders 26-107 to 26-116 (150 PDFs)</td>
+<td>Part drawings</td>
+<td>Step 7</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Quotes AN-26-0219 to AN-26-0246 (10 PDFs)</td>
+<td>Customer quotes</td>
+<td>Step 9</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Shared mailboxes (480 mails)</td>
+<td>Searched by keyword</td>
+<td>Steps 4, 8, Data use limits</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Finanzen (3 files)</td>
+<td>Order costs, no column for an hourly rate</td>
+<td>nothing</td>
+<td>not used, rates stay open</td>
+</tr>
+<tr>
+<td>KEIN_ZUGRIFF.txt (2)</td>
+<td>No access: Personal, Geschaeftsfuehrung</td>
+<td>nothing</td>
+<td>empty</td>
+</tr>
+</table>
+<h6>Export files</h6>
+<table>
+<tr>
+<td>File</td>
+<td>What it is</td>
+<td>System</td>
+<td>Cadence</td>
+<td>Covers</td>
+<td>Status</td>
+</tr>
+<tr>
+<td>COOIS_FAUF_EXPORT.csv</td>
+<td>Jobs with planned start, end and status</td>
+<td>SAP</td>
+<td>copied once</td>
+<td>301 jobs, starts 14 Sep to 11 Dec 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>CO_Rueckmeldungen.csv</td>
+<td>Finished operations per job: good and repaired quantity by day, no hours</td>
+<td>SAP</td>
+<td>copied once</td>
+<td>839 lines, 5 Oct to 20 Nov 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>CS12_M-Stuecklisten.csv</td>
+<td>Parts lists of ten machines</td>
+<td>SAP</td>
+<td>copied once</td>
+<td>EL-107 to EL-116, no dates</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>MB51_Materialbelege.csv</td>
+<td>Material movements with steel lot</td>
+<td>SAP</td>
+<td>copied once</td>
+<td>130 lines, 17 Aug to 20 Nov 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>ME2M_Bestellungen.csv</td>
+<td>Purchase orders for five bought-in parts, no prices</td>
+<td>SAP</td>
+<td>copied once</td>
+<td>148 orders, 26 May to 20 Nov 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>VA05_Kundenauftraege.csv</td>
+<td>Sales orders for machines, no spare parts, no prices</td>
+<td>SAP</td>
+<td>copied once</td>
+<td>34 orders, 6 May to 20 Nov 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>FLS_Auftragskopf.csv</td>
+<td>Order headers with revision and status</td>
+<td>FLS</td>
+<td>copied once</td>
+<td>16 orders, 26-101 to 26-116</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>FLS_Arbeitspakete.csv</td>
+<td>Which stations each job goes through, no times</td>
+<td>FLS</td>
+<td>copied once</td>
+<td>150 jobs of orders 26-107 to 26-116, no spare parts</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>FLS_Buchungen_20261005_20261120.csv</td>
+<td>Log-on and log-off per job and station, with personnel number</td>
+<td>FLS</td>
+<td>copied once</td>
+<td>1,654 lines, 5 Oct to 20 Nov 2026</td>
+<td>inferred, on hold</td>
+</tr>
+<tr>
+<td>Messraum/Protokolle/*.pdf</td>
+<td>Measuring reports, one PDF each</td>
+<td>Measuring machine KMG 1</td>
+<td>copied once</td>
+<td>128 reports, 5 Oct to 20 Nov 2026</td>
+<td>confirmed</td>
+</tr>
+<tr>
+<td>BAZ3/Log/*.csv</td>
+<td>Machine log, one reading a minute</td>
+<td>BAZ3</td>
+<td>copied once</td>
+<td>7 weeks, 5 Oct to 20 Nov 2026</td>
+<td>inferred, on hold</td>
+</tr>
+<tr>
+<td>MELDUNGEN_BAZ3_EXPORT.txt</td>
+<td>Machine messages</td>
+<td>BAZ3</td>
+<td>copied once</td>
+<td>133 messages, 6 Oct to 20 Nov 2026</td>
+<td>inferred, on hold</td>
+</tr>
+<tr>
+<td>MELDUNGEN_BAZ1_EXPORT.txt</td>
+<td>Machine messages, stops with start and end</td>
+<td>BAZ1</td>
+<td>copied once</td>
+<td>62 messages, 5 Oct to 19 Nov 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Wartungsliste_2026.xlsx</td>
+<td>List of repairs, kept by hand</td>
+<td>Excel</td>
+<td>copied once</td>
+<td>22 entries, 2 Sep to 19 Nov 2026</td>
+<td>confirmed</td>
+</tr>
+<tr>
+<td>QM-Meldungen_2026.xlsx</td>
+<td>List of faults</td>
+<td>Excel</td>
+<td>copied once</td>
+<td>37 entries, 8 Sep to 20 Nov 2026</td>
+<td>confirmed</td>
+</tr>
+<tr>
+<td>Feinplan_KW47.xlsx</td>
+<td>Week plan, jobs per station and day</td>
+<td>Excel</td>
+<td>copied once</td>
+<td>16 to 20 Nov 2026</td>
+<td>inferred</td>
+</tr>
+<tr>
+<td>Grobplan_2026.xlsx</td>
+<td>Rough plan, calendar weeks per order</td>
+<td>Excel</td>
+<td>copied once</td>
+<td>32 orders, 26-101 to 26-132</td>
+<td>inferred</td>
+</tr>
+</table>
+<h6>Machining data</h6>
+<table>
+<tr>
+<td>Machine class</td>
+<td>Work centers</td>
+<td>Cell</td>
+<td>Setup hours</td>
+<td>Tool change min</td>
+<td>Basis</td>
+</tr>
+<tr>
+<td>Portal mill</td>
+<td>BAZ1</td>
+<td>Mechanik</td>
+<td>not set</td>
+<td>not set</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Turn-mill</td>
+<td>DZ2</td>
+<td>Mechanik</td>
+<td>not set</td>
+<td>not set</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Five-axis mill</td>
+<td>BAZ3</td>
+<td>Mechanik</td>
+<td>not set</td>
+<td>not set</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Laser cutting</td>
+<td>LASER</td>
+<td>Blech und Schweißen</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Bending</td>
+<td>KANT</td>
+<td>Blech und Schweißen</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Robot welding</td>
+<td>ROBSW</td>
+<td>Blech und Schweißen</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Painting</td>
+<td>LACK</td>
+<td>Lackierung</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Measuring</td>
+<td>MESSR</td>
+<td>Messraum</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Goods-in, dispatch</td>
+<td>WE, VERS</td>
+<td>Logistik</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Assembly, test run</td>
+<td>VORM, ENDM, PROBE</td>
+<td>Montage</td>
+<td>not set</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</table>
+<ul>
+<li><strong>Cells:</strong> inferred, from the shift plan and README.md</li>
+<li><strong>Cutting data:</strong> not set</li>
+<li><strong>Fusion tool library:</strong> not used</li>
+<li><strong>Variance flag threshold:</strong> 15% - default, not plant-set</li>
+<li><strong>Stale interval:</strong> not set</li>
+</ul>
+<h6>Approved suppliers</h6>
+<table>
+<tr>
+<td>Commodity</td>
+<td>Approved</td>
+<td>Notes</td>
+</tr>
+<tr>
+<td>Gearboxes</td>
+<td>none confirmed</td>
+<td>all 30 orders in ME2M went to Getriebebau Ostermoor GmbH</td>
+</tr>
+<tr>
+<td>Motors</td>
+<td>none confirmed</td>
+<td>all 30 orders in ME2M went to Nordmark Antriebe GmbH</td>
+</tr>
+<tr>
+<td>Heaters</td>
+<td>none confirmed</td>
+<td>all 30 orders in ME2M went to Wärmetechnik Hollerbach GmbH</td>
+</tr>
+<tr>
+<td>Control packages</td>
+<td>none confirmed</td>
+<td>all 29 orders in ME2M went to Elektrohandel Rheinkamp GmbH</td>
+</tr>
+<tr>
+<td>Vacuum pumps</td>
+<td>none confirmed</td>
+<td>all 29 orders in ME2M went to Vakuumtechnik Selbach GmbH</td>
+</tr>
+<tr>
+<td>Forged blanks 1.2311</td>
+<td>none confirmed</td>
+<td>Schmiede Bergfeld, from mails, not in the purchase order list</td>
+</tr>
+</table>
+<ul>
+<li><strong>Rule for forged blanks:</strong> 3.1 certificate with hardness, 280 to 325 HB. Goods-in checks 3 pieces per lot (inferred, from 8D-2024-017 and two mails of Nov 2026)</li>
+<li><strong>Supplier clauses and commercial terms:</strong> not set</li>
+</ul>
+<h6>Source clocks</h6>
+<table>
+<tr>
+<td>Source</td>
+<td>Timezone</td>
+<td>Zone-aware</td>
+<td>Observed skew</td>
+<td>Checked</td>
+</tr>
+<tr>
+<td>SAP COOIS</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>SAP CO_Rueckmeldungen</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>work measured after 17:00 carries the next working day's date (30 of 30)</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>SAP CS12</td>
+<td>-</td>
+<td>no date in the file</td>
+<td>nothing to check</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>SAP MB51</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>SAP ME2M</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>SAP VA05</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>FLS_Auftragskopf</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>FLS_Arbeitspakete</td>
+<td>-</td>
+<td>no date in the file</td>
+<td>nothing to check</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>FLS_Buchungen</td>
+<td>Europe/Berlin</td>
+<td>no, naive</td>
+<td>none: 75 of 94 measuring reports match their sign-off within 1 minute, before and after 25 Oct</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>FLS import logs</td>
+<td>Europe/Berlin</td>
+<td>no, naive</td>
+<td>none seen: import by hand at 07:42 on 3 Nov, IT's mail about it at 07:48</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>Measuring reports</td>
+<td>Europe/Berlin</td>
+<td>no on the page, UTC inside the PDF</td>
+<td>none: both times agree on all 128</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>BAZ3 log</td>
+<td>Europe/Berlin</td>
+<td>no, naive</td>
+<td>about +67 min since 26 Oct 2026, about +7 min before</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>BAZ3 messages</td>
+<td>Europe/Berlin</td>
+<td>no, naive</td>
+<td>same clock as the BAZ3 log</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>BAZ1 messages</td>
+<td>Europe/Berlin</td>
+<td>no, naive</td>
+<td>no hour's jump, all inside shift hours. Not checked to the minute</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>List of repairs</td>
+<td>Europe/Berlin</td>
+<td>no, days typed by hand</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>List of faults</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Week plan</td>
+<td>Europe/Berlin</td>
+<td>no, days only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Rough plan</td>
+<td>Europe/Berlin</td>
+<td>no, weeks only</td>
+<td>not checked</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Shift handover chat</td>
+<td>Europe/Berlin</td>
+<td>no, naive</td>
+<td>none seen: notes stay at the end of each shift</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>Mail</td>
+<td>Europe/Berlin</td>
+<td>yes, +02:00 and +01:00</td>
+<td>used as reference</td>
+<td>2026-11-20</td>
+</tr>
+<tr>
+<td>Robot cell and paint cabin PCs</td>
+<td>not stated</td>
+<td>no file in the copy</td>
+<td>not checked, their makers set these clocks</td>
+<td>-</td>
+</tr>
+</table>
+<h6>Site: ExtruRhein (default)</h6>
+<ul>
+<li><strong>Timezone:</strong> Europe/Berlin</li>
+<li><strong>Shift pattern:</strong> two shifts of 8 hours - early 06:00 to 14:00, late 14:00 to 22:00 - Monday to Friday, no night shift</li>
+<li><strong>Production day starts:</strong> 00:00, a production day is a calendar day. Suggested rule: take the day of finished work from FLS or the measuring report, not from SAP</li>
+<li><strong>Cross-midnight shift belongs to:</strong> no shift crosses midnight</li>
+<li><strong>Planned production time:</strong> not set</li>
+<li><strong>Closed:</strong> 24 Dec 2026 to 6 Jan 2027 (inferred, from HR's mail of 3 Nov 2026)</li>
+<li><strong>Vocabulary:</strong> job = production work order (Fertigungsauftrag, FA) - customer order = sales order (Auftrag, for example 26-111, spare parts E-3451) - drawing number = part number (Zeichnung) - steel lot = lot (Charge) - station = work center (Platz) - machine = asset (Anlage) - list of faults = NCR log (QM-Meldungen) - list of repairs = maintenance work orders (Wartungsliste) - shift handover (Schichtübergabe) - good, not good (i.O., n.i.O.) - repair of a part (Nacharbeit, _NA)</li>
+<li><strong>Machine names:</strong> CNC 1 = BAZ1, portal mill - CNC 2 = DZ2, turn-mill - CNC 3 = BAZ3, five-axis mill</li>
+<li><strong>One word, two meanings:</strong> &quot;Auftrag&quot; is the job in SAP lists and the customer order in FLS lists (inferred, from the headers)</li>
+<li><strong>Capability:</strong> builds machines that make plastic pipe, 250 people - in-house: laser cutting, bending, robot welding, portal milling, five-axis milling, turn-milling, measuring, painting, assembly, test run (inferred, from FLS_Arbeitspakete and FLS_Buchungen) - steels S355J2, 1.2311, 1.8550, 1.4301, DC01 (inferred, from 150 drawings) - longest part on those drawings 4,080 mm (inferred) - hole position ± 0.025 mm: good on 67 of 67 new parts to 6 Nov, on 10 of 23 from 9 to 20 Nov 2026 (inferred, from the measuring reports)</li>
+</ul>
+<h6>Commercial rates</h6>
+<ul>
+<li><strong>Labor rate:</strong> not set - see gaps</li>
+<li><strong>Burden rate:</strong> not set - see gaps</li>
+<li><strong>Margin rules:</strong> not set - see gaps</li>
+<li><strong>Downtime cost per hour:</strong> not set - see gaps</li>
+<li><strong>Scrap costing basis:</strong> not set - see gaps</li>
+</ul>
+<p><strong>End of the draft</strong></p>
+<p>Is the draft right, and may I save it? With your yes I store it under S. Berger, quality manager, in this folder only (<code>/srv/extru_run/ExtruRhein/plant-setup/</code>). Nothing goes to your Claude account.</p>
+<p>After that you get:</p>
+<ul>
+<li>a page of the set-up to read and print</li>
+<li>the 18 open points, with what each one limits</li>
+<li>a request for IT that names the regular lists a daily report needs, because yours were copied only once</li>
+<li>the ways to connect SAP and FLS</li>
+</ul>
+
+<p>The set-up is saved under your name, in this folder only: <code>/srv/extru_run/ExtruRhein/plant-setup/</code>. There are two files. <code>plant-context.md</code> holds the plant's rules. <code>plant-rates.md</code> is for the cost rates and is still blank.</p>
+<p><strong>What I changed after your answers</strong></p>
+<ul>
+<li><strong>BAZ3 data:</strong> open for this test on a copy.</li>
+<li><strong>Shift bookings:</strong> closed. I took everything I had read from them out of the profile and deleted my notes on them.</li>
+<li><strong>BAZ3 clock:</strong> I repeated the check without the bookings, and the result stands: about 67 minutes ahead. The log now ends at 23:06 each evening, although the late shift ends at 22:00.</li>
+<li><strong>Export files:</strong> all 17 are marked as confirmed.</li>
+<li><strong>Day of finished work:</strong> it comes from the measuring report, not from SAP.</li>
+</ul>
+<p><strong>Open points</strong></p>
+<table>
+<tr>
+<td>What is open</td>
+<td>What it means until then</td>
+</tr>
+<tr>
+<td>Shift bookings, closed until the works council agrees (next meeting 9 December)</td>
+<td>For parts without a measuring report I have only SAP's date. SAP gives work after about 17:00 the next working day's date.</td>
+</tr>
+<tr>
+<td>Production time per shift, which you are asking about</td>
+<td>No figures for how much of its time a machine really ran (availability, OEE).</td>
+</tr>
+<tr>
+<td>Clocks of BAZ3, the robot cell and the paint cabin</td>
+<td>I correct BAZ3 times by 67 minutes and say so. Nobody has checked the other two.</td>
+</tr>
+<tr>
+<td>No list of machine stops</td>
+<td>Only BAZ1 and BAZ3 record their own. The list of repairs gives hours, but no start or end.</td>
+</tr>
+<tr>
+<td>Cost rates, left open by you</td>
+<td>A quote stops at labour, overhead and margin. Stops are counted in hours, not in euros.</td>
+</tr>
+<tr>
+<td>Not in the SAP lists: prices, stock, supplier numbers, time per operation</td>
+<td>No cost per part, and no view of what is in stock.</td>
+</tr>
+<tr>
+<td>32 of 128 measuring reports carry no job number</td>
+<td>I match those by drawing number.</td>
+</tr>
+<tr>
+<td>Missing papers: ISO 9001 certificate, approved suppliers, supplier terms, forms for defect reports, quotes, supplier inquiries and design comparisons</td>
+<td>I use a plain layout and say that it is not yours. No supplier counts as approved.</td>
+</tr>
+<tr>
+<td>Machine facts: largest possible part, setup times, where nitriding is done, which machine in IT's list is which station</td>
+<td>Advice on whether to take a job would leave these limits out.</td>
+</tr>
+<tr>
+<td>For another day: the page, the request for IT, the connections, the names of the design program and the SAP version, two limits on default values</td>
+<td>No report can run by itself, because the files were copied only once.</td>
+</tr>
+</table>
+<p>Before your answers I had counted 18 points. Some are settled, and the rest are grouped into these ten.</p>
+<p>When you know the production time per shift, tell me, and I will change that one line.</p>

@@ -1,0 +1,17 @@
+when,precision,source,event
+2026-10-08,date,maintenance,"Cabinet filter mats changed, hall 2"
+2026-10-14,date,maintenance,CNC 2 clamping cylinder resealed
+2026-10-19,date,maintenance,"CNC 1 cooling unit, annual service"
+2026-10-25,date,IT,End of summer time; CNC 3 PC clock not changed (corrected here)
+2026-10-27,date,SAP,Forging lot S-2611 received
+2026-10-28,date,SAP,"Filter element FLT-4711-10 received, 2 pieces"
+2026-10-29T09:10Z,minute,"maintenance, machine","CNC 3 cooling unit, annual service, filter element changed"
+2026-10-29T11:20Z,minute,machine,CNC 3 back in service
+2026-11-03,date,maintenance,Press brake 1 hydraulic oil topped up
+2026-11-05,date,maintenance,"CNC 3 log PC restarted, no signals for 2 h 22 min"
+2026-11-09,date,MES,"Operator P-231 on CNC 3 alone, late shift"
+2026-11-10T07:30Z,minute,quality,"Lot S-2611 on hold; blanks already issued are finished, new jobs use S-2588"
+2026-11-12,date,maintenance,"Robot welding cell, wire feeder"
+2026-11-13,date,measuring room,"CMM checked with reference part, below 2 um"
+2026-11-16,date,MES,"Shifts rotate: P-231 early, P-117 late"
+2026-11-16T11:00Z,minute,quality,"Hold on S-2611 lifted, hardness within specification"
