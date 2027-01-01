@@ -1,0 +1,120 @@
+orders seen at BAZ3 91
+                       gut          na      
+                       sum count   sum count
+Arbeitsplatz Vorgang                        
+BAZ3         0020     89.0    89   0.0    89
+             0021      0.0    13  13.0    13
+             0022      0.0     3   3.0     3
+MESSR        0030     76.0    89  13.0    89
+             0031      9.0    12   3.0    12
+             0032      0.0     3   3.0     3
+    Buchungsdatum         FA Zeichnung Kundenauftrag Vorgang Arbeitsplatz  gut   na Systemstatus
+158    13.11.2026  FA-204762   WK-4486        26-111    0021         BAZ3  0.0  1.0    FREI TRÜC
+168    16.11.2026  FA-204762   WK-4486        26-111    0022         BAZ3  0.0  1.0    FREI TRÜC
+152    12.11.2026  FA-204762   WK-4486        26-111    0030        MESSR  0.0  1.0    FREI TRÜC
+159    13.11.2026  FA-204762   WK-4486        26-111    0031        MESSR  0.0  1.0    FREI TRÜC
+169    16.11.2026  FA-204762   WK-4486        26-111    0032        MESSR  0.0  1.0    FREI TRÜC
+138    10.11.2026  FA-204769   DH-3367        26-111    0021         BAZ3  0.0  1.0    RÜCK GLFT
+139    10.11.2026  FA-204769   DH-3367        26-111    0030        MESSR  0.0  1.0    RÜCK GLFT
+203    20.11.2026  FA-204808   WK-4488        26-112    0021         BAZ3  0.0  1.0    FREI TRÜC
+204    20.11.2026  FA-204808   WK-4488        26-112    0030        MESSR  0.0  1.0    FREI TRÜC
+140    10.11.2026  FA-205426   WK-4623        E-3436    0021         BAZ3  0.0  1.0    RÜCK GLFT
+141    10.11.2026  FA-205426   WK-4623        E-3436    0030        MESSR  0.0  1.0    RÜCK GLFT
+146    11.11.2026  FA-205432   WK-4625        E-3438    0021         BAZ3  0.0  1.0    FREI TRÜC
+153    12.11.2026  FA-205432   WK-4625        E-3438    0022         BAZ3  0.0  1.0    FREI TRÜC
+147    11.11.2026  FA-205432   WK-4625        E-3438    0030        MESSR  0.0  1.0    FREI TRÜC
+154    12.11.2026  FA-205432   WK-4625        E-3438    0031        MESSR  0.0  1.0    FREI TRÜC
+160    13.11.2026  FA-205432   WK-4625        E-3438    0032        MESSR  0.0  1.0    FREI TRÜC
+162    13.11.2026  FA-205447   WK-4627        E-3443    0021         BAZ3  0.0  1.0    RÜCK GLFT
+163    13.11.2026  FA-205447   WK-4627        E-3443    0030        MESSR  0.0  1.0    RÜCK GLFT
+170    16.11.2026  FA-205454   WK-4630        E-3445    0021         BAZ3  0.0  1.0    RÜCK GLFT
+171    16.11.2026  FA-205454   WK-4630        E-3445    0030        MESSR  0.0  1.0    RÜCK GLFT
+175    17.11.2026  FA-205457   DH-3514        E-3446    0021         BAZ3  0.0  1.0    RÜCK GLFT
+174    16.11.2026  FA-205457   DH-3514        E-3446    0030        MESSR  0.0  1.0    RÜCK GLFT
+178    17.11.2026  FA-205463   WK-4631        E-3448    0021         BAZ3  0.0  1.0    RÜCK GLFT
+179    17.11.2026  FA-205463   WK-4631        E-3448    0030        MESSR  0.0  1.0    RÜCK GLFT
+184    18.11.2026  FA-205470   WK-4634        E-3451    0021         BAZ3  0.0  1.0    RÜCK GLFT
+185    18.11.2026  FA-205470   WK-4634        E-3451    0030        MESSR  0.0  1.0    RÜCK GLFT
+188    18.11.2026  FA-205475   WK-4635        E-3452    0021         BAZ3  0.0  1.0    RÜCK GLFT
+189    18.11.2026  FA-205475   WK-4635        E-3452    0030        MESSR  0.0  1.0    RÜCK GLFT
+196    19.11.2026  FA-205482   DH-3519        E-3455    0021         BAZ3  0.0  1.0    RÜCK GLFT
+197    19.11.2026  FA-205482   DH-3519        E-3455    0030        MESSR  0.0  1.0    RÜCK GLFT
+200    19.11.2026  FA-205489   WK-4638        E-3457    0021         BAZ3  0.0  1.0    FREI TRÜC
+206    20.11.2026  FA-205489   WK-4638        E-3457    0022         BAZ3  0.0  1.0    FREI TRÜC
+201    19.11.2026  FA-205489   WK-4638        E-3457    0030        MESSR  0.0  1.0    FREI TRÜC
+207    20.11.2026  FA-205489   WK-4638        E-3457    0031        MESSR  0.0  1.0    FREI TRÜC
+208    20.11.2026  FA-205489   WK-4638        E-3457    0032        MESSR  0.0  1.0    FREI TRÜC
+
+All confirmations of the 13 listed orders
+    Buchungsdatum         FA Zeichnung Vorgang Arbeitsplatz  gut   na Systemstatus
+151    12.11.2026  FA-204762   WK-4486    0020         BAZ3  1.0  0.0    FREI TRÜC
+152    12.11.2026  FA-204762   WK-4486    0030        MESSR  0.0  1.0    FREI TRÜC
+158    13.11.2026  FA-204762   WK-4486    0021         BAZ3  0.0  1.0    FREI TRÜC
+159    13.11.2026  FA-204762   WK-4486    0031        MESSR  0.0  1.0    FREI TRÜC
+168    16.11.2026  FA-204762   WK-4486    0022         BAZ3  0.0  1.0    FREI TRÜC
+169    16.11.2026  FA-204762   WK-4486    0032        MESSR  0.0  1.0    FREI TRÜC
+137    10.11.2026  FA-204769   DH-3367    0020         BAZ3  1.0  0.0    RÜCK GLFT
+138    10.11.2026  FA-204769   DH-3367    0021         BAZ3  0.0  1.0    RÜCK GLFT
+139    10.11.2026  FA-204769   DH-3367    0030        MESSR  0.0  1.0    RÜCK GLFT
+143    11.11.2026  FA-204769   DH-3367    0031        MESSR  1.0  0.0    RÜCK GLFT
+202    20.11.2026  FA-204808   WK-4488    0020         BAZ3  1.0  0.0    FREI TRÜC
+203    20.11.2026  FA-204808   WK-4488    0021         BAZ3  0.0  1.0    FREI TRÜC
+204    20.11.2026  FA-204808   WK-4488    0030        MESSR  0.0  1.0    FREI TRÜC
+135    09.11.2026  FA-205426   WK-4623    0020         BAZ3  1.0  0.0    RÜCK GLFT
+140    10.11.2026  FA-205426   WK-4623    0021         BAZ3  0.0  1.0    RÜCK GLFT
+141    10.11.2026  FA-205426   WK-4623    0030        MESSR  0.0  1.0    RÜCK GLFT
+142    10.11.2026  FA-205426   WK-4623    0031        MESSR  1.0  0.0    RÜCK GLFT
+145    11.11.2026  FA-205432   WK-4625    0020         BAZ3  1.0  0.0    FREI TRÜC
+146    11.11.2026  FA-205432   WK-4625    0021         BAZ3  0.0  1.0    FREI TRÜC
+147    11.11.2026  FA-205432   WK-4625    0030        MESSR  0.0  1.0    FREI TRÜC
+153    12.11.2026  FA-205432   WK-4625    0022         BAZ3  0.0  1.0    FREI TRÜC
+154    12.11.2026  FA-205432   WK-4625    0031        MESSR  0.0  1.0    FREI TRÜC
+160    13.11.2026  FA-205432   WK-4625    0032        MESSR  0.0  1.0    FREI TRÜC
+161    13.11.2026  FA-205447   WK-4627    0020         BAZ3  1.0  0.0    RÜCK GLFT
+162    13.11.2026  FA-205447   WK-4627    0021         BAZ3  0.0  1.0    RÜCK GLFT
+163    13.11.2026  FA-205447   WK-4627    0030        MESSR  0.0  1.0    RÜCK GLFT
+164    13.11.2026  FA-205447   WK-4627    0031        MESSR  1.0  0.0    RÜCK GLFT
+167    13.11.2026  FA-205454   WK-4630    0020         BAZ3  1.0  0.0    RÜCK GLFT
+170    16.11.2026  FA-205454   WK-4630    0021         BAZ3  0.0  1.0    RÜCK GLFT
+171    16.11.2026  FA-205454   WK-4630    0030        MESSR  0.0  1.0    RÜCK GLFT
+172    16.11.2026  FA-205454   WK-4630    0031        MESSR  1.0  0.0    RÜCK GLFT
+173    16.11.2026  FA-205457   DH-3514    0020         BAZ3  1.0  0.0    RÜCK GLFT
+174    16.11.2026  FA-205457   DH-3514    0030        MESSR  0.0  1.0    RÜCK GLFT
+175    17.11.2026  FA-205457   DH-3514    0021         BAZ3  0.0  1.0    RÜCK GLFT
+176    17.11.2026  FA-205457   DH-3514    0031        MESSR  1.0  0.0    RÜCK GLFT
+177    17.11.2026  FA-205463   WK-4631    0020         BAZ3  1.0  0.0    RÜCK GLFT
+178    17.11.2026  FA-205463   WK-4631    0021         BAZ3  0.0  1.0    RÜCK GLFT
+179    17.11.2026  FA-205463   WK-4631    0030        MESSR  0.0  1.0    RÜCK GLFT
+180    17.11.2026  FA-205463   WK-4631    0031        MESSR  1.0  0.0    RÜCK GLFT
+183    17.11.2026  FA-205470   WK-4634    0020         BAZ3  1.0  0.0    RÜCK GLFT
+184    18.11.2026  FA-205470   WK-4634    0021         BAZ3  0.0  1.0    RÜCK GLFT
+185    18.11.2026  FA-205470   WK-4634    0030        MESSR  0.0  1.0    RÜCK GLFT
+186    18.11.2026  FA-205470   WK-4634    0031        MESSR  1.0  0.0    RÜCK GLFT
+187    18.11.2026  FA-205475   WK-4635    0020         BAZ3  1.0  0.0    RÜCK GLFT
+188    18.11.2026  FA-205475   WK-4635    0021         BAZ3  0.0  1.0    RÜCK GLFT
+189    18.11.2026  FA-205475   WK-4635    0030        MESSR  0.0  1.0    RÜCK GLFT
+190    18.11.2026  FA-205475   WK-4635    0031        MESSR  1.0  0.0    RÜCK GLFT
+193    18.11.2026  FA-205482   DH-3519    0020         BAZ3  1.0  0.0    RÜCK GLFT
+196    19.11.2026  FA-205482   DH-3519    0021         BAZ3  0.0  1.0    RÜCK GLFT
+197    19.11.2026  FA-205482   DH-3519    0030        MESSR  0.0  1.0    RÜCK GLFT
+198    19.11.2026  FA-205482   DH-3519    0031        MESSR  1.0  0.0    RÜCK GLFT
+199    19.11.2026  FA-205489   WK-4638    0020         BAZ3  1.0  0.0    FREI TRÜC
+200    19.11.2026  FA-205489   WK-4638    0021         BAZ3  0.0  1.0    FREI TRÜC
+201    19.11.2026  FA-205489   WK-4638    0030        MESSR  0.0  1.0    FREI TRÜC
+206    20.11.2026  FA-205489   WK-4638    0022         BAZ3  0.0  1.0    FREI TRÜC
+207    20.11.2026  FA-205489   WK-4638    0031        MESSR  0.0  1.0    FREI TRÜC
+208    20.11.2026  FA-205489   WK-4638    0032        MESSR  0.0  1.0    FREI TRÜC
+
+listed orders not in SAP rework: set()  SAP rework not on the list: set()
+
+BAZ3 order types
+Materialkurztext
+Dornhalter      52
+Werkzeugkopf    39
+Name: count, dtype: int64
+
+status of BAZ3 orders
+Systemstatus
+RÜCK GLFT    85
+FREI TRÜC     6
+Name: count, dtype: int64

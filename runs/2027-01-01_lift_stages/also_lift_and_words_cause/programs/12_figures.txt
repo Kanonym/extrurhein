@@ -1,0 +1,21 @@
+log files 7 | events 9523 | automatic trips 1316 = old PC 1177 + new PC 139
+trips that left before START: 0
+departure within 2 s of the last condition: 1280 | lift was still on its way home: 36 | unexplained: 0
+largest wait for the home run: 17.0 s
+new PC trips where only the clock was missing at some point: 100 of 139
+standstills with a ready order, old PC : n=971, over 2 min=0, over 4 min=0, longest=105 s, sum=998 min
+standstills with a ready order, new PC : n=100, over 2 min=45, over 4 min=39, longest=321 s, sum=283 min
+tray reported -> lift sets off: old median 58 s (n=587), new median 305 s (n=67), new min 268 max 400
+old PC tray waits above 2 min: [121, 121, 121, 122, 126, 126, 127, 127, 128, 128, 129, 130, 130, 131, 131, 132, 133, 134, 134, 137, 140, 141, 144, 146, 1302, 1452]
+
+example, order 49560 (tray 0101 at ST03), lift clock -> plus 250 s
+   09:25:07 -> 09:29:17 PLATZ_BELEGT ST03
+   09:25:11 -> 09:29:21 AUFTRAG_EIN Q=ST03 Z=4-09 START=24.11.2026 09:30:30
+   09:30:30 -> 09:34:40 FAHRT_START 
+   09:30:59 -> 09:35:09 LHM_AUF ST03
+   09:31:00 -> 09:35:10 PLATZ_FREI ST03
+   09:31:31 -> 09:35:41 LHM_AB 4-09
+   09:31:32 -> 09:35:42 FERTIG 
+   home ['09:26:40 -> 09:30:50', '09:32:04 -> 09:36:14']
+first trip on the new PC: 49356.0 order in 2026-11-23 17:01:32 START 2026-11-23 17:06:30 left 2026-11-23 17:06:30
+last trip on the old PC: 49352.0 order in 2026-11-23 15:30:32 START 2026-11-23 15:47:30 left 2026-11-23 15:47:30

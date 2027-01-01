@@ -1,0 +1,71 @@
+### tray pushed out -> next tray pulled in, per machine (breaks, nights, fault of 18.11. and the swap itself left out: only waits under 15 min)
+   LASER1 before n 187 left out 4 median 4:17 min 3:52 max 5:36
+   LASER1 after n 20 left out 1 median 8:32 min 8:02 max 9:09
+   KANT2 before n 193 left out 3 median 4:50 min 4:16 max 6:10
+   KANT2 after n 23 left out 0 median 8:56 min 8:33 max 11:06
+   SCHWEISS1 before n 196 left out 3 median 4:49 min 4:17 max 6:15
+   SCHWEISS1 after n 22 left out 0 median 9:07 min 8:32 max 10:21
+
+### jobs finished per machine between 06:00 and 13:25 on each day
+   LASER1 {'2026-11-16': 15, '2026-11-17': 16, '2026-11-18': 15, '2026-11-19': 17, '2026-11-20': 16, '2026-11-23': 16, '2026-11-24': 13}
+   KANT2 {'2026-11-16': 15, '2026-11-17': 16, '2026-11-18': 16, '2026-11-19': 16, '2026-11-20': 16, '2026-11-23': 17, '2026-11-24': 15}
+   SCHWEISS1 {'2026-11-16': 16, '2026-11-17': 16, '2026-11-18': 16, '2026-11-19': 17, '2026-11-20': 16, '2026-11-23': 17, '2026-11-24': 14}
+### jobs finished per machine in the late shift 14:00-22:00
+   LASER1 {'2026-11-16': 17, '2026-11-17': 17, '2026-11-18': 16, '2026-11-19': 17, '2026-11-20': 18, '2026-11-23': 14}
+   KANT2 {'2026-11-16': 17, '2026-11-17': 17, '2026-11-18': 17, '2026-11-19': 18, '2026-11-20': 17, '2026-11-23': 13}
+   SCHWEISS1 {'2026-11-16': 18, '2026-11-17': 18, '2026-11-18': 17, '2026-11-19': 18, '2026-11-20': 17, '2026-11-23': 13}
+
+### the move itself: place free -> reported done (seconds)
+   before n 586 min 19.0 median 29.0 max 40.0
+   after n 69 min 21.0 median 30.0 max 39.0
+
+### finished trips after the swap: how late
+   n 138 min 4:54 median 5:12 max 7:09 first TA-49356 2026-11-23 17:06:30 last TA-49642
+   before, without the 5 overdue: n 1170 min 0:43 median 1:00 max 2:30
+   start ab inside the service window: [('TA-49351', '2026-11-23 15:45:00', '2026-11-23 15:45:49'), ('TA-49352', '2026-11-23 15:47:30', '2026-11-23 15:48:29')]
+   late trips done before the FLS update (23.11. 22:15): 54 TA-49356 .. TA-49469
+   overlap of the two groups: longest before 2:30 | shortest after 4:54
+   overdue marks: delays ['23:55', '24:20', '22:53', '21:52', '20:28'] | longest delay without a mark 7:09
+
+### shift messages and the trips waiting at that minute (Start ab .. 5 min after reported done)
+   16.11.2026 13:46 Schichtltg. Früh | Laser läuft, Tafeln für morgen liegen bereit
+       -> [('TA-47206', 'K107', 'LASER1', 'PUFFER', '13:44:30', '13:45:31')]
+   17.11.2026 21:51 Schichtltg. Spät | kantbank 2 hat neues werkzeug drin, passt
+       -> [('TA-47818', 'K114', 'LASER1', 'PUFFER', '21:48:00', '21:49:34'), ('TA-47820', 'K107', 'PUFFER', 'LASER1', '21:50:30', '21:51:45'), ('TA-47827', 'K119', 'SCHWEISS1', 'PUFFER', '21:47:30', '21:48:21'), ('TA-47829', 'K120', 'PUFFER', 'SCHWEISS1', '21:50:00', '21:50:45')]
+   18.11.2026 10:14 Schichtltg. Früh | Lift rot!! Kassette hängt schief. Instandhaltung kommt
+       -> [('TA-47953', 'K124', 'LASER1', 'PUFFER', '10:09:00', '10:09:55'), ('TA-47954', 'K113', 'PUFFER', 'LASER1', '10:11:30', '10:35:25'), ('TA-47956', 'K121', 'KANT2', 'PUFFER', '10:12:00', '10:36:20'), ('TA-47959', 'K124', 'PUFFER', 'KANT2', '10:14:30', '10:37:23')]
+   18.11.2026 10:35 Schichtltg. Früh | geht wieder
+       -> [('TA-47954', 'K113', 'PUFFER', 'LASER1', '10:11:30', '10:35:25'), ('TA-47956', 'K121', 'KANT2', 'PUFFER', '10:12:00', '10:36:20'), ('TA-47959', 'K124', 'PUFFER', 'KANT2', '10:14:30', '10:37:23'), ('TA-47961', 'K104', 'SCHWEISS1', 'PUFFER', '10:16:30', '10:38:22'), ('TA-47963', 'K107', 'PUFFER', 'SCHWEISS1', '10:19:00', '10:39:28')]
+   19.11.2026 13:44 Schichtltg. Früh | Lichtschranke am Laser war dreckig, ist geputzt
+       -> [('TA-48449', 'K105', 'LASER1', 'PUFFER', '13:42:30', '13:43:19'), ('TA-48453', 'K121', 'KANT2', 'PUFFER', '13:40:30', '13:41:21'), ('TA-48456', 'K116', 'PUFFER', 'KANT2', '13:43:00', '13:44:28')]
+   20.11.2026 13:50 Schichtltg. Früh | ab Montag neuer Kollege am Laser, wird noch eingewiesen
+       -> []
+   23.11.2026 13:48 Schichtltg. Früh | heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+       -> []
+   23.11.2026 15:47 Schichtltg. Spät | Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+       -> [('TA-49351', 'K122', 'LASER1', 'PUFFER', '15:45:00', '15:45:49'), ('TA-49352', 'K124', 'PUFFER', 'LASER1', '15:47:30', '15:48:29'), ('TA-49355', 'K117', 'PUFFER', 'SCHWEISS1', '15:41:30', '15:42:29')]
+   23.11.2026 17:22 Schichtltg. Spät | lift läuft wieder, Techniker ist weg
+       -> []
+   23.11.2026 19:42 Schichtltg. Spät | Lift ist heut irgendwie träge, kantbank wartet dauernd
+       -> [('TA-49403', 'K112', 'LASER1', 'PUFFER', '19:33:30', '19:38:43'), ('TA-49406', 'K109', 'PUFFER', 'LASER1', '19:36:00', '19:41:43'), ('TA-49409', 'K122', 'KANT2', 'PUFFER', '19:34:30', '19:39:42'), ('TA-49412', 'K123', 'PUFFER', 'KANT2', '19:37:00', '19:42:51'), ('TA-49415', 'K103', 'SCHWEISS1', 'PUFFER', '19:35:30', '19:40:42'), ('TA-49416', 'K104', 'PUFFER', 'SCHWEISS1', '19:38:00', '19:43:42')]
+   23.11.2026 19:44 Instandhaltung | rote Lampe?
+       -> [('TA-49406', 'K109', 'PUFFER', 'LASER1', '19:36:00', '19:41:43'), ('TA-49409', 'K122', 'KANT2', 'PUFFER', '19:34:30', '19:39:42'), ('TA-49412', 'K123', 'PUFFER', 'KANT2', '19:37:00', '19:42:51'), ('TA-49415', 'K103', 'SCHWEISS1', 'PUFFER', '19:35:30', '19:40:42'), ('TA-49416', 'K104', 'PUFFER', 'SCHWEISS1', '19:38:00', '19:43:42')]
+   23.11.2026 19:44 Schichtltg. Spät | ne, grün
+       -> [('TA-49406', 'K109', 'PUFFER', 'LASER1', '19:36:00', '19:41:43'), ('TA-49409', 'K122', 'KANT2', 'PUFFER', '19:34:30', '19:39:42'), ('TA-49412', 'K123', 'PUFFER', 'KANT2', '19:37:00', '19:42:51'), ('TA-49415', 'K103', 'SCHWEISS1', 'PUFFER', '19:35:30', '19:40:42'), ('TA-49416', 'K104', 'PUFFER', 'SCHWEISS1', '19:38:00', '19:43:42')]
+   23.11.2026 21:49 Schichtltg. Spät | Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+       -> [('TA-49460', 'K111', 'PUFFER', 'LASER1', '21:40:00', '21:45:07'), ('TA-49466', 'K123', 'SCHWEISS1', 'PUFFER', '21:38:00', '21:44:00'), ('TA-49469', 'K113', 'PUFFER', 'SCHWEISS1', '21:40:30', '21:46:13')]
+   24.11.2026 06:38 Schichtltg. Früh | Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+       -> [('TA-49484', 'K118', 'LASER1', 'PUFFER', '06:32:00', '06:37:12'), ('TA-49487', 'K108', 'PUFFER', 'LASER1', '06:34:30', '06:39:41'), ('TA-49489', 'K107', 'KANT2', 'PUFFER', '06:33:00', '06:38:08'), ('TA-49490', 'K106', 'PUFFER', 'KANT2', '06:35:30', '06:40:36')]
+   24.11.2026 07:10 Schichtltg. Früh | hersteller angerufen, keiner da. rufen zurück
+       -> [('TA-49497', 'K108', 'LASER1', 'PUFFER', '07:06:00', '07:11:45'), ('TA-49500', 'K116', 'PUFFER', 'LASER1', '07:08:30', '07:14:15'), ('TA-49502', 'K106', 'KANT2', 'PUFFER', '07:02:00', '07:07:07'), ('TA-49505', 'K101', 'PUFFER', 'KANT2', '07:04:30', '07:09:44'), ('TA-49506', 'K104', 'SCHWEISS1', 'PUFFER', '07:05:30', '07:10:44'), ('TA-49508', 'K124', 'PUFFER', 'SCHWEISS1', '07:08:00', '07:13:13')]
+   24.11.2026 07:19 Instandhaltung | Lift mal aus und ein gemacht
+       -> [('TA-49500', 'K116', 'PUFFER', 'LASER1', '07:08:30', '07:14:15')]
+   24.11.2026 07:52 Schichtltg. Früh | hat nix gebracht, schon wieder
+       -> [('TA-49512', 'K109', 'PUFFER', 'LASER1', '07:42:00', '07:47:00')]
+   24.11.2026 08:41 Schichtltg. Früh | Instandhaltung findet nix. Lichtschranke noch mal geputzt
+       -> [('TA-49541', 'K107', 'SCHWEISS1', 'PUFFER', '08:34:30', '08:39:49'), ('TA-49543', 'K118', 'PUFFER', 'SCHWEISS1', '08:37:00', '08:42:11')]
+   24.11.2026 08:43 Schichtltg. Früh | liegt das vielleicht am update von gestern abend?
+       -> [('TA-49541', 'K107', 'SCHWEISS1', 'PUFFER', '08:34:30', '08:39:49'), ('TA-49543', 'K118', 'PUFFER', 'SCHWEISS1', '08:37:00', '08:42:11')]
+   24.11.2026 09:31 Schichtltg. Früh | Lift steht wieder, alle warten. IT angerufen, Jens kommt
+       -> [('TA-49553', 'K114', 'PUFFER', 'LASER1', '09:22:30', '09:27:53'), ('TA-49556', 'K102', 'KANT2', 'PUFFER', '09:22:30', '09:28:50'), ('TA-49557', 'K111', 'PUFFER', 'KANT2', '09:25:00', '09:30:19'), ('TA-49560', 'K101', 'SCHWEISS1', 'PUFFER', '09:30:30', '09:35:44')]
+   messages 20

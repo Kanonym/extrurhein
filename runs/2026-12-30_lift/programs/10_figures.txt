@@ -1,0 +1,51 @@
+orders_fls                   1317
+orders_paired                1317
+diff_old                     {'n': 1177, 'min': 0.0, 'max': 1.0, 'first': '2026-11-16 06:03:14', 'last': '2026-11-23 15:37:58'}
+diff_new                     {'n': 140, 'min': 250.0, 'max': 251.0, 'first': '2026-11-23 17:05:42', 'last': '2026-11-24 13:15:54'}
+diff_new_before_update       {'n': 56, 'min': 250.0, 'max': 251.0, 'first': '2026-11-23 17:05:42', 'last': '2026-11-23 21:50:02'}
+diff_new_after_update        {'n': 84, 'min': 250.0, 'max': 251.0, 'first': '2026-11-24 06:05:41', 'last': '2026-11-24 13:15:54'}
+hours_constant               20.2
+station_diff_old             {'n': 588, 'min': -1.0, 'max': 0.0}
+station_diff_new             {'n': 67, 'min': 249.0, 'max': 250.0}
+station_vs_fls               {'n': 440, 'of': 442, 'min': 2.0, 'max': 2.0}
+received_before_sent_new     {'n': 140, 'of': 140}
+received_before_sent_old     {'n': 0, 'of': 1177}
+late_start_new               {'n': 139, 'of': 139}
+late_start_old               {'n': 4, 'of': 1177, 'days': ['2026-11-18']}
+exact_on_lift_clock          {'n': 98, 'of': 139, 'later': 41, 'earlier': 0}
+later_direct_after_trip      39
+later_home_move              {'n': 2, 'max_s': 17.0}
+finish_old                   {'n': 1177, 'median': '1:00', 'max': '24:20'}
+finish_new                   {'n': 138, 'median': '5:12', 'min': '4:54', 'max': '7:09', 'max_id': 49455}
+finish_kw47                  {'n': 1047, 'median': '1:00'}
+finished_before_update       {'n': 54, 'min': '4:54', 'first_done': '2026-11-23 17:11:30', 'last_done': '2026-11-23 21:46:13'}
+overdue_flag                 {'n': 5, 'days': ['2026-11-18'], 'since_swap': 0}
+trip_duration                {'old_median': 57.0, 'old_n': 1177, 'new_median': 57.5, 'new_n': 138}
+fault_lines                  {'all': 1, 'since_swap': 0, 'e131': 0}
+sent_to_accepted             {'n': 1317, 'min': 0.0, 'max': 3.0}
+cassette_there               {'n': 70, 'of': 70}
+same_order_data              {'n': 1317, 'of': 1317}
+monday_before_swap           {'n': 132, 'max': '2:12', 'first': '2026-11-23 06:02:30', 'last': '2026-11-23 15:48:29'}
+finish_new_LASER1            {'n': 44, 'median': '5:12'}
+finish_new_KANT2             {'n': 48, 'median': '5:07'}
+finish_new_SCHWEISS1         {'n': 46, 'median': '5:14'}
+restart                      {'before_n': 16, 'before': [250.0, 251.0], 'after_n': 68, 'after': [250.0, 251.0]}
+station_LASER1               {'wait_old': '0:59', 'wait_old_n': 192, 'wait_new': '5:13', 'wait_new_n': 21, 'change_old': '5:09', 'change_old_n': 191, 'change_new': '9:25', 'change_new_n': 21, 'diff': '4:16'}
+station_KANT2                {'wait_old': '1:32', 'wait_old_n': 196, 'wait_new': '5:35', 'wait_new_n': 23, 'change_old': '5:42', 'change_old_n': 195, 'change_new': '9:53', 'change_new_n': 23, 'diff': '4:11'}
+station_SCHWEISS1            {'wait_old': '1:34', 'wait_old_n': 199, 'wait_new': '5:50', 'wait_new_n': 22, 'change_old': '5:44', 'change_old_n': 198, 'change_new': '9:45', 'change_new_n': 22, 'diff': '4:01'}
+station_loss                 {'changes': 66, 'minutes': 274, 'hours': 4.6}
+alarm_4                      {'before': 5, 'before_of': 1177, 'before_days': ['2026-11-18'], 'after': 138, 'after_of': 138, 'first': '2026-11-23 17:10:30'}
+alarm_10                     {'before': 5, 'before_of': 1177, 'before_days': ['2026-11-18'], 'after': 0, 'after_of': 138, 'first': None}
+maintenance                  {'rows': 7, 'this_lift': 7, 'other': 0, 'same_text_twice': 0, 'rows_24': 2}
+open_49636                   {'start': '2026-11-24 13:25:30', 'expect': '13:30:44', 'right_clock': '13:26:34', 'route_n': 4}
+open_49637                   {'start': '2026-11-24 13:28:00', 'expect': '13:33:07', 'right_clock': '13:28:57', 'route_n': 7}
+near_0841                    {'n': 2, 'first': '08:38:40', 'last': '08:42:09'}
+near_1005                    {'n': 2, 'first': '10:05:10', 'last': '10:08:36'}
+modes_24                     [(125, '24.11.2026 07:13:03;BETRIEBSART;;;Automatik')]
+longest_normal_before        2:30
+tray117_start_fls            09:24:10
+report_timesync_hits         0
+files_in_folder              22
+last_lift_line               {'lift': '2026-11-24 13:25:30', 'fls': '2026-11-24 13:29:40', 'raw': '24.11.2026 13:25:30;FAHRT_START;ID=49636;LHM=0117;'}
+last_fls_done                2026-11-24 13:24:26
+last_station                 2026-11-24 13:25:24

@@ -1,0 +1,4 @@
+light | width 1000 | page needs 1000 | sideways overflow: False | height 8543 | requests outside the file: none
+dark | width 1000 | page needs 1000 | sideways overflow: False | height 8543 | requests outside the file: none
+phone | width 390 | page needs 390 | sideways overflow: False | height 12330 | requests outside the file: none
+printed pages (A4): 6

@@ -1,0 +1,7 @@
+8,700-9,000 rpm, light cut     spindle load before   9.1 %  after   8.9 %  last week   8.7 %   (daily means: t-test p = 0.34, n = 16/11 days)
+7,700-7,950 rpm, light cut     spindle load before   8.6 %  after   9.0 %  last week   9.2 %   (daily means: t-test p = 0.20, n = 15/14 days)
+1,030-1,060 rpm, seat hole     spindle load before   9.4 %  after   9.2 %  last week   9.5 %   (daily means: t-test p = 0.34, n = 17/17 days)
+950-1,700 rpm, roughing        spindle load before  54.4 %  after  53.8 %  last week  53.1 %   (daily means: t-test p = 0.38, n = 18/17 days)
+
+head minus coolant temperature in long runs: 6.7 K at 20.9 l/min (October), 11.5 K at 11.2 l/min (last week)
+rise ~ flow^-0.77, r = -0.92, n = 33 days

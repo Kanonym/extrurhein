@@ -1,0 +1,395 @@
+seconds;what;detail
+6;runs;cd . && ls -laR . | head -200
+25;runs;"cd ""IT"" && cat 20261026_Zeitumstellung.eml; echo; echo ------; for f in ""MES (FLS)/Import/""*.log; do echo ""## $f""; cat ""$f""; echo; done; echo -----; cat ""Machine data/Signalliste_BAZ3.csv"""
+25;opens;IT/20261026_Zeitumstellung.eml
+25;opens;IT/MES (FLS)/Import/Import_20261005.log
+25;opens;IT/MES (FLS)/Import/Import_20261008.log
+25;opens;IT/MES (FLS)/Import/Import_20261015.log
+25;opens;IT/MES (FLS)/Import/Import_20261022.log
+25;opens;IT/MES (FLS)/Import/Import_20261028.log
+25;opens;IT/MES (FLS)/Import/Import_20261103.log
+26;opens;IT/MES (FLS)/Import/Import_20261109.log
+26;opens;IT/MES (FLS)/Import/Import_20261116.log
+26;opens;IT/MES (FLS)/Import/Import_20261120.log
+26;opens;IT/Machine data/Signalliste_BAZ3.csv
+26;runs;"cd ""IT"" && echo ""## BAZ1""; cat ""Machine data/MELDUNGEN_BAZ1_EXPORT.txt""; echo; echo ""## BAZ3""; cat ""Machine data/MELDUNGEN_BAZ3_EXPORT.txt"""
+26;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+26;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+26;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+26;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+26;runs;"cd ""IT"" && head -40 ""MES (FLS)/FLS_Arbeitspakete.csv""; echo ...; wc -l ""MES (FLS)/""*.csv; echo; head -40 ""MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv""; file ""MES (FLS)/""*.csv ""Machine data/""*"
+26;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+26;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+26;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+26;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+26;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+26;opens;IT/Machine data/Signalliste_BAZ3.csv
+34;runs;cd IT && python3 -I - <<'EOF' ...
+34;opens;IT/Stationen_und_Anlagen_2026.xlsx
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+35;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+35;opens;IT/Machine data/Signalliste_BAZ3.csv
+61;runs;"P=PLUGIN; cd && env -u CLAUDE_PLUGIN_DATA python3 -I ""$P/shared/scripts/plant_setup.py"" find | python3 -I -c "" ; import json,sys ; d=json.load(sys.stdin); d['setup_page_first']=d['setup_page_first'][:120]+' ...' ; print(json.dumps(d,indent=1))""; echo; echo ""rates set in the environment (names only):""; for v in MFG_LABOR_RATE MFG_BURDEN_RATE MFG_MARGIN_RULES MFG_DOWNTIME_COST_PER_HOUR MFG_SCRAP_COSTING_BASIS; do if [ -n ""${!v+x}"" ]; then echo ""$v is set""; else echo ""$v is not set""; fi; done"
+66;opens;programs/00_lockout_check.txt
+66;saves;programs/00_lockout_check.txt
+66;runs;"P=PLUGIN; cd && mkdir -p && (env -u CLAUDE_PLUGIN_DATA python3 -I ""$P/skills/morning-plant-pulse/scripts/pulse_compute.py"" --exports """" --safety-only; echo ""exit code $?"") 2>&1 | tee 00_lockout_check.txt; ls -la "
+78;opens;programs/01_profile_bookings.txt
+66;saves;programs/00_lockout_check.txt
+78;saves;programs/01_profile_bookings.py
+78;saves;programs/01_profile_bookings.txt
+78;runs;cd && python3 01_profile_bookings.py | tee 01_profile_bookings.txt
+78;opens;programs/01_profile_bookings.py
+78;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+78;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+94;opens;programs/02_profile_cnc3_log.txt
+79;saves;programs/01_profile_bookings.txt
+93;saves;programs/02_profile_cnc3_log.py
+94;saves;programs/02_profile_cnc3_log.txt
+94;runs;cd && python3 02_profile_cnc3_log.py | tee 02_profile_cnc3_log.txt
+94;opens;programs/02_profile_cnc3_log.py
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+94;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+94;saves;programs/02_profile_cnc3_log.txt
+109;saves;programs/03_list_machine_bookings.py
+110;runs;cd && python3 03_list_machine_bookings.py | tee 03_list_machine_bookings.txt
+110;opens;programs/03_list_machine_bookings.txt
+110;opens;programs/03_list_machine_bookings.py
+110;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+110;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+110;saves;programs/03_list_machine_bookings.txt
+207;opens;programs/04_match_log_to_bookings.txt
+207;saves;programs/04_match_log_to_bookings.py
+207;saves;programs/04_match_log_to_bookings.txt
+207;runs;cd && python3 04_match_log_to_bookings.py | tee 04_match_log_to_bookings.txt
+207;opens;programs/04_match_log_to_bookings.py
+208;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+208;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+208;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+249;opens;programs/05_cnc3_cooling_and_rework.txt
+249;opens;programs/05_cnc3_cooling_and_rework.py
+208;saves;programs/04_match_log_to_bookings.txt
+248;saves;programs/05_cnc3_cooling_and_rework.py
+249;saves;programs/05_cnc3_cooling_and_rework.txt
+249;runs;cd && python3 05_cnc3_cooling_and_rework.py | tee 05_cnc3_cooling_and_rework.txt
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+249;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+250;saves;programs/05_cnc3_cooling_and_rework.txt
+298;opens;programs/06_weekly_output_and_queues.txt
+298;saves;programs/06_weekly_output_and_queues.py
+298;saves;programs/06_weekly_output_and_queues.txt
+298;runs;cd && python3 06_weekly_output_and_queues.py | tee 06_weekly_output_and_queues.txt
+298;opens;programs/06_weekly_output_and_queues.py
+298;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+298;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+298;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+299;opens;programs/jobs.json
+299;saves;programs/jobs.json
+299;saves;programs/06_weekly_output_and_queues.txt
+375;saves;programs/07_stops_and_checks.py
+375;runs;cd && python3 07_stops_and_checks.py | tee 07_stops_and_checks.txt
+375;opens;programs/07_stops_and_checks.txt
+375;opens;programs/07_stops_and_checks.py
+375;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+375;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+375;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+375;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+375;opens;programs/jobs.json
+375;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+375;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+376;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+376;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+376;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+376;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+376;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+375;saves;programs/07_stops_and_checks.txt
+495;opens;programs/08_cnc3_more_checks.txt
+495;saves;programs/08_cnc3_more_checks.py
+495;saves;programs/08_cnc3_more_checks.txt
+495;runs;cd && python3 08_cnc3_more_checks.py | tee 08_cnc3_more_checks.txt
+495;opens;programs/08_cnc3_more_checks.py
+495;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+495;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+495;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+495;saves;programs/08_cnc3_more_checks.txt
+614;saves;programs/09_recheck_other_method.py
+615;runs;cd && python3 09_recheck_other_method.py 2>&1 | tee 09_recheck_other_method.txt
+615;opens;programs/09_recheck_other_method.txt
+615;opens;programs/09_recheck_other_method.py
+615;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+615;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+615;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+615;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+634;opens;programs/10_orders_progress.txt
+615;saves;programs/09_recheck_other_method.txt
+634;saves;programs/10_orders_progress.py
+634;saves;programs/10_orders_progress.txt
+634;runs;cd && python3 10_orders_progress.py | tee 10_orders_progress.txt
+634;opens;programs/10_orders_progress.py
+634;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+634;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+634;saves;programs/10_orders_progress.txt
+851;saves;programs/11_figures.py
+852;runs;"cd && python3 11_figures.py > 11_figures.txt 2>&1; echo ""exit $?""; head -125 11_figures.txt; echo ...; tail -5 11_figures.txt"
+852;opens;programs/11_figures.txt
+852;opens;programs/11_figures.py
+852;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+852;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+852;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+852;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+852;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+852;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+852;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+852;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+853;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+853;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+853;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+853;opens;programs/figures.json
+853;opens;programs/series.json
+852;saves;programs/11_figures.txt
+853;saves;programs/figures.json
+853;saves;programs/series.json
+909;saves;programs/12_colour_check.py
+924;runs;"cd && python3 12_colour_check.py | tee 12_colour_check.txt; python3 - <<'EOF' ... ; python3 11_figures.py > 11_figures.txt 2>&1; echo ""exit $?""; grep -n ""rework47_share\|lost46\|unc_\|backs_since\|^mv_\|svc3_min\|svc1_min\|clamp_allmin\|import113\|checks passed\|figures$"" 11_figures.txt' &&"
+924;opens;programs/12_colour_check.txt
+924;opens;programs/12_colour_check.py
+924;opens;programs/11_figures.py
+924;opens;programs/11_figures.txt
+924;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+924;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+924;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+924;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+924;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+924;opens;IT/MES (FLS)/Import/Import_20261103.log
+924;opens;programs/figures.json
+924;opens;programs/series.json
+924;saves;programs/12_colour_check.txt
+924;saves;programs/11_figures.py
+924;saves;programs/figures.json
+924;saves;programs/series.json
+924;saves;programs/11_figures.txt
+1045;opens;programs/13_build_report.txt
+1042;saves;programs/13_build_report.py
+1045;saves;programs/13_build_report.txt
+1045;runs;"cd && python3 13_build_report.py | tee 13_build_report.txt && mkdir -p shots && R=""file://results/CNC_report_2026_week_47.html"" && python3 - <<'EOF' ... ; timeout 90 google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --user-data-dir=shots/profile --window-size=1000,2600 --screenshot=shots/top.png ""file://shots/all_open.html"" 2>&1 | tail -2; ls -la shots | head"
+1045;opens;programs/13_build_report.py
+1045;opens;programs/figures.json
+1045;opens;programs/series.json
+1045;opens;programs/00_lockout_check.txt
+1045;saves;programs/13_build_report.txt
+1055;runs;"cd && python3 - <<'EOF' ... ; cat > 14_screenshots.sh <<'EOF' ... ; chmod +x 14_screenshots.sh && python3 13_build_report.py | tee 13_build_report.txt && ./14_screenshots.sh; ls shots | grep png"
+1055;opens;programs/13_build_report.py
+1055;opens;programs/13_build_report.txt
+1055;opens;programs/figures.json
+1055;opens;programs/series.json
+1055;opens;programs/00_lockout_check.txt
+1055;opens;results/CNC_report_2026_week_47.html
+1055;saves;programs/13_build_report.py
+1055;saves;results/CNC_report_2026_week_47.html
+1055;saves;programs/13_build_report.txt
+1121;runs;cd && python3 - <<'EOF' ...
+1121;opens;programs/11_figures.py
+1121;opens;programs/13_build_report.py
+1121;opens;programs/11_figures.txt
+1121;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1121;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1121;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1121;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1121;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1121;opens;IT/MES (FLS)/Import/Import_20261103.log
+1121;opens;programs/figures.json
+1121;opens;programs/series.json
+1121;opens;programs/13_build_report.txt
+1121;opens;programs/00_lockout_check.txt
+1121;opens;results/CNC_report_2026_week_47.html
+1121;saves;programs/11_figures.py
+1121;saves;programs/13_build_report.py
+1121;saves;programs/figures.json
+1121;saves;programs/series.json
+1121;saves;programs/11_figures.txt
+1121;saves;results/CNC_report_2026_week_47.html
+1121;saves;programs/13_build_report.txt
+1153;runs;cd && python3 - <<'EOF' ...
+1153;opens;programs/11_figures.py
+1153;opens;programs/11_figures.txt
+1153;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1153;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1153;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1153;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1153;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1153;opens;IT/MES (FLS)/Import/Import_20261103.log
+1153;opens;programs/figures.json
+1153;opens;programs/series.json
+1153;opens;programs/13_build_report.txt
+1153;opens;programs/13_build_report.py
+1153;opens;programs/00_lockout_check.txt
+1153;opens;results/CNC_report_2026_week_47.html
+1153;saves;programs/11_figures.py
+1153;saves;programs/figures.json
+1153;saves;programs/series.json
+1153;saves;programs/11_figures.txt
+1153;saves;results/CNC_report_2026_week_47.html
+1153;saves;programs/13_build_report.txt
+1156;runs;cd && python3 - <<'EOF' ...
+1156;opens;results/CNC_report_2026_week_47.html
+1156;opens;programs/figures.json
+1156;opens;programs/series.json
+1194;runs;"cd && python3 - <<'EOF' ... ; grep -il ""fest\|blockier\|kollision\|crash\|klemmt"" ""IT/Machine data/""*.txt || echo ""no message about a seizure, a block or a crash in either list"" ; cat > run_all.sh <<'EOF' ... ; chmod +x run_all.sh && cp figures.json /tmp/fig_before.json 2>/dev/null; md5sum figures.json > before.md5; ./run_all.sh; md5sum -c before.md5; rm -f before.md5 /tmp/fig_before.json; ./14_screenshots.sh >/dev/null; ls -la results"
+1194;opens;programs/13_build_report.py
+1194;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1194;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1194;opens;programs/figures.json
+1194;opens;programs/01_profile_bookings.txt
+1194;opens;programs/01_profile_bookings.py
+1194;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1194;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1194;opens;programs/02_profile_cnc3_log.txt
+1194;opens;programs/02_profile_cnc3_log.py
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1194;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1194;opens;programs/03_list_machine_bookings.txt
+1194;opens;programs/03_list_machine_bookings.py
+1194;opens;programs/04_match_log_to_bookings.txt
+1194;opens;programs/04_match_log_to_bookings.py
+1194;opens;programs/05_cnc3_cooling_and_rework.txt
+1194;opens;programs/05_cnc3_cooling_and_rework.py
+1195;opens;programs/06_weekly_output_and_queues.txt
+1195;opens;programs/06_weekly_output_and_queues.py
+1195;opens;programs/jobs.json
+1195;opens;programs/07_stops_and_checks.txt
+1195;opens;programs/07_stops_and_checks.py
+1195;opens;programs/08_cnc3_more_checks.txt
+1195;opens;programs/08_cnc3_more_checks.py
+1196;opens;programs/09_recheck_other_method.txt
+1196;opens;programs/09_recheck_other_method.py
+1197;opens;programs/10_orders_progress.txt
+1197;opens;programs/10_orders_progress.py
+1197;opens;programs/11_figures.txt
+1197;opens;programs/11_figures.py
+1197;opens;IT/MES (FLS)/Import/Import_20261103.log
+1197;opens;programs/series.json
+1197;opens;programs/12_colour_check.txt
+1197;opens;programs/12_colour_check.py
+1197;opens;programs/13_build_report.txt
+1197;opens;programs/00_lockout_check.txt
+1197;opens;results/CNC_report_2026_week_47.html
+1194;saves;programs/13_build_report.py
+1194;saves;programs/01_profile_bookings.txt
+1194;saves;programs/02_profile_cnc3_log.txt
+1194;saves;programs/03_list_machine_bookings.txt
+1194;saves;programs/04_match_log_to_bookings.txt
+1195;saves;programs/05_cnc3_cooling_and_rework.txt
+1195;saves;programs/jobs.json
+1195;saves;programs/06_weekly_output_and_queues.txt
+1195;saves;programs/07_stops_and_checks.txt
+1196;saves;programs/08_cnc3_more_checks.txt
+1197;saves;programs/09_recheck_other_method.txt
+1197;saves;programs/10_orders_progress.txt
+1197;saves;programs/figures.json
+1197;saves;programs/series.json
+1197;saves;programs/11_figures.txt
+1197;saves;programs/12_colour_check.txt
+1197;saves;results/CNC_report_2026_week_47.html
+1197;saves;programs/13_build_report.txt
+1232;runs;"cd && python3 - <<'EOF' ... ; python3 11_figures.py > 11_figures.txt 2>&1 && python3 13_build_report.py | tee 13_build_report.txt; grep ""^now3_end"" 11_figures.txt; tail -1 11_figures.txt ; cat > reply_1.md <<'EOF' ..."
+1232;opens;programs/11_figures.py
+1232;opens;programs/13_build_report.py
+1232;opens;programs/11_figures.txt
+1232;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1232;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1232;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1233;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1233;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1233;opens;IT/MES (FLS)/Import/Import_20261103.log
+1233;opens;programs/figures.json
+1233;opens;programs/series.json
+1233;opens;programs/13_build_report.txt
+1233;opens;programs/00_lockout_check.txt
+1233;opens;results/CNC_report_2026_week_47.html
+1232;saves;programs/11_figures.py
+1232;saves;programs/13_build_report.py
+1233;saves;programs/figures.json
+1233;saves;programs/series.json
+1233;saves;programs/11_figures.txt
+1233;saves;results/CNC_report_2026_week_47.html
+1233;saves;programs/13_build_report.txt
+1260;runs;"cat > reply_1.md <<'EOF' ... ; cd && python3 - <<'EOF' ... ; rm -rf shots ; cat > session_note.txt <<'EOF' ..."
+1260;opens;programs/figures.json
+1260;opens;programs/00_lockout_check.txt
+1260;opens;programs/session_note.txt
+1260;saves;programs/session_note.txt
+1271;runs;"cd && mkdir -p shots && python3 - <<'EOF' ... ; timeout 60 google-chrome --headless=new --no-sandbox --disable-gpu --disable-component-update --no-first-run --disable-sync --user-data-dir=shots/profile --no-pdf-header-footer --print-to-pdf=shots/reply.pdf file://shots/reply.html 2>/dev/null; python3 -c "" ; import pypdfium2 as p ; d=p.PdfDocument('shots/reply.pdf'); print('pages:',len(d)); d[0].render(scale=1.3).to_pil().save('shots/reply.png')"""
+1283;opens;programs/figures.json

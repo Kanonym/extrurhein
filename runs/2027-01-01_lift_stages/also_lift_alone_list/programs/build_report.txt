@@ -1,0 +1,1 @@
+written: /srv/desk/h/Factory_files/results/Lift_report_2026-11-24.html 77910 bytes; dots in the chart: 210 ; lines between stop and first order: 10 ; corrected times if approved: 897

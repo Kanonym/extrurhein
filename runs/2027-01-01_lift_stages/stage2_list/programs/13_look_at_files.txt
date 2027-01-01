@@ -1,0 +1,4 @@
+light | page wider than the screen: False | height 7043
+dark | page wider than the screen: False | height 7043
+narrow | page wider than the screen: False | height 14066
+excel pages: 8

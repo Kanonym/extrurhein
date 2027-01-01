@@ -1,0 +1,3 @@
+written: /srv/desk/j/Factory_files/results/Lift_transports_16-24_Nov_2026.xlsx
+lines on the tab Transports: 1317 | first data row 3 | last 1319
+formulas calculated: {'formulas': 4642, 'errors': [], 'without result': []}

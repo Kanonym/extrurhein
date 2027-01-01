@@ -1,0 +1,38 @@
+light barrier lines: 1969 | matched to a transport: 1968 | left over: 1
+   left over: LiftControl_20261124.log 620 24.11.2026 13:20:56;PLATZ_BELEGT;;LHM=0117;ST01
+
+pick-ups at a station without an occupied line just before:
+    49366 ST03 23.11.2026 17:01:39;AUFTRAG_EIN;ID=49366;LHM=0117;Q=ST03 Z=3-08 START=23.11.2026 17:07:00 | up 2026-11-23 17:08:52
+    49360 ST01 23.11.2026 17:01:37;AUFTRAG_EIN;ID=49360;LHM=0124;Q=ST01 Z=2-09 START=23.11.2026 17:07:00 | up 2026-11-23 17:07:56
+pick-ups without a free line just after:
+deliveries without a free line after:
+    49500 ST01 24.11.2026 07:10:03;LHM_AB;ID=49500;LHM=0116;ST01
+
+how long a delivered tray stays until the station is free again:
+    ST01 214 min 0:08 median 0:16 max 30:17
+         long: 47559 26:53 17.11.2026 11:03:28;LHM_AB;ID=47559;LHM=0113;ST01 -> 17.11.2026 11:30:21;PLATZ_FREI;;LHM=0113;ST01
+         long: 47969 29:08 18.11.2026 11:01:07;LHM_AB;ID=47969;LHM=0105;ST01 -> 18.11.2026 11:30:15;PLATZ_FREI;;LHM=0105;ST01
+         long: 48148 27:25 18.11.2026 18:03:36;LHM_AB;ID=48148;LHM=0102;ST01 -> 18.11.2026 18:31:01;PLATZ_FREI;;LHM=0102;ST01
+         long: 49589 30:17 24.11.2026 10:56:47;LHM_AB;ID=49589;LHM=0110;ST01 -> 24.11.2026 11:27:04;PLATZ_FREI;;LHM=0110;ST01
+    ST02 221 min 0:08 median 0:17 max 8:00:17
+         long: 48248 8:00:17 18.11.2026 21:59:58;LHM_AB;ID=48248;LHM=0103;ST02 -> 19.11.2026 06:00:15;PLATZ_FREI;;LHM=0103;ST02
+         long: 48400 28:14 19.11.2026 11:33:07;LHM_AB;ID=48400;LHM=0110;ST02 -> 19.11.2026 12:01:21;PLATZ_FREI;;LHM=0110;ST02
+    ST03 223 min 0:08 median 0:17 max 28:57
+         long: 47168 28:57 16.11.2026 12:02:26;LHM_AB;ID=47168;LHM=0102;ST03 -> 16.11.2026 12:31:23;PLATZ_FREI;;LHM=0102;ST03
+         long: 49271 27:50 23.11.2026 12:02:58;LHM_AB;ID=49271;LHM=0116;ST03 -> 23.11.2026 12:30:48;PLATZ_FREI;;LHM=0116;ST03
+
+order arrives how long after the station is occupied (minus = before):
+    ST01 before swap 192 min -56:13:53 median -13:58 max -13:44
+    ST01 after swap 21 min -8:13:46 median -13:55 max -13:48
+    ST02 before swap 197 min 0:01 median 0:02 max 1:15:06
+    ST02 after swap 23 min 0:01 median 0:03 max 0:04
+    ST03 before swap 199 min 0:01 median 0:03 max 0:04
+    ST03 after swap 22 min 0:01 median 0:02 max 0:04
+
+tray waits at the station until the lift picks it up (occupied -> picked up):
+    ST01 before swap 192 min 0:41 median 0:58 max 1:51
+    ST01 after swap 21 min 4:51 median 5:12 max 5:59
+    ST02 before swap 196 min 1:08 median 1:30 max 24:40
+    ST02 after swap 23 min 5:20 median 5:34 max 7:05
+    ST03 before swap 199 min 1:13 median 1:32 max 22:07
+    ST03 after swap 22 min 5:28 median 5:49 max 6:45

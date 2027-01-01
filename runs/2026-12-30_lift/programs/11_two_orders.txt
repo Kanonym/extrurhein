@@ -1,0 +1,2 @@
+TA-49356 KANT2 K105: cassette out 2026-11-23 15:46:25, order sent 2026-11-23 17:05:42, start 2026-11-23 17:06:30 (FLS/Transportauftraege_KW48.csv line 132)
+TA-49366 SCHWEISS1 K117: cassette out 2026-11-23 16:03:33, order sent 2026-11-23 17:05:49, start 2026-11-23 17:07:00 (FLS/Transportauftraege_KW48.csv line 136)

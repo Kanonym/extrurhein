@@ -1,0 +1,7 @@
+written: /srv/desk/n/Factory_files/results/Lift_list_2026-11-24.xlsx
+lines in the list: 18 = fits 9 + does not fit 2 + one file only 7
+entries: 45 = in the list 37 + older than 16 November 4 + general information 4
+entries by file: {'chat': 20, 'maint': 7, 'report': 10, 'fls': 3, 'pcs': 5}
+names of the lift: [('Lift, lift', 'Chat of the shift leaders', 8), ('Lift Pufferlager', 'Maintenance list', 7), ('Pufferlager Blech, PLB-21-0447', 'Service report (Ohlwein)', 1), ('LIFT', 'Computer list', 1)] together 17
+places that mention a transport: 8
+time spans: {'m18': 21, 'swap': 98, 'after_swap': '2 h 22 min', 'before_update': '2 h 33 min', 'update': 16, 'chat_gap': '4 h 09 min', 'pcs_age': 22, 'pcs_before_swap': 21}

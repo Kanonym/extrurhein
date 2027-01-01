@@ -1,0 +1,40 @@
+laser: 'Gesendet' after 'Start FA' s: median 455.0 range 184.0 29437.0
+laser: 'Fertig' after 'Gesendet' s: median 835.0 range 822.0 202429.0 n 214
+laser: 'Start ab' after 'Fertig' s: 22.0 36.0 48.0
+laser tray 124 finished 2026-11-23 16:10:22 -> its order was due to be sent between 2026-11-21 07:56:33 and 2026-11-23 15:56:40 | was sent 17:05:47
+press tray 105 pushed out 15:46:25 -> order due 15:46:27, was sent 17:05:42
+welding tray 117 pushed out 16:03:33 -> order due 16:03:35, was sent 17:05:49
+
+order list entries with any time stamp between 15:30 and 17:12 on Monday
+   15:30:30 Gesendet TA-49351 K122 LASER1 PUFFER
+   15:30:31 Gesendet TA-49352 K124 PUFFER LASER1
+   15:30:32 Angenommen TA-49351 K122 LASER1 PUFFER
+   15:30:32 Angenommen TA-49352 K124 PUFFER LASER1
+   15:37:56 Angenommen TA-49354 K111 SCHWEISS1 PUFFER
+   15:37:56 Gesendet TA-49354 K111 SCHWEISS1 PUFFER
+   15:37:57 Gesendet TA-49355 K117 PUFFER SCHWEISS1
+   15:37:58 Angenommen TA-49355 K117 PUFFER SCHWEISS1
+   15:40:03 Fertig gemeldet TA-49354 K111 SCHWEISS1 PUFFER
+   15:42:29 Fertig gemeldet TA-49355 K117 PUFFER SCHWEISS1
+   15:45:49 Fertig gemeldet TA-49351 K122 LASER1 PUFFER
+   15:48:29 Fertig gemeldet TA-49352 K124 PUFFER LASER1
+   17:05:42 Angenommen TA-49356 K105 KANT2 PUFFER
+   17:05:42 Gesendet TA-49356 K105 KANT2 PUFFER
+   17:05:43 Gesendet TA-49357 K102 PUFFER KANT2
+   17:05:44 Angenommen TA-49357 K102 PUFFER KANT2
+   17:05:47 Angenommen TA-49360 K124 LASER1 PUFFER
+   17:05:47 Gesendet TA-49360 K124 LASER1 PUFFER
+   17:05:48 Angenommen TA-49363 K104 PUFFER LASER1
+   17:05:48 Gesendet TA-49363 K104 PUFFER LASER1
+   17:05:49 Angenommen TA-49366 K117 SCHWEISS1 PUFFER
+   17:05:49 Gesendet TA-49366 K117 SCHWEISS1 PUFFER
+   17:05:50 Gesendet TA-49367 K120 PUFFER SCHWEISS1
+   17:05:52 Angenommen TA-49367 K120 PUFFER SCHWEISS1
+   17:11:30 Fertig gemeldet TA-49356 K105 KANT2 PUFFER
+
+'Gesendet' stamps: seconds part. Laser orders are sent on a fixed beat (:00/:30), the others 2 s after the tray is out
+   laser->shelf: [(0, 115), (30, 99), (47, 1)]
+   'Start ab' seconds part: Counter({0: 659, 30: 658})
+
+order numbers: smallest and largest step between two rows [(2, 445), (1, 436), (3, 435)]
+across the gap: ['TA-49351', 'TA-49352', 'TA-49354', 'TA-49355', 'TA-49356', 'TA-49357', 'TA-49360', 'TA-49363', 'TA-49366', 'TA-49367']

@@ -1,0 +1,61 @@
+1. Lateness in FLS time: 'Fertig gemeldet' minus 'Start ab'
+  old PC: n=1177 min=43 median=60.0 mean=70.25 max=1460 (s) | median 1:00 | min 0:43 | max 24:20
+  new PC: n=138 min=294 median=312.0 mean=319.52 max=429 (s) | median 5:12 | min 4:54 | max 7:09
+  old PC, orders finished more than 5:00 after Start ab: 5 of 1177 [(47954, '23:55'), (47956, '24:20'), (47959, '22:53'), (47961, '21:52'), (47963, '20:28')]
+  new PC, orders finished more than 5:00 after Start ab: 121 of 138
+  new PC, orders finished less than 5:00 after Start ab: [(49356, '5:00'), (49372, '4:57'), (49399, '4:54'), (49439, '4:58'), (49463, '5:00'), (49464, '4:58'), (49474, '4:59'), (49512, '5:00'), (49513, '5:00'), (49540, '4:56'), (49545, '4:57'), (49569, '4:55'), (49589, '4:58'), (49601, '5:00'), (49614, '4:59'), (49627, '5:00'), (49642, '4:56')]
+  FLS alarm threshold 10:00, reached after the swap by: []
+  five latest after the swap: [(49455, '7:09'), (49367, '7:06'), (49366, '6:29'), (49377, '6:28'), (49453, '6:23')]
+
+2. Real start of the trip (lift FAHRT_START + 250 s on the new PC) minus 'Start ab'
+  old PC: n=1177 min=0 median=0.0 mean=10.76 max=1405 (s) median 0:00
+  new PC: n=139 min=250 median=250.0 mean=260.87 max=363 (s) median 4:10
+  new PC: trips that really started at least 4:10 after Start ab: 139 of 139
+  old PC: trips that started at least 4:10 after Start ab: 4 of 1177 [(47956, '23:25', '2026-11-18 10:12:00'), (47959, '21:52', '2026-11-18 10:14:30'), (47961, '20:53', '2026-11-18 10:16:30'), (47963, '19:22', '2026-11-18 10:19:00')]
+  new PC: started exactly at START on the lift clock: 98 | later because another trip was running: 41
+
+3. When did it begin? First orders on the new PC, FLS time
+  TA-49356 K105 KANT2>PUFFER | Start ab 17:06:30 | FLS accepted 17:05:42 | lift accepted 17:01:32 | diff 250 s | lift FAHRT_START 17:06:30 | FLS done 17:11:30
+  TA-49357 K102 PUFFER>KANT2 | Start ab 17:09:00 | FLS accepted 17:05:44 | lift accepted 17:01:34 | diff 250 s | lift FAHRT_START 17:09:21 | FLS done 17:14:24
+  TA-49360 K124 LASER1>PUFFER | Start ab 17:07:00 | FLS accepted 17:05:47 | lift accepted 17:01:37 | diff 250 s | lift FAHRT_START 17:07:22 | FLS done 17:12:39
+  TA-49363 K104 PUFFER>LASER1 | Start ab 17:09:30 | FLS accepted 17:05:48 | lift accepted 17:01:38 | diff 250 s | lift FAHRT_START 17:10:16 | FLS done 17:15:32
+  TA-49366 K117 SCHWEISS1>PUFFER | Start ab 17:07:00 | FLS accepted 17:05:49 | lift accepted 17:01:39 | diff 250 s | lift FAHRT_START 17:08:31 | FLS done 17:13:29
+  TA-49367 K120 PUFFER>SCHWEISS1 | Start ab 17:09:30 | FLS accepted 17:05:52 | lift accepted 17:01:41 | diff 251 s | lift FAHRT_START 17:11:23 | FLS done 17:16:36
+  TA-49368 K104 LASER1>PUFFER | Start ab 17:36:30 | FLS accepted 17:22:01 | lift accepted 17:17:50 | diff 251 s | lift FAHRT_START 17:36:30 | FLS done 17:41:43
+  TA-49369 K123 PUFFER>LASER1 | Start ab 17:39:00 | FLS accepted 17:22:03 | lift accepted 17:17:52 | diff 251 s | lift FAHRT_START 17:39:19 | FLS done 17:44:34
+  last order accepted by the old PC: TA-49355, FLS accepted 2026-11-23 15:37:58, lift 2026-11-23 15:37:58 (LiftControl_20261123.log line 935)
+
+4. The FLS update, 23.11. 22:15, restart 22:31
+  orders accepted by the new PC before the update: 56 clock difference n=56 min=250 median=251.0 mean=250.52 max=251 (s)
+  orders accepted after the restart:               84 clock difference n=84 min=250 median=250.0 mean=250.40 max=251 (s)
+  finished late, before the update: 48 of 54 over 5:00, median 5:19
+  finished late, after the restart: 73 of 84 over 5:00, median 5:10
+  last trip before the update: 2026-11-23 21:46:13 | first after: 2026-11-24 06:09:39
+  lead time FLS (Start ab minus Gesendet), pick-ups at KANT2/SCHWEISS1:
+     KW47 n=351 min=45 median=59.0 mean=59.53 max=74 (s)
+     23.11. before update n=62 min=45 median=63.0 mean=61.48 max=74 (s)
+     24.11. after update n=29 min=47 median=60.0 mean=58.86 max=73 (s)
+  start time in FLS and in the lift log identical: 1317 of 1317
+
+5. Does the clock run away further? Difference by hour on the new PC
+   23.11. 17 h n=12 min=250 median=250.5 mean=250.50 max=251 (s)
+   23.11. 18 h n=10 min=250 median=250.5 mean=250.50 max=251 (s)
+   23.11. 19 h n=10 min=250 median=250.5 mean=250.50 max=251 (s)
+   23.11. 20 h n=12 min=250 median=250.5 mean=250.50 max=251 (s)
+   23.11. 21 h n=12 min=250 median=251.0 mean=250.58 max=251 (s)
+   24.11. 06 h n=12 min=250 median=251.0 mean=250.75 max=251 (s)
+   24.11. 07 h n=14 min=250 median=250.0 mean=250.29 max=251 (s)
+   24.11. 08 h n=10 min=250 median=251.0 mean=250.60 max=251 (s)
+   24.11. 09 h n=14 min=250 median=250.0 mean=250.29 max=251 (s)
+   24.11. 10 h n=10 min=250 median=250.0 mean=250.30 max=251 (s)
+   24.11. 11 h n=8 min=250 median=250.0 mean=250.00 max=250 (s)
+   24.11. 12 h n=10 min=250 median=250.5 mean=250.50 max=251 (s)
+   24.11. 13 h n=6 min=250 median=250.5 mean=250.50 max=251 (s)
+  24.11. before the restart (lift 07:10:10 to 07:12:55): n=16 min=250 median=251.0 mean=250.62 max=251 (s)
+  24.11. after the restart: n=68 min=250 median=250.0 mean=250.35 max=251 (s)
+
+6. Mechanics: duration of a trip on the lift's own clock, FAHRT_START to FERTIG
+  old PC: n=1177 min=42 median=57.0 mean=58.48 max=1433 (s)
+  new PC: n=138 min=43 median=57.5 mean=57.57 max=76 (s)
+  STOERUNG lines after the swap: []
+  STOERUNG lines in all seven days: [('LiftControl_20261118.log', 433, '18.11.2026 10:12:07;STOERUNG;;;E-117 Kassette schief auf Gabel, Lampe rot')]

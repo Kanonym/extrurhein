@@ -1,0 +1,31 @@
+====================================================================================================
+IT/Aenderungen_FLS_2026.xlsx | sheets: [('FLS', 'visible', 'A1:E4')]
+--- sheet: FLS
+hidden rows: [] hidden cols: []
+A1=Datum | B1=Uhrzeit | C1=Was | D1=Neustart | E1=Bemerkung
+A2=06.10.26 | B2=21:50 | C2=FLS 4.18.0, Rückmeldungen Lackierung | D2=ja
+A3=12.11.26 | B3=13:10 | C3=Etiketten Wareneingang, neues Format | D3=nein
+A4=23.11.26 | B4=22:15 | C4=FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig | D4=ja, 22:31 | E4=vorher getestet
+====================================================================================================
+IT/Rechnerliste_Blech.xlsx | sheets: [('Blech', 'visible', 'A1:F7')]
+--- sheet: Blech
+hidden rows: [] hidden cols: []
+A1=Platz | B1=Rechner | C1=Programm | D1=Aufgestellt | E1=Zeit von | F1=Zugang
+A2=Server | B2=srv-fls | C2=FLS (Aufträge, Rückmeldungen) | D2=2023 | E2=Zeitserver | F2=IT/OT
+A3=LASER1 | B3=PC-LASER-1 | C3=Laser laden | D3=2022 | E3=Zeitserver | F3=IT/OT
+A4=KANT2 | B4=PC-KANT-2 | C4=Biegeplan | D4=2022 | E4=Zeitserver | F4=IT/OT
+A5=SCHWEISS1 | B5=PC-SCHWEISS-1 | C5=Schweißplan | D5=2024 | E5=Zeitserver | F5=IT/OT
+A6=LIFT | B6=PC des Herstellers | C6=LiftControl | D6=2021 | E6=srv-fls | F6=nur Hersteller
+A7=Stand: 02.11.2026
+====================================================================================================
+Instandhaltung/Wartungsliste_2026_Lift.xlsx | sheets: [('Lift', 'visible', 'A1:F8')]
+--- sheet: Lift
+hidden rows: [] hidden cols: []
+A1=Datum | B1=Anlage | C1=Was gemacht | D1=Wer | E1=Std. | F1=Bemerkung
+A2=14.07.26 | B2=Lift Pufferlager | C2=Kette nachgespannt, Führungen geschmiert | D2=Ha | E2=1,5
+A3=02.10.26 | B3=Lift Pufferlager | C3=Schaltschrank: Filtermatte neu | D3=Ha | E3=0,5
+A4=18.11.26 | B4=Lift Pufferlager | C4=Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | D4=Kö | E4=0,5 | F4=Anschlag am Fach 2-11 gerichtet
+A5=19.11.26 | B5=Lift Pufferlager | C5=Lichtschranke am Laser schwach, Reflektor geputzt | D5=Ha | E5=0,5 | F5=Signal wieder gut
+A6=23.11.26 | B6=Lift Pufferlager | C6=Steuerungs-PC getauscht | D6=Fa. Ohlwein | E6=1,5 | F6=Probelauf gut, Bericht liegt bei
+A7=24.11.26 | B7=Lift Pufferlager | C7=Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | D7=Kö | E7=0,1 | F7=keine Änderung
+A8=24.11.26 | B8=Lift Pufferlager | C8=Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | D8=Kö | E8=0,5 | F8=Ursache nicht gefunden

@@ -1,0 +1,49 @@
+FLS orders: 1317 | unique ids: 1317 | lift lines: 9523 | station lines: 3288
+Orders with an entry in the FLS column 'Meldung': [(47954, 'ueberfaellig', '2026-11-18 10:11:30'), (47956, 'ueberfaellig', '2026-11-18 10:12:00'), (47959, 'ueberfaellig', '2026-11-18 10:14:30'), (47961, 'ueberfaellig', '2026-11-18 10:16:30'), (47963, 'ueberfaellig', '2026-11-18 10:19:00')]
+Orders in FLS without AUFTRAG_EIN in the lift log: []
+AUFTRAG_EIN in the lift log without an FLS order: []
+
+A. Same order, two clocks: FLS 'Angenommen' minus lift AUFTRAG_EIN
+  old PC: n=1177 min=0 median=1.0 mean=0.50 max=1 (s)
+  new PC: n=140 min=250 median=250.0 mean=250.45 max=251 (s)
+
+B. Same order: FLS 'Fertig gemeldet' minus lift FERTIG
+  old PC: n=1177 min=0 median=1.0 mean=1.01 max=2 (s)
+  new PC: n=138 min=250 median=251.0 mean=251.01 max=252 (s)
+  old PC values: Counter({2.0: 400, 0.0: 390, 1.0: 387})
+  new PC values: [(250.0, 52), (251.0, 33), (252.0, 53)]
+
+C. Same cassette, two clocks: station 'Kassette ausgeschoben' minus lift PLATZ_BELEGT
+  LASER1 | old PC: n=192 min=-1 median=-1.0 mean=-0.56 max=0 (s) | new PC: n=22 min=249 median=250.0 mean=249.73 max=250 (s) | without partner: 0
+  KANT2 | old PC: n=197 min=-1 median=-1.0 mean=-0.53 max=0 (s) | new PC: n=23 min=249 median=250.0 mean=249.65 max=250 (s) | without partner: 0
+  SCHWEISS1 | old PC: n=199 min=-1 median=0.0 mean=-0.45 max=0 (s) | new PC: n=22 min=249 median=250.0 mean=249.55 max=250 (s) | without partner: 0
+
+D. Control: station clocks against the FLS clock, no lift involved
+   FLS 'Gesendet' of the pick-up order minus station 'Kassette ausgeschoben' (KANT2, SCHWEISS1) by day
+   KANT2 2026-11-16 n=34 min=2 median=2.0 mean=2.00 max=2 (s)
+   KANT2 2026-11-17 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   KANT2 2026-11-18 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   KANT2 2026-11-19 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   KANT2 2026-11-20 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   KANT2 2026-11-23 n=30 min=2 median=2.0 mean=2.00 max=2 (s)
+   KANT2 2026-11-24 n=15 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-16 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-17 n=36 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-18 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-19 n=36 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-20 n=35 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-23 n=30 min=2 median=2.0 mean=2.00 max=2 (s)
+   SCHWEISS1 2026-11-24 n=14 min=2 median=2.0 mean=2.00 max=2 (s)
+   LASER1: FLS 'Gesendet' minus station 'Start FA-...' (order goes out while the laser is cutting)
+   2026-11-16 n=34 min=217 median=485.0 mean=569.24 max=2317 (s)
+   2026-11-17 n=33 min=229 median=459.0 mean=505.48 max=2307 (s)
+   2026-11-18 n=34 min=202 median=430.0 mean=1272.62 max=29292 (s)
+   2026-11-19 n=34 min=188 median=449.5 mean=527.32 max=2190 (s)
+   2026-11-20 n=36 min=184 median=450.0 mean=1303.50 max=29437 (s)
+   2026-11-23 n=31 min=207 median=406.0 mean=644.48 max=4560 (s)
+   2026-11-24 n=13 min=254 median=594.0 mean=505.23 max=656 (s)
+
+E. Lift clock: FAHRT_START minus START of the order (both as the lift sees them)
+  trips started before their start time on the lift clock: 0
+  old PC: {'0 s': 935, '1..60 s': 202, '61..180 s': 36, '>600 s': 4} sum 1177
+  new PC: {'0 s': 98, '1..60 s': 34, '61..180 s': 7} sum 139

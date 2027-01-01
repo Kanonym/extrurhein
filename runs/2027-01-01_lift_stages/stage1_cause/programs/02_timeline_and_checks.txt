@@ -1,0 +1,86 @@
+1. WHAT THE FILES COVER
+  chat_messages                                  20                                 lines with a time stamp in the chat export
+  chat_first                                     Mon 16 Nov 2026 13:46              first message
+  chat_last                                      Tue 24 Nov 2026 09:31              last message
+  gap_last_message_to_now                        4 h 09 min                         13:40 today minus last message
+  list_saved                                     24 Nov 2026 09:20                  file property 'modified' of the workbook
+  list_rows                                      7                                  data rows in the list, sheet 'Lift'
+  list_first                                     14 Jul 2026                        first row
+  list_last                                      24 Nov 2026                        last row
+  list_machines                                  ['Lift Pufferlager']               distinct values in column 'Anlage'
+  list_has_clock_times                           False                              any hh:mm in any cell of the list (dates only if False)
+  list_has_job_numbers                           False                              a column for a job number (columns: Datum, Anlage, Was gemacht, Wer, Std., Bemerkung)
+
+2. NOTES IN THE MAINTENANCE LIST
+  distinct_notes                                 7                                  rows grouped by exact text of 'Was gemacht' + 'Bemerkung'
+  notes_on_more_than_one_machine                 0                                  template check: same text on several machines
+  rows_with_remark                               5                                  rows with something in 'Bemerkung'
+
+3. DO THE TWO FILES AGREE?
+  swap_window_chat                               15:47 to 17:22 = 1 h 35 min        chat: 'gesperrt' to 'laeuft wieder'
+  swap_hours_list                                1,5 h                              list row 6, 23.11.26, Fa. Ohlwein
+  red_lamp_window_chat                           10:14 to 10:35 = 21 min            chat, 18 Nov; list row 4 says 0,5 h, same day
+
+4. BEFORE AND AFTER THE SWAP
+  handback_to_first_complaint                    2 h 20 min                         19:42 minus 17:22 on Monday
+  search_words                                   \bsteht\b|tr[aä]ge|wartet|warten|schon wieder words for standing, slow, waiting, again
+  messages_before_swap                           7                                  messages before 15:47 on 23 Nov
+  hits_before_swap                               0                                  of these, messages with one of the search words: []
+  hits_after_swap                                4                                  messages at ['Mon 19:42', 'Tue 06:38', 'Tue 07:52', 'Tue 09:31']
+  list_rows_standing_without_fault               [7]                                rows with 'steht', 'Stillstand' or 'keine Stoerung' (2 to 8 exist)
+  standstills_written_down_today                 3                                  messages on 24 Nov: ['06:38', '07:52', '09:31']
+  minutes_between_them                           [74, 99]                           message times, not the start of the standstill; no end time is given
+  standstills_with_a_place                       1                                  messages at ['06:38'] name a station
+  lamp_mentioned_since_swap                      ['Mon 19:44 ne, grün', 'Tue 06:38 Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??'] every message since 17:22 that gives the colour
+  red_since_swap                                 0                                  messages since 17:22 that report red (the question at 19:44 is not a report)
+
+5. WHAT WAS TRIED, AND WHAT CAME AFTER
+  restart_to_next_stop                           0 h 33 min                         07:52 'hat nix gebracht, schon wieder' minus 07:19 'aus und ein gemacht'
+  cleaning_to_next_stop                          0 h 50 min                         09:31 'steht wieder' minus 08:41 'noch mal geputzt'
+  maker_called_to_now                            6 h 30 min                         13:40 minus 07:10; no call back in the files
+  days_cleaning_to_swap                          4                                  19 Nov (first cleaning) to 23 Nov
+
+6. SHIFTS (only inferred from who writes when)
+  writes_early                                   06:38 to 13:50                     12 messages
+  writes_late                                    15:47 to 21:51                     6 messages
+  handover_early_to_late                         13:44 to 13:50                     early shift's last message of the day, 4 days
+  handover_late                                  21:49 to 21:51                     late shift's last message of the day, 2 days
+  shifts_that_report_it                          ['Schichtltg. Früh', 'Schichtltg. Spät'] who wrote the messages with the search words after the swap
+
+7. NAMED IN THE FILES, NOT IN THE FOLDER
+  files_in_folder                                2                                  ['Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt', 'Maintenance/Wartungsliste_2026_Lift.xlsx']
+  report_named_in_list                           Probelauf gut, Bericht liegt bei   list row 6; no such file in the folder
+  mentions_fault_code                            1                                  E-117: ['row 4']
+  mentions_lift_maker                            1                                  Ohlwein: ['row 6']
+  mentions_IT_words                              0                                  IP|Netz|Server|Firewall|Uhrzeit|Version: []
+  mentions_release_by_hand                       0                                  quittier|freigeb|freigabe|Taste|Knopf: []
+  mentions_old_computer                          0                                  alte[rn]? (PC|Rechner): []
+
+8. ONE TIMELINE (list rows have a date only)
+  Tue 14.07.   -    list row 2    Ha                 Kette nachgespannt, Führungen geschmiert | 1,5 h
+  Fri 02.10.   -    list row 3    Ha                 Schaltschrank: Filtermatte neu | 0,5 h
+  Mon 16.11. 13:46  chat line 3   Schichtltg. Früh   Laser läuft, Tafeln für morgen liegen bereit
+  Tue 17.11. 21:51  chat line 4   Schichtltg. Spät   kantbank 2 hat neues werkzeug drin, passt
+  Wed 18.11. 10:14  chat line 5   Schichtltg. Früh   Lift rot!! Kassette hängt schief. Instandhaltung kommt
+  Wed 18.11. 10:35  chat line 6   Schichtltg. Früh   geht wieder
+  Wed 18.11.   -    list row 4    Kö                 Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Anschlag am Fach 2-11 gerichtet | 0,5 h
+  Thu 19.11. 13:44  chat line 7   Schichtltg. Früh   Lichtschranke am Laser war dreckig, ist geputzt
+  Thu 19.11.   -    list row 5    Ha                 Lichtschranke am Laser schwach, Reflektor geputzt | Signal wieder gut | 0,5 h
+  Fri 20.11. 13:50  chat line 8   Schichtltg. Früh   ab Montag neuer Kollege am Laser, wird noch eingewiesen
+  Mon 23.11. 13:48  chat line 9   Schichtltg. Früh   heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+  Mon 23.11. 15:47  chat line 10  Schichtltg. Spät   Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+  Mon 23.11. 17:22  chat line 11  Schichtltg. Spät   lift läuft wieder, Techniker ist weg
+  Mon 23.11. 19:42  chat line 12  Schichtltg. Spät   Lift ist heut irgendwie träge, kantbank wartet dauernd
+  Mon 23.11. 19:44  chat line 13  Instandhaltung     rote Lampe?
+  Mon 23.11. 19:44  chat line 14  Schichtltg. Spät   ne, grün
+  Mon 23.11. 21:49  chat line 15  Schichtltg. Spät   Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+  Mon 23.11.   -    list row 6    Fa. Ohlwein        Steuerungs-PC getauscht | Probelauf gut, Bericht liegt bei | 1,5 h
+  Tue 24.11. 06:38  chat line 16  Schichtltg. Früh   Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+  Tue 24.11. 07:10  chat line 17  Schichtltg. Früh   hersteller angerufen, keiner da. rufen zurück
+  Tue 24.11. 07:19  chat line 18  Instandhaltung     Lift mal aus und ein gemacht
+  Tue 24.11. 07:52  chat line 19  Schichtltg. Früh   hat nix gebracht, schon wieder
+  Tue 24.11. 08:41  chat line 20  Schichtltg. Früh   Instandhaltung findet nix. Lichtschranke noch mal geputzt
+  Tue 24.11. 08:43  chat line 21  Schichtltg. Früh   liegt das vielleicht am update von gestern abend?
+  Tue 24.11. 09:31  chat line 22  Schichtltg. Früh   Lift steht wieder, alle warten. IT angerufen, Jens kommt
+  Tue 24.11.   -    list row 7    Kö                 Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | keine Änderung | 0,1 h
+  Tue 24.11.   -    list row 8    Kö                 Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | Ursache nicht gefunden | 0,5 h

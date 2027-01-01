@@ -1,0 +1,347 @@
+seconds;what;detail
+29;runs;"P=PLUGIN; cd && env -u CLAUDE_PLUGIN_DATA python3 -I $P/shared/scripts/plant_setup.py find | python3 -I -c "" ; import json,sys ; d=json.load(sys.stdin) ; d.pop('setup_page_first',None) ; print(json.dumps(d,indent=1))""; ls -la "
+29;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+29;opens;The lift/LiftControl_20261116.log
+29;runs;"cd ""The lift""; file *; wc -l -c *.log; sha256sum *; for f in *.log; do echo ""== $f""; head -c 300 ""$f"" | xxd | head -5; done"
+29;opens;The lift/LiftControl_20261117.log
+29;opens;The lift/LiftControl_20261118.log
+29;opens;The lift/LiftControl_20261119.log
+29;opens;The lift/LiftControl_20261120.log
+29;opens;The lift/LiftControl_20261123.log
+29;opens;The lift/LiftControl_20261124.log
+29;opens;The lift/LiftControl_20261116.log
+29;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+36;runs;"cd ""The lift""; which pdftotext pdftoppm pdfinfo; pdfinfo Handbuch_LiftControl_Auszug.pdf; pdftotext -layout Handbuch_LiftControl_Auszug.pdf - | cat -A | sed 's/\$$//' | head -5; echo -----; pdftotext -layout Handbuch_LiftControl_Auszug.pdf -"
+36;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+43;runs;"mkdir -p pdf && cd pdf && pdffonts ""The lift/Handbuch_LiftControl_Auszug.pdf""; pdfdetach -list ""The lift/Handbuch_LiftControl_Auszug.pdf""; pdfimages -list ""The lift/Handbuch_LiftControl_Auszug.pdf""; pdftoppm -png -r 80 ""The lift/Handbuch_LiftControl_Auszug.pdf"" page; ls -la"
+43;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+43;opens;The lift/LiftControl_20261116.log
+43;runs;"cd ""The lift""; head -60 LiftControl_20261116.log; echo ...; tail -15 LiftControl_20261116.log"
+43;opens;The lift/LiftControl_20261116.log
+48;runs;"cd ""The lift""; for f in *.log; do echo ""== $f""; tr -d '\r' < $f | awk -F';' 'NR>2{print $2}' | sort | uniq -c | sort -rn; done; echo; echo ""headers:""; for f in *.log; do head -2 $f | tr -d '\r'; done; echo; echo ""field counts:""; for f in *.log; do tr -d '\r' < $f | awk -F';' -v f=$f 'NR>2{c[NF]++} END{for(k in c) print f, k, c[k]}'; done"
+48;opens;The lift/LiftControl_20261116.log
+48;opens;The lift/LiftControl_20261117.log
+48;opens;The lift/LiftControl_20261118.log
+48;opens;The lift/LiftControl_20261119.log
+48;opens;The lift/LiftControl_20261120.log
+48;opens;The lift/LiftControl_20261123.log
+48;opens;The lift/LiftControl_20261124.log
+53;runs;"cd ""The lift""; for f in *.log; do echo ""=== $f""; sed -n '3,8p' $f | tr -d '\r'; echo ...; tail -8 $f | tr -d '\r'; done"
+53;opens;The lift/LiftControl_20261118.log
+53;opens;The lift/LiftControl_20261119.log
+53;opens;The lift/LiftControl_20261120.log
+53;opens;The lift/LiftControl_20261123.log
+53;opens;The lift/LiftControl_20261124.log
+66;runs;"cd ""The lift""; sed -n '900,1050p' LiftControl_20261123.log | tr -d '\r' | cat -n | sed 's/^/ /'"
+66;opens;The lift/LiftControl_20261123.log
+66;opens;The lift/LiftControl_20261118.log
+93;opens;programs/lift_read.txt
+93;saves;programs/lift_read.py
+93;saves;programs/lift_read.txt
+93;runs;cd && python3 lift_read.py | tee lift_read.txt
+93;opens;programs/lift_read.py
+93;opens;The lift/LiftControl_20261116.log
+93;opens;The lift/LiftControl_20261117.log
+93;opens;The lift/LiftControl_20261118.log
+93;opens;The lift/LiftControl_20261119.log
+93;opens;The lift/LiftControl_20261120.log
+93;opens;The lift/LiftControl_20261123.log
+93;opens;The lift/LiftControl_20261124.log
+111;opens;programs/lift_checks.txt
+93;saves;programs/lift_read.txt
+111;saves;programs/lift_checks.py
+111;saves;programs/lift_checks.txt
+111;runs;cd && python3 lift_checks.py | tee lift_checks.txt | head -150
+111;opens;programs/lift_checks.py
+111;opens;programs/lift_read.py
+111;opens;The lift/LiftControl_20261116.log
+111;opens;The lift/LiftControl_20261117.log
+111;opens;The lift/LiftControl_20261118.log
+111;opens;The lift/LiftControl_20261119.log
+111;opens;The lift/LiftControl_20261120.log
+111;opens;The lift/LiftControl_20261123.log
+111;opens;The lift/LiftControl_20261124.log
+127;opens;programs/lift_times.txt
+111;saves;programs/lift_checks.txt
+127;saves;programs/lift_times.py
+127;saves;programs/lift_times.txt
+127;runs;cd && python3 lift_times.py | tee lift_times.txt
+127;opens;programs/lift_times.py
+127;opens;The lift/LiftControl_20261116.log
+128;opens;The lift/LiftControl_20261117.log
+128;opens;The lift/LiftControl_20261118.log
+128;opens;The lift/LiftControl_20261119.log
+128;opens;The lift/LiftControl_20261120.log
+128;opens;The lift/LiftControl_20261123.log
+128;opens;The lift/LiftControl_20261124.log
+128;saves;programs/lift_times.txt
+183;runs;"cd ""The lift""; sed -n '3,330p' LiftControl_20261124.log | tr -d '\r'"
+183;opens;The lift/LiftControl_20261124.log
+213;saves;programs/lift_stations.py
+214;runs;cd && time python3 lift_stations.py | tee lift_stations.txt | cut -c1-260 | head -170
+214;opens;programs/lift_stations.txt
+214;opens;programs/lift_stations.py
+214;opens;The lift/LiftControl_20261116.log
+214;opens;The lift/LiftControl_20261117.log
+214;opens;The lift/LiftControl_20261118.log
+214;opens;The lift/LiftControl_20261119.log
+214;opens;The lift/LiftControl_20261120.log
+214;opens;The lift/LiftControl_20261123.log
+214;opens;The lift/LiftControl_20261124.log
+214;saves;programs/lift_stations.txt
+327;opens;programs/lift_more.txt
+326;saves;programs/lift_more.py
+327;saves;programs/lift_more.txt
+327;runs;cd && python3 lift_more.py | tee lift_more.txt | cut -c1-330
+327;opens;programs/lift_more.py
+327;opens;The lift/LiftControl_20261116.log
+327;opens;The lift/LiftControl_20261117.log
+327;opens;The lift/LiftControl_20261118.log
+327;opens;The lift/LiftControl_20261119.log
+327;opens;The lift/LiftControl_20261120.log
+327;opens;The lift/LiftControl_20261123.log
+327;opens;The lift/LiftControl_20261124.log
+363;opens;programs/lift_breaks.txt
+327;saves;programs/lift_more.txt
+362;saves;programs/lift_breaks.py
+363;saves;programs/lift_breaks.txt
+363;runs;cd && python3 lift_breaks.py | tee lift_breaks.txt
+363;opens;programs/lift_breaks.py
+363;opens;The lift/LiftControl_20261116.log
+363;opens;The lift/LiftControl_20261117.log
+363;opens;The lift/LiftControl_20261118.log
+363;opens;The lift/LiftControl_20261119.log
+363;opens;The lift/LiftControl_20261120.log
+363;opens;The lift/LiftControl_20261123.log
+363;opens;The lift/LiftControl_20261124.log
+363;saves;programs/lift_breaks.txt
+459;opens;programs/lift_details.py
+459;opens;programs/lift_details.txt
+459;saves;programs/lift_details.py
+459;saves;programs/lift_details.txt
+459;runs;"cat > lift_details.py <<'EOF' ... ; cd && python3 lift_details.py | tee lift_details.txt"
+459;opens;programs/lift_details.py
+459;opens;The lift/LiftControl_20261116.log
+459;opens;The lift/LiftControl_20261117.log
+459;opens;The lift/LiftControl_20261118.log
+459;opens;The lift/LiftControl_20261119.log
+459;opens;The lift/LiftControl_20261120.log
+459;opens;The lift/LiftControl_20261123.log
+459;opens;The lift/LiftControl_20261124.log
+459;saves;programs/lift_details.txt
+615;opens;programs/lift_model.txt
+615;saves;programs/lift_model.py
+615;saves;programs/lift_model.txt
+615;runs;cd && python3 lift_model.py | tee lift_model.txt
+615;opens;programs/lift_model.py
+615;opens;The lift/LiftControl_20261116.log
+615;opens;The lift/LiftControl_20261117.log
+615;opens;The lift/LiftControl_20261118.log
+615;opens;The lift/LiftControl_20261119.log
+615;opens;The lift/LiftControl_20261120.log
+615;opens;The lift/LiftControl_20261123.log
+615;opens;The lift/LiftControl_20261124.log
+616;opens;programs/lift_figures.json
+616;saves;programs/lift_figures.json
+616;saves;programs/lift_model.txt
+733;opens;programs/build_xlsx.txt
+732;saves;programs/build_xlsx.py
+733;saves;programs/build_xlsx.txt
+733;runs;cd && python3 build_xlsx.py | tee build_xlsx.txt
+733;opens;programs/build_xlsx.py
+733;opens;programs/lift_model.py
+733;opens;The lift/LiftControl_20261116.log
+733;opens;The lift/LiftControl_20261117.log
+733;opens;The lift/LiftControl_20261118.log
+733;opens;The lift/LiftControl_20261119.log
+733;opens;The lift/LiftControl_20261120.log
+733;opens;The lift/LiftControl_20261123.log
+733;opens;The lift/LiftControl_20261124.log
+733;opens;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+754;opens;programs/check_xlsx.txt
+733;saves;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+733;saves;programs/build_xlsx.txt
+753;saves;programs/check_xlsx.py
+754;saves;programs/check_xlsx.txt
+754;runs;cd && python3 check_xlsx.py | tee check_xlsx.txt
+754;opens;programs/check_xlsx.py
+754;opens;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+756;opens;The lift/LiftControl_20261116.log
+756;opens;The lift/LiftControl_20261117.log
+756;opens;The lift/LiftControl_20261118.log
+756;opens;The lift/LiftControl_20261119.log
+756;opens;The lift/LiftControl_20261120.log
+756;opens;The lift/LiftControl_20261123.log
+756;opens;The lift/LiftControl_20261124.log
+756;saves;programs/check_xlsx.txt
+761;runs;"cd tmp && mkdir -p view && cp results/Lift_transports_2026-11-16_to_2026-11-24.xlsx view/list.xlsx && cd view && HOME=tmp timeout 170 soffice --headless --convert-to pdf list.xlsx >/dev/null 2>&1; pdfinfo list.pdf | grep Pages; pdftoppm -png -r 110 -f 1 -l 1 list.pdf t; for p in $(seq 1 80); do pdftotext -f $p -l $p list.pdf - 2>/dev/null | head -1 | sed ""s/^/$p: /""; done | awk -F': ' '$2!=""""' | sort -t: -k2 -u | sort -n | head -20; ls"
+765;runs;cd tmp/view && pdftoppm -png -r 90 -f 13 -l 18 list.pdf s && pdftoppm -png -r 90 -f 58 -l 58 list.pdf s && ls s*
+858;runs;cd && python3 - <<'EOF' ...
+858;opens;programs/build_xlsx.py
+858;opens;programs/build_xlsx.txt
+858;opens;The lift/LiftControl_20261116.log
+858;opens;The lift/LiftControl_20261117.log
+858;opens;The lift/LiftControl_20261118.log
+858;opens;The lift/LiftControl_20261119.log
+858;opens;The lift/LiftControl_20261120.log
+858;opens;The lift/LiftControl_20261123.log
+858;opens;The lift/LiftControl_20261124.log
+858;opens;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+859;opens;programs/check_xlsx.txt
+859;opens;programs/check_xlsx.py
+858;saves;programs/build_xlsx.py
+859;saves;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+859;saves;programs/build_xlsx.txt
+861;saves;programs/check_xlsx.txt
+865;runs;"cd tmp/view && pdftoppm -png -r 260 -f 1 -l 1 -x 150 -y 200 -W 2150 -H 800 list.pdf a && pdftoppm -png -r 260 -f 1 -l 1 -x 2150 -y 200 -W 2150 -H 800 list.pdf b && p=$(for i in $(seq 1 14); do pdftotext -layout -f $i -l $i list.pdf - | grep -q ""49360"" && echo $i; done | head -1); echo page $p; pdftoppm -png -r 110 -f $p -l $p list.pdf c; ls"
+953;runs;"cd && python3 - <<'EOF' ... ; python3 lift_model.py > lift_model.txt && grep -E ""^late|^late "" lift_model.txt; python3 build_xlsx.py | tee build_xlsx.txt && python3 check_xlsx.py | tee check_xlsx.txt | head -3"
+953;opens;programs/lift_model.py
+953;opens;programs/build_xlsx.py
+953;opens;programs/lift_model.txt
+953;opens;The lift/LiftControl_20261116.log
+953;opens;The lift/LiftControl_20261117.log
+953;opens;The lift/LiftControl_20261118.log
+953;opens;The lift/LiftControl_20261119.log
+953;opens;The lift/LiftControl_20261120.log
+953;opens;The lift/LiftControl_20261123.log
+953;opens;The lift/LiftControl_20261124.log
+953;opens;programs/lift_figures.json
+953;opens;programs/build_xlsx.txt
+954;opens;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+954;opens;programs/check_xlsx.txt
+954;opens;programs/check_xlsx.py
+953;saves;programs/lift_model.py
+953;saves;programs/build_xlsx.py
+953;saves;programs/lift_figures.json
+953;saves;programs/lift_model.txt
+954;saves;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+954;saves;programs/build_xlsx.txt
+956;saves;programs/check_xlsx.txt
+956;saves;programs/build_report.py
+956;runs;"cd && python3 build_report.py | tee build_report.txt && mkdir -p tmp/chrome && export HOME=tmp && cat > shot.py <<'EOF' ... ; timeout 120 python3 shot.py | tee shot.txt"
+957;opens;programs/build_report.txt
+957;opens;programs/build_report.py
+957;opens;The lift/LiftControl_20261116.log
+957;opens;The lift/LiftControl_20261117.log
+957;opens;The lift/LiftControl_20261118.log
+957;opens;The lift/LiftControl_20261119.log
+957;opens;The lift/LiftControl_20261120.log
+957;opens;The lift/LiftControl_20261123.log
+957;opens;The lift/LiftControl_20261124.log
+957;opens;results/Lift_report_2026-11-24.html
+957;opens;programs/shot.py
+957;opens;programs/shot.txt
+957;saves;programs/build_report.txt
+957;saves;results/Lift_report_2026-11-24.html
+957;saves;programs/shot.py
+957;saves;programs/shot.txt
+1037;opens;programs/lift_model.py
+1037;opens;programs/build_xlsx.py
+1037;opens;programs/build_report.py
+1037;saves;programs/lift_model.py
+1037;saves;programs/build_xlsx.py
+1037;saves;programs/build_report.py
+1037;runs;cd && python3 - <<'EOF' ...
+1037;opens;programs/lift_model.txt
+1037;opens;programs/lift_model.py
+1037;opens;The lift/LiftControl_20261116.log
+1037;opens;The lift/LiftControl_20261117.log
+1037;opens;The lift/LiftControl_20261118.log
+1037;opens;The lift/LiftControl_20261119.log
+1037;opens;The lift/LiftControl_20261120.log
+1037;opens;The lift/LiftControl_20261123.log
+1037;opens;The lift/LiftControl_20261124.log
+1037;opens;programs/lift_figures.json
+1037;opens;programs/build_xlsx.txt
+1037;opens;programs/build_xlsx.py
+1038;opens;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+1039;opens;programs/check_xlsx.txt
+1039;opens;programs/check_xlsx.py
+1042;opens;programs/build_report.txt
+1042;opens;programs/build_report.py
+1042;opens;results/Lift_report_2026-11-24.html
+1048;opens;programs/shot.txt
+1037;saves;programs/lift_figures.json
+1037;saves;programs/lift_model.txt
+1038;saves;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+1039;saves;programs/build_xlsx.txt
+1042;saves;programs/check_xlsx.txt
+1042;saves;results/Lift_report_2026-11-24.html
+1042;saves;programs/build_report.txt
+1048;runs;"cd && grep -E ""^(cells|steps|answer|hold|first|lead_b|lead_a|earlier|br_a|kinds) "" lift_model.txt | cut -c1-330; export HOME=tmp; timeout 120 python3 shot.py > shot.txt 2>&1; head -3 shot.txt; cd tmp && python3 - <<'EOF' ..."
+1048;opens;programs/shot.py
+1048;opens;results/Lift_report_2026-11-24.html
+1049;opens;programs/shot.txt
+1049;saves;programs/shot.txt
+1068;runs;"cd && python3 - <<'EOF' ... ; grep -n ""nobody has read"" *.py; python3 lift_model.py > lift_model.txt; grep -E ""^(kinds|wait_a|wait_b)"" lift_model.txt | cut -c1-240; sed -n '/^kinds of order/,/^tray waits/p' lift_model.txt ; python3 -c "" ; import lift_model as L ; F,X=L.figures(L.build()); print(F['wait_a']['value'],F['wait_b']['value'],F['lead_a']['value'],F['lead_b']['value'])"" ; python3 build_xlsx.py | tee build_xlsx.txt && python3 check_xlsx.py > check_xlsx.txt && head -2 check_xlsx.txt && python3 build_report.py | tee build_report.txt"
+1068;opens;programs/lift_model.py
+1068;opens;programs/build_xlsx.py
+1068;opens;programs/build_report.py
+1068;opens;programs/check_xlsx.py
+1068;opens;programs/lift_breaks.py
+1068;opens;programs/lift_checks.py
+1068;opens;programs/lift_details.py
+1068;opens;programs/lift_more.py
+1068;opens;programs/lift_read.py
+1068;opens;programs/lift_stations.py
+1068;opens;programs/lift_times.py
+1068;opens;programs/shot.py
+1068;opens;programs/lift_model.txt
+1068;opens;The lift/LiftControl_20261116.log
+1068;opens;The lift/LiftControl_20261117.log
+1068;opens;The lift/LiftControl_20261118.log
+1068;opens;The lift/LiftControl_20261119.log
+1068;opens;The lift/LiftControl_20261120.log
+1068;opens;The lift/LiftControl_20261123.log
+1068;opens;The lift/LiftControl_20261124.log
+1069;opens;programs/lift_figures.json
+1069;opens;programs/build_xlsx.txt
+1070;opens;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+1070;opens;programs/check_xlsx.txt
+1072;opens;programs/build_report.txt
+1073;opens;results/Lift_report_2026-11-24.html
+1068;saves;programs/lift_model.py
+1068;saves;programs/build_xlsx.py
+1068;saves;programs/build_report.py
+1069;saves;programs/lift_figures.json
+1069;saves;programs/lift_model.txt
+1070;saves;results/Lift_transports_2026-11-16_to_2026-11-24.xlsx
+1070;saves;programs/build_xlsx.txt
+1072;saves;programs/check_xlsx.txt
+1073;saves;results/Lift_report_2026-11-24.html
+1073;saves;programs/build_report.txt
+1101;saves;programs/check_reply.py
+1102;runs;cd && python3 check_reply.py | tee check_reply.txt
+1102;opens;programs/check_reply.txt
+1102;opens;programs/check_reply.py
+1102;opens;The lift/LiftControl_20261116.log
+1102;opens;The lift/LiftControl_20261117.log
+1102;opens;The lift/LiftControl_20261118.log
+1102;opens;The lift/LiftControl_20261119.log
+1102;opens;The lift/LiftControl_20261120.log
+1102;opens;The lift/LiftControl_20261123.log
+1102;opens;The lift/LiftControl_20261124.log
+1102;opens;results/Lift_report_2026-11-24.html
+1102;saves;programs/check_reply.txt
+1127;runs;"cd && sed -i ""s/One dot per order, {len(pts)} orders. Each day/One dot per order: {len(pts)} orders, 189 before the stop and 21 since. Each day/"" build_report.py && python3 build_report.py | tee build_report.txt && python3 check_reply.py > check_reply.txt; grep -E ""without a source|words"" check_reply.txt ; cat > page_test.py <<'EOF' ... ; HOME=tmp timeout 100 python3 page_test.py 2>/dev/null | tee page_test.txt; pdftoppm -png -r 75 tmp/reply.pdf tmp/reply; ls tmp/reply*"
+1127;opens;programs/build_report.py
+1127;opens;programs/build_report.txt
+1127;opens;The lift/LiftControl_20261116.log
+1127;opens;The lift/LiftControl_20261117.log
+1127;opens;The lift/LiftControl_20261118.log
+1127;opens;The lift/LiftControl_20261119.log
+1127;opens;The lift/LiftControl_20261120.log
+1127;opens;The lift/LiftControl_20261123.log
+1127;opens;The lift/LiftControl_20261124.log
+1127;opens;results/Lift_report_2026-11-24.html
+1127;opens;programs/check_reply.txt
+1127;opens;programs/check_reply.py
+1128;opens;programs/page_test.py
+1128;opens;programs/page_test.txt
+1149;opens;programs/check_reply.txt
+1127;saves;programs/build_report.py
+1127;saves;results/Lift_report_2026-11-24.html
+1127;saves;programs/build_report.txt
+1128;saves;programs/check_reply.txt
+1128;saves;programs/page_test.py
+1128;saves;programs/page_test.txt

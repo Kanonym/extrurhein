@@ -1,0 +1,26 @@
+Tray change, finished tray out until next tray in
+  place           time                            n  smallest    median   largest
+  laser           16.11. to swap, no fault      189      3:52      4:17     31:23
+  laser           since the swap, automatic      21      8:02      8:35     38:25
+                  waited longer than usual: 2:00:18 h in 21 changes = 5:44 per change
+  bending press   16.11. to swap, no fault      193      4:16      4:50     33:03
+  bending press   since the swap, automatic      23      8:33      8:56     11:06
+                  waited longer than usual: 1:38:43 h in 23 changes = 4:18 per change
+  welding place   16.11. to swap, no fault      197      4:17      4:49     33:29
+  welding place   since the swap, automatic      22      8:32      9:07     10:21
+                  waited longer than usual: 1:34:55 h in 22 changes = 4:19 per change
+  all three together: 5:13:56 h in 66 changes
+
+Finished trays per running hour (from 'Fertig FA-...'), running time 06:00 to 22:00
+  laser           17:30-22:00: usual days [9, 9, 9, 9], 23.11. 8     06:00-13:30: usual days [15, 16, 17, 16, 16], 24.11. 14
+  bending press   17:30-22:00: usual days [9, 9, 9, 9], 23.11. 8     06:00-13:30: usual days [16, 17, 16, 17, 17], 24.11. 15
+  welding place   17:30-22:00: usual days [10, 10, 10, 9], 23.11. 8     06:00-13:30: usual days [16, 17, 17, 17, 17], 24.11. 14
+
+Open orders at the end of the FLS export
+  last time stamp in the FLS export: 24.11.2026 13:24:26
+  TA-49636 K117 LASER1 -> PUFFER, Start ab 24.11.2026 13:25:30
+  TA-49637 K113 PUFFER -> LASER1, Start ab 24.11.2026 13:28:00
+  last line laser: 24.11.2026 13:25:06 Kassette ausgeschoben
+  last line bending press: 24.11.2026 13:25:24 Start FA-209902
+  last line welding place: 24.11.2026 13:12:30 Start FA-209896
+  last line lift log: 24.11.2026 13:25:30 on its own clock = 24.11.2026 13:29:40 order system time

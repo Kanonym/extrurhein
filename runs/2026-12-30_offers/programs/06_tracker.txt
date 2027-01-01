@@ -1,0 +1,8 @@
+{
+ "work_path": "/srv/cases/offers/scratch/plant-setup/open-work/open-work.md",
+ "block": "Sourcing events",
+ "entry": "SRC-2026-11-26-FLT-4711-25",
+ "created": false,
+ "changed": true,
+ "persistent": false
+}

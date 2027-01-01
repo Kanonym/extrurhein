@@ -1,0 +1,9 @@
+1. formulas: 5951 | errors: 0 | different from the stored value: 0
+2. log lines read a second time: 9523 | order numbers in the logs: 1317 | in the list: 1317 | in one but not the other: 0 | cells that differ: 0
+     1177 ('finished', 'fits', 'kept', 'fits')
+     136 ('finished', 'fits', 'kept', '4:10 apart')
+     2 ('finished', 'fits', 'signal missing', '4:10 apart')
+     1 ('on the way', 'open', 'kept', '4:10 apart')
+     1 ('waiting', 'open', 'not due yet', '4:10 apart')
+3. numbers not in the log: 1315 | overlap with the list: 0 | together a full range: True
+4. sheets: ['Transports', 'Read me', 'What fits, what does not', 'Missing files', 'Events without order', 'Numbers not in the log', 'Figures']

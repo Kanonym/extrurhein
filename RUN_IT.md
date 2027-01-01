@@ -5,7 +5,7 @@ You open an invented factory in Claude, switch on Claude for Manufacturing and w
 **First time? Start smaller:** [`ONE_FAULT.md`](ONE_FAULT.md), one type of fault in one small folder, three messages. It also shows how to build that folder for your own plant.
 
 **You need**
-- a paid Claude plan. Anthropic offers the plugin [on paid plans](https://claude.com/solutions/manufacturing). On a company account an admin may have to allow it
+- a paid Claude plan. Anthropic writes "paid plans" on [one page](https://claude.com/solutions/manufacturing) and "Team or Enterprise" on [another](https://www.claude.com/resources/articles/claude-for-manufacturing). On a company account an admin may have to allow it
 - one to two hours, mostly waiting. The AI worked for about an hour and a half in our run, so you can do something else meanwhile. It uses a good part of a plan's limit; on a small plan do it in two sittings
 - nothing of your own: no company data, no other account
 
@@ -30,7 +30,7 @@ It holds `PLANT_FACTS.md`, the answers you would know in your own plant, and `co
 
 ## 4 Type these messages, one after another
 
-You are the quality manager. Wait for each answer before you type the next one.
+You are the quality manager. Wait for each answer before you type the next one. In the story it is Friday, 20 November 2026, 14:00. Put that in front of the first message of each chat (*Today is ...*), because Claude counts from today.
 
 | # | You type | What happens | Our run |
 |---|---|---|---|

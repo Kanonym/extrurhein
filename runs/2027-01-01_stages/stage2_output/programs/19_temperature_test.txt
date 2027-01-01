@@ -1,0 +1,85 @@
+       FA       Z         Teil      run               start                 end  min  head_end  head_max  flow result
+FA-205421 DH-3504   Dornhalter    first 2026-11-06 11:50:00 2026-11-06 16:02:00  253      29.2      29.5  13.1     ok
+FA-205424 WK-4619 Werkzeugkopf    first 2026-11-06 16:14:00 2026-11-06 21:25:00  312      30.6      31.1  12.9     ok
+FA-205426 WK-4623 Werkzeugkopf    first 2026-11-06 21:50:00 2026-11-09 11:22:00  333      30.4      30.7  12.7 not ok
+FA-204765 DH-3365   Dornhalter    first 2026-11-09 11:40:00 2026-11-09 16:02:00  263      29.9      30.2  12.6     ok
+FA-204769 DH-3367   Dornhalter    first 2026-11-09 16:30:00 2026-11-09 21:41:00  312      30.0      30.4  12.5 not ok
+FA-205426 WK-4623 Werkzeugkopf rework 1 2026-11-10 06:05:00 2026-11-10 07:56:00  112      27.0      27.2  12.7     ok
+FA-205428 DH-3508   Dornhalter    first 2026-11-10 08:13:00 2026-11-10 13:24:00  312      29.2      29.6  12.7     ok
+FA-204769 DH-3367   Dornhalter rework 1 2026-11-10 13:41:00 2026-11-10 15:17:00   97      28.9      29.0  12.6     ok
+FA-205432 WK-4625 Werkzeugkopf    first 2026-11-10 15:30:00 2026-11-10 20:37:00  308      30.8      31.2  12.5 not ok
+FA-205439 DH-3510   Dornhalter    first 2026-11-10 20:56:00 2026-11-11 08:38:00  223      27.6      29.4  12.4     ok
+FA-205441 DH-3511   Dornhalter    first 2026-11-11 08:53:00 2026-11-11 13:31:00  279      29.6      29.9  12.2     ok
+FA-205432 WK-4625 Werkzeugkopf rework 1 2026-11-11 13:49:00 2026-11-11 16:07:00  139      30.5      30.6  12.2 not ok
+FA-205443 DH-3512   Dornhalter    first 2026-11-11 16:25:00 2026-11-11 20:43:00  259      30.1      30.4  12.1     ok
+FA-204762 WK-4486 Werkzeugkopf    first 2026-11-11 21:02:00 2026-11-12 10:46:00  345      30.9      31.0  11.9 not ok
+FA-205432 WK-4625 Werkzeugkopf rework 2 2026-11-12 11:02:00 2026-11-12 13:09:00  128      31.0      31.2  11.9 not ok
+FA-205447 WK-4627 Werkzeugkopf    first 2026-11-12 13:26:00 2026-11-12 17:16:00  231      31.6      31.9  11.8 not ok
+FA-204762 WK-4486 Werkzeugkopf rework 1 2026-11-12 17:40:00 2026-11-12 19:54:00  135      31.3      31.5  11.8 not ok
+FA-205451 WK-4628 Werkzeugkopf    first 2026-11-12 20:21:00 2026-11-13 07:40:00  200      26.6      31.1  11.7     ok
+FA-205447 WK-4627 Werkzeugkopf rework 1 2026-11-13 08:05:00 2026-11-13 09:31:00   87      28.6      28.8  11.8     ok
+FA-205454 WK-4630 Werkzeugkopf    first 2026-11-13 09:51:00 2026-11-13 14:35:00  285      31.0      31.4  11.7 not ok
+FA-204762 WK-4486 Werkzeugkopf rework 2 2026-11-13 14:53:00 2026-11-13 17:38:00  166      31.1      31.2  11.7 not ok
+FA-205457 DH-3514   Dornhalter    first 2026-11-13 17:50:00 2026-11-13 21:02:00  193      30.3      30.6  11.6 not ok
+FA-205454 WK-4630 Werkzeugkopf rework 1 2026-11-13 21:20:00 2026-11-16 07:20:00  121      26.0      29.8  11.6     ok
+FA-205463 WK-4631 Werkzeugkopf    first 2026-11-16 07:35:00 2026-11-16 16:37:00  543      31.6      32.4  11.5 not ok
+FA-205457 DH-3514   Dornhalter rework 1 2026-11-16 17:00:00 2026-11-16 18:51:00  112      30.3      30.4  11.5     ok
+FA-205465 DH-3515   Dornhalter    first 2026-11-16 19:03:00 2026-11-17 07:00:00  238      24.6      30.9  11.4     ok
+FA-205463 WK-4631 Werkzeugkopf rework 1 2026-11-17 07:17:00 2026-11-17 09:37:00  141      29.9      30.1  11.4     ok
+FA-205470 WK-4634 Werkzeugkopf    first 2026-11-17 09:51:00 2026-11-17 15:06:00  316      32.0      32.4  11.3 not ok
+FA-205475 WK-4635 Werkzeugkopf    first 2026-11-17 15:27:00 2026-11-17 17:50:00  144      31.8      31.9  11.3 not ok
+FA-205476 DH-3516   Dornhalter    first 2026-11-17 18:07:00 2026-11-17 21:51:00  225      31.1      31.4  11.3     ok
+FA-205470 WK-4634 Werkzeugkopf rework 1 2026-11-18 06:19:00 2026-11-18 08:09:00  111      28.4      28.7  10.8     ok
+FA-205475 WK-4635 Werkzeugkopf rework 1 2026-11-18 08:21:00 2026-11-18 10:27:00  127      31.4      31.6  10.7     ok
+FA-205482 DH-3519   Dornhalter    first 2026-11-18 10:46:00 2026-11-18 14:02:00  197      31.5      31.7  10.7 not ok
+FA-205489 WK-4638 Werkzeugkopf    first 2026-11-18 14:44:00 2026-11-18 19:31:00  288      33.1      33.3  10.6 not ok
+FA-204812 DH-3368   Dornhalter    first 2026-11-18 19:55:00 2026-11-19 07:50:00  236      26.8      32.0  10.9     ok
+FA-205482 DH-3519   Dornhalter rework 1 2026-11-19 08:10:00 2026-11-19 09:44:00   95      28.7      28.8  11.3     ok
+FA-205489 WK-4638 Werkzeugkopf rework 1 2026-11-19 10:00:00 2026-11-19 12:37:00  158      31.1      31.2  11.3 not ok
+FA-204808 WK-4488 Werkzeugkopf    first 2026-11-19 12:49:00 2026-11-19 18:02:00  314      32.1      32.6  11.2 not ok
+FA-205489 WK-4638 Werkzeugkopf rework 2 2026-11-19 18:23:00 2026-11-19 20:30:00  128      31.8      31.9  11.2 not ok
+FA-204814 DH-3370   Dornhalter    first 2026-11-19 20:46:00 2026-11-20 08:32:00  227      28.8      30.8  11.2   open
+FA-204808 WK-4488 Werkzeugkopf rework 1 2026-11-20 08:47:00 2026-11-20 10:35:00  109      31.0      31.2  11.2   open
+FA-205492 WK-4639 Werkzeugkopf    first 2026-11-20 10:58:00 2026-11-20 13:59:00  182      32.5      32.7  11.2   open
+limit 29.5
+result           not ok  ok
+run       hot              
+first run False       0   5
+          True       13   5
+rework    False       0   6
+          True        6   3
+limit 30.0
+result           not ok  ok
+run       hot              
+first run False       0   7
+          True       13   3
+rework    False       0   7
+          True        6   2
+limit 30.5
+result           not ok  ok
+run       hot              
+first run False       3   8
+          True       10   2
+rework    False       0   8
+          True        6   1
+all runs since 9 Nov checks together, limit 30
+result  not ok  ok
+hot               
+False        0  14
+True        19   5
+before 9 Nov: first runs ending at 30 or more and their result
+result  ok  open
+hot             
+False   65     1
+      Z                 end  head_end result
+WK-4614 2026-11-03 12:58:00      29.5     ok
+
+now:                   t         PRG  head  flow
+2026-11-20 13:59:00 WK4639_OP20  32.7  11.0
+
+cooling with no program running (minutes, head at start, after 15, 30, 60 min, end)
+              start  min   h0  h15  h30  h60  hend
+2026-11-02 08:11:00  122 26.0 25.0 24.3 23.1  21.7
+2026-11-04 11:31:00  115 29.3 28.0 27.0 25.2  23.4
+2026-11-04 17:17:00  164 28.4 27.4 26.3 24.9  22.4
+2026-11-05 12:37:00  139 29.2 28.0 27.0 25.5  23.3

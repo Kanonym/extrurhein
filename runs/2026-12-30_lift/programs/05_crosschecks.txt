@@ -1,0 +1,56 @@
+1. The 41 trips on the new PC that started later than START on the lift clock: what were they waiting for?
+  number: 41 | seconds between the end of the trip before and the start: Counter({2.0: 39, 38.0: 1, 50.0: 1}) | extra wait max 1:53
+
+2. Was the cassette really there when the start time (FLS time) came? Pick-ups at the stations on the new PC
+  pick-ups: 70 | cassette pushed out before 'Start ab': 70 | others: []
+
+3. FLS and lift hold the same order: cassette, start time, places
+  cassette 1317 | start time 1317 | places 1317 | of 1317
+
+4. Connection: seconds from 'Gesendet' to 'Angenommen'
+   old PC                 n=1177 min=0 median=2.0 mean=1.52 max=3 (s)
+   new PC before update   n=56 min=0 median=1.0 mean=1.41 max=3 (s)
+   new PC after update    n=84 min=0 median=2.0 mean=1.51 max=3 (s)
+
+5. New colleague at the laser from Monday: Monday 23.11. before the swap, all orders and orders with LASER1
+   all      n=132 min=44 median=59.0 mean=64.20 max=132 (s) median 0:59 max 2:12
+   LASER1   n=44 min=44 median=59.0 mean=60.20 max=99 (s) median 0:59 max 1:39
+   After the swap by station:
+   LASER1     n=44 min=296 median=312.0 mean=317.07 max=363 (s) median 5:12
+   KANT2      n=48 min=294 median=307.0 mean=315.81 max=429 (s) median 5:07
+   SCHWEISS1  n=46 min=302 median=314.5 mean=325.74 max=426 (s) median 5:14
+
+6. Maintenance history (Wartungsliste_2026_Lift.xlsx)
+  query A, rows with Anlage == 'Lift Pufferlager': 7 of 7
+  query B, rows for any other asset (siblings): []
+  query C, text contains 'steht': [(7, '24.11.26')]
+  query C, text contains 'wartet': []
+  query C, text contains 'uhr': []
+  query C, text contains 'zeit': [(7, '24.11.26')]
+  query C, text contains 'träge': []
+  query C, text contains 'eingeschaltet': [(7, '24.11.26')]
+  query C, text contains 'pc': [(6, '23.11.26')]
+  template check, same text more than once: []
+
+7. Coverage of the lift log
+   LiftControl_20261116.log 1513 lines 2026-11-16 06:03:14 to 2026-11-16 21:59:01 (lift clock)
+   LiftControl_20261117.log 1520 lines 2026-11-17 06:11:55 to 2026-11-17 21:52:15 (lift clock)
+   LiftControl_20261118.log 1463 lines 2026-11-18 06:01:00 to 2026-11-18 21:59:59 (lift clock)
+   LiftControl_20261119.log 1545 lines 2026-11-19 06:00:15 to 2026-11-19 21:59:55 (lift clock)
+   LiftControl_20261120.log 1519 lines 2026-11-20 06:01:01 to 2026-11-20 21:59:33 (lift clock)
+   LiftControl_20261123.log 1344 lines 2026-11-23 06:01:35 to 2026-11-23 21:45:51 (lift clock)
+   LiftControl_20261124.log 619 lines 2026-11-24 05:59:36 to 2026-11-24 13:25:30 (lift clock)
+   last line in FLS time: 2026-11-24 13:29:40 | 24.11.2026 13:25:30;FAHRT_START;ID=49636;LHM=0117;
+
+8. Open orders in the FLS export of 13:30 and what they should show if the clock is the cause
+   TA-49636 K117 LASER1>PUFFER line 268 Start ab 13:25:30 | starts at the earliest 13:29:40 FLS time | finished about 13:30:38 (from 13:30:23 to 13:30:58)
+   TA-49637 K113 PUFFER>LASER1 line 269 Start ab 13:28:00 | starts at the earliest 13:32:10 FLS time | finished about 13:33:08 (from 13:32:53 to 13:33:28)
+   trip duration on the new PC: min 43, 10% 48, median 57.5, 90% 67, max 76 s
+   route 49636 ('ST01', '1-08') durations seen before: [59.0, 61.0, 65.0, 69.0]
+   route 49637 ('2-07', 'ST01') durations seen before: [53.0, 54.0, 55.0, 56.0, 56.0, 56.0, 56.0]
+
+9. Idle time of the three stations between two jobs, estimate of the loss since the swap
+   LASER1     median before 5:09 after 9:25 difference 4:16 x 21 changes
+   KANT2      median before 5:42 after 9:53 difference 4:11 x 23 changes
+   SCHWEISS1  median before 5:44 after 9:45 difference 4:01 x 22 changes
+   sum of difference x changes: 66 changes, 274 min = 4.6 h

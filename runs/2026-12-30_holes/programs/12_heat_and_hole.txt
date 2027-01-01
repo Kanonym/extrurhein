@@ -1,0 +1,76 @@
+heat model fitted on 3449 blocks of 15 minutes before the service; time constant 80 minutes
+   check before the service: measured minus expected, mean -0.01, spread 0.48, largest 1.73 degrees
+   after the service:        measured minus expected, mean +2.27, spread 1.40, largest 5.92 degrees
+runs: 107 {'OP20': 91, 'NA': 16}
+holes with a end of the run in the log: 106 | with a measuring report: 104
+
+before the service: 47 holes | after: 57 holes (42 first, 15 repairs)
+  before head at the end of the run 22.9 to 28.1 | above expected -1.2 to +1.0 | r(Y, head) 0.09 | r(Y, degrees above expected) 0.06 | r(X, above expected) -0.11 | r(Y, minutes running today) -0.01
+  after  head at the end of the run 23.8 to 33.0 | above expected +0.2 to +5.8 | r(Y, head) 0.89 | r(Y, degrees above expected) 0.87 | r(X, above expected) -0.13 | r(Y, minutes running today) 0.69
+  after: Y = -0.0006 +0.0073 mm per degree above expected | spread around the line 0.0057 mm | spread of Y before the service 0.0049 mm
+  all holes: Y = +0.0008 +0.0067 mm per degree, r 0.89
+
+Holes after the service in time order
+  DH-3485       2026-10-29 19:52 late  run today  210 min  head 27.5  expected 26.9  above +0.6  flow 17.7  S-2611  T14 run h  13.2  load  8.4  X +0.001  Y +0.002 
+  WK-4607       2026-10-30 08:54 early run today  164 min  head 27.6  expected 26.4  above +1.2  flow 17.7  S-2611  T14 run h  17.7  load  9.3  X +0.000  Y +0.008 
+  WK-4608       2026-10-30 13:45 early run today  422 min  head 28.6  expected 27.3  above +1.3  flow 17.3  S-2611  T14 run h  22.0  load 10.9  X +0.002  Y +0.007 
+  WK-4609       2026-10-30 20:01 late  run today  762 min  head 28.9  expected 27.0  above +1.9  flow 16.9  S-2611  T14 run h  27.7  load  7.9  X +0.005  Y +0.017 
+  DH-3487       2026-11-02 08:10 early run today  123 min  head 26.0  expected 25.9  above +0.2  flow 16.4  S-2611  T14 run h  31.3  load 10.9  X -0.002  Y +0.010 
+  WK-4611       2026-11-02 14:38 late  run today  372 min  head 28.5  expected 26.9  above +1.6  flow 16.1  S-2611  T14 run h  35.4  load  9.6  X +0.001  Y +0.017 
+  DH-3358       2026-11-02 19:22 late  run today  628 min  head 27.9  expected 27.4  above +0.6  flow 15.8  S-2611  T14 run h  39.7  load 11.3  X +0.003  Y +0.011 
+  DH-3489       2026-11-03 07:54 early run today  107 min  head 26.3  expected 25.6  above +0.7  flow 15.4  S-2611  T14 run h  43.6  load 11.4  X +0.005  Y +0.006 
+  WK-4614       2026-11-03 12:58 early run today  375 min  head 29.4  expected 27.2  above +2.2  flow 15.0  S-2611  T14 run h  48.1  load  8.5  X +0.008  Y +0.013 
+  DH-3490       2026-11-03 17:25 late  run today  605 min  head 28.7  expected 27.3  above +1.4  flow 14.9  S-2611  T14 run h  51.9  load 13.5  X -0.005  Y +0.015 
+  WK-4484       2026-11-04 06:41 early run today   40 min  head 23.8  expected 23.0  above +0.7  flow 14.8  S-2611  T14 run h  56.5  load  6.4  X +0.005  Y +0.002 
+  WK-4616       2026-11-04 11:30 early run today  295 min  head 29.4  expected 27.1  above +2.3  flow 14.6  S-2611  T14 run h  60.8  load  8.6  X +0.001  Y +0.018 
+  DH-3491       2026-11-04 17:16 late  run today  514 min  head 28.5  expected 27.1  above +1.4  flow 14.4  S-2611  T14 run h  64.4  load  5.4  X +0.005  Y +0.017 
+  DH-3494       2026-11-05 07:31 early run today   87 min  head 26.2  expected 25.2  above +1.0  flow 14.2  S-2611  T14 run h  67.7  load  5.3  X +0.004  Y +0.002 
+  DH-3361       2026-11-05 12:36 early run today  217 min  head 29.3  expected 26.5  above +2.8  flow 13.9  S-2611  T14 run h   1.7  load 10.1  X +0.003  Y +0.014 
+  DH-3496       2026-11-05 19:21 late  run today  466 min  head 29.4  expected 27.0  above +2.4  flow 13.8  S-2611  T14 run h   5.8  load  6.8  X +0.005  Y +0.015 
+  DH-3499       2026-11-06 06:56 early run today   54 min  head 24.0  expected 23.8  above +0.2  flow 13.3  S-2611  T14 run h   8.8  load  6.7  X +0.000  Y +0.000 
+  DH-3503       2026-11-06 11:37 early run today  296 min  head 28.7  expected 27.2  above +1.5  flow 13.3  S-2611  T14 run h  12.9  load  6.3  X +0.003  Y +0.014 
+  DH-3504       2026-11-06 16:02 late  run today  534 min  head 29.2  expected 27.3  above +1.9  flow 13.1  S-2611  T14 run h  16.9  load 12.4  X +0.001  Y +0.009 
+  WK-4619       2026-11-06 21:25 late  run today  827 min  head 30.6  expected 27.2  above +3.4  flow 12.8  S-2611  T14 run h  21.7  load 10.8  X -0.007  Y +0.024 
+  WK-4623       2026-11-09 11:22 early run today  303 min  head 30.4  expected 27.0  above +3.4  flow 12.7  S-2611  T14 run h  26.9  load 13.2  X -0.001  Y +0.026 OUT
+  DH-3365       2026-11-09 16:02 late  run today  550 min  head 29.9  expected 27.1  above +2.7  flow 12.6  S-2611  T14 run h  31.1  load  6.5  X +0.004  Y +0.025 
+  DH-3367       2026-11-09 21:41 late  run today  843 min  head 30.0  expected 27.1  above +2.9  flow 12.5  S-2611  T14 run h  36.0  load  9.1  X +0.002  Y +0.029 OUT
+  WK-4623  NA1  2026-11-10 07:56 early run today  106 min  head 27.1  expected 25.8  above +1.3  flow 12.7  S-2611  T14 run h  37.7  load 23.0  X +0.001  Y -0.006 
+  DH-3508       2026-11-10 13:24 early run today  400 min  head 29.2  expected 27.2  above +2.0  flow 12.6  S-2611  T14 run h  42.6  load  9.5  X +0.005  Y +0.022 
+  DH-3367  NA1  2026-11-10 15:17 late  run today  491 min  head 28.9  expected 27.0  above +1.9  flow 12.5  S-2611  T14 run h  44.1  load 10.0  X +0.005  Y +0.014 
+  WK-4625       2026-11-10 20:37 late  run today  780 min  head 30.7  expected 27.2  above +3.5  flow 12.5  S-2611  T14 run h  49.0  load  7.6  X +0.005  Y +0.030 OUT
+  DH-3510       2026-11-11 08:38 early run today  149 min  head 27.7  expected 26.2  above +1.4  flow 12.2  S-2611  T14 run h  52.4  load  6.0  X -0.001  Y +0.003 
+  DH-3511       2026-11-11 13:31 early run today  411 min  head 29.6  expected 27.1  above +2.5  flow 12.2  S-2588  T14 run h  56.8  load 10.3  X +0.000  Y +0.019 
+  WK-4625  NA1  2026-11-11 16:07 late  run today  542 min  head 30.5  expected 27.3  above +3.2  flow 12.2  S-2611  T14 run h  59.0  load 12.4  X +0.005  Y +0.029 OUT
+  DH-3512       2026-11-11 20:43 late  run today  787 min  head 30.1  expected 27.3  above +2.8  flow 12.1  S-2588  T14 run h  63.1  load 10.0  X +0.005  Y +0.024 
+  WK-4486       2026-11-12 10:46 early run today  269 min  head 30.9  expected 26.9  above +4.0  flow 11.8  S-2588  T14 run h  68.5  load 12.1  X +0.005  Y +0.030 OUT
+  WK-4625  NA2  2026-11-12 13:09 early run today  391 min  head 31.1  expected 27.2  above +3.8  flow 11.8  S-2611  T14 run h  70.5  load 11.7  X +0.001  Y +0.027 OUT
+  WK-4627       2026-11-12 17:16 late  run today  609 min  head 31.6  expected 27.2  above +4.4  flow 11.9  S-2588  T14 run h  74.2  load 10.6  X +0.000  Y +0.032 OUT
+  WK-4486  NA1  2026-11-12 19:54 late  run today  737 min  head 31.3  expected 27.1  above +4.2  flow 11.8  S-2588  T14 run h   1.0  load 12.1  X -0.003  Y +0.029 OUT
+  WK-4628       2026-11-13 07:40 early run today   96 min  head 26.8  expected 25.4  above +1.5  flow 11.8  S-2588  T14 run h   4.2  load  6.9  X +0.003  Y +0.000 
+  WK-4627  NA1  2026-11-13 09:31 early run today  177 min  head 28.7  expected 26.3  above +2.4  flow 11.7  S-2588  T14 run h   5.6  load 12.3  X +0.002  Y +0.009 
+  WK-4630       2026-11-13 14:35 late  run today  445 min  head 31.1  expected 27.3  above +3.8  flow 11.6  S-2588  T14 run h  10.0  load  9.5  X +0.003  Y +0.035 OUT
+  WK-4486  NA2  2026-11-13 17:38 late  run today  603 min  head 31.1  expected 27.3  above +3.8  flow 11.6  S-2588  T14 run h  12.7  load  5.6  X -0.001  Y +0.034 OUT
+  DH-3514       2026-11-13 21:02 late  run today  785 min  head 30.3  expected 27.3  above +3.0  flow 11.5  S-2588  T14 run h  15.7  load  9.8  X +0.001  Y +0.026 OUT
+  WK-4630  NA1  2026-11-16 07:20 early run today   76 min  head 26.2  expected 24.7  above +1.5  flow 11.7  S-2588  T14 run h  17.6  load 10.9  X +0.007  Y +0.000 
+  WK-4631       2026-11-16 16:37 late  run today  586 min  head 31.5  expected 27.0  above +4.6  flow 11.5  S-2588  T14 run h  26.1  load  7.4  X -0.001  Y +0.040 OUT
+  DH-3514  NA1  2026-11-16 18:50 late  run today  691 min  head 30.4  expected 27.0  above +3.4  flow 11.5  S-2588  T14 run h  27.9  load  7.7  X +0.007  Y +0.019 
+  DH-3515       2026-11-17 07:00 early run today   57 min  head 24.8  expected 24.1  above +0.7  flow 11.4  S-2588  T14 run h  31.6  load  7.8  X -0.001  Y +0.005 
+  WK-4631  NA1  2026-11-17 09:37 early run today  190 min  head 30.0  expected 26.8  above +3.3  flow 11.5  S-2588  T14 run h  33.8  load  8.4  X +0.000  Y +0.025 
+  WK-4634       2026-11-17 15:06 late  run today  485 min  head 32.0  expected 27.1  above +4.9  flow 11.3  S-2611  T14 run h  38.7  load 10.9  X -0.011  Y +0.036 OUT
+  WK-4635       2026-11-17 17:50 late  run today  618 min  head 31.8  expected 27.1  above +4.8  flow 11.3  S-2611  T14 run h  41.0  load 11.0  X +0.002  Y +0.034 OUT
+  DH-3516       2026-11-17 21:51 late  run today  828 min  head 31.1  expected 27.2  above +3.9  flow 11.2  S-2611  T14 run h  44.5  load  6.5  X -0.005  Y +0.024 
+  WK-4634  NA1  2026-11-18 08:09 early run today  105 min  head 28.5  expected 25.9  above +2.7  flow 10.7  S-2611  T14 run h  46.2  load 13.8  X +0.002  Y +0.005 
+  WK-4635  NA1  2026-11-18 10:27 early run today  224 min  head 31.4  expected 27.1  above +4.3  flow 10.6  S-2611  T14 run h  48.2  load 24.2  X +0.007  Y +0.017 
+  DH-3519       2026-11-18 14:02 late  run today  409 min  head 31.5  expected 27.2  above +4.3  flow 10.8  S-2611  T14 run h  51.3  load 10.2  X +0.001  Y +0.028 OUT
+  WK-4638       2026-11-18 19:31 late  run today  681 min  head 33.0  expected 27.2  above +5.8  flow 10.7  S-2611  T14 run h  55.8  load 10.8  X +0.006  Y +0.043 OUT
+  DH-3368       2026-11-19 07:50 early run today  106 min  head 26.9  expected 25.8  above +1.1  flow 11.3  S-2611  T14 run h  59.5  load  8.8  X +0.003  Y +0.007 
+  DH-3519  NA1  2026-11-19 09:43 early run today  195 min  head 28.7  expected 26.7  above +2.1  flow 11.3  S-2611  T14 run h  61.0  load 13.2  X +0.006  Y +0.015 
+  WK-4638  NA1  2026-11-19 12:37 early run today  342 min  head 31.1  expected 27.1  above +4.0  flow 11.2  S-2611  T14 run h  63.5  load 12.2  X +0.001  Y +0.029 OUT
+  WK-4488       2026-11-19 18:02 late  run today  638 min  head 32.1  expected 27.2  above +4.9  flow 11.2  S-2611  T14 run h  68.4  load  9.2  X +0.004  Y +0.029 OUT
+  WK-4638  NA2  2026-11-19 20:30 late  run today  760 min  head 31.7  expected 27.2  above +4.6  flow 11.2  S-2611  T14 run h  70.4  load  7.1  X +0.001  Y +0.031 OUT
+
+Does the choice of 10 minutes matter? Holes after the service, Y against degrees above expected, and against flow
+  last  5 minutes: 57 holes, r 0.870, 0.0073 mm per degree
+  last 10 minutes: 57 holes, r 0.873, 0.0073 mm per degree
+  last 20 minutes: 57 holes, r 0.874, 0.0072 mm per degree
+  last 30 minutes: 57 holes, r 0.877, 0.0072 mm per degree

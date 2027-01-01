@@ -1,0 +1,40 @@
+seconds in which only START was missing, per trip (queue right after the swap left out)
+                        count  min    50%   mean    max
+kind            phase                                  
+bring to ST01   new PC   21.0  0.0   86.0   53.0   98.0
+                old PC  193.0  0.0   88.0   67.0  105.0
+bring to ST02   new PC   23.0  0.0   94.0   60.0  102.0
+                old PC  197.0  0.0   90.0   62.0  105.0
+bring to ST03   new PC   22.0  0.0   82.0   56.0   93.0
+                old PC  200.0  0.0   85.0   63.0   99.0
+pick up at ST01 new PC   22.0  0.0  271.0  178.0  294.0
+                old PC  192.0  0.0   28.0   26.0   44.0
+pick up at ST02 new PC   23.0  0.0  307.0  244.0  321.0
+                old PC  196.0  0.0   54.0   44.0   74.0
+pick up at ST03 new PC   22.0  0.0  172.0  156.0  321.0
+                old PC  199.0  0.0   52.0   43.0   73.0
+
+tray reported at a station -> lift sets off, s
+             count    min    50%   mean     max
+q    phase                                     
+ST01 new PC   22.0  268.0  286.0  287.0   334.0
+     old PC  192.0   17.0   33.0   34.0    86.0
+ST02 new PC   23.0  298.0  311.0  317.0   400.0
+     old PC  196.0   46.0   66.0   78.0  1452.0
+ST03 new PC   22.0  299.0  320.0  322.0   370.0
+     old PC  199.0   47.0   62.0   74.0  1302.0
+        count    min    50%   mean     max
+phase                                     
+new PC   67.0  268.0  305.0  309.0   400.0
+old PC  587.0   17.0   58.0   62.0  1452.0
+
+standstills with a ready order that lacked only the start time
+   day  phase  standstills  over_2min  over_4min  median_s  longest_s  total_min
+16.11. old PC          181          0          0      64.0      105.0      191.7
+17.11. old PC          181          0          0      58.0      104.0      179.8
+18.11. old PC          141          0          0      58.0      105.0      142.0
+19.11. old PC          188          0          0      63.5      103.0      196.4
+20.11. old PC          171          0          0      58.0      104.0      171.4
+23.11. new PC           27         11         10      98.0      321.0       71.4
+23.11. old PC          109          0          0      67.0      103.0      116.5
+24.11. new PC           73         34         29     100.0      321.0      211.2

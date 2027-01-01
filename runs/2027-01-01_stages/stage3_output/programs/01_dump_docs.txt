@@ -1,0 +1,422 @@
+################ ./Engineering/DH-3365.pdf   (pages: 1, created:     Fri Oct 16 19:15:00 2026 +07)
+                                                                    160
+
+
+
+
+                                                                                       Ø 300
+                           8 x M16, gleichmäßig verteilt   Aufnahmebohrung Ø 60 H7
+                                                           Position in X und Y ± 0,025, Messplan beachten
+
+
+
+
+                                                                                                            Benennung           Dornhalter
+                                                                                                            Zeichnung           DH-3365
+                                                                                                            Auftrag             26-111
+                                                                                                            Werkstoff           1.2311 vergütet
+                                                                                                            Allgemeintoleranz   ISO 2768 mK
+                                                                                                            Rev / Datum         A / 16.10.2026
+                                                                                                            Maßstab             ohne
+Vereinfachte Darstellung                                                                                    Firma               ExtruRhein GmbH
+################ ./Engineering/DH-3367.pdf   (pages: 1, created:     Fri Oct 16 14:18:00 2026 +07)
+                                                                    160
+
+
+
+
+                                                                                       Ø 300
+                           8 x M16, gleichmäßig verteilt   Aufnahmebohrung Ø 60 H7
+                                                           Position in X und Y ± 0,025, Messplan beachten
+
+
+
+
+                                                                                                            Benennung           Dornhalter
+                                                                                                            Zeichnung           DH-3367
+                                                                                                            Auftrag             26-111
+                                                                                                            Werkstoff           1.2311 vergütet
+                                                                                                            Allgemeintoleranz   ISO 2768 mK
+                                                                                                            Rev / Datum         A / 16.10.2026
+                                                                                                            Maßstab             ohne
+Vereinfachte Darstellung                                                                                    Firma               ExtruRhein GmbH
+################ ./Engineering/DH-3368.pdf   (pages: 1, created:     Thu Oct 22 19:15:00 2026 +07)
+                                                                    190
+
+
+
+
+                                                                                       Ø 360
+                           8 x M16, gleichmäßig verteilt   Aufnahmebohrung Ø 60 H7
+                                                           Position in X und Y ± 0,025, Messplan beachten
+
+
+
+
+                                                                                                            Benennung           Dornhalter
+                                                                                                            Zeichnung           DH-3368
+                                                                                                            Auftrag             26-112
+                                                                                                            Werkstoff           1.2311 vergütet
+                                                                                                            Allgemeintoleranz   ISO 2768 mK
+                                                                                                            Rev / Datum         A / 22.10.2026
+                                                                                                            Maßstab             ohne
+Vereinfachte Darstellung                                                                                    Firma               ExtruRhein GmbH
+################ ./Engineering/DH-3370.pdf   (pages: 1, created:     Thu Oct 22 14:18:00 2026 +07)
+                                                                    190
+
+
+
+
+                                                                                       Ø 360
+                           8 x M16, gleichmäßig verteilt   Aufnahmebohrung Ø 60 H7
+                                                           Position in X und Y ± 0,025, Messplan beachten
+
+
+
+
+                                                                                                            Benennung           Dornhalter
+                                                                                                            Zeichnung           DH-3370
+                                                                                                            Auftrag             26-112
+                                                                                                            Werkstoff           1.2311 vergütet
+                                                                                                            Allgemeintoleranz   ISO 2768 mK
+                                                                                                            Rev / Datum         A / 22.10.2026
+                                                                                                            Maßstab             ohne
+Vereinfachte Darstellung                                                                                    Firma               ExtruRhein GmbH
+################ ./Engineering/Messplan_DH-3365.pdf   (pages: 1, created:     Fri Oct 16 20:05:00 2026 +07)
+ Messplan DH-3365
+
+  Benennung                         Dornhalter             Auftrag                26-111
+
+
+  Merkmal                                        Nennmaß             Toleranz      Messmittel
+
+  Position Aufnahmebohrung X                     0,000               ± 0,025       KMG 1
+
+  Position Aufnahmebohrung Y                     0,000               ± 0,025       KMG 1
+
+  Durchmesser Aufnahmebohrung                    Ø 60 H7             +0,030 / 0    KMG 1
+
+
+ Teil vor dem Messen vier Stunden im Messraum lagern, 20 °C.
+
+
+
+
+ExtruRhein GmbH   Formular F-52   Seite 1
+################ ./Engineering/Messplan_DH-3367.pdf   (pages: 1, created:     Fri Oct 16 20:06:00 2026 +07)
+ Messplan DH-3367
+
+  Benennung                         Dornhalter             Auftrag                26-111
+
+
+  Merkmal                                        Nennmaß             Toleranz      Messmittel
+
+  Position Aufnahmebohrung X                     0,000               ± 0,025       KMG 1
+
+  Position Aufnahmebohrung Y                     0,000               ± 0,025       KMG 1
+
+  Durchmesser Aufnahmebohrung                    Ø 60 H7             +0,030 / 0    KMG 1
+
+
+ Teil vor dem Messen vier Stunden im Messraum lagern, 20 °C.
+
+
+
+
+ExtruRhein GmbH   Formular F-52   Seite 1
+################ ./Engineering/Messplan_DH-3368.pdf   (pages: 1, created:     Thu Oct 22 20:05:00 2026 +07)
+ Messplan DH-3368
+
+  Benennung                         Dornhalter             Auftrag                26-112
+
+
+  Merkmal                                        Nennmaß             Toleranz      Messmittel
+
+  Position Aufnahmebohrung X                     0,000               ± 0,025       KMG 1
+
+  Position Aufnahmebohrung Y                     0,000               ± 0,025       KMG 1
+
+  Durchmesser Aufnahmebohrung                    Ø 60 H7             +0,030 / 0    KMG 1
+
+
+ Teil vor dem Messen vier Stunden im Messraum lagern, 20 °C.
+
+
+
+
+ExtruRhein GmbH   Formular F-52   Seite 1
+################ ./Engineering/Messplan_DH-3370.pdf   (pages: 1, created:     Thu Oct 22 20:06:00 2026 +07)
+ Messplan DH-3370
+
+  Benennung                         Dornhalter             Auftrag                26-112
+
+
+  Merkmal                                        Nennmaß             Toleranz      Messmittel
+
+  Position Aufnahmebohrung X                     0,000               ± 0,025       KMG 1
+
+  Position Aufnahmebohrung Y                     0,000               ± 0,025       KMG 1
+
+  Durchmesser Aufnahmebohrung                    Ø 60 H7             +0,030 / 0    KMG 1
+
+
+ Teil vor dem Messen vier Stunden im Messraum lagern, 20 °C.
+
+
+
+
+ExtruRhein GmbH   Formular F-52   Seite 1
+################ ./Engineering/Messplan_WK-4486.pdf   (pages: 1, created:     Fri Oct 16 20:04:00 2026 +07)
+ Messplan WK-4486
+
+  Benennung                         Werkzeugkopf             Auftrag                26-111
+
+
+  Merkmal                                          Nennmaß             Toleranz      Messmittel
+
+  Position Aufnahmebohrung X                       0,000               ± 0,025       KMG 1
+
+  Position Aufnahmebohrung Y                       0,000               ± 0,025       KMG 1
+
+  Durchmesser Aufnahmebohrung                      Ø 60 H7             +0,030 / 0    KMG 1
+
+
+ Teil vor dem Messen vier Stunden im Messraum lagern, 20 °C.
+
+
+
+
+ExtruRhein GmbH   Formular F-52   Seite 1
+################ ./Engineering/Messplan_WK-4488.pdf   (pages: 1, created:     Thu Oct 22 20:04:00 2026 +07)
+ Messplan WK-4488
+
+  Benennung                         Werkzeugkopf             Auftrag                26-112
+
+
+  Merkmal                                          Nennmaß             Toleranz      Messmittel
+
+  Position Aufnahmebohrung X                       0,000               ± 0,025       KMG 1
+
+  Position Aufnahmebohrung Y                       0,000               ± 0,025       KMG 1
+
+  Durchmesser Aufnahmebohrung                      Ø 60 H7             +0,030 / 0    KMG 1
+
+
+ Teil vor dem Messen vier Stunden im Messraum lagern, 20 °C.
+
+
+
+
+ExtruRhein GmbH   Formular F-52   Seite 1
+################ ./Engineering/WK-4486.pdf   (pages: 1, created:     Fri Oct 16 18:12:00 2026 +07)
+                                                                    210
+
+
+
+
+                                                                                       Ø 420
+                           8 x M16, gleichmäßig verteilt   Aufnahmebohrung Ø 60 H7
+                                                           Position in X und Y ± 0,025, Messplan beachten
+
+
+
+
+                                                                                                            Benennung           Werkzeugkopf
+                                                                                                            Zeichnung           WK-4486
+                                                                                                            Auftrag             26-111
+                                                                                                            Werkstoff           1.2311 vergütet
+                                                                                                            Allgemeintoleranz   ISO 2768 mK
+                                                                                                            Rev / Datum         A / 16.10.2026
+                                                                                                            Maßstab             ohne
+Vereinfachte Darstellung                                                                                    Firma               ExtruRhein GmbH
+################ ./Engineering/WK-4488.pdf   (pages: 1, created:     Thu Oct 22 18:12:00 2026 +07)
+                                                                    250
+
+
+
+
+                                                                                       Ø 500
+                           8 x M16, gleichmäßig verteilt   Aufnahmebohrung Ø 60 H7
+                                                           Position in X und Y ± 0,025, Messplan beachten
+
+
+
+
+                                                                                                            Benennung           Werkzeugkopf
+                                                                                                            Zeichnung           WK-4488
+                                                                                                            Auftrag             26-112
+                                                                                                            Werkstoff           1.2311 vergütet
+                                                                                                            Allgemeintoleranz   ISO 2768 mK
+                                                                                                            Rev / Datum         A / 22.10.2026
+                                                                                                            Maßstab             ohne
+Vereinfachte Darstellung                                                                                    Firma               ExtruRhein GmbH
+################ ./Factory management/Shopfloor_KW47.pdf   (pages: 1, created:     Fri Nov 20 19:30:00 2026 +07)
+            Shopfloor-Runde KW 47, Freitag 20.11.2026
+ Thema                              Stand
+
+ Versand                            26-107 am 17.11. raus
+
+ In Montage und Test                26-108, 26-109, 26-110
+
+ Nächste Linie 26-111               14 von 15 Teilen da, es fehlt WK-4486 (gesperrt)
+
+ Gesperrte Teile                    3
+
+ Aufgabe                            Ursache Bohrungslage BAZ3 klären (Qualität)
+
+
+Zahlen von Hand aus FLS und den Listen der Abteilungen übernommen.
+################ ./Maintenance/BAZ1_Betriebsanleitung_Kap9_Auszug.pdf   (pages: 1, created:     Tue May  8 05:00:00 2012 +07)
+        Portalfräsmaschine, Betriebsanleitung (Auszug)
+Kapitel 9: Meldungen
+ Nr.      Art         Text                                              Abhilfe
+
+ 2108     Hinweis     Werkzeugstandzeit abgelaufen                      Werkzeug wechseln
+
+ 3204     Hinweis     Späneförderer Füllstand                           Behälter leeren
+
+ 3207     Hinweis     Kühlschmierstoff Füllstand Haupttank              nachfüllen
+
+ 3310     Hinweis     Schmierstoff Führungen nachfüllen                 Öl CGLP 68
+
+ 4417     Störung     Werkstückspannung nicht bestätigt, Vorschub gesperrt Spanndruck prüfen (120 bis 140
+                                                                        bar). Näherungsschalter der
+                                                                        Spannung prüfen, bei Bedarf
+                                                                        tauschen. Bleibt die Störung,
+                                                                        Service rufen.
+ 5110     Hinweis     Tür Beladeplatz offen                             schließen
+
+
+9.1 Der Vorschub bleibt gesperrt, solange die Spannung nicht bestätigt ist. Die Sperre schützt den Bediener.
+Sie darf nicht überbrückt werden.
+################ ./Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf   (pages: 2, created:     Tue Mar 14 06:00:00 2017 +07)
+         Bearbeitungszentrum 5-Achs, Betriebsanleitung
+                           (Auszug)
+Kapitel 5: Zentralschmierung der Führungen
+5.1 Die Führungen werden taktweise mit Gleitbahnöl versorgt. Verbrauch etwa 0,8 l je 100 Betriebsstunden.
+Bei Meldung 3310 nachfüllen. Leitungen jährlich auf Dichtheit prüfen.
+ Kenngröße                                             Wert
+
+ Öl                                                    CGLP 68
+
+ Behälter                                              4l
+
+ Druck                                                 25 bis 30 bar
+
+ Taktzeit                                              8 min
+
+
+Kapitel 6: Späneförderer und Kühlschmierstoff
+6.1 Bei Meldung 3204 Behälter leeren. 6.2 Kühlschmierstoff im Haupttank wöchentlich prüfen, Konzentration
+7 bis 9 %, pH 8,8 bis 9,4. Der Haupttank versorgt nur die Zerspanung und ist vom Kreislauf der
+Spindelkühlung getrennt.
+ Nr.         Art             Text
+
+ 3204        Hinweis         Späneförderer Füllstand
+
+ 3207        Hinweis         Kühlschmierstoff Füllstand Haupttank
+
+ 3310        Hinweis         Schmierstoff Führungen nachfüllen
+
+ 5110        Hinweis         Tür Beladeplatz offen
+
+ 5204        Hinweis         Palette nicht verriegelt, Vorgang wiederholt
+
+ 6002        Warnung         Werkzeugstandzeit abgelaufen
+Kapitel 7: Spindelkühlung
+7.1 Der Spindelkopf wird über ein geschlossenes Kühlaggregat temperiert. Der Kreislauf enthält ein
+Filterelement im Rücklauf. Eine Differenzdruckanzeige sitzt am Filtergehäuse, sie ist nicht mit der Steuerung
+verbunden.
+ Kenngröße                                                 Wert
+
+ Durchfluss für volle Kompensationsgenauigkeit             20 bis 24 l/min
+
+ Kleinster Durchfluss für die Kompensation                 16 l/min (darunter Meldung 7041)
+
+ Abschaltgrenze                                            8 l/min (Meldung 7042, Maschine stoppt)
+
+ Vorlauftemperatur                                         20 °C ± 0,5
+
+ Filterelement                                             25 µm, Wechsel jährlich
+
+
+7.2 Thermische Kompensation: Die Steuerung gleicht die thermische Verlagerung des auskragenden
+Spindelkopfs in Y über ein Kennfeld aus Drehzahl und Laufzeit aus. Die gemessene Kopftemperatur geht
+nicht ein. Z wird mit dem Werkstücktaster vor dem Schlichten neu gesetzt.
+
+7.3 Meldungen
+ Nr.         Art                  Text
+
+ 7041        Hinweis              Durchfluss Spindelkühlung niedrig. Selbstquittierend.
+
+ 7042        Störung              Durchfluss Spindelkühlung unter Abschaltgrenze
+
+
+Anhang C: Signalliste Protokollausgabe
+ Kanal             Signal                                                                 Einheit
+
+ AI_016            Spindeldrehzahl                                                        1/min
+
+ AI_017            Spindellast                                                            %
+
+ AI_018            Temperatur Spindelkopf                                                 °C
+
+ AI_021            Temperatur Vorlauf Spindelkühlung                                      °C
+
+ AI_022            Durchfluss Spindelkühlung                                              l/min
+
+ ST                1 = bereit, 2 = Programm läuft, 9 = Service                            -
+
+
+Die Uhr des Maschinen-PC wird im Servicemenü durch den Hersteller gestellt.
+################ ./Quality/Qualitaetsrunde_KW47.pdf   (pages: 2, created:     Tue Nov 17 15:20:00 2026 +07)
+                                  Qualitätsrunde KW 47, Dienstag 17.11.2026, 10 Uhr
+Bohrungslage BAZ3: Werkzeugköpfe und Dornhalter
+Erstmessungen seit 02.11., grau = i.O., rot = n.i.O.
+                                                       20
+     20
+
+
+
+     15
+
+
+
+     10
+
+
+                                          5
+      5
+                      3                                                     3
+
+
+      0
+                          Charge S-2588                     Charge S-2611
+Stand und nächste Schritte
+• Teile außer Toleranz seit 09.11., Fehlerbild ähnlich 2024 (8D-2024-017).
+• 8 von 31 Neuteilen n.i.O., davon 6 in der Spätschicht fertig geworden, 2 in der Frühschicht.
+• Neuer Kollege seit 09.11. allein an der Maschine, Einweisung prüfen.
+• Härte Charge S-2611 laut Lieferant in Ordnung, Sperre seit gestern aufgehoben.
+• Reklamation Kunde: keine, gesperrte Teile sind alle noch im Haus.
+Nächste Runde: Dienstag 24.11.2026
+################ 8D
+8D-Report 8D-2024-017
+Bauteil: Werkzeugkopf, Position Aufnahmebohrung außer Toleranz (4 Teile). Zeitraum: April bis Mai 2024. Maschine: BAZ3.
+D1 Team
+Qualität, Fertigung Mechanik, Einkauf, Messraum
+D2 Problem
+Bohrungslage streut in X und Y, bis 0,041 mm. Früh- und Spätschicht gleichermaßen betroffen.
+D3 Sofortmaßnahme
+Charge S-2307 gesperrt.
+D4 Ursache
+Harte Stellen im Schmiederohling 1.2311. Härte Charge S-2307 zwischen 281 und 352 HB (Spezifikation 280 bis 325 HB). Werkzeug wurde abgedrängt, Werkzeugverschleiß deutlich erhöht.
+D5 Abstellmaßnahme
+Lieferant prüft Härte je Schmelze und legt die Werte dem Zeugnis 3.1 bei.
+D6 Einführung
+ab Lieferung Juni 2024
+D7 Vorbeugung
+Wareneingang prüft Härte an 3 Stück je Charge.
+D8 Abschluss
+03.06.2024
+HEADER: ['']
+FOOTER: ['']

@@ -1,0 +1,34 @@
+tray change in minutes (Fertig -> next Start)
+   LASER1     before: n 187 median 5.15 min 4.40 max 6.38 | with break: n 3 31.5-34.1 || since Mon 17:05: n 20 median 9.39 min 8.95 max 10.00 | with break: [39.0]
+              extra per change: median 4.24 min, mean 4.24 min, sum 85 min over 20 changes
+   KANT2      before: n 193 median 5.70 min 4.82 max 7.12 | with break: n 1 34.0-34.0 || since Mon 17:05: n 23 median 9.88 min 9.33 max 11.73 | with break: []
+              extra per change: median 4.18 min, mean 4.32 min, sum 99 min over 23 changes
+   SCHWEISS1  before: n 194 median 5.72 min 5.03 max 7.33 | with break: n 3 32.9-35.5 || since Mon 17:05: n 22 median 9.75 min 9.27 max 11.40 | with break: []
+              extra per change: median 4.03 min, mean 4.18 min, sum 92 min over 22 changes
+   all three machines: 65 changes without a break, 276 extra minutes of waiting = 4.6 machine hours since Monday 17:05
+
+FLS outage itself: machine finished -> next start
+   LASER1     15:44:13 -> 15:49:47 = 6 min, normal 5.2 min
+   LASER1     16:10:22 -> 17:16:20 = 66 min, normal 5.2 min
+   KANT2      15:46:21 -> 17:15:46 = 89 min, normal 5.7 min
+   SCHWEISS1  16:03:29 -> 17:17:54 = 74 min, normal 5.7 min
+
+finished trays per station, same hours, 06:00 - 13:25
+   LASER1 {'Mon 16.11.': 15, 'Tue 17.11.': 16, 'Wed 18.11.': 15, 'Thu 19.11.': 17, 'Fri 20.11.': 16, 'Mon 23.11.': 16, 'Tue 24.11.': 13}
+   KANT2 {'Mon 16.11.': 15, 'Tue 17.11.': 16, 'Wed 18.11.': 16, 'Thu 19.11.': 16, 'Fri 20.11.': 16, 'Mon 23.11.': 17, 'Tue 24.11.': 15}
+   SCHWEISS1 {'Mon 16.11.': 16, 'Tue 17.11.': 16, 'Wed 18.11.': 16, 'Thu 19.11.': 17, 'Fri 20.11.': 16, 'Mon 23.11.': 17, 'Tue 24.11.': 14}
+   all {'Mon 16.11.': 46, 'Tue 17.11.': 48, 'Wed 18.11.': 47, 'Thu 19.11.': 50, 'Fri 20.11.': 48, 'Mon 23.11.': 50, 'Tue 24.11.': 42}
+
+finished trays 06:00-22:00 per day
+   Mon 16.11. {'LASER1': 33, 'KANT2': 34, 'SCHWEISS1': 35} sum 102
+   Tue 17.11. {'LASER1': 34, 'KANT2': 35, 'SCHWEISS1': 36} sum 105
+   Wed 18.11. {'LASER1': 33, 'KANT2': 35, 'SCHWEISS1': 35} sum 103
+   Thu 19.11. {'LASER1': 35, 'KANT2': 35, 'SCHWEISS1': 36} sum 106
+   Fri 20.11. {'LASER1': 35, 'KANT2': 35, 'SCHWEISS1': 35} sum 105
+   Mon 23.11. {'LASER1': 31, 'KANT2': 31, 'SCHWEISS1': 31} sum 93
+   Tue 24.11. {'LASER1': 14, 'KANT2': 15, 'SCHWEISS1': 14} sum 43
+
+machining time (Start -> Fertig) before/after, minutes: did the machines themselves change?
+   LASER1     before n 187 median 21.4 (16.9-53.8) | after n 21 median 21.9 (17.3-46.8)
+   KANT2      before n 193 median 20.0 (16.1-52.4) | after n 22 median 18.9 (16.2-50.4)
+   SCHWEISS1  before n 196 median 19.8 (15.0-52.5) | after n 21 median 21.2 (15.1-51.9)

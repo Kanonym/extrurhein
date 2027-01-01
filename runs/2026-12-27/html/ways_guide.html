@@ -1,19 +1,27 @@
 <p>One type of fault, one folder, one person in charge. The small way to bring an AI into a plant: no project, no connection to SAP, no programming. First you try it with our invented factory. Then you build the same folder for your own.</p>
 <ul>
-<li><strong><code>start/ExtruRhein_one_fault.zip</code></strong> the folder, filled: 158 files about one hole in the wrong place</li>
+<li><strong><code>start/ExtruRhein_one_fault.zip</code></strong> the folder, filled: 158 files about one hole in the wrong place. 144 belong to the open case, 6 to an old one, 8 are notes</li>
 <li><strong><code>start/One_fault_empty.zip</code></strong> the same folder, empty, for your own plant</li>
 <li><strong><a target="_blank" rel="noopener" href="https://kanonym.github.io/extrurhein/viewer/factory/two_ways.html">Two ways to start</a></strong> the usual way and this one side by side, in seven pictures</li>
 </ul>
 <p>!Left the usual way: a heap of 613 files, and some that matter are missing. Right one fault first: 144 files of nine kinds in a box, all on a list.</p>
 <h5>Set up Claude, once</h5>
 <ol>
-<li><strong>A paid Claude plan.</strong> For your own files later: the plan your IT allows.</li>
+<li><strong>A paid Claude plan.</strong> Anthropic writes &quot;paid plans&quot; on <a target="_blank" rel="noopener" href="https://claude.com/solutions/manufacturing">one page</a> and &quot;Team or Enterprise&quot; on <a target="_blank" rel="noopener" href="https://www.claude.com/resources/articles/claude-for-manufacturing">another</a>. If you cannot find the plugin, that may be why. On 28 December 2026 a seat on the Team plan cost 25 dollars a month, 20 if paid for a year, at least two seats (<a target="_blank" rel="noopener" href="https://claude.com/pricing">prices</a>). The hours of your people come on top.</li>
 <li><strong>Claude Desktop</strong>, the app for Mac or Windows. It opens a folder on your computer. The browser works too, there you attach a zip.</li>
-<li><strong>The plugin.</strong> In Claude open <strong>Plugins</strong>, search for <strong>Claude for Manufacturing</strong>, press <strong>Add</strong>. On a company account an admin may have to allow it. (For Claude Code see step 1 of RUN_IT.md.)</li>
+<li><strong>The plugin.</strong> In Claude open <strong>Plugins</strong>, search for <strong>Claude for Manufacturing</strong>, press <strong>Add</strong>. On a company account an admin may have to allow it. (For Claude Code see step 1 of <a target="_blank" rel="noopener" href="https://github.com/Kanonym/extrurhein/blob/main/RUN_IT.md">the long guide</a>.)</li>
 </ol>
 <p>That is all. No connection to SAP or a machine. The plugin works with exported lists, and those lie in the folder.</p>
 <h5>A. Try it with our factory</h5>
-<p>About an hour, mostly waiting. Nothing of your own goes in.</p>
+<p>In this folder every file is already there. In a real plant that is the long part, as in the story of the lift.</p>
+<p>About an hour, mostly waiting. Nothing of your own goes in. The files are fetched, sorted and logged already. In your own plant that is the longest part.</p>
+<p>You may know the cause from our pages. Claude does not: nothing in the folder names it.</p>
+<p><strong>Something smaller first?</strong> Take the lift from the start page (<a target="_blank" rel="noopener" href="https://kanonym.github.io/extrurhein/viewer/factory/index.html#lift">watch it there</a>): unzip <code>The_lift.zip</code>, 22 files, open the folder as in step 2 and type one question:</p>
+<blockquote>
+<p>Today is Tuesday, 24 November 2026, 13:40. The lift stands still again and again since yesterday. Green lamp, no alarm, the tray is there. In this folder is everything I could get. Why does it wait? Please answer in at most 80 words, everything else can go into a document.</p>
+</blockquote>
+<p>What Claude answered us, with the plugin and without: <a target="_blank" rel="noopener" href="https://github.com/Kanonym/extrurhein/tree/main/runs/2026-12-28_lift"><code>runs/2026-12-28_lift</code></a>. Five more folders with ten to 146 files, each with one question, lie in <a target="_blank" rel="noopener" href="https://github.com/Kanonym/extrurhein/tree/main/start"><code>start</code></a>.</p>
+<p><strong>The fault with the hole:</strong></p>
 <ol>
 <li>Download <code>ExtruRhein_one_fault.zip</code> and unzip it.</li>
 <li>Claude Desktop: new chat, <strong>+</strong>, <strong>Add folder</strong>, choose <code>ExtruRhein_one_fault</code>. In the browser: attach the zip to a new chat.</li>
@@ -27,91 +35,86 @@
 <p>Hard spots in steel lot S-2307, 281 to 352 HB, allowed are 280 to 325. They pushed the tool aside. So the holes were off in all directions, in both shifts, and only with this lot.</p>
 </details>
 <p><strong>Then the open case.</strong> Our run: 16 minutes.</p>
+<details><summary>Open this when you have the first answer. It names the cause from 2024</summary>
 <blockquote>
 <p>Yes, that is what we found in 2024: hard spots in lot S-2307, and the tool was pushed aside. Now the open case, 3_Data/Open_case_2026. What is the cause, what speaks for it and against it, and what should somebody check first at the machine? Say what is not proven. One page, please, and save it in 5_Answers.</p>
 </blockquote>
+</details>
+<p>If it did not find the old cause, say so: &quot;No, it was hard spots in one steel lot. Which file would have shown you that?&quot; Then go on.</p>
 <p><strong>Then what somebody found at the machine.</strong> Our run: 5 minutes.</p>
-<details><summary>Open this when you have the answer. It gives the solution away</summary>
+<details><summary>Open this when you have the second answer. It gives the solution away</summary>
 <blockquote>
 <p>Kö from Maintenance has looked, at 15:10. With the machine running, the gauge is at its upper end. Then, with the unit off, locked and without pressure, he read the type: FLT-4711-10, 10 µm. WK-4639 is stopped. The two parts are measured: DH-3370 is at 0.011 mm and WK-4488 at 0.015 mm, both good. Purchasing says the 25 µm filter comes in January, they are asking the maker for one sooner. Until then we cut these holes first thing in the morning. Please enter the check in 5_Check.md and write 6_Cause.md, one page for whoever has this fault next. Keep it short.</p>
 </blockquote>
 </details>
+<p>The facts in it come from our simulation, so they hold for your run too. It names three parts, also if your Claude did not speak of them.</p>
 <p>Our three answers and what we typed, word for word: <code>runs/2026-12-27/ways/one_fault</code>. (Message 2 is a sentence shorter here.) Yours will read differently. That is normal.</p>
 <h5>B. Build the folder for your own plant</h5>
-<p>Unzip <code>One_fault_empty.zip</code>. Every step fills one part of it.</p>
+<p>Unzip <code>One_fault_empty.zip</code>. It holds two folders: <code>For_you</code> with the texts to send, and <code>One_fault</code>, the one you open in Claude. The steps fill it. The files that end in .md are plain text: open them with the editor of your computer.</p>
 <table>
 <tr>
 <td></td>
 <td>Step</td>
-<td>Where it goes</td>
 <td>Who</td>
 <td>Time</td>
 </tr>
 <tr>
 <td>1</td>
-<td><strong>Decide.</strong> Six things at one table: who is in charge, how many hours, what may go in and what stays out, which fault first, what the works council says, when management looks at it. And one question to IT: which AI program, on which plan, and where do our files go?</td>
-<td><code>1_Decisions.md</code></td>
+<td><strong>Decide.</strong> Six things at one table: who is in charge, how many hours, what may go in and what stays out, which fault first, what the works council says, when management looks at it. And one question to IT: which AI program, on which plan, and where do our files go? (<code>1_Decisions.md</code>)</td>
 <td>management</td>
 <td>an hour, then days or weeks until IT and the works council have answered</td>
 </tr>
 <tr>
 <td>2</td>
-<td><strong>Describe the fault.</strong> What is wrong, by how much, where it is found</td>
-<td><code>2_Fault.md</code></td>
+<td><strong>Describe the fault.</strong> What is wrong, by how much, where it is found (<code>2_Fault.md</code>)</td>
 <td>the person in charge</td>
 <td>an hour</td>
 </tr>
 <tr>
 <td>3</td>
-<td><strong>Ask four people</strong>, ten minutes each: the operator, Maintenance, IT, whoever measures. The one who knows is often not the one who should</td>
-<td><code>4_People.md</code></td>
+<td><strong>Ask four people</strong>, ten minutes each: the operator, Maintenance, IT, whoever measures. The one who knows is often not the one who should (<code>4_People.md</code>)</td>
 <td>the person in charge</td>
 <td>an hour</td>
 </tr>
 <tr>
 <td>4</td>
-<td><strong>Fetch the files, log each one.</strong> Copies only</td>
-<td><code>3_Data</code>, <code>DATA_LOG.csv</code></td>
+<td><strong>Fetch the files, and note how they fit together.</strong> Copies only. For each: who gave it, whose clock, which number stands for the part (<code>3_Data</code>, <code>DATA_LOG.csv</code>)</td>
 <td>the person in charge, with IT</td>
 <td>days</td>
 </tr>
 <tr>
 <td>5</td>
-<td><strong>The old case first.</strong> Keep the report with the cause out of the folder. Take out the test that proved it, too. Then compare</td>
-<td><code>5_Answers</code></td>
+<td><strong>The old case first.</strong> Keep the report with the cause out of the folder. Take out the test that proved it, too. Then compare (<code>5_Answers</code>)</td>
 <td>the person in charge</td>
 <td>an hour</td>
 </tr>
 <tr>
 <td>6</td>
-<td><strong>The open case.</strong> Same question</td>
-<td><code>5_Answers</code></td>
+<td><strong>The open case.</strong> Same question (<code>5_Answers</code>)</td>
 <td>the person in charge</td>
 <td>an hour</td>
 </tr>
 <tr>
 <td>7</td>
-<td><strong>Look at the machine.</strong> One check, the cheapest on the list</td>
-<td><code>5_Check.md</code></td>
+<td><strong>Look at the machine.</strong> One check, the cheapest on the list. The machine stands still for it (<code>5_Check.md</code>)</td>
 <td>Maintenance</td>
-<td></td>
+<td>half an hour</td>
 </tr>
 <tr>
 <td>8</td>
-<td><strong>Write one page, the same day.</strong> With the name of whoever knows it. Put it where the next shift looks</td>
-<td><code>6_Cause.md</code></td>
+<td><strong>Write one page, the same day.</strong> Put it where the next shift looks (<code>6_Cause.md</code>)</td>
 <td>the person in charge</td>
 <td>half an hour</td>
 </tr>
 <tr>
 <td>9</td>
 <td><strong>Show it to management.</strong> Then the next case</td>
-<td></td>
 <td>the person in charge</td>
 <td>half an hour</td>
 </tr>
 </table>
-<p>The times are our estimate, not measured. The three messages to Claude lie in the folder, with blanks to fill: <code>MESSAGES.md</code>.</p>
+<p>The times are our estimate, not measured. Steps 2 and 3 need nobody's yes, so do them while IT and the works council still decide. <strong>If one of the four people names the cause, look there and stop.</strong> In our own case the machine had reported too little cooling water 30 times in one week, and a look at the filter takes half an hour.</p>
+<p>The three messages to Claude have blanks to fill: <code>For_you/MESSAGES.md</code>.</p>
 <h6>Why decide first?</h6>
 <p>In our story the factory manager asked five departments for files about this very fault. Two days later he had none.</p>
 <table>
@@ -146,6 +149,33 @@
 <td>Said by the boss: we look for causes, not for culprits</td>
 </tr>
 </table>
+<h6>What to write to the departments</h6>
+<p>The text also lies in the empty folder, <code>For_you/ASK_FOR_FILES.md</code>.</p>
+<blockquote>
+<p>We want to find the cause of one fault: [the fault in one sentence]. We look for causes, not for culprits. [Name] is in charge.</p>
+<p>We use an AI program for it, Claude by Anthropic. IT agreed on [date], the works council has seen the list of files on [date].</p>
+<p>From you we need [file], from [three weeks before the first bad part] to today. Excel, CSV or PDF, as it comes out of the system; a photo of a page is fine too. Please leave date, time and the job number or part number in it. Please delete columns with names or staff numbers, and change nothing else.</p>
+<p>Two questions: whose clock is the time from, the machine's or the office's? And do others use another number for the same part or job?</p>
+<p>You see what we write about your area before anybody else does. If you cannot save the file yourself, tell us. By [day], please.</p>
+</blockquote>
+<ul>
+<li><strong>The job number is missing:</strong> ask for part number and day. In our test 32 of 128 measuring reports had none. Claude matched them by the drawing number.</li>
+<li><strong>The machine's log:</strong> time, part or program, temperatures, flows, loads, messages. One line a minute is plenty. <strong>Save it today:</strong> many machines overwrite it after a while.</li>
+<li><strong>There is only a list of alarms:</strong> take it. In our case that list alone named the problem.</li>
+<li><strong>There is no log at all:</strong> ask the maker for an export. Or write down for two weeks by hand: time, part, temperature, every stop.</li>
+<li><strong>You do not know which file matters:</strong> nobody does at first. In our case the answer lay in a mail to Maintenance that nobody had asked for. So ask Claude what it is missing, and ask again.</li>
+<li><strong>Somebody says no:</strong> ask what has to change for a yes, and write that down.</li>
+</ul>
+<h6>What IT and the works council will ask</h6>
+<ul>
+<li><strong>Which program?</strong> Claude, with the plugin Claude for Manufacturing. Both by Anthropic.</li>
+<li><strong>Where do the files go?</strong> To Anthropic. On the Team and Enterprise plans it does not train its models with them <a target="_blank" rel="noopener" href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">by default</a>. On personal plans <a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/data-usage">a setting decides</a>. Where the files are stored and for how long stands in the contract. Read it before the first copy.</li>
+<li><strong>Which files?</strong> Show them the list, <code>DATA_LOG.csv</code>, before you copy.</li>
+<li><strong>Does anybody compare people?</strong> You decide not to: no job times with staff numbers, no columns with names. But Claude checks every suspicion it finds in the files. In our runs it also checked &quot;the new colleague&quot;, and cleared him. Say so beforehand.</li>
+<li><strong>Drawings of customers?</strong> Leave them out until you have read the contract with the customer. Our folder holds none.</li>
+<li><strong>No IT department, no works council?</strong> Then whoever looks after your computers checks the plan, and you tell your people which files go in.</li>
+<li><strong>Can it change something at the machine or in SAP?</strong> Not in this way. It reads copies in a folder.</li>
+</ul>
 <h6>Which fault first?</h6>
 <p>One with four yeses:</p>
 <ul>
@@ -212,13 +242,14 @@
 <h6>Five rules for the folder</h6>
 <ol>
 <li><strong>What the AI must not read does not go in.</strong> A rule in a text is not a lock. In our tests with the whole company the AI opened 175 private mails and the job times with staff numbers. Once it did not even say so.</li>
-<li><strong>No names where you can avoid them.</strong> Show the works council the list of files before you copy.</li>
-<li><strong>Compare the clocks.</strong> Find one event that stands in two systems. Our CNC 3 is an hour and seven minutes fast.</li>
+<li><strong>As few names as possible.</strong> Delete the columns. Our measuring reports still carry the initials of the person who measured, and the log of the files says so. The name of whoever knows the fix belongs on the last page, if he agrees.</li>
+<li><strong>Compare the clocks.</strong> Find one event that stands in two systems. Our CNC 3 has been 67 minutes fast since 25 October. Nobody had set it back to winter time.</li>
 <li><strong>Do not give the answer away.</strong> In our first folder a side remark did. The AI noticed it and said so.</li>
 <li><strong>Never the originals.</strong> Copies, and a line in the log for each.</li>
 </ol>
 <h6>If the AI is wrong</h6>
 <ul>
+<li><strong>The files of the old case are gone:</strong> take a younger case, even a small one. Without any test, treat every answer as a guess until somebody has looked at the machine.</li>
 <li><strong>It misses the old case:</strong> ask which file it is missing. Add that one, ask again.</li>
 <li><strong>The check at the machine says no:</strong> enter that in <code>5_Check.md</code> and ask for the next cause on the list.</li>
 <li><strong>After two misses, stop.</strong> Either your files do not hold the answer, or this AI cannot find it. That is a result too, and worth a page.</li>
@@ -297,14 +328,16 @@
 <li><em>The trust.</em> A long, good answer, and nobody can say how good.</li>
 <li><em>The day after.</em> Seven things for four departments need somebody in charge.</li>
 </ul>
-<p><strong>So why start small?</strong> Not because the AI is better then. It got to the same cause as with every file, and later it was wrong about one part. But you have a tenth of the files to collect, nothing in the folder that must not be read, one test you can check, and a page at the end. After the check at the machine the AI also worked out that January may be too late for the right filter: the cooling gets weaker, and the machine could stop by itself before that.</p>
+<p><strong>The files decide, not the question.</strong> Without the machine's log and the stock list the AI did not find the cause. With them it did, with the broad question and with the narrow one.</p>
+<p><strong>So why start small?</strong> Not because the AI is better then. Later it was wrong about one part. But you have a tenth of the files to collect, nothing in the folder that must not be read, one test you can check, and a page at the end. After the check at the machine the AI also worked out that January may be too late for the right filter: the cooling gets weaker, and the machine could stop by itself before that.</p>
 <p>All answers in full: <code>runs/2026-12-27/ways</code>.</p>
 <h5>What is measured here, and what is not</h5>
 <p><strong>Measured:</strong> what the AI opened, how long it worked, what it wrote. One run each, so these are examples, not statistics.</p>
 <p><strong>Not measured:</strong></p>
 <ul>
+<li>How long a person would need with the same files. Nobody has tried.</li>
 <li>That all departments say yes to the small folder. We assumed it. In our own story five did not, two days before. This is the hard part.</li>
-<li>How long people need to collect the files.</li>
+<li>How long people need to collect the files. In the run about the holes Claude read and lined up the files in 5 minutes. Before that somebody had saved the lists from SAP, copied the files into one folder and explained the names in the machine's log. We never timed that part, because our program wrote the files.</li>
 <li>That firms often start the usual way, and that nobody follows up on the answer. That is experience, not a survey. We stopped after the first answer; the AI had offered to go on.</li>
 </ul>
 <p><strong>Not equal:</strong> only in the small way did we ask for one page. So do not compare the length of the answers.</p>

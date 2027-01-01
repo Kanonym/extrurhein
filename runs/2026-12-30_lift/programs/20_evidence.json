@@ -1,0 +1,373 @@
+[
+ {
+  "section": "Safety",
+  "statement": "Green means automatic mode.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "2.1",
+  "words": "grün: bereit, Automatik"
+ },
+ {
+  "section": "Safety",
+  "statement": "The only change of mode in today's log is to automatic, at 07:17 FLS time.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 125",
+  "words": "24.11.2026 07:13:03;BETRIEBSART;;;Automatik"
+ },
+ {
+  "section": "Safety",
+  "statement": "The light barrier was cleaned again this morning.",
+  "file": "Teams-Export_Schichtuebergabe_Blech.txt",
+  "where": "24.11.2026 08:41",
+  "words": "Instandhaltung findet nix. Lichtschranke noch mal geputzt"
+ },
+ {
+  "section": "Safety",
+  "statement": "The lift drove close to that time: start 08:38:40 in FLS time.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 237",
+  "words": "24.11.2026 08:34:30;FAHRT_START;ID=49541"
+ },
+ {
+  "section": "Safety",
+  "statement": "You noted the check of the mechanics with maintenance at 10:05.",
+  "file": "Notizen_Jens.md",
+  "where": "10:05",
+  "words": "Motor, Kette, Endschalter, Lichtschranken: alles in Ordnung."
+ },
+ {
+  "section": "Safety",
+  "statement": "The lift drove close to that time too: start 10:05:10 in FLS time.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 369",
+  "words": "24.11.2026 10:01:00;FAHRT_START;ID=49572"
+ },
+ {
+  "section": "Safety",
+  "statement": "Switching off and on changed nothing.",
+  "file": "Wartungsliste_2026_Lift.xlsx",
+  "where": "row 7",
+  "words": "Was gemacht: Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet; Bemerkung: keine Änderung"
+ },
+ {
+  "section": "The answer",
+  "statement": "Every order has a start time.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "3.1",
+  "words": "Der Auftragsrechner sendet Aufträge mit Quelle, Ziel, Ladungsträger und Startzeit."
+ },
+ {
+  "section": "The answer",
+  "statement": "The lift drives only when its own clock has reached the start time.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "3.2",
+  "words": "Ein Auftrag wird ausgeführt, wenn die Systemzeit die Startzeit erreicht hat, die Quelle belegt und das Ziel frei ist."
+ },
+ {
+  "section": "The answer",
+  "statement": "Last order before the swap, on the FLS clock.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 131",
+  "words": "TA-49355, Angenommen: 23.11.2026 15:37:58"
+ },
+ {
+  "section": "The answer",
+  "statement": "The same order on the lift's clock: no gap.",
+  "file": "LiftControl_20261123.log",
+  "where": "line 935",
+  "words": "23.11.2026 15:37:58;AUFTRAG_EIN;ID=49355"
+ },
+ {
+  "section": "The answer",
+  "statement": "First order after the swap, on the FLS clock.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 132",
+  "words": "TA-49356, Gesendet: 23.11.2026 17:05:42; Angenommen: 23.11.2026 17:05:42"
+ },
+ {
+  "section": "The answer",
+  "statement": "The same order on the lift's clock: 4:10 behind, and before the FLS sent it.",
+  "file": "LiftControl_20261123.log",
+  "where": "line 973",
+  "words": "23.11.2026 17:01:32;AUFTRAG_EIN;ID=49356"
+ },
+ {
+  "section": "The answer",
+  "statement": "The lift's PC was swapped on Monday.",
+  "file": "Servicebericht_20261123.pdf",
+  "where": "Arbeiten, 2",
+  "words": "PC getauscht, LiftControl 3.2 aufgespielt"
+ },
+ {
+  "section": "The answer",
+  "statement": "The clock was set by hand, by the hall clock.",
+  "file": "Servicebericht_20261123.pdf",
+  "where": "Arbeiten, 3",
+  "words": "Datum und Uhrzeit nach Hallenuhr eingestellt."
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "You saw the tray ready at 9:20. The lift came five minutes later.",
+  "file": "Notizen_Jens.md",
+  "where": "09:40",
+  "words": "Kassette 117 stand um 9:20 fertig da, der Lift daneben, Lampe grün. Nach fünf Minuten kam er."
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "Tray ready, on the laser's clock.",
+  "file": "LASER1_KW48.csv",
+  "where": "line 188",
+  "words": "24.11.2026 09:19:30;LASER1;117;Kassette ausgeschoben"
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "The same moment on the lift's clock.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 294",
+  "words": "24.11.2026 09:15:20;PLATZ_BELEGT;;LHM=0117;ST01"
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "Start time and end of the order in the FLS.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 226",
+  "words": "TA-49552, Start ab: 24.11.2026 09:20:00; Fertig gemeldet: 24.11.2026 09:25:05"
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "By its own clock the lift left exactly on time.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 298",
+  "words": "24.11.2026 09:20:00;FAHRT_START;ID=49552"
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "Tray gone, on the laser's clock.",
+  "file": "LASER1_KW48.csv",
+  "where": "line 189",
+  "words": "24.11.2026 09:24:36;LASER1;117;Platz frei"
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "The same moment on the lift's clock.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 300",
+  "words": "24.11.2026 09:20:26;PLATZ_FREI;;LHM=0117;ST01"
+ },
+ {
+  "section": "Tray 117 at 9:20",
+  "statement": "End of the order on the lift's clock.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 302",
+  "words": "24.11.2026 09:20:55;FERTIG;ID=49552"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "The shift suspected the update.",
+  "file": "Teams-Export_Schichtuebergabe_Blech.txt",
+  "where": "24.11.2026 08:43",
+  "words": "liegt das vielleicht am update von gestern abend?"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "You asked about it too.",
+  "file": "Notizen_Jens.md",
+  "where": "10:50",
+  "words": "Gestern Abend kam ein Update, 22:15. Kann es das sein?"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "The update came on Monday at 22:15.",
+  "file": "Aenderungen_FLS_2026.xlsx",
+  "where": "row 4",
+  "words": "Datum: 23.11.26; Uhrzeit: 22:15; Was: FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig; Neustart: ja, 22:31"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "The lift was slow before that, at 19:42.",
+  "file": "Teams-Export_Schichtuebergabe_Blech.txt",
+  "where": "23.11.2026 19:42",
+  "words": "Lift ist heut irgendwie träge, kantbank wartet dauernd"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "The first order after the swap was late already.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 132",
+  "words": "TA-49356, Start ab: 23.11.2026 17:06:30; Fertig gemeldet: 23.11.2026 17:11:30"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "An order after the update, on the FLS clock.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 271",
+  "words": "TA-49642, Angenommen: 24.11.2026 13:15:53"
+ },
+ {
+  "section": "Not the FLS update",
+  "statement": "The same order on the lift's clock: still 4:10 behind.",
+  "file": "LiftControl_20261124.log",
+  "where": "line 607",
+  "words": "24.11.2026 13:11:43;AUFTRAG_EIN;ID=49642"
+ },
+ {
+  "section": "Not the mechanics, not the connection, not the new colleague",
+  "statement": "The red lamp on 18 November was a crooked tray.",
+  "file": "Wartungsliste_2026_Lift.xlsx",
+  "where": "row 4",
+  "words": "Datum: 18.11.26; Was gemacht: Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet"
+ },
+ {
+  "section": "Not the mechanics, not the connection, not the new colleague",
+  "statement": "The weak light barrier on 19 November was cleaned.",
+  "file": "Wartungsliste_2026_Lift.xlsx",
+  "where": "row 5",
+  "words": "Datum: 19.11.26; Was gemacht: Lichtschranke am Laser schwach, Reflektor geputzt; Bemerkung: Signal wieder gut"
+ },
+ {
+  "section": "Not the mechanics, not the connection, not the new colleague",
+  "statement": "Maintenance found the mechanics in order today.",
+  "file": "Wartungsliste_2026_Lift.xlsx",
+  "where": "row 8",
+  "words": "Was gemacht: Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung; Bemerkung: Ursache nicht gefunden"
+ },
+ {
+  "section": "Not the mechanics, not the connection, not the new colleague",
+  "statement": "E-131 is the code for a lost connection. The log does not contain it.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "6",
+  "words": "E-131: Keine Verbindung zum Auftragsrechner"
+ },
+ {
+  "section": "Not the mechanics, not the connection, not the new colleague",
+  "statement": "A new colleague started at the laser on Monday.",
+  "file": "Teams-Export_Schichtuebergabe_Blech.txt",
+  "where": "20.11.2026 13:50",
+  "words": "ab Montag neuer Kollege am Laser, wird noch eingewiesen"
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "The lamp turns red only for a fault.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "2.1",
+  "words": "rot: Störung, siehe Kapitel 6"
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "An order before its start time counts as waiting.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "3.2",
+  "words": "Vorher hat er den Status \"wartet\"."
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "The FLS alarm comes after 10 minutes.",
+  "file": "Notizen_Jens.md",
+  "where": "10:50",
+  "words": "der kommt erst, wenn etwas 10 Minuten überfällig ist."
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "The test run was in manual mode.",
+  "file": "Servicebericht_20261123.pdf",
+  "where": "Arbeiten, 6",
+  "words": "Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund."
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "A manual trip has no order and no start time.",
+  "file": "LiftControl_20261123.log",
+  "where": "line 966",
+  "words": "23.11.2026 16:51:47;FAHRT_HAND;;;nach 1-01"
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "The manufacturer sees no late order.",
+  "file": "Notizen_Jens.md",
+  "where": "13:35",
+  "words": "keine Störung, alle Aufträge pünktlich."
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "Before the swap the lift got its time from srv-fls.",
+  "file": "Rechnerliste_Blech.xlsx",
+  "where": "row 6",
+  "words": "Platz: LIFT; Aufgestellt: 2021; Zeit von: srv-fls"
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "That list is from 2 November, before the swap.",
+  "file": "Rechnerliste_Blech.xlsx",
+  "where": "row 7",
+  "words": "Stand: 02.11.2026"
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "On a new LiftControl the time sync is off.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "8.4",
+  "words": "Option: Abgleich mit einem Zeitserver des Betreibers, ab Werk ausgeschaltet."
+ },
+ {
+  "section": "Why nobody saw the cause",
+  "statement": "The service report names what was loaded back. The time sync is not in it.",
+  "file": "Servicebericht_20261123.pdf",
+  "where": "Arbeiten, 2",
+  "words": "Fächer, Fahrwege und Protokolle zurückgeladen."
+ },
+ {
+  "section": "What to do now",
+  "statement": "This order was still open in the 13:30 list.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 268",
+  "words": "TA-49636, Start ab: 24.11.2026 13:25:30; Fertig gemeldet: (empty)"
+ },
+ {
+  "section": "What to do now",
+  "statement": "This one too.",
+  "file": "Transportauftraege_KW48.csv",
+  "where": "line 269",
+  "words": "TA-49637, Start ab: 24.11.2026 13:28:00; Fertig gemeldet: (empty)"
+ },
+ {
+  "section": "What to do now",
+  "statement": "Only the manufacturer has the password.",
+  "file": "Notizen_Jens.md",
+  "where": "11:30",
+  "words": "Passwort hat nur der Hersteller."
+ },
+ {
+  "section": "What to do now",
+  "statement": "His technician was nearby at 11:30.",
+  "file": "Notizen_Jens.md",
+  "where": "11:30",
+  "words": "Sein Techniker ist in der Nähe"
+ },
+ {
+  "section": "What to do now",
+  "statement": "Yellow means manual or service mode.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "2.1",
+  "words": "gelb: Handbetrieb oder Service"
+ },
+ {
+  "section": "What to do now",
+  "statement": "The clock is set on the lift's PC.",
+  "file": "Handbuch_LiftControl_Auszug.pdf",
+  "where": "8.4",
+  "words": "Die Systemzeit wird am Steuerungs-PC eingestellt."
+ },
+ {
+  "section": "What to do now",
+  "statement": "The FLS and the three stations get their time from the time server.",
+  "file": "Rechnerliste_Blech.xlsx",
+  "where": "rows 2 to 5",
+  "words": "Server, LASER1, KANT2, SCHWEISS1: Zeit von: Zeitserver"
+ },
+ {
+  "section": "What to do now",
+  "statement": "Only the connection to the FLS is open.",
+  "file": "Servicebericht_20261123.pdf",
+  "where": "Bemerkung",
+  "words": "Netzwerk des Kunden: nur die Verbindung zum FLS ist freigegeben."
+ }
+]

@@ -1,0 +1,79 @@
+First checks not good, 5 Oct to 6 Nov | 0 of 67 | yield sheet | BAZ3, weeks 41 to 45
+First checks not good since 9 Nov | 13 of 23 | yield sheet | BAZ3, weeks 46 and 47
+Rejected die heads | 10 | rework list | Werkzeugkopf
+Rejected mandrel holders | 3 | rework list | Dornhalter
+Reworks with a result | 15 | SAP | operations 0031, 0032
+Reworks that failed again | 6 | SAP | operations 0031, 0032
+Blocked parts | 3 | rework list | status "gesperrt"
+Flow before the service, l/min | 21.0 | BAZ3 log | 29 Oct 06:00 to 10:09, machine idle, mean
+Flow after the service, l/min | 18.1 | BAZ3 log | 29 Oct 12:20 to 16:10, machine idle, mean
+Flow today, l/min | 11.2 | BAZ3 log | 20 Nov 06:00 to 13:59, median
+Flow chart: centreline, l/min | 20.84 | BAZ3 log | individuals chart, daily medians, 18 days before the service
+Flow chart: UCL, l/min | 21.73 | BAZ3 log | centreline + 2.66 x mean moving range
+Flow chart: LCL, l/min | 19.95 | BAZ3 log | centreline - 2.66 x mean moving range
+Flow chart: days below the LCL since the service (before it: 0 of 18) | 17 of 17 | BAZ3 log | rule: point beyond a limit
+Flow today against the centreline | 54 % | BAZ3 log | same computation
+Coolant supply temperature before / since the service, °C | 20.0 / 20.0 | BAZ3 log | AI_021, mean
+Low-flow messages (7041) | 96 | message archive | class HINWEIS, 2 to 20 Nov
+First low-flow message | 2 Nov 10:31 | message archive | plant time
+Daily peak of the head on 5 busy days before the service, °C | 27.7 to 28.2 | BAZ3 log | 14 or more running hours
+Daily peak of the head on 9 busy days since 9 Nov, °C | 30.6 to 33.2 | BAZ3 log | 14 or more running hours
+Warmest end of a run since 6 Nov 21:50 if the cooling were as before, °C (of 40 runs) | 28.0 | heat balance fitted on 5 to 28 Oct | thermal.py, error 0.5 °C
+Runs since 6 Nov 21:50 that did end at 30.0 °C or more | 25 of 40 | BAZ3 log | last 30 min of the run
+Correlation of daily heat removal with flow | 0.96 | BAZ3 log | 34 working days
+Bad results, head below 30.0 °C, since 5 Oct | 0 of 80 | BAZ3 log + SAP | joined by drawing number
+Bad results, head at 30.0 °C or more, since 5 Oct | 19 of 24 | BAZ3 log + SAP | joined by drawing number
+Bad results, head below 30.0 °C, since the first reject | 0 of 14 | BAZ3 log + SAP | runs started 6 Nov 21:50 or later
+Bad results, head at 30.0 °C or more, since the first reject | 19 of 23 | BAZ3 log + SAP | runs started 6 Nov 21:50 or later
+Bad results, head 30.0 to 31.4 °C | 11 of 16 | BAZ3 log + SAP | all runs with a result
+Bad results, head at 31.5 °C or more | 8 of 8 | BAZ3 log + SAP | all runs with a result
+Warmest end of a run before the service, °C (47 runs) | 28.2 | BAZ3 log | last 30 min of the run
+Head chart: centreline, °C | 26.7 | BAZ3 log | individuals chart, 47 runs before the service
+Head chart: UCL, °C | 30.2 | BAZ3 log | centreline + 2.66 x mean moving range
+Head chart: LCL, °C | 23.1 | BAZ3 log | centreline - 2.66 x mean moving range
+Head chart: runs above the UCL since the service (before it: 0 of 47) | 24 of 60 | BAZ3 log | rule: point beyond a limit
+Warm runs that passed | WK-4619 (30.7), DH-3512 (30.1), DH-3514 rework (30.3), DH-3516 (31.1), WK-4635 rework (31.3) | BAZ3 log + SAP | 30.0 °C or more, result good
+Bad results, run ended in the early shift, since the first reject | 4 of 17 | BAZ3 log + SAP | 06:00 to 13:59
+Bad results, run ended in the late shift | 15 of 20 | BAZ3 log + SAP | 14:00 to 21:59
+Early shift split by head temperature | cool 0 of 12, warm 4 of 5 | BAZ3 log + SAP | limit 30.0 °C
+Late shift split by head temperature | cool 0 of 2, warm 15 of 18 | BAZ3 log + SAP | limit 30.0 °C
+Die heads: bad results with a warm head, since 5 Oct | 16 of 18 | BAZ3 log + SAP | 30.0 °C or more
+Die heads: bad results with a cool head, since 5 Oct | 0 of 32 | BAZ3 log + SAP | below 30.0 °C
+Mandrel holders: bad results with a warm head, since 5 Oct | 3 of 6 | BAZ3 log + SAP | 30.0 °C or more
+Mandrel holders: bad results with a cool head, since 5 Oct | 0 of 48 | BAZ3 log + SAP | below 30.0 °C
+Good reworks, started or finished before 09:00 | 7 of 7 | BAZ3 log + SAP | rework runs with a result
+Good reworks, later in the day | 2 of 8 | BAZ3 log + SAP | rework runs with a result
+T14 tool-life messages before the service | 5 | message archive | code 6002
+T14 tool-life messages since the service | 5 Nov 08:27, 12 Nov 18:49, 20 Nov 13:23 | message archive | code 6002, plant time
+Bad results before the T14 message of 12 Nov | 7 of 14 | BAZ3 log + SAP | runs since the first reject
+Bad results after the T14 message of 12 Nov | 12 of 23 | BAZ3 log + SAP | runs since the first reject
+Spindle load in the opening step, before the service / since the first reject, % | 50.0 / 50.0 | BAZ3 log | step at about 1,195 rpm, in every program
+Messages "pallet not locked" | 6 | message archive | code 5204
+  of these before the service | 4 | message archive | code 5204
+  of these during a rejected run | 0 | message archive + log | code 5204
+  the last one | 6 Nov 19:17 | message archive | plant time
+Shortest time between end of program and measuring, h | 4.5 | BAZ3 log + MES | runs since the first reject
+  median, rejected / good, h | 12.6 / 4.8 | BAZ3 log + MES | runs since the first reject
+Parts from other machines rejected in the measuring room since 9 Nov | 0 of 27 | SAP | station MESSR, not BAZ3 orders
+Gap in the BAZ3 log on 5 Nov | 09:11 to 11:34 | BAZ3 log | last row before, first row after, plant time
+Length of the program running in the gap, min | 281 | BAZ3 log | DH-3361; others 161 to 328
+Bad results between the gap and the first reject | 0 of 5 | BAZ3 log + SAP | runs 5 Nov 12:36 to 6 Nov 21:50
+Program start in the log minus MES booking, to 23 Oct, min | 4 (1 to 7) | BAZ3 log + MES | 38 starts, median and range
+Same, from 26 Oct, min | 65 (61 to 67) | BAZ3 log + MES | 67 starts, median and range
+Shortest time from 06:00 until the head reached 30 °C, min (10 working days) | 168 | BAZ3 log | since 9 Nov, 5-min mean
+Length of a rework program, min | 124 (longest 166) | BAZ3 log | 16 runs, median
+Machine hours spent on rework so far | 33 | BAZ3 log | 16 runs
+Rework runs on BAZ3 so far | 16 | BAZ3 log | programs ending in _NA
+Head at the end of DH-3370, °C (no result yet) | 28.7 | BAZ3 log | last 30 min of the run
+Head at the end of WK-4488 rework, °C (no result yet) | 30.9 | BAZ3 log | last 30 min of the run
+Head now, WK-4639 on the machine, °C | 32.6 | BAZ3 log | 13:55 to 13:59
+Flow lost at the service / since then, l/min | 2.9 / 6.9 | BAZ3 log | difference of the three flow figures
+Flow on the last 5 working days, l/min | 10.7 to 11.5 | BAZ3 log | daily medians, 16 to 20 Nov
+BAZ3 clock ahead of plant time, min | 67 | BAZ3 log + downtime list | start of the service, 11:17 against 10:10
+Head before / after the gap of 5 Nov, °C | 27.5 / 29.5 | BAZ3 log | last row before, first row after
+Different drawings / orders among the rejected parts | 13 / 12 | SAP | result not good
+Warm runs that passed, since 5 Oct | 5 of 24 | BAZ3 log + SAP | 30.0 °C or more
+Error of the heat balance, °C | 0.5 | BAZ3 log | root mean square, 18 days before the service, thermal.txt
+Highest single head reading before the service, °C | 28.6 | BAZ3 log | program running
+First cut of WK-4625 on BAZ3 | 10 Nov 15:30 to 20:37 | BAZ3 log | plant time
+78 figures

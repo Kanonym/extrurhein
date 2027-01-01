@@ -1,0 +1,118 @@
+1. Planning: orders 301 | same drawing twice: none | same order twice: 0
+   status values: {'RÜCK GLFT': 234, 'FREI TRÜC': 24, 'FREI': 37, 'EROF': 6}
+
+2. Part number and order number on each report against planning
+   no such drawing number in planning: 20261016_DH-3364.pdf | order on report: FA-204590 | that order in planning: DH-3346
+   no such drawing number in planning: 20261113_WK-4682.pdf | order on report: (empty) | that order in planning: None
+   reports without an order number: 32 of 128
+
+3. CNC 3 log: first runs (_OP20): 91 | repair runs (_NA): 16 | kinds: {'WK': 39, 'DH': 52}
+   on CNC 3 but no report under that number: ['DH-3346', 'WK-4628', 'DH-3370', 'WK-4639']
+   WK/DH report but no CNC 3 run in the log: ['DH-3433', 'DH-3364', 'WK-4682']
+   head flanges (KF) in the CNC 3 log: none | KF reports: 23
+   repair runs against repair reports:
+     WK-4623  runs 1  reports 1 
+     DH-3367  runs 1  reports 1 
+     WK-4625  runs 2  reports 2 
+     WK-4486  runs 2  reports 2 
+     WK-4627  runs 1  reports 1 
+     WK-4630  runs 1  reports 1 
+     DH-3514  runs 1  reports 1 
+     WK-4631  runs 1  reports 1 
+     WK-4634  runs 1  reports 1 
+     WK-4635  runs 1  reports 1 
+     DH-3519  runs 1  reports 1 
+     WK-4638  runs 2  reports 2 
+     WK-4488  runs 1  reports 0 <-- repaired, not measured again
+
+4. Clock of CNC 3: does each run end before its measurement?
+   pairs 102 | measured before the run ends, machine clock as is: 0 | clock put right by 7 / 67 minutes: 0 | shortest wait then: 313 min
+
+5. Y of parts bored on CNC 3 (first measurement)
+   CNC 3, 5 to 30 Oct                 n 50  min -0.010  max +0.013  mean +0.0012  sd 0.0049  above 0.013: 0  outside: 0
+   CNC 3, 2 to 6 Nov                  n 16  min +0.000  max +0.018  mean +0.0112  sd 0.0059  above 0.013: 8  outside: 0
+   CNC 3, 9 to 20 Nov                 n 23  min +0.000  max +0.043  mean +0.0248  sd 0.0114  above 0.013: 19  outside: 13
+   KF (not CNC 3), 5 to 30 Oct        n 13  min -0.003  max +0.010  mean +0.0013  sd 0.0046  above 0.013: 0  outside: 0
+   KF (not CNC 3), 2 to 20 Nov        n 10  min -0.002  max +0.007  mean +0.0038  sd 0.0032  above 0.013: 0  outside: 0
+   X of CNC 3 parts: min (-0.011, 'WK-4634') max (0.01, 'DH-3454')
+   X before 2 Nov: mean +0.0015 sd 0.0041
+   X from 2 Nov: mean +0.0016 sd 0.0038
+   first part above October's highest value: ('WK-4609', '02.11.2026 10:01', '0,017', '30.10. 15:07')
+   highest October values: [(0.013, 'DH-3439', '08.10.2026 19:43'), (0.011, 'WK-4586', '13.10.2026 20:25'), (0.009, 'WK-4592', '21.10.2026 10:34'), (0.009, 'WK-4476', '14.10.2026 19:30')]
+
+6. Rejected parts against the quality list and the shift notes
+   WK-4623  FA-205426 E-3436 | first 09.11.2026 17:18 | Y 0,026 > -0,006         | QM QM-26-307 Y 0,026 FA True erledigt | lot S-2611 | RÜCK GLFT | 26.11.2026 | Teams True
+   DH-3367  FA-204769 26-111 | first 10.11.2026 11:39 | Y 0,029 > 0,014          | QM QM-26-308 Y 0,029 FA True erledigt | lot S-2611 | RÜCK GLFT | 12.11.2026 | Teams True
+   WK-4625  FA-205432 E-3438 | first 11.11.2026 10:44 | Y 0,030 > 0,029 > 0,027  | QM QM-26-310 Y 0,030 FA True offen | lot S-2611 | FREI TRÜC | 27.11.2026 | Teams True
+   WK-4486  FA-204762 26-111 | first 12.11.2026 16:05 | Y 0,030 > 0,029 > 0,034  | QM QM-26-311 Y 0,030 FA True offen | lot S-2588 | FREI TRÜC | 12.11.2026 | Teams True
+   WK-4627  FA-205447 E-3443 | first 13.11.2026 07:34 | Y 0,032 > 0,009          | QM QM-26-313 Y 0,032 FA True erledigt | lot S-2588 | RÜCK GLFT | 30.11.2026 | Teams True
+   WK-4630  FA-205454 E-3445 | first 13.11.2026 20:53 | Y 0,035 > 0,000          | QM QM-26-315 Y 0,035 FA True erledigt | lot S-2588 | RÜCK GLFT | 01.12.2026 | Teams True
+   DH-3514  FA-205457 E-3446 | first 16.11.2026 10:30 | Y 0,026 > 0,019          | QM QM-26-316 Y 0,026 FA True erledigt | lot S-2588 | RÜCK GLFT | 01.12.2026 | Teams True
+   WK-4631  FA-205463 E-3448 | first 17.11.2026 06:23 | Y 0,040 > 0,025          | QM QM-26-317 Y 0,040 FA True erledigt | lot S-2588 | RÜCK GLFT | 02.12.2026 | Teams True
+   WK-4634  FA-205470 E-3451 | first 17.11.2026 20:55 | Y 0,036 > 0,005          | QM QM-26-318 Y 0,036 FA True erledigt | lot S-2611 | RÜCK GLFT | 04.12.2026 | Teams True
+   WK-4635  FA-205475 E-3452 | first 18.11.2026 08:06 | Y 0,034 > 0,017          | QM QM-26-319 Y 0,034 FA True erledigt | lot S-2611 | RÜCK GLFT | 07.12.2026 | Teams True
+   DH-3519  FA-205482 E-3455 | first 18.11.2026 20:12 | Y 0,028 > 0,015          | QM QM-26-320 Y 0,028 FA True erledigt | lot S-2611 | RÜCK GLFT | 07.12.2026 | Teams True
+   WK-4638  FA-205489 E-3457 | first 19.11.2026 09:21 | Y 0,043 > 0,029 > 0,031  | QM QM-26-321 Y 0,043 FA True offen | lot S-2611 | FREI TRÜC | 08.12.2026 | Teams True
+   WK-4488  FA-204808 26-112 | first 20.11.2026 07:53 | Y 0,029                  | QM QM-26-322 Y 0,029 FA True offen | lot S-2611 | FREI TRÜC | 18.11.2026 | Teams True
+   rejected parts: 13 | in the quality list: 13 | same set: True | Y the same: True
+   lots of the rejected parts: {'S-2611': 8, 'S-2588': 5}
+   rejected by month before November: 0
+
+7. Parts bored on CNC 3 and measured from 2 Nov, or not measured yet
+    3  rejected, still outside
+         WK-4625  FA-205432  E-3438  end 27.11.2026  FREI TRÜC lot S-2611  Y 0,030 > 0,029 > 0,027
+         WK-4486  FA-204762  26-111  end 12.11.2026  FREI TRÜC lot S-2588  Y 0,030 > 0,029 > 0,034
+         WK-4638  FA-205489  E-3457  end 08.12.2026  FREI TRÜC lot S-2611  Y 0,043 > 0,029 > 0,031
+    1  rejected, repaired, not measured again
+         WK-4488  FA-204808  26-112  end 18.11.2026  FREI TRÜC lot S-2611  Y 0,029
+    1  rejected, repaired, back inside but within 0.002 of the limit
+         WK-4631  FA-205463  E-3448  end 02.12.2026  RÜCK GLFT lot S-2588  Y 0,040 > 0,025
+    8  rejected, repaired, inside
+         WK-4623  FA-205426  E-3436  end 26.11.2026  RÜCK GLFT lot S-2611  Y 0,026 > -0,006
+         DH-3367  FA-204769  26-111  end 12.11.2026  RÜCK GLFT lot S-2611  Y 0,029 > 0,014
+         WK-4627  FA-205447  E-3443  end 30.11.2026  RÜCK GLFT lot S-2588  Y 0,032 > 0,009
+         WK-4630  FA-205454  E-3445  end 01.12.2026  RÜCK GLFT lot S-2588  Y 0,035 > 0,000
+         DH-3514  FA-205457  E-3446  end 01.12.2026  RÜCK GLFT lot S-2588  Y 0,026 > 0,019
+         WK-4634  FA-205470  E-3451  end 04.12.2026  RÜCK GLFT lot S-2611  Y 0,036 > 0,005
+         WK-4635  FA-205475  E-3452  end 07.12.2026  RÜCK GLFT lot S-2611  Y 0,034 > 0,017
+         DH-3519  FA-205482  E-3455  end 07.12.2026  RÜCK GLFT lot S-2611  Y 0,028 > 0,015
+    4  passed, within 0.002 of the limit
+         WK-4619  FA-205424  E-3435  end 26.11.2026  RÜCK GLFT lot S-2611  Y 0,024
+         DH-3365  FA-204765  26-111  end 12.11.2026  RÜCK GLFT lot S-2611  Y 0,025
+         DH-3512  FA-205443  E-3442  end 30.11.2026  RÜCK GLFT lot S-2588  Y 0,024
+         DH-3516  FA-205476  E-3453  end 07.12.2026  RÜCK GLFT lot S-2611  Y 0,024
+    1  report under another number
+         WK-4628  FA-205451  E-3444  end 30.11.2026  RÜCK GLFT lot S-2588  Y WK-4682 0,000
+    2  bored, no report
+         DH-3370  FA-204814  26-112  end 18.11.2026  FREI TRÜC lot S-2611  Y run 19.11. 21:53 to 20.11. 09:39
+         WK-4639  FA-205492  E-3458  end 08.12.2026  FREI TRÜC lot S-2611  Y run 20.11. 12:05 to 20.11. 15:06
+   21  passed, clear
+         WK-4609  FA-205376  E-3419  end 19.11.2026  RÜCK GLFT lot S-2611  Y 0,017
+         DH-3487  FA-205379  E-3420  end 19.11.2026  RÜCK GLFT lot S-2611  Y 0,010
+         WK-4611  FA-205385  E-3422  end 20.11.2026  RÜCK GLFT lot S-2611  Y 0,017
+         DH-3358  FA-204720  26-110  end 05.11.2026  RÜCK GLFT lot S-2611  Y 0,011
+         DH-3489  FA-205386  E-3423  end 20.11.2026  RÜCK GLFT lot S-2611  Y 0,006
+         WK-4614  FA-205390  E-3424  end 20.11.2026  RÜCK GLFT lot S-2611  Y 0,013
+         DH-3490  FA-205392  E-3425  end 23.11.2026  RÜCK GLFT lot S-2611  Y 0,015
+         WK-4484  FA-204719  26-110  end 05.11.2026  RÜCK GLFT lot S-2611  Y 0,002
+         WK-4616  FA-205395  E-3426  end 23.11.2026  RÜCK GLFT lot S-2611  Y 0,018
+         DH-3491  FA-205406  E-3429  end 24.11.2026  RÜCK GLFT lot S-2611  Y 0,017
+         DH-3494  FA-205409  E-3430  end 24.11.2026  RÜCK GLFT lot S-2611  Y 0,002
+         DH-3361  FA-204725  26-110  end 05.11.2026  RÜCK GLFT lot S-2611  Y 0,014
+         DH-3496  FA-205411  E-3431  end 25.11.2026  RÜCK GLFT lot S-2611  Y 0,015
+         DH-3499  FA-205414  E-3432  end 25.11.2026  RÜCK GLFT lot S-2611  Y 0,000
+         DH-3503  FA-205417  E-3433  end 25.11.2026  RÜCK GLFT lot S-2611  Y 0,014
+         DH-3504  FA-205421  E-3434  end 26.11.2026  RÜCK GLFT lot S-2611  Y 0,009
+         DH-3508  FA-205428  E-3437  end 27.11.2026  RÜCK GLFT lot S-2611  Y 0,022
+         DH-3510  FA-205439  E-3440  end 27.11.2026  RÜCK GLFT lot S-2611  Y 0,003
+         DH-3511  FA-205441  E-3441  end 30.11.2026  RÜCK GLFT lot S-2588  Y 0,019
+         DH-3515  FA-205465  E-3449  end 02.12.2026  RÜCK GLFT lot S-2588  Y 0,005
+         DH-3368  FA-204812  26-112  end 18.11.2026  RÜCK GLFT lot S-2611  Y 0,007
+   total bored on CNC 3 and measured from 2 Nov or still unmeasured: 41
+
+8. WK/DH with steel booked out but no CNC 3 run yet
+    DH-3520 205504 booked 19.11.2026 S-2611 FREI TRÜC
+    DH-3524 205507 booked 19.11.2026 S-2611 FREI TRÜC
+    WK-4643 205511 booked 20.11.2026 S-2611 FREI TRÜC
+   movement types in the booking export: {'101': 6, '261': 114, '201': 10} | first/last date: 05.10.2026 20.11.2026
+   assembly orders (EL): [('EL-101', '26-101', '14.09.2026', 'RÜCK GLFT'), ('EL-102', '26-102', '18.09.2026', 'RÜCK GLFT'), ('EL-103', '26-103', '25.09.2026', 'RÜCK GLFT'), ('EL-104', '26-104', '30.09.2026', 'RÜCK GLFT'), ('EL-105', '26-105', '06.10.2026', 'RÜCK GLFT'), ('EL-106', '26-106', '13.10.2026', 'RÜCK GLFT'), ('EL-107', '26-107', '19.10.2026', 'RÜCK GLFT'), ('EL-108', '26-108', '26.10.2026', 'FREI TRÜC'), ('EL-109', '26-109', '29.10.2026', 'FREI TRÜC'), ('EL-110', '26-110', '05.11.2026', 'FREI TRÜC'), ('EL-111', '26-111', '12.11.2026', 'EROF'), ('EL-112', '26-112', '18.11.2026', 'EROF'), ('EL-113', '26-113', '24.11.2026', 'EROF'), ('EL-114', '26-114', '30.11.2026', 'EROF'), ('EL-115', '26-115', '07.12.2026', 'EROF'), ('EL-116', '26-116', '11.12.2026', 'EROF')]

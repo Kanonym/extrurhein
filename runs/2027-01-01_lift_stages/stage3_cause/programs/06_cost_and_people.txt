@@ -1,0 +1,56 @@
+Tray change without breaks (finished tray out until next tray in)
+  laser          before: n=188 median 4:17 (3:52 to 5:36)   since the swap: n=20 median 8:32 (8:02 to 9:09)   more than usual: 1:26:10 h, 4:18 per change   left out (break): 4
+  bending press  before: n=193 median 4:50 (4:16 to 6:10)   since the swap: n=23 median 8:56 (8:33 to 11:06)   more than usual: 1:38:43 h, 4:18 per change   left out (break): 1
+  welding place  before: n=196 median 4:49 (4:17 to 6:15)   since the swap: n=22 median 9:07 (8:32 to 10:21)   more than usual: 1:34:55 h, 4:19 per change   left out (break): 2
+  together: 4:39:48 h in 65 changes, 4:18 per change
+
+Finished trays 06:00 to 13:25 (end of today's exports), same hours on the five days before
+  laser          16.11. 15  17.11. 16  18.11. 15  19.11. 17  20.11. 16  23.11. 16  24.11. 14
+  bending press  16.11. 15  17.11. 16  18.11. 16  19.11. 16  20.11. 16  23.11. 17  24.11. 15
+  welding place  16.11. 16  17.11. 16  18.11. 16  19.11. 17  20.11. 16  23.11. 17  24.11. 14
+
+What the log shows when people complained (order system time)
+  Teams 23.11.2026 19:42  'press keeps waiting'
+     TA-49403 tray K112 LASER1 -> PUFFER: due 19:33:30, started 19:37:40, late 4:10
+     TA-49409 tray K122 KANT2 -> PUFFER: due 19:34:30, started 19:38:43, late 4:13
+     TA-49415 tray K103 SCHWEISS1 -> PUFFER: due 19:35:30, started 19:39:44, late 4:14
+     TA-49406 tray K109 PUFFER -> LASER1: due 19:36:00, started 19:40:42, late 4:42
+     TA-49412 tray K123 PUFFER -> KANT2: due 19:37:00, started 19:41:44, late 4:44
+     TA-49416 tray K104 PUFFER -> SCHWEISS1: due 19:38:00, started 19:42:53, late 4:53
+  Teams 24.11.2026 06:38  'tray lies at the laser, lift stands, then drives'
+     TA-49484 tray K118 LASER1 -> PUFFER: due 06:32:00, started 06:36:10, late 4:10
+     TA-49489 tray K107 KANT2 -> PUFFER: due 06:33:00, started 06:37:12, late 4:12
+     TA-49487 tray K108 PUFFER -> LASER1: due 06:34:30, started 06:38:40, late 4:10
+     TA-49490 tray K106 PUFFER -> KANT2: due 06:35:30, started 06:39:41, late 4:11
+  Teams 24.11.2026 07:52  'again'
+     TA-49517 tray K117 PUFFER -> SCHWEISS1: due 07:37:00, started 07:41:10, late 4:10
+     TA-49510 tray K116 LASER1 -> PUFFER: due 07:39:30, started 07:43:40, late 4:10
+     TA-49512 tray K109 PUFFER -> LASER1: due 07:42:00, started 07:46:10, late 4:10
+  Teams 24.11.2026 09:31  'stands again, all wait'
+     TA-49552 tray K117 LASER1 -> PUFFER: due 09:20:00, started 09:24:10, late 4:10
+     TA-49553 tray K114 PUFFER -> LASER1: due 09:22:30, started 09:26:40, late 4:10
+     TA-49556 tray K102 KANT2 -> PUFFER: due 09:22:30, started 09:27:54, late 5:24
+     TA-49557 tray K111 PUFFER -> KANT2: due 09:25:00, started 09:29:10, late 4:10
+     TA-49560 tray K101 SCHWEISS1 -> PUFFER: due 09:30:30, started 09:34:40, late 4:10
+
+Limit for an overdue warning in FLS: 'Fertig gemeldet' minus 'Start ab'
+  limit 3:00: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 138 of 138
+  limit 3:30: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 138 of 138
+  limit 4:00: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 138 of 138
+  limit 4:30: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 138 of 138
+  limit 5:00: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 121 of 138
+  limit 6:00: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 10 of 138
+  limit 10:00: before the swap 5 of 1177 over it (5 of them in the real fault of 18.11.), since the swap 0 of 138
+  first order over a 4:00 limit after the swap: TA-49356, done 23.11.2026 17:11:30 (5:00 after Start ab)
+
+One order on both clocks: TA-49640
+   press      13:15:46  Fertig FA-209901 (tray 102)
+   press      13:15:50  Kassette ausgeschoben (tray 102)
+   press      13:21:36  Platz frei (tray 102)
+   press      13:24:40  Kassette eingezogen (tray 107)
+   press      13:25:24  Start FA-209902 (tray 107)
+   lift log   PLATZ_BELEGT 13:11:40, AUFTRAG_EIN 13:11:43, FAHRT_START 13:17:00, LHM_AUF 13:17:25, FERTIG 13:17:54
+   FLS        Gesendet 13:15:52, Angenommen 13:15:54, Start ab 13:17:00, Fertig gemeldet 13:22:06
+
+Does the lift clock creep? Straight line through the difference at the machines (PLATZ_FREI/BELEGT are rounded to 1 s)
+  140 orders over 20.2 h: 0.009 s per hour

@@ -1,0 +1,143 @@
+
+====================================================================================================
+1  WHAT IS IN THE FOLDER, AND HOW FRESH IT IS
+====================================================================================================
+   IT/Aenderungen_FLS_2026.xlsx
+   IT/Rechnerliste_Blech.xlsx
+   Maintenance/Wartungsliste_2026_Lift.xlsx
+   Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+  computer list: Stand: 02.11.2026 | maintenance list: last entry 24.11.26 (no time of day) | FLS list: last entry 23.11.26 22:15 | chat: 16.11.2026 13:46 to 24.11.2026 09:31
+
+====================================================================================================
+2  ONE TIMELINE (chat and FLS list carry a time; the maintenance list has only the day)
+====================================================================================================
+  Tue 06.10.2026 21:50  FLS list  IT                  FLS 4.18.0, Rückmeldungen Lackierung | Neustart: ja |   [row 2]
+  Thu 12.11.2026 13:10  FLS list  IT                  Etiketten Wareneingang, neues Format | Neustart: nein |   [row 3]
+  Mon 16.11.2026 13:46  chat      Schichtltg. Früh    Laser läuft, Tafeln für morgen liegen bereit  [line 3]
+  Tue 17.11.2026 21:51  chat      Schichtltg. Spät    kantbank 2 hat neues werkzeug drin, passt  [line 4]
+  Wed 18.11.2026 10:14  chat      Schichtltg. Früh    Lift rot!! Kassette hängt schief. Instandhaltung kommt  [line 5]
+  Wed 18.11.2026 10:35  chat      Schichtltg. Früh    geht wieder  [line 6]
+  Thu 19.11.2026 13:44  chat      Schichtltg. Früh    Lichtschranke am Laser war dreckig, ist geputzt  [line 7]
+  Fri 20.11.2026 13:50  chat      Schichtltg. Früh    ab Montag neuer Kollege am Laser, wird noch eingewiesen  [line 8]
+  Mon 23.11.2026 13:48  chat      Schichtltg. Früh    heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner  [line 9]
+  Mon 23.11.2026 15:47  chat      Schichtltg. Spät    Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen  [line 10]
+  Mon 23.11.2026 17:22  chat      Schichtltg. Spät    lift läuft wieder, Techniker ist weg  [line 11]
+  Mon 23.11.2026 19:42  chat      Schichtltg. Spät    Lift ist heut irgendwie träge, kantbank wartet dauernd  [line 12]
+  Mon 23.11.2026 19:44  chat      Instandhaltung      rote Lampe?  [line 13]
+  Mon 23.11.2026 19:44  chat      Schichtltg. Spät    ne, grün  [line 14]
+  Mon 23.11.2026 21:49  chat      Schichtltg. Spät    Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte  [line 15]
+  Mon 23.11.2026 22:15  FLS list  IT                  FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig | Neustart: ja, 22:31 | vorher getestet  [row 4]
+  Tue 24.11.2026 06:38  chat      Schichtltg. Früh    Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??  [line 16]
+  Tue 24.11.2026 07:10  chat      Schichtltg. Früh    hersteller angerufen, keiner da. rufen zurück  [line 17]
+  Tue 24.11.2026 07:19  chat      Instandhaltung      Lift mal aus und ein gemacht  [line 18]
+  Tue 24.11.2026 07:52  chat      Schichtltg. Früh    hat nix gebracht, schon wieder  [line 19]
+  Tue 24.11.2026 08:41  chat      Schichtltg. Früh    Instandhaltung findet nix. Lichtschranke noch mal geputzt  [line 20]
+  Tue 24.11.2026 08:43  chat      Schichtltg. Früh    liegt das vielleicht am update von gestern abend?  [line 21]
+  Tue 24.11.2026 09:31  chat      Schichtltg. Früh    Lift steht wieder, alle warten. IT angerufen, Jens kommt  [line 22]
+
+  maintenance list (day only):
+  Tue 14.07.26  Ha            1,5 h  Kette nachgespannt, Führungen geschmiert | -  [row 2]
+  Fri 02.10.26  Ha            0,5 h  Schaltschrank: Filtermatte neu | -  [row 3]
+  Wed 18.11.26  Kö            0,5 h  Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Anschlag am Fach 2-11 gerichtet  [row 4]
+  Thu 19.11.26  Ha            0,5 h  Lichtschranke am Laser schwach, Reflektor geputzt | Signal wieder gut  [row 5]
+  Mon 23.11.26  Fa. Ohlwein   1,5 h  Steuerungs-PC getauscht | Probelauf gut, Bericht liegt bei  [row 6]
+  Tue 24.11.26  Kö            0,1 h  Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | keine Änderung  [row 7]
+  Tue 24.11.26  Kö            0,5 h  Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | Ursache nicht gefunden  [row 8]
+
+====================================================================================================
+3  DO THE SOURCES AGREE ABOUT TIME? Same event seen in two sources
+====================================================================================================
+  computer swap   : chat locked 23.11. 15:47 -> runs 17:22 = 95 min | maintenance list 23.11.26, 1,5 h = 90 min
+  red lamp, E-117 : chat 18.11. 10:14 -> 10:35 = 21 min | maintenance list 18.11.26, 0,5 h
+  FLS update      : FLS list 23.11. 22:15, restart 22:31 | chat 24.11. 08:43: 'update von gestern abend'
+
+====================================================================================================
+4  ORDER OF EVENTS ON 23 NOVEMBER
+====================================================================================================
+  lift runs again with the new computer  17:22
+  first complaint, lamp green            19:42   = 2 h 20 min after the swap
+  second complaint, backlog              21:49
+  FLS update                             22:15   = 2 h 33 min AFTER the first complaint; restart 22:31 = 2 h 49 min after it
+
+====================================================================================================
+5  WAS THE SAME TROUBLE THERE BEFORE THE SWAP?
+====================================================================================================
+  after   23.11. 19:42  Lift ist heut irgendwie träge, kantbank wartet dauernd
+  after   23.11. 19:44  ne, grün
+  after   23.11. 21:49  Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+  after   24.11. 06:38  Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+  after   24.11. 09:31  Lift steht wieder, alle warten. IT angerufen, Jens kommt
+
+====================================================================================================
+6  MAINTENANCE NOTES: template check and search for a sister lift
+====================================================================================================
+  1x on 1 machine(s): Kette nachgespannt, Führungen geschmiert | -
+  1x on 1 machine(s): Schaltschrank: Filtermatte neu | -
+  1x on 1 machine(s): Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Anschlag am Fach 2-11 gerichtet
+  1x on 1 machine(s): Lichtschranke am Laser schwach, Reflektor geputzt | Signal wieder gut
+  1x on 1 machine(s): Steuerungs-PC getauscht | Probelauf gut, Bericht liegt bei
+  1x on 1 machine(s): Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | keine Änderung
+  1x on 1 machine(s): Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | Ursache nicht gefunden
+
+====================================================================================================
+7  WHAT WAS TRIED, AND DID THE TROUBLE COME BACK?
+====================================================================================================
+  off and on 07:19 -> again 07:52 = 33 min
+  light barrier cleaned (reported 08:41) -> stands again 09:31 = 50 min
+
+====================================================================================================
+8  WHERE DO THE COMPUTERS GET THEIR TIME FROM? (list of 2 November, before the swap)
+====================================================================================================
+  Server     srv-fls              FLS (Aufträge, Rückmeldungen)    set up 2023  time from Zeitserver  access IT/OT
+  LASER1     PC-LASER-1           Laser laden                      set up 2022  time from Zeitserver  access IT/OT
+  KANT2      PC-KANT-2            Biegeplan                        set up 2022  time from Zeitserver  access IT/OT
+  SCHWEISS1  PC-SCHWEISS-1        Schweißplan                      set up 2024  time from Zeitserver  access IT/OT
+  LIFT       PC des Herstellers   LiftControl                      set up 2021  time from srv-fls     access nur Hersteller
+
+====================================================================================================
+9  MANUFACTURER, SHIFTS, FLS
+====================================================================================================
+  Fri 20.11. 13:50: ab Montag neuer Kollege am Laser, wird noch eingewiesen  -> that Monday is 23.11.2026
+   20.11.2026 Friday
+   23.11.2026 Monday
+   24.11.2026 Tuesday
+
+====================================================================================================
+FIGURES BLOCK
+====================================================================================================
+  Files in the folder                                  | 4 | whole folder listed | all files except results/
+  Visit report or log file in the folder               | 0 (folder listed completely) | whole folder listed | file name has Bericht, Ohlwein, Service, LiftControl, Log or Protokoll
+  Last entry of all files until now                    | 09:31 to 13:40 = 4 h 09 min | Teams export | newest message
+  Age of the computer list on the day of the swap      | 21 days | computer list | 'Stand: 02.11.2026' to 23.11.2026
+  Messages in the Teams export                         | 20 | Teams export | all lines with a time stamp
+  Teams export starts                                  | 16 Nov 2026, 13:46 | Teams export | oldest message
+  Lift locked for the swap (chat)                      | 15:47 to 17:22 = 95 min | Teams export | 'Lift ist gesperrt' to 'lift läuft wieder'
+  Same job in the maintenance list                     | 1.5 h = 90 min | maintenance list, row 6 | column Std.
+  New computer running to first complaint              | 17:22 to 19:42 = 2 h 20 min | Teams export | 'lift läuft wieder' to 'irgendwie träge'
+  First complaint to FLS update                        | 19:42 to 22:15 = 2 h 33 min | Teams export, FLS change list | first complaint to row 4, Uhrzeit
+  First complaint to FLS restart                       | 19:42 to 22:31 = 2 h 49 min | Teams export, FLS change list | first complaint to row 4, Neustart
+  Start of the swap to the FLS update                  | 15:47 to 22:15 = 6 h 28 min | Teams export, FLS change list | 'Lift ist gesperrt' to row 4, Uhrzeit
+  Red lamp on 18 November until it ran again           | 10:14 to 10:35 = 21 min | Teams export | 'Lift rot' to 'geht wieder'
+  Complaints after the swap and before the update      | 2 (19:42, 21:49) | Teams export | träge, wartet or Rückstand, 17:22 to 22:15
+  Messages 'stands' or 'again' after the update        | 3 (06:38, 07:52, 09:31) | Teams export | steht or schon wieder, after 22:31
+  Same trouble in the chat before the swap             | 0 of 7 messages | Teams export | steht, träge, wartet, Rückstand, grün; before 23.11. 15:47
+  Same trouble in the maintenance list before the swap | 0 of 4 entries | maintenance list | steht, Stillstand, zeitweise; before 23.11.
+  Entries on the lift in the maintenance list          | 7 (14.07.26 to 24.11.26) | maintenance list | Anlage = 'Lift Pufferlager'
+  Stock phrases among them (same text twice or more)   | 0 | maintenance list | grouped by exact text
+  Entries with a useful text                           | 7 of 7; 5 also have a remark | maintenance list | columns Was gemacht, Bemerkung
+  Other machines in the list (sister lift)             | 0 | maintenance list | Anlage other than 'Lift Pufferlager'
+  Switched off and on, until it was reported again     | 07:19 to 07:52 = 33 min | Teams export | 'aus und ein' to 'schon wieder'
+  Light barrier cleaned, until the next report         | 08:41 to 09:31 = 50 min | Teams export | 'noch mal geputzt' to 'Lift steht wieder'
+  Messages that say how many minutes the lift stood    | 0 (only 'nach paar Minuten', 06:38) | Teams export | a number followed by min or Minuten
+  First message that says 'stands'                     | 24 Nov, 06:38 | Teams export | 'Lift steht und die Kassette liegt am Laser'
+  Messages that say where the tray was waiting         | 1 (laser, 06:38) | Teams export | 'liegt am ...' after the swap
+  Computers that do not use the time server            | 1 of 5 (LIFT, from srv-fls) | computer list | Zeit von is not 'Zeitserver'
+  Computers that IT cannot open                        | 1 of 5 (LIFT, 'nur Hersteller') | computer list | Zugang is not 'IT/OT'
+  Set up: lift computer, FLS server                    | 2021, 2023 | computer list | Aufgestellt, rows LIFT and Server
+  Call to the manufacturer until now                   | 07:10 to 13:40 = 6 h 30 min | Teams export | 'hersteller angerufen'
+  Call back from the manufacturer in the files         | 0 (files end 09:31) | Teams export | Hersteller, Ohlwein or Techniker after 07:10
+  Early shift writes its handover at                   | 13:44 to 13:50 (4 messages) | Teams export | Schichtltg. Früh, 13:00 to 14:00
+  Shifts that report the trouble                       | 2 (Früh, Spät) | Teams export | who wrote the complaints
+  FLS versions in the change list                      | 4.18.0 then 4.18.2 | FLS change list | column Was
+
+  written: figures.json

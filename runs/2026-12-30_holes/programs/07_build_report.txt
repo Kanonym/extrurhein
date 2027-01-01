@@ -1,0 +1,17 @@
+written: /srv/cases/holes/scratch/Defect-report_CNC3_seat-hole_DRAFT_as_checked.docx
+statements: 48 | lines in the source table: 121 | quotes looked up and found: 185
+rejected parts: 13 ['WK-4623', 'DH-3367', 'WK-4625', 'WK-4486', 'WK-4627', 'WK-4630', 'DH-3514', 'WK-4631', 'WK-4634', 'WK-4635', 'DH-3519', 'WK-4638', 'WK-4488']
+parts bored on CNC 3 from WK-4609 on: 41
+  out                 3  WK-4625, WK-4486, WK-4638
+  unmeasured_repair   1  WK-4488
+  unmeasured          2  DH-3370, WK-4639
+  number              1  WK-4628
+  near                4  DH-3365, WK-4619, DH-3512, DH-3516
+  near_repair         1  WK-4631
+  repaired            8  WK-4623, DH-3367, WK-4627, WK-4630, DH-3514, WK-4634, WK-4635, DH-3519
+  good               21  WK-4609, DH-3487, WK-4611, DH-3358, DH-3489, WK-4614, DH-3490, WK-4484, WK-4616, DH-3491, DH-3494, DH-3361, DH-3496, DH-3499, DH-3503, DH-3504, DH-3508, DH-3510, DH-3511, DH-3515, DH-3368
+in doubt: 12 ['WK-4625', 'WK-4486', 'WK-4638', 'WK-4488', 'DH-3370', 'WK-4639', 'WK-4628', 'DH-3365', 'WK-4631', 'WK-4619', 'DH-3512', 'DH-3516']
+  open: ['WK-4625', 'WK-4486', 'WK-4638', 'WK-4488', 'DH-3370', 'WK-4639']
+  finished: ['WK-4628', 'DH-3365', 'WK-4631', 'WK-4619', 'DH-3512', 'DH-3516']
+finished, in doubt or repaired: 14 ['WK-4628', 'DH-3365', 'WK-4631', 'WK-4619', 'DH-3512', 'DH-3516', 'WK-4623', 'DH-3367', 'WK-4627', 'WK-4630', 'DH-3514', 'WK-4634', 'WK-4635', 'DH-3519']
+lots: {'S-2611': 8, 'S-2588': 5} | reports without order number: 32 | outside after repair: 6 of 15

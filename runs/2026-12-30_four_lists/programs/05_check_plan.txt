@@ -1,0 +1,7 @@
+pages in print: 1 | size mm: 210 x 297
+height of the content in print: 289.1 mm of 297 mm, room left: 7.9 mm
+cells with cut text: none
+phone: sideways overflow in px: 0
+files or addresses the page loads: none
+personnel numbers in the plan: none
+fields left open for a name: 5

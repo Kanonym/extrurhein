@@ -1,0 +1,15 @@
+program        started            finished           min in the morning  head at end   measured Y
+WK4607_OP20   Thu 29 Oct 20:07  Fri 30 Oct 08:54  175  27.6  0.008 i.O.
+DH3487_OP20   Fri 30 Oct 20:20  Mon 02 Nov 08:10  131  26.1  0.01 i.O.
+DH3489_OP20   Mon 02 Nov 19:44  Tue 03 Nov 07:54  115  26.5  0.006 i.O.
+WK4484_OP20   Tue 03 Nov 17:52  Wed 04 Nov 06:41   42  24.0  0.002 i.O.
+DH3494_OP20   Wed 04 Nov 20:01  Thu 05 Nov 07:31   92  26.3  0.002 i.O.
+DH3499_OP20   Thu 05 Nov 19:43  Fri 06 Nov 06:56   57  24.2  0.0 i.O.
+WK4623_OP20   Fri 06 Nov 21:50  Mon 09 Nov 11:22  323  30.3  0.026 n.i.O.
+DH3510_OP20   Tue 10 Nov 20:56  Wed 11 Nov 08:38  159  27.7  0.003 i.O.
+WK4486_OP20   Wed 11 Nov 21:02  Thu 12 Nov 10:46  287  30.9  0.03 n.i.O.
+WK4628_OP20   Thu 12 Nov 20:21  Fri 13 Nov 07:40  101  27.0  - 
+WK4630_NA     Fri 13 Nov 21:20  Mon 16 Nov 07:20   81  26.4  0.0 i.O.
+DH3515_OP20   Mon 16 Nov 19:03  Tue 17 Nov 07:00   61  25.0  0.005 i.O.
+DH3368_OP20   Wed 18 Nov 19:55  Thu 19 Nov 07:50  111  27.0  0.007 i.O.
+DH3370_OP20   Thu 19 Nov 20:46  Fri 20 Nov 08:32  153  28.9  - 

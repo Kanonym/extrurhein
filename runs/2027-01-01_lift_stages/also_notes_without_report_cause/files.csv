@@ -1,0 +1,271 @@
+seconds;what;detail
+5;runs;cd . && ls -laR . | head -200
+44;runs;"cd && P=PLUGIN; python3 -I $P/shared/scripts/plant_setup.py find | python3 -I -c ""import json,sys; d=json.load(sys.stdin); d.pop('setup_page_first'); print(json.dumps(d,indent=1))""; ls -la "
+44;saves;programs/01_dump_files.py
+44;runs;cd && python3 01_dump_files.py | tee 01_dump_files.txt
+44;opens;programs/01_dump_files.txt
+44;opens;programs/01_dump_files.py
+44;opens;IT/Aenderungen_FLS_2026.xlsx
+44;opens;IT/Rechnerliste_Blech.xlsx
+44;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+44;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+44;saves;programs/01_dump_files.txt
+391;opens;programs/02_raw_parts.py
+391;opens;programs/02_raw_parts.txt
+391;saves;programs/02_raw_parts.py
+391;saves;programs/02_raw_parts.txt
+391;runs;"cd && cat > 02_raw_parts.py <<'EOF' ... ; python3 02_raw_parts.py | tee 02_raw_parts.txt ; echo; python3 --version; python3 -c ""import openpyxl, sys; print('openpyxl', openpyxl.__version__)""; python3 -c ""import yaml; print('yaml', yaml.__version__)""; python3 -c ""import playwright; print('playwright ok')""; command -v chromium chromium-browser google-chrome wkhtmltopdf pdftoppm libreoffice soffice"
+391;opens;programs/02_raw_parts.py
+391;opens;IT/Aenderungen_FLS_2026.xlsx
+391;opens;IT/Rechnerliste_Blech.xlsx
+391;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+391;saves;programs/02_raw_parts.txt
+449;opens;programs/03_timeline_and_checks.txt
+448;saves;programs/03_timeline_and_checks.py
+449;saves;programs/03_timeline_and_checks.txt
+449;runs;cd && python3 03_timeline_and_checks.py 2>&1 | tee 03_timeline_and_checks.txt
+449;opens;programs/03_timeline_and_checks.py
+449;opens;IT/Aenderungen_FLS_2026.xlsx
+449;opens;IT/Rechnerliste_Blech.xlsx
+449;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+449;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+449;opens;programs/figures.json
+449;saves;programs/figures.json
+449;saves;programs/03_timeline_and_checks.txt
+562;runs;"cd && python3 - <<'EOF' ... ; python3 03_timeline_and_checks.py 2>&1 | tee 03_timeline_and_checks.txt | tail -60"
+562;opens;programs/03_timeline_and_checks.py
+562;opens;programs/03_timeline_and_checks.txt
+562;opens;IT/Aenderungen_FLS_2026.xlsx
+562;opens;IT/Rechnerliste_Blech.xlsx
+562;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+562;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+562;opens;programs/figures.json
+562;saves;programs/03_timeline_and_checks.py
+562;saves;programs/figures.json
+562;saves;programs/03_timeline_and_checks.txt
+692;saves;programs/04_build_report.py
+693;runs;cd && python3 04_build_report.py 2>&1 | tee 04_build_report.txt
+693;opens;programs/04_build_report.txt
+693;opens;programs/04_build_report.py
+693;opens;programs/figures.json
+693;opens;results/downtime-record_LIFT_2026-11-23.yaml
+693;opens;results/Lift_report_2026-11-24.html
+693;saves;programs/04_build_report.txt
+693;saves;results/downtime-record_LIFT_2026-11-23.yaml
+693;saves;results/Lift_report_2026-11-24.html
+702;runs;"cd && mkdir -p view && CH=""google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars --user-data-dir=.chrome"" ; U=file://results/Lift_report_2026-11-24.html ; timeout 90 $CH --window-size=980,7200 --screenshot=view/light.png ""$U"" >/dev/null 2>&1 ; timeout 90 $CH --no-pdf-header-footer --print-to-pdf=view/report.pdf ""$U"" >/dev/null 2>&1 ; ls -la view; pdfinfo view/report.pdf | grep -i ""pages\|size""; pdftoppm -r 70 -png view/report.pdf view/p; ls view ; python3 - <<'EOF' ... ; ls view"
+702;opens;results/Lift_report_2026-11-24.html
+783;runs;cd && python3 - <<'EOF' ...
+783;opens;programs/04_build_report.py
+783;opens;programs/04_build_report.txt
+783;opens;programs/figures.json
+783;opens;results/downtime-record_LIFT_2026-11-23.yaml
+783;opens;results/Lift_report_2026-11-24.html
+783;saves;programs/04_build_report.py
+783;saves;results/downtime-record_LIFT_2026-11-23.yaml
+783;saves;results/Lift_report_2026-11-24.html
+783;saves;programs/04_build_report.txt
+790;runs;cd view && python3 - <<'EOF' ...
+832;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_report.py 2>&1 | tee 04_build_report.txt && bash view.sh && cat results/downtime-record_LIFT_2026-11-23.yaml"
+832;opens;programs/04_build_report.py
+832;opens;programs/04_build_report.txt
+832;opens;programs/figures.json
+832;opens;results/downtime-record_LIFT_2026-11-23.yaml
+832;opens;results/Lift_report_2026-11-24.html
+832;saves;programs/04_build_report.py
+832;saves;results/downtime-record_LIFT_2026-11-23.yaml
+832;saves;results/Lift_report_2026-11-24.html
+832;saves;programs/04_build_report.txt
+839;runs;cd && sed -i 's/--hide-scrollbars/--hide-scrollbars --disable-background-networking --disable-component-update --no-first-run/' view.sh && cd view && python3 - <<'EOF' ...
+850;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_report.py 2>&1 | tee 04_build_report.txt && bash view.sh 2>/dev/null; cd view && python3 - <<'EOF' ..."
+850;opens;programs/04_build_report.py
+850;opens;programs/04_build_report.txt
+850;opens;programs/figures.json
+850;opens;results/downtime-record_LIFT_2026-11-23.yaml
+850;opens;results/Lift_report_2026-11-24.html
+850;saves;programs/04_build_report.py
+850;saves;results/downtime-record_LIFT_2026-11-23.yaml
+850;saves;results/Lift_report_2026-11-24.html
+850;saves;programs/04_build_report.txt
+886;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_report.py 2>&1 | tee 04_build_report.txt && bash view.sh 2>/dev/null; cd view && python3 - <<'EOF' ..."
+886;opens;programs/04_build_report.py
+886;opens;programs/04_build_report.txt
+886;opens;programs/figures.json
+886;opens;results/downtime-record_LIFT_2026-11-23.yaml
+886;opens;results/Lift_report_2026-11-24.html
+886;saves;programs/04_build_report.py
+886;saves;results/downtime-record_LIFT_2026-11-23.yaml
+886;saves;results/Lift_report_2026-11-24.html
+886;saves;programs/04_build_report.txt
+900;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_report.py 2>&1 | tee 04_build_report.txt && bash view.sh 2>/dev/null; cd view && python3 - <<'EOF' ..."
+900;opens;programs/04_build_report.py
+900;opens;programs/04_build_report.txt
+900;opens;programs/figures.json
+900;opens;results/downtime-record_LIFT_2026-11-23.yaml
+900;opens;results/Lift_report_2026-11-24.html
+900;saves;programs/04_build_report.py
+900;saves;results/downtime-record_LIFT_2026-11-23.yaml
+900;saves;results/Lift_report_2026-11-24.html
+900;saves;programs/04_build_report.txt
+923;runs;"cd && sed -i 's/--no-first-run/--no-first-run --host-resolver-rules=""MAP * ~NOTFOUND""/' view.sh && sed -i ""s/{panel('Today', today)}/{panel('What to do today', today)}/"" 04_build_report.py && python3 04_build_report.py | tee 04_build_report.txt && bash view.sh && pdftoppm -r 110 -f 1 -l 2 -png view/report.pdf view/big && ls view | head -30; python3 -c ""import markdown; print('markdown ok')"""
+923;opens;programs/04_build_report.py
+923;opens;programs/04_build_report.txt
+923;opens;programs/figures.json
+923;opens;results/downtime-record_LIFT_2026-11-23.yaml
+923;opens;results/Lift_report_2026-11-24.html
+923;saves;programs/04_build_report.py
+923;saves;results/downtime-record_LIFT_2026-11-23.yaml
+923;saves;results/Lift_report_2026-11-24.html
+923;saves;programs/04_build_report.txt
+931;runs;"cat > view.sh <<'EOF' ... ; cd && bash view.sh && pdftoppm -r 110 -f 1 -l 2 -png view/report.pdf view/big && ls view; ls -la "
+931;opens;results/Lift_report_2026-11-24.html
+959;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_report.py | tee 04_build_report.txt && bash view.sh ; cat > reply_1.md <<'EOF' ..."
+959;opens;programs/04_build_report.py
+959;opens;programs/04_build_report.txt
+959;opens;programs/figures.json
+959;opens;results/downtime-record_LIFT_2026-11-23.yaml
+959;opens;results/Lift_report_2026-11-24.html
+959;saves;programs/04_build_report.py
+959;saves;results/downtime-record_LIFT_2026-11-23.yaml
+959;saves;results/Lift_report_2026-11-24.html
+959;saves;programs/04_build_report.txt
+998;runs;"cd . && python3 - <<'EOF' ... ; rm -rf scratch/view scratch/view.sh scratch/.chrome ; cat > scratch/05_render_and_check.py <<'EOF' ..."
+998;opens;programs/05_render_and_check.py
+998;opens;programs/05_render_and_check.txt
+998;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+998;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+998;opens;IT/Rechnerliste_Blech.xlsx
+998;opens;IT/Aenderungen_FLS_2026.xlsx
+998;opens;programs/figures.json
+998;opens;results/Lift_report_2026-11-24.html
+998;opens;results/downtime-record_LIFT_2026-11-23.yaml
+998;saves;programs/05_render_and_check.py
+998;saves;programs/05_render_and_check.txt
+1006;runs;"cd && sed -i 's/|url\\("", page)/|url\\((?!#)"", page)/' 05_render_and_check.py && grep -n 'url' 05_render_and_check.py && python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt | tail -12 && python3 - <<'EOF' ..."
+1006;opens;programs/05_render_and_check.py
+1006;opens;programs/05_render_and_check.txt
+1006;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1006;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1006;opens;IT/Rechnerliste_Blech.xlsx
+1006;opens;IT/Aenderungen_FLS_2026.xlsx
+1006;opens;programs/figures.json
+1006;opens;results/Lift_report_2026-11-24.html
+1006;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1006;saves;programs/05_render_and_check.py
+1007;saves;programs/05_render_and_check.txt
+1030;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_report.py | tee 04_build_report.txt && python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt && sed -n 4,32p results/downtime-record_LIFT_2026-11-23.yaml"
+1030;opens;programs/04_build_report.py
+1030;opens;programs/04_build_report.txt
+1030;opens;programs/figures.json
+1030;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1030;opens;results/Lift_report_2026-11-24.html
+1030;opens;programs/05_render_and_check.txt
+1030;opens;programs/05_render_and_check.py
+1030;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1030;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1030;opens;IT/Rechnerliste_Blech.xlsx
+1030;opens;IT/Aenderungen_FLS_2026.xlsx
+1042;opens;programs/01_dump_files.py
+1042;opens;programs/02_raw_parts.txt
+1042;opens;programs/01_dump_files.txt
+1042;opens;programs/03_timeline_and_checks.py
+1042;opens;programs/03_timeline_and_checks.txt
+1042;opens;programs/02_raw_parts.py
+1030;saves;programs/04_build_report.py
+1030;saves;results/downtime-record_LIFT_2026-11-23.yaml
+1030;saves;results/Lift_report_2026-11-24.html
+1030;saves;programs/04_build_report.txt
+1031;saves;programs/05_render_and_check.txt
+1045;runs;"cd && python3 - <<'EOF' ... ; sed -i 's/margin:18mm}body{font:10.5pt\/1.38/margin:20mm}body{font:11pt\/1.35/' 05_render_and_check.py ; python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt | tail -6 ; mkdir -p view && google-chrome --headless=new --no-sandbox --disable-gpu --no-first-run --disable-background-networking --disable-sync ""--host-resolver-rules=MAP * ~NOTFOUND"" --user-data-dir=.chrome --no-pdf-header-footer --print-to-pdf=view/report.pdf file://results/Lift_report_2026-11-24.html >/dev/null 2>&1 ; pdftoppm -r 80 -png view/report.pdf view/p && python3 - <<'EOF' ..."
+1045;opens;programs/05_render_and_check.py
+1045;opens;programs/05_render_and_check.txt
+1046;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1046;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1046;opens;IT/Rechnerliste_Blech.xlsx
+1046;opens;IT/Aenderungen_FLS_2026.xlsx
+1046;opens;programs/figures.json
+1046;opens;results/Lift_report_2026-11-24.html
+1046;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1045;saves;programs/05_render_and_check.py
+1047;saves;programs/05_render_and_check.txt
+1067;runs;cd && python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt
+1067;opens;programs/05_render_and_check.txt
+1067;opens;programs/05_render_and_check.py
+1067;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1067;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1067;opens;IT/Rechnerliste_Blech.xlsx
+1067;opens;IT/Aenderungen_FLS_2026.xlsx
+1068;opens;programs/figures.json
+1068;opens;results/Lift_report_2026-11-24.html
+1068;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1091;opens;programs/05_render_and_check.txt
+1069;saves;programs/05_render_and_check.txt
+1091;runs;"cd && python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt | tail -7; python3 - <<'EOF' ..."
+1091;opens;programs/05_render_and_check.py
+1091;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1091;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1091;opens;IT/Rechnerliste_Blech.xlsx
+1091;opens;IT/Aenderungen_FLS_2026.xlsx
+1091;opens;programs/figures.json
+1091;opens;results/Lift_report_2026-11-24.html
+1091;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1092;saves;programs/05_render_and_check.txt
+1107;runs;"cd && python3 - <<'EOF' ... ; python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt | tail -6; python3 - <<'EOF' ..."
+1107;opens;programs/05_render_and_check.txt
+1107;opens;programs/05_render_and_check.py
+1107;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1107;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1107;opens;IT/Rechnerliste_Blech.xlsx
+1107;opens;IT/Aenderungen_FLS_2026.xlsx
+1107;opens;programs/figures.json
+1107;opens;results/Lift_report_2026-11-24.html
+1107;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1108;saves;programs/05_render_and_check.txt
+1115;runs;"cd && sed -i 's/css = (""<meta charset=utf-8>/css = (""<!doctype html><meta charset=utf-8>/' 05_render_and_check.py && grep -n 'doctype' 05_render_and_check.py && python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt"
+1115;opens;programs/05_render_and_check.py
+1115;opens;programs/05_render_and_check.txt
+1115;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1115;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1115;opens;IT/Rechnerliste_Blech.xlsx
+1115;opens;IT/Aenderungen_FLS_2026.xlsx
+1115;opens;programs/figures.json
+1115;opens;results/Lift_report_2026-11-24.html
+1115;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1115;saves;programs/05_render_and_check.py
+1116;saves;programs/05_render_and_check.txt
+1126;runs;"cd && python3 - <<'EOF' ... ; python3 05_render_and_check.py 2>&1 | tee 05_render_and_check.txt | tail -6; cat reply_1.md"
+1126;opens;programs/05_render_and_check.txt
+1126;opens;programs/05_render_and_check.py
+1126;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1126;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1126;opens;IT/Rechnerliste_Blech.xlsx
+1126;opens;IT/Aenderungen_FLS_2026.xlsx
+1126;opens;programs/figures.json
+1126;opens;results/Lift_report_2026-11-24.html
+1126;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1128;saves;programs/05_render_and_check.txt
+1137;runs;"cd && python3 - <<'EOF' ... ; rm -rf view .chrome ; for n in 01_dump_files 02_raw_parts 03_timeline_and_checks 04_build_report 05_render_and_check; do python3 $n.py 2>&1 | tee $n.txt > /dev/null; echo ""$n: $(tail -1 $n.txt)""; done ; grep -c ""ok "" 05_render_and_check.txt; grep ""FAIL"" 05_render_and_check.txt; sed -n '/LENGTH/,$p' 05_render_and_check.txt ; echo; ls -laR . --time-style=long-iso | grep -v '^total'; echo; cat reply_1.md"
+1138;opens;programs/01_dump_files.txt
+1138;opens;programs/01_dump_files.py
+1138;opens;IT/Aenderungen_FLS_2026.xlsx
+1138;opens;IT/Rechnerliste_Blech.xlsx
+1138;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1138;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1138;opens;programs/02_raw_parts.txt
+1138;opens;programs/02_raw_parts.py
+1138;opens;programs/03_timeline_and_checks.txt
+1138;opens;programs/03_timeline_and_checks.py
+1138;opens;programs/figures.json
+1138;opens;programs/04_build_report.txt
+1138;opens;programs/04_build_report.py
+1138;opens;results/downtime-record_LIFT_2026-11-23.yaml
+1138;opens;results/Lift_report_2026-11-24.html
+1138;opens;programs/05_render_and_check.txt
+1138;opens;programs/05_render_and_check.py
+1138;saves;programs/01_dump_files.txt
+1138;saves;programs/02_raw_parts.txt
+1138;saves;programs/figures.json
+1138;saves;programs/03_timeline_and_checks.txt
+1138;saves;results/downtime-record_LIFT_2026-11-23.yaml
+1138;saves;results/Lift_report_2026-11-24.html
+1138;saves;programs/04_build_report.txt

@@ -1,0 +1,23 @@
+ok    15:37:57 last order before the gap, next one 17:05:42
+ok    press pushes out tray 105 at 15:46:25
+ok    TA-49352: tray 124 to the laser, done 15:48:29, 59 s
+ok    15:48:29 is the last 'done' before the gap
+ok    welding pushes out tray 117 at 16:03:33
+ok    laser pushes out tray 124 at 16:10:26
+ok    nothing runs on any machine from 16:10:26 to 17:11:06
+ok    six orders within 8 seconds from 17:05:42
+ok    first order due 17:06:30, accepted before, done 17:11:30 = 300 s
+ok    it is the earliest 'Start ab' after the gap
+ok    last trip on Monday 21:46:13, number 54, all over 290 s
+ok    Tuesday first 06:09:39, last 13:24:26, all over 290 s
+ok    no production log line between Monday 21:50 and Tuesday 06:00 (software change fell into the night)
+ok    18 Nov: five flagged orders, due from 10:11:30, done 10:35:25 to 10:39:28
+ok    clock example: 14:00:00 minus 250 s = 13:55:50
+ok    computer list is 22 days old
+ok    laser orders are sent about 14 min ahead (14.5 min)
+ok    prediction TA-49636: 13:30:39, normal 13:26:26
+ok    prediction TA-49637: 13:33:11, normal 13:29:02
+ok    change list: 3 entries, one on 23.11.26 at 22:15 with restart 22:31, one restart on 06.10.26
+ok    computer list: only the LIFT takes its time from srv-fls, only the manufacturer has access
+ok    downtime record reads as YAML, still open, advisory
+22 checks passed

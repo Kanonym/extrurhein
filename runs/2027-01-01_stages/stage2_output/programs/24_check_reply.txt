@@ -1,0 +1,3 @@
+words without markup: 660
+safety lines: word for word
+numbers checked against the figures block: 32

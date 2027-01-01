@@ -1,0 +1,22 @@
+ok    one line for each order number, none twice, none missing 1317
+ok    sorted by order number 
+ok    all times, trays and places are exactly as printed in the logs 7902 times compared, []
+ok    every light barrier line is used once 1969 of 1969
+ok    calculated differences are right 4601 formulas, []
+ok    no error values, no formula without a value [] []
+ok    the named log lines are the right ones, each used once, none left out 8547 lines
+ok    German texts are word for word as in the files {'Chat (Teams export)': 20, 'Maintenance list': 7, 'Service report': 10, 'Manual (excerpt)': 9} []
+ok    quotes in the list are word for word 16 quotes
+ok    transports since the swap {'Fits': 1172, 'Fits (red lamp 18 Nov)': 5, 'Does not fit: clock': 138, 'Open, and clock does not fit': 2}
+ok    step of 250 s at ST01 869.0 -> 1119.0
+ok    step of 250 s at ST02 and ST03 59.0 -> 309.0
+ok    no time in the list that is not printed in a log 8577 different times
+ok    the report loads nothing from outside 
+ok    no open place holders in the report 
+
+reply: 467 words, 34 lines
+numbers in the reply that are not in the report: ['09:24:10', '13:25']
+
+source files unchanged (size in bytes): {'Servicebericht_20261123.pdf': 2450, 'Wartungsliste_2026_Lift.xlsx': 5754, 'Teams-Export_Schichtuebergabe_Blech.txt': 1788, 'Handbuch_LiftControl_Auszug.pdf': 3793, 'LiftControl_20261116.log': 82680, 'LiftControl_20261117.log': 83063, 'LiftControl_20261118.log': 80525, 'LiftControl_20261119.log': 84301, 'LiftControl_20261120.log': 83217, 'LiftControl_20261123.log': 73577, 'LiftControl_20261124.log': 33811}
+
+ALL CHECKS PASSED

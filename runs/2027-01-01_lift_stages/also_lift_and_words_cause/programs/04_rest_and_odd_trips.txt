@@ -1,0 +1,11 @@
+36 trips; seconds between 'home position reached' and departure: [np.float64(5.0), np.float64(6.0), np.float64(8.0), np.float64(10.0), np.float64(11.0), np.float64(13.0), np.float64(15.0), np.float64(18.0)]
+START fell this many seconds after the previous FERTIG (home run starts at 30 s): 33.0 to 47.0
+FERTIG -> home position reached, s: {'count': 959.0, 'mean': 66.7, 'std': 940.2, 'min': 32.0, '25%': 32.0, '50%': 32.0, '75%': 32.0, 'max': 28832.0}
+
+Trips whose source station was not marked occupied:
+           id   lhm                 ein     q     z               start               fahrt
+1178  49360.0  0124 2026-11-23 17:01:37  ST01  2-09 2026-11-23 17:07:00 2026-11-23 17:07:22
+1179  49366.0  0117 2026-11-23 17:01:39  ST03  3-08 2026-11-23 17:07:00 2026-11-23 17:08:31
+
+rest <= 2 s but > 0: 8 | rest == 0: 1272 of 1316
+departures explained by manual 3.2/3.3/3.4: 1280 of 1316

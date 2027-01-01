@@ -1,0 +1,72 @@
+order   machine  first log-on        last log-on         started of packages
+26-107   CNC 1  Tue 13.10. 07:30   Tue 13.10. 20:16   3 of 5
+26-107   CNC 2  Tue 13.10. 21:39   Thu 15.10. 10:54   2 of 2
+26-107   CNC 3  Tue 13.10. 15:39   Fri 16.10. 08:42   3 of 3
+26-108   CNC 1  Thu 08.10. 17:58   Tue 20.10. 15:05   5 of 5
+26-108   CNC 2  Wed 21.10. 16:08   Thu 22.10. 15:18   2 of 2
+26-108   CNC 3  Tue 20.10. 21:15   Thu 22.10. 20:36   3 of 3
+26-109   CNC 1  Mon 12.10. 07:42   Mon 26.10. 11:39   5 of 5
+26-109   CNC 2  Wed 28.10. 18:20   Fri 30.10. 07:30   2 of 2
+26-109   CNC 3  Mon 26.10. 08:24   Wed 28.10. 16:15   3 of 3
+26-110   CNC 1  Thu 22.10. 19:34   Thu 29.10. 14:18   5 of 5
+26-110   CNC 2  Tue 03.11. 12:34   Wed 04.11. 12:03   2 of 2
+26-110   CNC 3  Mon 02.11. 14:56   Thu 05.11. 07:56   3 of 3
+26-111   CNC 1  Wed 28.10. 13:31   Thu 05.11. 14:17   5 of 5
+26-111   CNC 2  Tue 10.11. 18:04   Wed 11.11. 15:26   2 of 2
+26-111   CNC 3  Mon 09.11. 11:46   Wed 11.11. 21:07   3 of 3
+26-112   CNC 1  Tue 03.11. 10:42   Wed 11.11. 14:40   5 of 5
+26-112   CNC 2  Mon 16.11. 07:27   Tue 17.11. 09:50   2 of 2
+26-112   CNC 3  Wed 18.11. 19:57   Thu 19.11. 20:46   3 of 3
+26-113   CNC 1  Fri 06.11. 08:53   Thu 19.11. 06:38   5 of 5
+26-113   CNC 2  Tue 17.11. 21:40   Fri 20.11. 07:12   2 of 2
+26-113   CNC 3  -                  -                  0 of 3
+26-114   CNC 1  Wed 18.11. 14:31   Fri 20.11. 08:30   3 of 5
+26-114   CNC 2  -                  -                  0 of 2
+26-114   CNC 3  -                  -                  0 of 3
+26-115   CNC 1  -                  -                  0 of 5
+26-115   CNC 2  -                  -                  0 of 2
+26-115   CNC 3  -                  -                  0 of 3
+26-116   CNC 1  -                  -                  0 of 5
+26-116   CNC 2  -                  -                  0 of 2
+26-116   CNC 3  -                  -                  0 of 3
+
+CNC 3 parts of the orders 26-112 to 26-116: every booking
+26-112 FA-204808 WK-4488 [('WE', 'AN', 'Thu 19.11. 07:34'), ('WE', 'AB', 'Thu 19.11. 08:06'), ('BAZ3', 'AN', 'Thu 19.11. 12:55'), ('BAZ3', 'AB', 'Thu 19.11. 21:44'), ('MESSR', 'AN', 'Fri 20.11. 06:39'), ('MESSR', 'AB', 'Fri 20.11. 07:53'), ('BAZ3', 'AN', 'Fri 20.11. 08:47'), ('BAZ3', 'AB', 'Fri 20.11. 10:58')]
+26-112 FA-204812 DH-3368 [('WE', 'AN', 'Wed 18.11. 17:35'), ('WE', 'AB', 'Wed 18.11. 18:14'), ('BAZ3', 'AN', 'Wed 18.11. 19:57'), ('BAZ3', 'AB', 'Thu 19.11. 08:10'), ('MESSR', 'AN', 'Thu 19.11. 12:21'), ('MESSR', 'AB', 'Thu 19.11. 13:28')]
+26-112 FA-204814 DH-3370 [('WE', 'AN', 'Thu 19.11. 11:09'), ('WE', 'AB', 'Thu 19.11. 11:40'), ('BAZ3', 'AN', 'Thu 19.11. 20:46'), ('BAZ3', 'AB', 'Fri 20.11. 08:47'), ('MESSR', 'AN', 'Fri 20.11. 13:03')]
+26-113 FA-204853 WK-4492 no booking at all
+26-113 FA-204856 DH-3372 no booking at all
+26-113 FA-204860 DH-3373 no booking at all
+26-114 FA-204898 WK-4495 no booking at all
+26-114 FA-204901 DH-3374 no booking at all
+26-114 FA-204903 DH-3376 no booking at all
+26-115 FA-204942 WK-4499 no booking at all
+26-115 FA-204947 DH-3378 no booking at all
+26-115 FA-204949 DH-3381 no booking at all
+26-116 FA-204988 WK-4501 no booking at all
+26-116 FA-204990 DH-3384 no booking at all
+26-116 FA-204994 DH-3386 no booking at all
+
+CNC 2 parts of the same orders
+26-112 FA-204803 ZY-2123 [('WE', 'AN', 'Wed 04.11. 13:18'), ('WE', 'AB', 'Wed 04.11. 14:12'), ('DZ2', 'AN', 'Mon 16.11. 07:27'), ('DZ2', 'AB', 'Tue 17.11. 09:49'), ('MESSR', 'AN', 'Tue 17.11. 10:08')]
+26-112 FA-204806 SN-2135 [('WE', 'AN', 'Wed 04.11. 21:51'), ('WE', 'AB', 'Thu 05.11. 06:34'), ('DZ2', 'AN', 'Tue 17.11. 09:50'), ('DZ2', 'AB', 'Tue 17.11. 21:46'), ('MESSR', 'AN', 'Tue 17.11. 21:57'), ('MESSR', 'AB', 'Wed 18.11. 06:57')]
+26-113 FA-204848 ZY-2124 [('WE', 'AN', 'Fri 13.11. 06:25'), ('WE', 'AB', 'Fri 13.11. 07:02'), ('DZ2', 'AN', 'Tue 17.11. 21:40'), ('DZ2', 'AB', 'Thu 19.11. 06:05'), ('MESSR', 'AN', 'Thu 19.11. 06:15'), ('MESSR', 'AB', 'Thu 19.11. 07:05')]
+26-113 FA-204851 SN-2139 [('WE', 'AN', 'Wed 11.11. 20:50'), ('WE', 'AB', 'Wed 11.11. 21:28'), ('DZ2', 'AN', 'Fri 20.11. 07:12')]
+26-114 FA-204893 ZY-2125 [('WE', 'AN', 'Fri 13.11. 07:36'), ('WE', 'AB', 'Fri 13.11. 08:15')]
+26-114 FA-204894 SN-2142 [('WE', 'AN', 'Fri 20.11. 13:49')]
+26-115 FA-204936 ZY-2126 no booking at all
+26-115 FA-204941 SN-2145 no booking at all
+26-116 FA-204982 ZY-2130 no booking at all
+26-116 FA-204985 SN-2147 no booking at all
+
+goods-in log-on of CNC 3 parts per order, first and last
+26-107 Tue 13.10. 14:21 Fri 16.10. 07:36
+26-108 Tue 20.10. 15:21 Thu 22.10. 18:17
+26-109 Mon 26.10. 06:22 Wed 28.10. 13:28
+26-110 Mon 02.11. 12:30 Wed 04.11. 20:37
+26-111 Mon 09.11. 06:01 Wed 11.11. 18:28
+26-112 Wed 18.11. 17:35 Thu 19.11. 11:09
+26-113 - -
+26-114 - -
+26-115 - -
+26-116 - -

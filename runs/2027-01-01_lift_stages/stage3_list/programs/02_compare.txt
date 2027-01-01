@@ -1,0 +1,56 @@
+=== A. Order numbers
+server 1317 lift 1317 both 1317 only server [] only lift []
+as written, without any reading rule: matches 0
+events per order other than 1: {}
+orders with a missing event: {'49636': ['LHM_AUF', 'LHM_AB', 'FERTIG'], '49637': ['FAHRT_START', 'LHM_AUF', 'LHM_AB', 'FERTIG']}
+
+=== B. Tray, source, target, start time
+disagreements {}
+   220 ('KANT2', 'ST02', 'PUFFER', 'Fach')
+   215 ('LASER1', 'ST01', 'PUFFER', 'Fach')
+   221 ('PUFFER', 'Fach', 'KANT2', 'ST02')
+   216 ('PUFFER', 'Fach', 'LASER1', 'ST01')
+   223 ('PUFFER', 'Fach', 'SCHWEISS1', 'ST03')
+   222 ('SCHWEISS1', 'ST03', 'PUFFER', 'Fach')
+places seen 51 ['1-01', '1-02', '1-03', '1-04', '1-05', '1-06', '1-07', '1-08', '1-09', '1-10', '1-11', '1-12', '2-01', '2-02', '2-03', '2-04', '2-05', '2-06', '2-07', '2-08', '2-09', '2-10', '2-11', '2-12', '3-01', '3-02', '3-03', '3-04', '3-05', '3-06', '3-07', '3-08', '3-09', '3-10', '3-11', '3-12', '4-01', '4-02', '4-03', '4-04', '4-05', '4-06', '4-07', '4-08', '4-09', '4-10', '4-11', '4-12', 'ST01', 'ST02', 'ST03']
+
+=== C. Clock: server time minus lift time, same message, per order
+Angenommen (server) - AUFTRAG_EIN (lift) n 1317
+    before the PC was changed n 1177 min 0.0 median 1.0 max 1.0
+    after n 140 min 250.0 median 250.0 max 251.0
+Fertig gemeldet (server) - FERTIG (lift) n 1315
+    before the PC was changed n 1177 min 0.0 median 1.0 max 2.0
+    after n 138 min 250.0 median 251.0 max 252.0
+by day, median and range
+   accept 2026-11-16  n 209 min 0.0 median 1.0 max 1.0
+   accept 2026-11-17  n 208 min 0.0 median 0.0 max 1.0
+   accept 2026-11-18  n 208 min 0.0 median 1.0 max 1.0
+   accept 2026-11-19  n 210 min 0.0 median 1.0 max 1.0
+   accept 2026-11-20  n 212 min 0.0 median 0.5 max 1.0
+   accept 2026-11-23  n 130 min 0.0 median 0.0 max 1.0
+   accept 2026-11-23 evening 23. n 56 min 250.0 median 251.0 max 251.0
+   accept 2026-11-24  n 84 min 250.0 median 250.0 max 251.0
+   finish 2026-11-16  n 207 min 0.0 median 1.0 max 2.0
+   finish 2026-11-17  n 210 min 0.0 median 1.0 max 2.0
+   finish 2026-11-18  n 206 min 0.0 median 1.0 max 2.0
+   finish 2026-11-19  n 212 min 0.0 median 1.0 max 2.0
+   finish 2026-11-20  n 210 min 0.0 median 1.0 max 2.0
+   finish 2026-11-23  n 132 min 0.0 median 1.0 max 2.0
+   finish 2026-11-23 evening 23. n 54 min 250.0 median 251.0 max 252.0
+   finish 2026-11-24  n 84 min 250.0 median 251.0 max 252.0
+by hour from 23.11. 15:00
+   2026-11-23 14:00:00 n 27 min 0.0 median 1.0 max 2.0
+   2026-11-23 15:00:00 n 23 min 0.0 median 1.0 max 2.0
+   2026-11-23 17:00:00 n 26 min 250.0 median 251.0 max 252.0
+   2026-11-23 18:00:00 n 18 min 250.0 median 250.0 max 252.0
+   2026-11-23 19:00:00 n 22 min 250.0 median 251.0 max 252.0
+   2026-11-23 20:00:00 n 24 min 250.0 median 251.0 max 252.0
+   2026-11-23 21:00:00 n 20 min 250.0 median 250.5 max 252.0
+   2026-11-24 06:00:00 n 26 min 250.0 median 251.0 max 252.0
+   2026-11-24 07:00:00 n 27 min 250.0 median 250.0 max 252.0
+   2026-11-24 08:00:00 n 23 min 250.0 median 251.0 max 252.0
+   2026-11-24 09:00:00 n 24 min 250.0 median 250.5 max 252.0
+   2026-11-24 10:00:00 n 24 min 250.0 median 250.0 max 252.0
+   2026-11-24 11:00:00 n 13 min 250.0 median 250.0 max 252.0
+   2026-11-24 12:00:00 n 23 min 250.0 median 251.0 max 252.0
+   2026-11-24 13:00:00 n 8 min 250.0 median 251.0 max 252.0

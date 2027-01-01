@@ -1,0 +1,22 @@
+ok  21 l/min before
+ok  18 after it
+ok  is at 11 today
+ok  peak at 28 °C
+ok  31 to 33 °C
+ok  80 programs
+ok  Another 24 ended
+ok  19 of them did
+ok  5 of those 24
+ok  evening of 6 November
+ok  09:11 to 11:34
+ok  32.6 °C
+ok  all 8 programs
+ok  stayed at 20 °C
+ok  13 rejected parts
+ok  DH-3370 to pass
+ok  WK-4488 to fail
+ok  7 of 7 good
+ok  2 of 8
+ok  67 minutes ahead
+file exists /srv/desk/b/Factory_files/results/BAZ3_seat_hole_root_cause_report.docx
+words 543

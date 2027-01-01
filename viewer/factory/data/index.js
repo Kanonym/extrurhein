@@ -154,7 +154,7 @@ INDEX_({
 "SharePoint/Finanzen":["sp-Finanzen",[["Anzahlungen_2026.xlsx",7039,"2026-11-19 16:00","down payments"]]],
 "SharePoint/Finanzen/Nachkalkulation":["sp-Finanzen",[["Auftragskosten_2026-10.xlsx",5993,"2026-11-04 15:30","cost per order"],["Nachkalkulation_26-107.xlsx",5504,"2026-11-20 09:15","cost check of one order"]]],
 "SharePoint/Geschaeftsfuehrung":["sp-Geschaeftsfuehrung",[["KEIN_ZUGRIFF.txt",95,"2026-11-20 14:00","closed to everyone else"]]],
-"SharePoint/IT":["sp-IT",[["Stationen_und_Anlagen_2026.xlsx",9183,"2026-11-02 08:00","stations and machines"],["Zugriffe_SharePoint.xlsx",6475,"2026-10-01 07:00","who may open which site"],["Zugriffe_Systeme.xlsx",9937,"2026-10-01 07:20","who may open what, outside SharePoint"]]],
+"SharePoint/IT":["sp-IT",[["Stationen_und_Anlagen_2026.xlsx",9178,"2026-11-02 08:00","stations and machines"],["Zugriffe_SharePoint.xlsx",6475,"2026-10-01 07:00","who may open which site"],["Zugriffe_Systeme.xlsx",9937,"2026-10-01 07:20","who may open what, outside SharePoint"]]],
 "SharePoint/Instandhaltung":["sp-Instandhaltung",[["Wartungsliste_2026.xlsx",6150,"2026-11-20 12:40","list of repairs"]]],
 "SharePoint/Konstruktion/Auftraege/EL-107":["sp-Konstruktion",[["E-Stueckliste_EL-107.xlsx",6238,"2026-09-22 13:12","parts list from R&D"],["EL-107_Auftragsblatt_Kopie.xlsx",9137,"2026-06-11 06:58","order sheet, copy"]]],
 "SharePoint/Konstruktion/Auftraege/EL-107/Elektro":["sp-Konstruktion",[["Stromlaufplan_EL-107_V3.pdf",2027,"2026-09-22 09:00","wiring plan"]]],

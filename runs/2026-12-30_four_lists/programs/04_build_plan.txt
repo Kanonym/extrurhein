@@ -1,0 +1,50 @@
+ok   | council | 20261125_Antwort_Betriebsrat.eml | Kassetten, Plätzen und Zeiten … in Ordnung
+ok   | council | 20261125_Antwort_Betriebsrat.eml | Personalnummern dürfen nicht hinein, auch nicht verschlüsselt
+ok   | council | 20261125_Antwort_Betriebsrat.eml | zeig uns den Ordner einmal, bevor er läuft, und lösch alles nach 90 Tagen
+ok   | offer | 20261126_Antwort_Ohlwein.eml | 480 EUR einmalig
+ok   | offer | 20261126_Antwort_Ohlwein.eml | nächster Termin Donnerstag 3.12.
+ok   | net_lift | Netz!C2 | ja, Aufträge und Dateifreigabe
+ok   | net_lift | Netz!C3 | nein
+ok   | net_pcs | Netz!C4 | ja, Dateifreigabe lesen
+ok   | net_office | Netz!C5 | ja, Dateifreigabe lesen
+ok   | hourly | Handbuch_LiftControl_Kap9.pdf | alle 60 Minuten zusätzlich in eine Netzfreigabe des Betreibers
+ok   | version | 20261126_Antwort_Ohlwein.eml | bei Ihnen läuft Version 3.2, das passt
+ok   | seven | Handbuch_LiftControl_Kap9.pdf | hält LiftControl die Daten sieben Tage und liefert nach
+ok   | job | FLS_Kurzbeschreibung.pdf | Jede Nacht um 02:00
+ok   | job | FLS_Kurzbeschreibung.pdf | 40 Sekunden
+ok   | job | FLS_Kurzbeschreibung.pdf | Takt lässt sich … ändern
+ok   | march | FLS_Kurzbeschreibung.pdf | im März 2025 stand das FLS deshalb zwanzig Minuten
+ok   | weekfile | Rechner!D3 | D:\Listen, eine Datei je Woche
+ok   | weekfile | Rechner!D4 | D:\Listen, eine Datei je Woche
+ok   | weekfile | Rechner!D5 | D:\Listen, eine Datei je Woche
+ok   | warranty | Rechner!F3 | Garantie … keine fremde Software installieren
+ok   | others | 20261126_Antwort_Ohlwein.eml | geben wir nicht heraus
+ok   | others | 20261126_Antwort_Ohlwein.eml | 1.900 EUR im Jahr
+ok   | others | 20261126_Antwort_Ohlwein.eml | etwa 14.000 EUR
+ok   | noname | Betriebsrat
+ok   | noname | Service
+ok   | noname | zwei Leuten
+ok   | personal | FLS_Kurzbeschreibung.pdf | Die Tabelle Rückmeldungen enthält die Personalnummer
+ok   | personal | FLS_Rueckmeldungen_KW48.csv | Gut;Ausschuss;Personal
+ok   | nosample | the folder holds FLS_Rueckmeldungen_KW48.csv, FLS_Transportauftraege_KW48.csv, LASER1_KW48.csv, Lift_LiftControl_20261124.log
+ok   | names | Notizen_Jens.md | (117, K117, LHM=0117)
+ok   | names | Notizen_Jens.md | (LASER1, ST01)
+ok   | names | Lift_LiftControl_20261124.log | ST01
+ok   | names | Lift_LiftControl_20261124.log | ST02
+ok   | names | Lift_LiftControl_20261124.log | ST03
+ok   | clock | Rechner!E6 | von Hand gestellt
+ok   | clock | Rechner!E3 | srv-fls
+ok   | clock | Rechner!E4 | srv-fls
+ok   | clock | Rechner!E5 | srv-fls
+ok   | ntp | 20261126_Antwort_Ohlwein.eml | Den Zeitserver stellt er dabei gleich ein
+ok   | slow | =Gesendet 06:28:32 | TA-49126;K116;KANT2;PUFFER;23.11.2026 06:29:30;23.11.2026 06:28:32;23.11.2026 06:28:34;23.11.2026 06:30:24;
+ok   | slow | =Start ab 06:29:30 | TA-49126;K116;KANT2;PUFFER;23.11.2026 06:29:30;23.11.2026 06:28:32;23.11.2026 06:28:34;23.11.2026 06:30:24;
+ok   | slow | =AUFTRAG_EIN 06:01:30 | 24.11.2026 06:01:30;AUFTRAG_EIN;ID=49474;LHM=0104;Q=ST02 Z=1-05 START=24.11.2026 06:06:30
+ok   | slow | =START 06:06:30 | 24.11.2026 06:01:30;AUFTRAG_EIN;ID=49474;LHM=0104;Q=ST02 Z=1-05 START=24.11.2026 06:06:30
+ok   | wait | Notizen_Jens.md | Am Dienstag hat es vier Stunden gedauert
+ok   | wait | Notizen_Jens.md | 3 h 55
+ok   | years | Notizen_Jens.md | auch in zwei Jahren noch laufen, wenn ich mal nicht da bin
+ok   | retire | FLS_Kurzbeschreibung.pdf | Betreut von zwei Leuten, einer geht im Sommer 2027 in Rente
+quotes not found: 0
+statements with a source: 23 | words in the plan: 591 | words in the table: 502
+written: /srv/cases/folder/One_folder/results/connection-plan.html

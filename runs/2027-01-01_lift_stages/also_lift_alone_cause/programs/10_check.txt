@@ -1,0 +1,45 @@
+A. First against second calculation
+   trips                              1316                         1316                         same
+   exact                              1272                         1272                         same
+   late, all during the drive home    44                           44                           same
+   unexplained                        0                            0                            same
+   step                               250                          250                          same
+   offset after, last value           250                          250                          same
+   wait before                        587 0:58                     587 0:58                     same
+   wait after                         67 4:28 5:05 6:40            67 4:28 5:05 6:40            same
+   longer than 4 min                  2 67                         2 67                         same
+   longest idle                       5:21                         5:21                         same
+   recalculated waits                 0:34 0:59 1:02               0:34 0:59 1:02               same
+   range from the breaks              3:18 9:25                    3:18 9:25                    same
+   breaks                             0 of 33, 4 of 6              0 of 33, 4 of 6              same
+   with 4:10 added                    0                            0                            same
+   drift                              -0.02                        -0.02                        same
+   starts on a half minute            98 2                         98 2                         same
+   trip times after                   27 29                        27 29                        same
+   target free as last condition      0                            0                            same
+   last order before, first after     15:37:58 17:01:32            15:37:58 17:01:32            same
+   tray left today                    10:56:47 11:27:04            10:56:47 11:27:04            same
+   different: 0
+
+B. Numbers in the text that are not in the figures table
+   report numbers: 210 | not in the table: 15
+      2026      LB-21-0447, LiftControl 3.2 · Written 24 Nov 2026, 13:40 · Data as of 24 N
+      13:40     0447, LiftControl 3.2 · Written 24 Nov 2026, 13:40 · Data as of 24 Nov, 13:
+      06:03     lift's control PC (LiftControl_*.log) 16 Nov 06:03 to 24 Nov 13:25, by the
+      13:25     C (LiftControl_*.log) 16 Nov 06:03 to 24 Nov 13:25, by the lift clock cover
+      2.2       , opens only after the service login (manual 2.2, page 1). 4:10 The lif
+      6:00      er (top) or one tray (bottom), working hours 6:00 to 22:00. Two trays on W
+      22:00     or one tray (bottom), working hours 6:00 to 22:00. Two trays on Wed 18 wai
+      8.4       k. The comparison with a time server (manual 8.4, page 2) was on before M
+      40        later). If the phone then shows about 10 or 40 seconds, the lift clock
+      8.2       they lie behind the service password (manual 8.2, page 2) Confirms cause
+      8.1       Ohlwein. Chapters 1, 4, 5 and 7 and sections 8.1 and 8.3 are missing in t
+      8.3       Chapters 1, 4, 5 and 7 and sections 8.1 and 8.3 are missing in the excer
+      15:49     of lift PLB-21-0447 was in service mode from 15:49. Since then its clock is
+      01        inted results are in /srv/desk/g/scratch/ (01 to 08), so that others c
+      08        results are in /srv/desk/g/scratch/ (01 to 08), so that others can run
+   reply numbers: 23 | not in the table: 3
+      15:49     w**, since work on that PC on Monday between 15:49 and 17:00. The order co
+      8.4       My guess: the time server comparison (manual 8.4) got lost on Monday. Ru
+      40        minute. If your phone then shows about 10 or 40 seconds, the lift's cloc
+   words in the reply: 507

@@ -1,0 +1,62 @@
+a) FLS update: start of run minus 'Start ab', order system time
+   before the swap                                n=1177  smallest 0:00  median 0:00  largest 23:25
+   after swap, before FLS update                  n=  54  smallest 4:10  median 4:14  largest 6:03
+   after FLS update                               n=  85  smallest 4:10  median 4:10  largest 5:24
+   first late run TA-49356 started 23.11.2026 17:10:40, that is 5:04:20 h before the update (22:15) and 5:20:20 h before the FLS restart (22:31)
+b) drive: start of run until tray is put down
+   before the swap                                n=1177  smallest 0:41  median 0:56  largest 23:52
+   after swap, before FLS update                  n=  54  smallest 0:42  median 0:56  largest 1:10
+   after FLS update                               n=  84  smallest 0:42  median 0:56  largest 1:15
+   same routes only (from/to pairs that occur before and after the swap), median difference after minus before:
+   113 routes, median difference 0.0 s
+c) place signal: lift log PLATZ_BELEGT minus machine 'Kassette ausgeschoben', clock error taken out
+   laser, after the swap                          n=  22  smallest 0:00  median 0:00  largest 0:01
+   bending press, after the swap                  n=  23  smallest 0:00  median 0:00  largest 0:01
+   welding place, after the swap                  n=  22  smallest 0:00  median 0:00  largest 0:01
+d) network: FLS 'Angenommen' minus 'Gesendet'
+   before the swap                                n=1177  smallest 0:00  median 0:02  largest 0:03
+   after swap, before FLS update                  n=  54  smallest 0:00  median 0:01  largest 0:03
+   after FLS update                               n=  85  smallest 0:00  median 0:02  largest 0:03
+e) planning: 'Start ab' minus 'Gesendet' by kind of order
+   bending press to shelf, before the swap        n= 196  smallest 0:45  median 1:01  largest 1:14
+   bending press to shelf, after swap, before FLS update n=   9  smallest 0:47  median 0:57  largest 1:13
+   bending press to shelf, after FLS update       n=  15  smallest 0:47  median 0:57  largest 1:08
+   shelf to bending press, before the swap        n= 197  smallest 1:00  median 3:30  largest 3:43
+   shelf to bending press, after swap, before FLS update n=   9  smallest 3:16  median 3:26  largest 3:42
+   shelf to bending press, after FLS update       n=  15  smallest 3:16  median 3:26  largest 3:37
+   welding place to shelf, before the swap        n= 199  smallest 0:45  median 0:59  largest 1:14
+   welding place to shelf, after swap, before FLS update n=   9  smallest 0:45  median 1:01  largest 1:14
+   welding place to shelf, after FLS update       n=  14  smallest 0:48  median 1:02  largest 1:13
+   shelf to welding place, before the swap        n= 200  smallest 0:46  median 3:28  largest 3:43
+   shelf to welding place, after swap, before FLS update n=   9  smallest 3:14  median 3:30  largest 3:43
+   shelf to welding place, after FLS update       n=  14  smallest 3:17  median 3:31  largest 3:42
+   laser to shelf, before the swap                n= 189  smallest 14:30  median 14:30  largest 14:30
+   laser to shelf, after swap, before FLS update  n=   9  smallest 1:13  median 14:30  largest 14:30
+   laser to shelf, after FLS update               n=  13  smallest 14:30  median 14:30  largest 14:30
+   shelf to laser, before the swap                n= 190  smallest 0:58  median 16:59  largest 16:59
+   shelf to laser, after swap, before FLS update  n=   9  smallest 3:42  median 16:59  largest 16:59
+   shelf to laser, after FLS update               n=  12  smallest 16:59  median 16:59  largest 16:59
+f) by workplace: start of run minus 'Start ab', after the swap
+   laser                                          n=  45  smallest 4:10  median 4:10  largest 5:01
+   bending press                                  n=  48  smallest 4:10  median 4:10  largest 5:57
+   welding place                                  n=  46  smallest 4:10  median 4:10  largest 6:03
+   after the new press tool, before the swap (17.11. 21:51 to 23.11.), bending press runs:
+   bending press                                  n= 251  smallest 0:00  median 0:00  largest 1:35
+g) faults (STOERUNG) in the lift log:
+   18.11.2026 10:12:07 STOERUNG E-117 Kassette schief auf Gabel, Lampe rot (LiftControl_20261118.log line 433)
+   18.11.2026 10:34:24 QUITTIERT E-117 (LiftControl_20261118.log line 438)
+   STOERUNG after the swap: 0
+h) restart of the lift on 24.11.: clock difference (lift minus FLS) of orders accepted
+   between the swap and the restart     n= 72  from -251 s to -250 s
+   after the restart                    n= 68  from -251 s to -250 s
+   07:10:10 lift clock = 07:14:20 order system time  PROGRAMMENDE
+   07:12:55 lift clock = 07:17:05 order system time  PROGRAMMSTART
+i) did the time server jump while the lift was off? Jobs that ran across 15:50 to 17:05 on 23.11.
+   laser          FA-209842 15:49:47 to 16:10:22 = 20:35   (all jobs: 16:52 to 53:49, median 21:25)
+   welding place  FA-209829 15:43:34 to 16:03:29 = 19:55   (all jobs: 15:00 to 52:33, median 19:50)
+j) FLS overdue flag ('ueberfaellig'): 'Fertig gemeldet' minus 'Start ab'
+   flagged: 5 orders, smallest 20:28, all on ['18.11.']
+   not flagged: 1310 orders, largest 7:09 (TA-49455)
+   done minus Start ab, before the swap           n=1177  smallest 0:43  median 1:00  largest 24:20
+   done minus Start ab, after swap, before FLS update n=  54  smallest 4:54  median 5:19  largest 7:09
+   done minus Start ab, after FLS update          n=  84  smallest 4:55  median 5:10  largest 6:20

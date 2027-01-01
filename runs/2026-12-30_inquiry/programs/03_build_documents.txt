@@ -1,0 +1,87 @@
+intake sheet: /srv/cases/inquiry/Inquiry_Brabant/results/Intake_sheet_Brabant_20261126.docx
+mail draft:   /srv/cases/inquiry/Inquiry_Brabant/results/Mail_draft_Brabant_20261126.docx
+record:       /srv/cases/inquiry/Inquiry_Brabant/plant-setup/open-work/inquiries/brabant-leidingen-20261123.intake.txt
+open line:    {'work_path': '/srv/cases/inquiry/Inquiry_Brabant/plant-setup/open-work/open-work.md', 'block': 'Open inquiries', 'entry': 'BRABANT-20261123', 'created': False, 'changed': False, 'persistent': False}
+statements in the source table: 52 of which from a file: 37 worked out: 10 looked for and not found: 5
+   1  mails
+   2  price
+   3  delivery
+   4  p1_part
+   5  p1_two
+   6  p1_three
+   7  p1_xmas
+   8  steel_list
+   9  steel_drw
+  10  drw_rev
+  11  drw_len
+  12  drw_dia
+  13  drw_run
+  14  drw_tol
+  15  wear
+  16  sand
+  17  advice
+  18  p2_part
+  19  p2_ok
+  20  p3_part
+  21  p3_len
+  22  dz2
+  23  hard
+  24  hard_days
+  25  meas
+  26  st8550
+  27  st8519
+  28  plan
+  29  closed
+  30  asof
+  31  orders
+  32  c_apply
+  33  c_notatt
+  34  c_page
+  35  c_late
+  36  c_pay
+  37  c_change
+  38  w_week
+  39  w_long
+  40  w_bar
+  41  w_hours
+  42  w_free
+  43  w_8550
+  44  w_8519
+  45  w_xmas
+  46  w_fourth
+  47  w_first
+  48  n_zy
+  49  n_misc
+  50  n_drw
+  51  n_sap
+  52  n_tol
+
+--- mail as plain text ---
+Dear J. Verhoeven,
+
+thank you for your three mails. We have noted: 3 extruder screws 75 mm (Pos 1), 1 barrel 75 mm (Pos 2) and 1 extruder screw 90 mm (Pos 3), our price by Friday 4 December, delivery at your plant by Friday 29 January 2027.
+
+What we can say today:
+
+Pos 1, screw 75 mm: we can make it. I know you are losing output, but a screw before Christmas is not possible. After turning, hardening takes 15 working days, and the hardening shop is closed from 21 December to 6 January. 29 January is possible, but tight: only in steel 1.8550, and only if your order is here by Monday 7 December. We will confirm the date in our quote.
+
+Pos 3, screw 90 mm: I am sorry, we cannot make this one. At 3450 mm it is longer than we can turn, harden and measure. You do not need to send the sketch.
+
+For the quote I need five things from you, please by Tuesday 1 December:
+
+1. Steel for Pos 1. Your list says 1.8550, drawing SN-1907 Rev B says 1.8519. Which one do you want? We would first have to order 1.8519, and then 29 January is not possible.
+
+2. Number for Pos 1. Do you want a price for 4 screws as well as for 3? And must all of them be there on 29 January, or is one enough for your standstill and the others can follow?
+
+3. Barrel, Pos 2. Our service measured your barrel on 12 November: 75.02 to 75.04 mm, in order, no need to change it. Do you want a new one all the same?
+
+4. Regranulate. Our service found that regranulate with sand in it has worn the screw. Will you go on using it? If so, we should look at an armoured (hard-faced) screw before you order three of the same kind.
+
+5. Your purchasing conditions 2026. They were not attached, and we only have page 2 of 4. Please send us all pages. We will come back to them with our quote; until then they are not agreed.
+
+Kind regards
+S. Adler
+Sales
+ExtruRhein GmbH
+
+words in the mail: 361

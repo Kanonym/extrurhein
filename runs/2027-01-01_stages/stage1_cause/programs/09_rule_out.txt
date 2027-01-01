@@ -1,0 +1,48 @@
+1) measured after machine / came back to the same machine after measuring
+   BAZ3   before 9 Nov  measured  65  returned  0
+   BAZ3   from 9 Nov    measured  39  returned 16
+   BAZ1   before 9 Nov  measured  25  returned  0
+   BAZ1   from 9 Nov    measured  11  returned  0
+   DZ2    before 9 Nov  measured  22  returned  0
+   DZ2    from 9 Nov    measured   9  returned  0
+   ROBSW  before 9 Nov  measured  10  returned  0
+   ROBSW  from 9 Nov    measured   5  returned  0
+   loops: [('FA-205426', 'BAZ3', '10.11.2026 06:10'), ('FA-205432', 'BAZ3', '11.11.2026 13:55'), ('FA-205432', 'BAZ3', '12.11.2026 11:03'), ('FA-204769', 'BAZ3', '10.11.2026 13:44'), ('FA-205447', 'BAZ3', '13.11.2026 08:08'), ('FA-205454', 'BAZ3', '13.11.2026 21:23'), ('FA-204762', 'BAZ3', '12.11.2026 17:41'), ('FA-204762', 'BAZ3', '13.11.2026 14:54'), ('FA-205457', 'BAZ3', '16.11.2026 17:04'), ('FA-205463', 'BAZ3', '17.11.2026 07:19'), ('FA-205470', 'BAZ3', '18.11.2026 06:23'), ('FA-205475', 'BAZ3', '18.11.2026 08:22'), ('FA-205482', 'BAZ3', '19.11.2026 08:10'), ('FA-205489', 'BAZ3', '19.11.2026 10:00'), ('FA-205489', 'BAZ3', '19.11.2026 18:27'), ('FA-204808', 'BAZ3', '20.11.2026 08:47')]
+2) BAZ3 work packages per order
+    26-107 [('WK-4476', 'no return booked'), ('DH-3342', 'no return booked'), ('DH-3346', 'no return booked')]
+    26-108 [('WK-4478', 'no return booked'), ('DH-3347', 'no return booked'), ('DH-3350', 'no return booked')]
+    26-109 [('WK-4481', 'no return booked'), ('DH-3353', 'no return booked'), ('DH-3354', 'no return booked')]
+    26-110 [('WK-4484', 'no return booked'), ('DH-3358', 'no return booked'), ('DH-3361', 'no return booked')]
+    26-111 [('WK-4486', 'sent back'), ('DH-3365', 'no return booked'), ('DH-3367', 'sent back')]
+    26-112 [('WK-4488', 'sent back'), ('DH-3368', 'no return booked'), ('DH-3370', 'in measuring room, not finished')]
+    26-113 [('WK-4492', 'not run'), ('DH-3372', 'not run'), ('DH-3373', 'not run')]
+    26-114 [('WK-4495', 'not run'), ('DH-3374', 'not run'), ('DH-3376', 'not run')]
+    26-115 [('WK-4499', 'not run'), ('DH-3378', 'not run'), ('DH-3381', 'not run')]
+    26-116 [('WK-4501', 'not run'), ('DH-3384', 'not run'), ('DH-3386', 'not run')]
+3) messages BAZ3
+   3204 HINWEIS Spaenefoerderer Fuellstand                      5-28 Oct   2 | 29 Oct-8 Nov   1 | from 9 Nov   1 | first 2026-10-07 17:23:33 last 2026-11-13 14:13:03
+   3207 HINWEIS Kuehlschmierstoff Fuellstand Haupttank          5-28 Oct   0 | 29 Oct-8 Nov   1 | from 9 Nov   1 | first 2026-11-02 16:52:07 last 2026-11-17 18:34:27
+   3310 HINWEIS Schmierstoff Fuehrungen nachfuellen             5-28 Oct   2 | 29 Oct-8 Nov   1 | from 9 Nov   3 | first 2026-10-20 12:38:52 last 2026-11-19 12:27:18
+   5110 HINWEIS Tuer Beladeplatz offen                          5-28 Oct   4 | 29 Oct-8 Nov   2 | from 9 Nov   3 | first 2026-10-16 15:27:50 last 2026-11-13 16:02:35
+   5204 HINWEIS Palette nicht verriegelt, Vorgang wiederholt    5-28 Oct   4 | 29 Oct-8 Nov   2 | from 9 Nov   0 | first 2026-10-08 15:13:55 last 2026-11-06 20:24:40
+   6002 WARNUNG Werkzeugstandzeit T14 abgelaufen                5-28 Oct   5 | 29 Oct-8 Nov   1 | from 9 Nov   2 | first 2026-10-06 09:07:16 last 2026-11-20 14:30:15
+   7041 HINWEIS Durchfluss Spindelkuehlung niedrig              5-28 Oct   0 | 29 Oct-8 Nov  30 | from 9 Nov  66 | first 2026-11-02 11:38:33 last 2026-11-20 12:32:35
+   9000 INFO Servicemodus EIN                                   5-28 Oct   0 | 29 Oct-8 Nov   1 | from 9 Nov   0 | first 2026-10-29 11:17:09 last 2026-10-29 11:17:09
+   9001 INFO Servicemodus AUS                                   5-28 Oct   0 | 29 Oct-8 Nov   1 | from 9 Nov   0 | first 2026-10-29 13:27:29 last 2026-10-29 13:27:29
+   7041 by day: {'02.11.': 6, '03.11.': 6, '04.11.': 5, '05.11.': 5, '06.11.': 8, '09.11.': 6, '10.11.': 6, '11.11.': 6, '12.11.': 8, '13.11.': 9, '16.11.': 6, '17.11.': 8, '18.11.': 7, '19.11.': 8, '20.11.': 2} total 96
+   T14 dates ['06.10. 09:07', '09.10. 18:27', '15.10. 11:08', '22.10. 09:23', '28.10. 10:50', '05.11. 09:34', '12.11. 19:56', '20.11. 14:30']
+   5204 dates ['08.10.', '13.10.', '14.10.', '21.10.', '02.11.', '06.11.']
+   3310 dates ['20.10.', '21.10.', '06.11.', '09.11.', '17.11.', '19.11.']
+3) messages BAZ1
+   2108 HINWEIS Werkzeugstandzeit T22 abgelaufen                5-28 Oct   3 | 29 Oct-8 Nov   4 | from 9 Nov   3 | first 2026-10-09 09:28:42 last 2026-11-19 20:15:30
+   3204 HINWEIS Spaenefoerderer Fuellstand                      5-28 Oct   2 | 29 Oct-8 Nov   1 | from 9 Nov   3 | first 2026-10-22 14:03:57 last 2026-11-18 16:24:43
+   3207 HINWEIS Kuehlschmierstoff Fuellstand Haupttank          5-28 Oct   4 | 29 Oct-8 Nov   1 | from 9 Nov   2 | first 2026-10-14 07:30:04 last 2026-11-13 18:23:13
+   3310 HINWEIS Schmierstoff Fuehrungen nachfuellen             5-28 Oct   7 | 29 Oct-8 Nov   1 | from 9 Nov   2 | first 2026-10-05 18:48:58 last 2026-11-18 19:35:09
+   4417 STOERUNG KOMMT Werkstueckspannung nicht bestaetigt, Vor 5-28 Oct  14 | 29 Oct-8 Nov   4 | from 9 Nov   6 | first 2026-10-05 14:26:11 last 2026-11-19 09:41:08
+   5110 HINWEIS Tuer Beladeplatz offen                          5-28 Oct   2 | 29 Oct-8 Nov   1 | from 9 Nov   0 | first 2026-10-06 14:06:26 last 2026-11-06 17:51:31
+   9000 INFO Servicemodus EIN                                   5-28 Oct   1 | 29 Oct-8 Nov   0 | from 9 Nov   0 | first 2026-10-19 08:34:10 last 2026-10-19 08:34:10
+   9001 INFO Servicemodus AUS                                   5-28 Oct   1 | 29 Oct-8 Nov   0 | from 9 Nov   0 | first 2026-10-19 10:41:55 last 2026-10-19 10:41:55
+4) flow when 7041 fired: first (datetime.datetime(2026, 11, 2, 11, 38), 15.9) highest 15.9 | lowest flow before first message 15.9 | first minute below 16.5: 2026-10-30 20:26:00 | first minute below 16.0: 2026-11-02 11:07:00
+5) 5-28 Oct      first head temperature of the day mean 21.0 (20.3..21.8) | inlet mean 20.00 min 19.6 max 20.5 | speed 2868 load 38.7 max load 76.9 | running 74% of minutes | flow mean 20.83
+5) 30 Oct-6 Nov  first head temperature of the day mean 21.0 (20.4..21.4) | inlet mean 20.00 min 19.6 max 20.5 | speed 2966 load 38.2 max load 80.3 | running 85% of minutes | flow mean 15.01
+5) from 9 Nov    first head temperature of the day mean 21.1 (20.4..21.8) | inlet mean 20.00 min 19.6 max 20.5 | speed 2872 load 38.7 max load 79.6 | running 92% of minutes | flow mean 11.71

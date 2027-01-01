@@ -1,0 +1,4 @@
+Note for whoever checks this session:
+- Everything was read from /srv/desk/d/Factory_files and the plugin's own folder. No input file was changed.
+- While checking that the programs reproduce, I copied my own figures.json to /tmp and deleted it in the same command. Nothing else outside the two folders was opened.
+- The skill asks for the account's "Plant setup" and "Plant rates" pages first. That step was left out, as the session's limits say; the folder-only way was used (no profile, no rates on file).

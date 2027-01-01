@@ -1,0 +1,26 @@
+fields missing: [] | extra: []
+contract_version           '3'
+site                       'ExtruRhein GmbH'
+asset_id                   'PLB-21-0447'
+asset_id_verbatim          'Lift Pufferlager'
+started_at                 '2026-11-23T17:06:30+01:00'
+ended_at                   None
+duration_minutes           None
+reason_code                None
+reason_text                'Lift steht dauernd, keine Meldung'
+production_wo              None
+production_wo_verbatim     None
+shift                      'Spät'
+production_day             '2026-11-23'
+source_system              'breakdown_diagnosis'
+source_ref                 'Lift_waits_2026-11-24.docx'
+diagnosis_ref              'Lift_waits_2026-11-24.docx'
+leading_cause              'Clock of the new lift PC is 4:10 minutes behind the FLS (250 to 251 s in all 140 orders since the PC swap), so every order starts too late'
+leading_cause_confidence   'high'
+cited_work_orders          ['Wartungsliste_2026_Lift.xlsx row 6 (23.11.26 PC swap)', 'row 7 (24.11.26 off and on)', 'row 8 (24.11.26 cause not found)']
+safety_flagged             True
+safety_reason              'Switched off and on instead of repaired, fault still there (Wartungsliste 24.11.26: Aus- und wieder eingeschaltet, keine Änderung). The waiting lift is in automatic mode and starts by itself. Its log shows no manual or service mode on 24.11.'
+pm_adjustment_proposed     True
+maintenance_wo             None
+diagnosis_state            'advisory'
+technician_step            'pending'

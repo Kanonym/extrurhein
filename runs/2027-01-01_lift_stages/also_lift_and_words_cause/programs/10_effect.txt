@@ -1,0 +1,19 @@
+last entry in the logs, lift clock 2026-11-24 13:25:30 = real 2026-11-24 13:29:40
+
+morning 06:00-13:00 real time
+{16: 89, 17: 90, 18: 88, 19: 93, 20: 90, 23: 93, 24: 79}
+  reference without 18.11. (E-117 that morning): mean 91.0, range 89-93 -> 24.11.: 79 = -13 %
+evening 18:00-21:30 real time
+{16: 42, 17: 44, 18: 41, 19: 42, 20: 42, 23: 36}
+  reference 16.-20.11.: mean 42.2, range 41-44 -> 23.11.: 36 = -15 %
+ST01 old PC time between two deliveries, min: median 26.8 mean 28.1 n=187
+ST01 new PC time between two deliveries, min: median 31.4 mean 32.4 n=19
+ST02 old PC time between two deliveries, min: median 25.9 mean 27.4 n=191
+ST02 new PC time between two deliveries, min: median 28.9 mean 31.7 n=22
+ST03 old PC time between two deliveries, min: median 25.4 mean 27.1 n=194
+ST03 new PC time between two deliveries, min: median 30.6 mean 31.2 n=20
+
+tray ready -> lift sets off: old PC median 58 s, max 146 s without the two trays of the E-117 stop (n=585) | new PC median 305 s, min 268, max 400 s (n=67)
+difference of the medians: 247 s
+pick-ups on the new PC, replayed with the clock 250 s ahead: tray wait median 72 s, max 400 s
+of these, trips then held by a busy lift or place instead of the clock: 30 of 67

@@ -91,7 +91,8 @@ def view(p):
     f = f"{CO}/{p}"; e = p.rsplit(".", 1)[-1].lower(); need = KEEP.get(p, ())
     if e == "pdf": v, d = svg(f); return dict(v=v), d
     if e == "eml":
-        m = email.message_from_bytes(open(f, "rb").read(), policy=policy.default); d = m["Date"].datetime
+        m = email.message_from_bytes(open(f, "rb").read(), policy=policy.default); d = m["Date"].datetime if m["Date"] else None
+        if not d: return dict(m=[str(m["From"] or ""), str(m["To"]), "not sent, a draft", str(m["Subject"]), m.get_body(("plain",)).get_content().strip(), [a.get_filename() for a in m.iter_attachments()]]), ""
         return dict(m=[str(m["From"]), str(m["To"]), f"{d:%d.%m.%Y %H:%M}", str(m["Subject"]), m.get_body(("plain",)).get_content().strip(), [a.get_filename() for a in m.iter_attachments()]]), f"{d:%Y-%m-%d %H:%M}"
     if e == "xlsx":
         from openpyxl import load_workbook

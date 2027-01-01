@@ -1,0 +1,21 @@
+written: /srv/desk/n/Factory_files/results/Lift_report_2026-11-24.html 28052 bytes
+
+FIGURES
+  Transports recorded in the five files                                  0                        all 45 entries | searched for a tray number, a transport or order number, "from ... to ...": no hit
+  Entries read                                                           45                       the five files | chat 20 + maintenance list 7 + service report 10 + FLS changes 3 + computer list 5
+  Entries with a place                                                   37 + 4 + 4 = 45          sheet Every entry | in the list + older than 16 November + general information
+  Lines in the list                                                      9 + 2 + 7 = 18           sheet List | fits + does not fit + one file only
+  Places that speak of a transport or a tray                             8                        sheet Transports | none has a number
+  Entries that name the lift                                             8 + 7 + 1 + 1 = 17       sheet Every entry | chat + maintenance list + computer list + service report
+  Length of the computer change                                          98 min                   service report, head | 15:42 to 17:20
+  Red lamp on 18 November                                                21 min                   chat, lines 5 and 6 | 10:14 to 10:35, times of the messages
+  End of the change to the first complaint                               2 h 22 min               service report, head; chat, line 12 | 17:20 to 19:42
+  First complaint to the FLS update                                      2 h 33 min               chat, line 12; FLS changes, row 4 | 19:42 to 22:15
+  End of the chat to this report                                         4 h 09 min               chat, line 22 | 09:31 to 13:40
+  Age of the computer list                                               22 days                  computer list, row 7 | 2 November to 24 November; 21 days older than the computer change
+  Booked hours that differ from the clock times by more than a minute    2                        maintenance list, rows 4 and 6 | line 3: 0.5 h booked, 21 min by the clock; line 6: 1.5 h booked, 98 min by the clock. Both are shown, no total is made.
+  Entries dated after this report                                        0                        all dated entries | date after 24 November 2026
+
+lookups: {'Lift Pufferlager': 7, 'PLB-21-0447': 1, 'kantbank': 2}
+searches for a transport: {'tray number': 0, 'transport or order number': 0, 'from ... to ...': 0}
+lines told by one file only: [1, 2, 5, 9, 10, 13, 18]  of these complaints: [9, 10, 18]

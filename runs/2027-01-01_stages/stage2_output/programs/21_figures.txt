@@ -1,0 +1,182 @@
+out.BAZ1                        6 parts          CNC 1: new parts finished this week
+plan.BAZ1                       7 parts          CNC 1: plan for the whole week
+plan_now.BAZ1                 6.3 parts          CNC 1: plan up to Friday 14:00
+prev_sum.BAZ1                  38 parts          CNC 1: new parts, six weeks before
+prev_plan.BAZ1                 42 parts          CNC 1: plan, six weeks before
+prev_mean.BAZ1                6.3 parts          CNC 1: new parts per full week, six weeks before
+prev_f14.BAZ1                 5.5 parts          CNC 1: new parts up to Friday 14:00, mean of six weeks before
+run.BAZ1                     40.1 h              CNC 1: hours with a job on the machine this week
+idle.BAZ1                    31.9 h              CNC 1: hours without a job this week
+out.DZ2                         5 parts          CNC 2: new parts finished this week
+plan.DZ2                        5 parts          CNC 2: plan for the whole week
+plan_now.DZ2                  4.5 parts          CNC 2: plan up to Friday 14:00
+prev_sum.DZ2                   27 parts          CNC 2: new parts, six weeks before
+prev_plan.DZ2                  30 parts          CNC 2: plan, six weeks before
+prev_mean.DZ2                 4.5 parts          CNC 2: new parts per full week, six weeks before
+prev_f14.DZ2                  4.2 parts          CNC 2: new parts up to Friday 14:00, mean of six weeks before
+run.DZ2                      72.0 h              CNC 2: hours with a job on the machine this week
+idle.DZ2                      0.0 h              CNC 2: hours without a job this week
+out.BAZ3                       10 parts          CNC 3: new parts finished this week
+plan.BAZ3                      14 parts          CNC 3: plan for the whole week
+plan_now.BAZ3                12.6 parts          CNC 3: plan up to Friday 14:00
+prev_sum.BAZ3                  80 parts          CNC 3: new parts, six weeks before
+prev_plan.BAZ3                 84 parts          CNC 3: plan, six weeks before
+prev_mean.BAZ3               13.3 parts          CNC 3: new parts per full week, six weeks before
+prev_f14.BAZ3                11.8 parts          CNC 3: new parts up to Friday 14:00, mean of six weeks before
+run.BAZ3                     71.7 h              CNC 3: hours with a job on the machine this week
+idle.BAZ3                     0.3 h              CNC 3: hours without a job this week
+hours                          72 h              Shift hours this week so far
+short.BAZ3                      4 parts          CNC 3: parts missing to the week plan
+first.BAZ1                      6 parts          CNC 1: parts checked for the first time this week
+good.BAZ1                       6 parts          CNC 1: of these right first time
+fpy.BAZ1                    100.0 %              CNC 1: right first time this week
+prev_first.BAZ1                38 parts          CNC 1: first checks, six weeks before
+prev_good.BAZ1                 33 parts          CNC 1: right first time, six weeks before
+prev_fpy.BAZ1                87.0 %              CNC 1: right first time, six weeks before
+first.DZ2                       5 parts          CNC 2: parts checked for the first time this week
+good.DZ2                        5 parts          CNC 2: of these right first time
+fpy.DZ2                     100.0 %              CNC 2: right first time this week
+prev_first.DZ2                 27 parts          CNC 2: first checks, six weeks before
+prev_good.DZ2                  26 parts          CNC 2: right first time, six weeks before
+prev_fpy.DZ2                 96.0 %              CNC 2: right first time, six weeks before
+first.BAZ3                     10 parts          CNC 3: parts checked for the first time this week
+good.BAZ3                       3 parts          CNC 3: of these right first time
+fpy.BAZ3                     30.0 %              CNC 3: right first time this week
+prev_first.BAZ3                80 parts          CNC 3: first checks, six weeks before
+prev_good.BAZ3                 74 parts          CNC 3: right first time, six weeks before
+prev_fpy.BAZ3                93.0 %              CNC 3: right first time, six weeks before
+first.BAZ3.to45                67 parts          CNC 3: first checks KW 41 to 45
+good.BAZ3.to45                 67 parts          CNC 3: right first time KW 41 to 45
+first.BAZ3.46                  13 parts          CNC 3: first checks last week
+good.BAZ3.46                    7 parts          CNC 3: right first time last week
+now.Werkzeugkopf                5 parts          CNC 3: tool heads first checked this week
+now_good.Werkzeugkopf           0 parts          CNC 3: tool heads right first time this week
+s9.Werkzeugkopf                12 parts          CNC 3: tool heads first checked since 9 Nov
+s9_good.Werkzeugkopf            2 parts          CNC 3: tool heads right first time since 9 Nov
+now.Dornhalter                  5 parts          CNC 3: die holders first checked this week
+now_good.Dornhalter             3 parts          CNC 3: die holders right first time this week
+s9.Dornhalter                  11 parts          CNC 3: die holders first checked since 9 Nov
+s9_good.Dornhalter              8 parts          CNC 3: die holders right first time since 9 Nov
+blocked                         3 parts          Blocked tool heads
+usable.47                       9 parts          CNC 3: parts that passed measuring this week (first time or after rework)
+stop_n.47                       1 stops          Fault stops this week, all on CNC 1
+stop_min.47                    85 min            Minutes of fault stops this week
+stop_n.46                       2 stops          Fault stops last week, all on CNC 1
+stop_min.46                   200 min            Minutes of fault stops last week
+stop_n.45                       1 stops          Fault stops the week before last, all on CNC 1
+stop_min.45                    90 min            Minutes of fault stops the week before last
+stop_n.prev                     3 stops          Fault stops in the six weeks before, all on CNC 1
+stop_min.prev                 290 min            Minutes of fault stops in the six weeks before
+stop_n.all                      4 stops          Fault stops since 5 Nov
+stop_min.all                  375 min            Minutes of fault stops since 5 Nov
+alarm_n.before                  8 alarms         CNC 1 clamping alarms before 5 Nov
+alarm_med.before              2.0 min            Typical length before 5 Nov
+alarm_n.since                   4 alarms         CNC 1 clamping alarms since 5 Nov
+alarm_min_since         89 to 103 min            Shortest and longest since 5 Nov
+stop.unlisted                 117 min            Stop missing in the stop list: CNC 1, 20 Oct 21:07 to 21 Oct 07:03, shift time
+warn.all                       96 warnings       CNC 3 warnings "spindle coolant flow low" since 2 Nov
+warn.47                        31 warnings       CNC 3 warnings "spindle coolant flow low" this week
+warn.before                     0 warnings       CNC 3 warnings "spindle coolant flow low" before 2 Nov
+rew_n.47                        9 reworks        CNC 3: reworks finished this week
+rew_h.47                     19.6 h              CNC 3: hours of rework this week, with set-up
+rew_pct.47                   27.0 %              CNC 3: share of the shift hours
+rew_parts.47                  4.0 parts          New parts that fit into these hours
+rew_n.46                        7 reworks        CNC 3: reworks finished last week
+rew_h.46                     16.7 h              CNC 3: hours of rework last week, with set-up
+blocked_h                    32.0 h              CNC 3 hours already in the three blocked tool heads
+remake_h                     16.5 h              CNC 3 hours to make the three again
+stop_h.47                     1.4 h              CNC 1: hours lost to the stop this week
+remeasure.47                    9 measurements   Repeat measurements this week
+oee.avail.BAZ1               53.7 %              CNC 1: availability this week
+oee.perf.BAZ1                88.8 %              CNC 1: performance this week
+oee.qual.BAZ1               100.0 %              CNC 1: quality this week
+oee.oee.BAZ1                 47.7 %              CNC 1: OEE this week
+oee6.avail.BAZ1              48.0 %              CNC 1: avail six weeks before, pooled
+oee6.perf.BAZ1               96.0 %              CNC 1: perf six weeks before, pooled
+oee6.qual.BAZ1               86.8 %              CNC 1: qual six weeks before, pooled
+oee6.oee.BAZ1                40.0 %              CNC 1: oee six weeks before, pooled
+oee.avail.DZ2               100.0 %              CNC 2: availability this week
+oee.perf.DZ2                117.4 %              CNC 2: performance this week
+oee.qual.DZ2                100.0 %              CNC 2: quality this week
+oee.oee.DZ2                 117.4 %              CNC 2: OEE this week
+oee6.avail.DZ2              100.0 %              CNC 2: avail six weeks before, pooled
+oee6.perf.DZ2               101.8 %              CNC 2: perf six weeks before, pooled
+oee6.qual.DZ2                96.3 %              CNC 2: qual six weeks before, pooled
+oee6.oee.DZ2                 98.1 %              CNC 2: oee six weeks before, pooled
+oee.avail.BAZ3               99.6 %              CNC 3: availability this week
+oee.perf.BAZ3                68.6 %              CNC 3: performance this week
+oee.qual.BAZ3                30.0 %              CNC 3: quality this week
+oee.oee.BAZ3                 20.5 %              CNC 3: OEE this week
+oee6.avail.BAZ3              83.9 %              CNC 3: avail six weeks before, pooled
+oee6.perf.BAZ3               96.1 %              CNC 3: perf six weeks before, pooled
+oee6.qual.BAZ3               92.5 %              CNC 3: qual six weeks before, pooled
+oee6.oee.BAZ3                74.6 %              CNC 3: oee six weeks before, pooled
+flow.before                  20.8 l/min          Spindle coolant flow before the service on 29 Oct
+flow.after                   17.7 l/min          Spindle coolant flow right after the service
+flow.now                     11.2 l/min          Spindle coolant flow today
+flow.pct                    -46.0 %              Change in flow since before the service
+head.before                  26.7 °C             Spindle head temperature before the service
+head.now                     30.7 °C             Spindle head temperature this week
+head.1400                    32.7 °C             Spindle head temperature at 14:00 today
+runs.all                       38 runs           CNC 3 runs measured since 9 Nov, first runs and reworks
+runs.cool                      14 runs           of these, ended below 30 °C
+runs.cool_ok                   14 runs           and were good
+runs.hot                       24 runs           of these, ended at 30 °C or more
+runs.hot_ok                     5 runs           and were good
+rew.cool                        7 runs           Reworks that ended below 30 °C
+rew.cool_ok                     7 runs           and were good
+rew.hot                         8 runs           Reworks that ended at 30 °C or more
+rew.hot_ok                      2 runs           and were good
+rew.blocked_min              30.5 °C             Coolest of the six reworks on the three blocked heads
+th.cool                         6 runs           Tool head runs that ended below 30 °C
+th.cool_ok                      6 runs           and were good
+th.hot                         18 runs           Tool head runs that ended at 30 °C or more
+th.hot_ok                       2 runs           and were good
+end.DH-3370                  28.8 °C             DH-3370 (being measured): end of program
+end.WK-4488                  31.0 °C             WK-4488 (to be measured again): end of rework
+end.max_before               29.5 °C             Hottest end of program before these runs
+asm.min                        20 working days   Working days from pre-assembly to shipping, shortest of lines 26-105, 26-106, 26-107
+asm.max                        22 working days   the same, longest
+line.26-111.start          12 Nov                Line 26-111: planned start of pre-assembly
+line.26-111.end            10 Dec                Line 26-111: planned end
+line.26-111.late_now            6 working days   Line 26-111: working days late today
+line.26-111.late_mon            7 working days   Line 26-111: working days late if it starts on Monday 23 Nov
+line.26-111.from           21 Dec                Line 26-111: earliest end if it starts on Monday 23 Nov
+line.26-111.to             23 Dec                Line 26-111: latest end if it starts on Monday 23 Nov
+line.26-112.start          18 Nov                Line 26-112: planned start of pre-assembly
+line.26-112.end            16 Dec                Line 26-112: planned end
+line.26-112.late_now            2 working days   Line 26-112: working days late today
+line.26-112.late_mon            3 working days   Line 26-112: working days late if it starts on Monday 23 Nov
+line.26-112.from           21 Dec                Line 26-112: earliest end if it starts on Monday 23 Nov
+line.26-112.to             23 Dec                Line 26-112: latest end if it starts on Monday 23 Nov
+next.n                          3 parts          CNC 3 parts for line 26-113, due 24 Nov, none started
+next.h                       14.2 h              their time on CNC 3 at standard
+ready.n                         3 orders         Orders ready for CNC 3 tonight (through goods receipt, not started)
+ready.due                  09 Dec                Earliest due date among them
+peak.before                  28.3 °C             Hottest spindle on days with 16.0 h of work before the service
+peak.now_min                 32.4 °C             Same, this week, lowest day
+peak.now_max                 32.6 °C             Same, this week, highest day
+mix.Grundrahmen                 2 parts          CNC 1: Grundrahmen finished this week
+mix.Kopfflansch                 4 parts          CNC 1: Kopfflansch finished this week
+mix.Dornhalter                  5 parts          CNC 3: Dornhalter finished this week
+mix.Werkzeugkopf                5 parts          CNC 3: Werkzeugkopf finished this week
+mix.Schnecke                    1 parts          CNC 2: Schnecke finished this week
+mix.Zylinder                    4 parts          CNC 2: Zylinder finished this week
+f14_46.BAZ1                     5 parts          CNC 1: new parts last week up to Friday 14:00
+f14_46.DZ2                      4 parts          CNC 2: new parts last week up to Friday 14:00
+f14_46.BAZ3                    11 parts          CNC 3: new parts last week up to Friday 14:00
+onmach.WK-4639              11:02                WK-4639 on CNC 3 since
+due.WK-4639                08 Dec                WK-4639 due
+due.WK-4625                27 Nov                WK-4625 due
+due.WK-4638                08 Dec                WK-4638 due
+mess12.n                       11 parts          CNC 1 and CNC 2 parts finished this week
+mess12.ok                      11 parts          of these good in the measuring room
+mess12.bad                      0 parts          of these with rework from the measuring room
+sap.new                        11 postings       SAP postings of new parts on BAZ3 this week
+sap.rew                        10 postings       SAP postings of reworks on BAZ3 this week
+book.jobs                     185 jobs           Jobs on the three machines in seven weeks
+book.late                      40 jobs           signed off only after the next job had started
+book.none                       8 jobs           never signed off
+clock.before                    7 min            CNC 3 clock ahead of plant time before 25 Oct
+clock.now                      67 min            CNC 3 clock ahead of plant time now
+181 figures

@@ -1,0 +1,41 @@
+leave-one-out over 57 borings after the service: RMSE 5.1 um, mean abs error 4.3 um, worst 12.8 um
+good/bad called right (limit 25 um): 48 of 57 ; wrong: [['WK4619_OP20', 0, 24.0, 25.2], ['WK4623_OP20', 0, 26.0, 22.8], ['DH3367_OP20', 0, 29.0, 22.1], ['WK4625_NA', 1, 29.0, 22.2], ['DH3514_OP20', 0, 26.0, 24.4], ['DH3514_NA', 1, 19.0, 29.0], ['DH3516_OP20', 0, 24.0, 29.8], ['WK4635_NA', 1, 17.0, 26.9], ['WK4638_NA', 1, 29.0, 24.7]]
+trained on 43 borings known on 17 Nov 10:00, tested on the next 12: RMSE 6.0 um, mean error -3.9
+        prg  k   ym    p
+WK4634_OP20  0 36.0 38.0
+WK4635_OP20  0 34.0 38.0
+DH3516_OP20  0 24.0 32.0
+  WK4634_NA  1  5.0 11.0
+  WK4635_NA  1 17.0 28.0
+DH3519_OP20  0 28.0 34.0
+WK4638_OP20  0 43.0 45.0
+DH3368_OP20  0  7.0  5.0
+  DH3519_NA  1 15.0 12.0
+  WK4638_NA  1 29.0 26.0
+WK4488_OP20  0 29.0 39.0
+  WK4638_NA  2 31.0 37.0
+
+predictions for parts not measured yet
+   DH3370_OP20 bored 08:13 - 08:32 head 28.8 C flow 11.2  running min since 06:00: 153
+   DH-3370, new, bored today                   excess (delayed) 1.45 K -> Y = +0.012 mm, 95 % range +0.002 to +0.022, chance out of tolerance 1 %
+   WK4488_NA bored 10:26 - 10:35 head 31.1 C flow 11.2  running min since 06:00: 262
+   WK-4488, rework, bored today                excess (delayed) 3.09 K -> Y = +0.024 mm, 95 % range +0.014 to +0.034, chance out of tolerance 43 %
+
+WK4639_OP20 so far, wall clock 2026-11-20 10:58:00 to 2026-11-20 13:59:00  minutes 182
+                        t0                  t1     rpm  load  head
+stepno                                                            
+1      2026-11-20 10:58:00 2026-11-20 11:07:00  1200.0  50.2  29.3
+2      2026-11-20 11:09:00 2026-11-20 11:24:00  1390.0  60.3  29.7
+3      2026-11-20 11:26:00 2026-11-20 11:38:00   950.0  46.9  30.2
+4      2026-11-20 11:40:00 2026-11-20 12:02:00  1140.0  69.4  30.8
+5      2026-11-20 12:04:00 2026-11-20 12:22:00  1400.0  65.9  31.3
+6      2026-11-20 12:24:00 2026-11-20 12:32:00  1140.0  48.9  31.5
+7      2026-11-20 12:34:00 2026-11-20 12:56:00  1690.0  41.9  31.9
+8      2026-11-20 12:58:00 2026-11-20 13:16:00  5200.0  20.9  32.2
+9      2026-11-20 13:18:00 2026-11-20 13:32:00  6790.0  33.1  32.3
+10     2026-11-20 13:34:00 2026-11-20 13:41:00  6795.0  31.4  32.4
+11     2026-11-20 13:43:00 2026-11-20 13:59:00  5200.0  30.5  32.7
+die heads: running minutes from the first pre-finishing step to the seat hole step: n=38, median 125, range 64 to 230
+WK-4639: pre-finishing began 2026-11-20 12:59:00 ; minutes in it by 13:59: 61 -> seat hole expected in about 64 min (from comparable programs, quartiles [50.0, 77.0] ; shortest 3 )
+head now 32.5 C, flow 11.1 l/min, expected head 27.4 C, excess 5.2 K
+   WK-4639 if bored in the state of the last hour excess (delayed) 4.99 K -> Y = +0.038 mm, 95 % range +0.028 to +0.049, chance out of tolerance 99 %

@@ -1,0 +1,33 @@
+A. Departures 1 to 17 s late: seconds between the last GRUNDSTELLUNG line and the START time
+   late departures: 44 | START fell 0 to 20 s after a GRUNDSTELLUNG line: 44
+   drive to home position ended (departure minus GRUNDSTELLUNG line), s: min 5 max 18
+   not explained that way: []
+
+B. Tray on the station until the lift leaves to fetch it (PLATZ_BELEGT -> FAHRT_START), min:s
+                    n    min median    p90    max
+   ST01  before   192   0:17   0:33   0:44   1:26
+   ST01  after     22   4:28   4:46   5:07   5:34
+   ST02  before   196   0:46   1:06   1:44  24:12
+   ST02  after     23   4:58   5:11   5:24   6:40
+   ST03  before   199   0:47   1:02   1:33  21:42
+   ST03  after     22   4:59   5:20   5:48   6:10
+   all   before   587   0:17   0:58   1:26  24:12
+   all   after     67   4:28   5:05   5:33   6:40
+   not counted: [('49356', 'ST02', '2026-11-23 17:06:30', ['tray put on before the stop, fetched after it: 2026-11-23 15:46:26']), ('49360', 'ST01', '2026-11-23 17:07:22', ['2026-11-23 07:25:26']), ('49366', 'ST03', '2026-11-23 17:08:31', ['2026-11-23 11:03:47'])]
+   waited longer than 2 min: before 26 of 587, after 67 of 67
+   waited longer than 3 min: before 2 of 587, after 67 of 67
+   waited longer than 4 min: before 2 of 587, after 67 of 67
+
+C. Standstills: lift idle although a tray with an accepted order stands on a station
+   before standstills  525  median 0:47  p90 1:08  longest 1:14  sum 6.7 h in 89.3 h observed = 4.5 min per hour | 3 min and longer: 0
+   after  standstills   66  median 4:37  p90 5:14  longest 5:21  sum 3.9 h in 12.1 h observed = 19.3 min per hour | 3 min and longer: 41
+   after the stop, Monday evening 20, today 46; the last three:
+      2026-11-24 12:58:30 to 13:03:30  5:00  order ['49632']
+      2026-11-24 13:11:43 to 13:17:00  5:17  order ['49640']
+      2026-11-24 13:20:56 to 13:25:30  4:34  order ['49636']
+   a typical one, line by line: see LiftControl_20261124.log lines 605 to 608
+
+D. Test: waits after the stop if the lift clock were 4:10 further on (START reached 250 s earlier)
+   ST01  week before: median 0:33 | now: median 4:46 | now, recalculated with the clock right: median 0:34, max 0:44
+   ST02  week before: median 1:06 | now: median 5:11 | now, recalculated with the clock right: median 0:59, max 1:14
+   ST03  week before: median 1:02 | now: median 5:20 | now, recalculated with the clock right: median 1:02, max 1:16

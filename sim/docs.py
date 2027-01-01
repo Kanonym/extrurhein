@@ -22,9 +22,9 @@ de = lambda x, n=1: f"{x:.{n}f}".replace(".", ",")
 P = lambda s, st="BodyText": Paragraph(s, ST[st])
 def bores(p): return [x for x in p.meas if x["wo"].kind != "gear" and LO <= x["t"] < END]
 def late_cut(x): return (x["wo"].ops[x["try_"]][1] - 1) % DAY >= 480
-def pdf(path, story, when, size=A4, title=""):
+def pdf(path, story, when, size=A4, title="", author="ExtruRhein GmbH"):
     os.makedirs(os.path.dirname(path), exist_ok=True); os.environ["SOURCE_DATE_EPOCH"] = str(int((when if when.tzinfo else when.replace(tzinfo=TZ)).timestamp()))   # plant time, whatever the computer's own zone
-    SimpleDocTemplate(path, pagesize=size, leftMargin=50, rightMargin=50, topMargin=46, bottomMargin=46, title=title, author="ExtruRhein GmbH").build(story)
+    SimpleDocTemplate(path, pagesize=size, leftMargin=50, rightMargin=50, topMargin=46, bottomMargin=46, title=title, author=author).build(story)
 def tab(rows, widths=None, head=True):
     t = Table(rows, colWidths=widths, hAlign="LEFT")
     t.setStyle(TableStyle([("GRID",(0,0),(-1,-1),.4,colors.grey),("FONTSIZE",(0,0),(-1,-1),9),("VALIGN",(0,0),(-1,-1),"TOP")] + ([("BACKGROUND",(0,0),(-1,0),colors.HexColor("#e9ecf1")),("FONTNAME",(0,0),(-1,0),"Helvetica-Bold")] if head else [])))

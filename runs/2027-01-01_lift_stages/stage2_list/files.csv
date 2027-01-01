@@ -1,0 +1,442 @@
+seconds;what;detail
+39;opens;IT/Transportauftraege_KW47.csv
+39;runs;"cd """" && for f in ""IT/Transportauftraege_KW47.csv"" ""IT/Transportauftraege_KW48.csv"" ""Laser/LASER1_KW47.csv"" ""Laser/LASER1_KW48.csv"" ""Bending press/KANT2_KW47.csv"" ""Bending press/KANT2_KW48.csv"" ""Welding/SCHWEISS1_KW47.csv"" ""Welding/SCHWEISS1_KW48.csv""; do echo ""=================== $f""; file ""$f""; wc -l ""$f""; head -c 3 ""$f"" | xxd; echo ""--- head""; head -n 12 ""$f"" | cat -A | cut -c1-400; echo ""--- tail""; tail -n 5 ""$f"" | cat -A | cut -c1-400; done"
+39;opens;IT/Transportauftraege_KW47.csv
+39;opens;IT/Transportauftraege_KW48.csv
+39;opens;Laser/LASER1_KW47.csv
+39;opens;Laser/LASER1_KW48.csv
+39;opens;Bending press/KANT2_KW47.csv
+39;opens;Bending press/KANT2_KW48.csv
+39;opens;Welding/SCHWEISS1_KW47.csv
+39;opens;Welding/SCHWEISS1_KW48.csv
+39;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+39;runs;"cd """" && echo ""=== Teams export""; file ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt""; cat -A ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"" | head -5; echo ...; cat ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt""; echo; echo ""=== PDF""; file Maintenance/Servicebericht_20261123.pdf; (command -v pdftotext && pdftotext -layout Maintenance/Servicebericht_20261123.pdf - ) || python3 -I -c "" ; import sys ; try: ; import pypdf ; r=pypdf.PdfReader('Maintenance/Servicebericht_20261123.pdf') ; print(len(r.pages)); print(r.metadata) ; for p in r.pages: print(p.extract_text()) ;  ..."
+39;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+39;opens;Maintenance/Servicebericht_20261123.pdf
+39;runs;"cd """" && python3 -I - <<'EOF' ..."
+39;opens;IT/Aenderungen_FLS_2026.xlsx
+39;opens;IT/Rechnerliste_Blech.xlsx
+39;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+69;runs;"mkdir -p && cat > 01_profile.py <<'EOF' ... ; cd && python3 01_profile.py | tee 01_profile.txt"
+69;opens;programs/01_profile.py
+69;opens;programs/01_profile.txt
+69;opens;IT/Transportauftraege_KW47.csv
+69;opens;IT/Transportauftraege_KW48.csv
+69;opens;Laser/LASER1_KW47.csv
+69;opens;Laser/LASER1_KW48.csv
+69;opens;Bending press/KANT2_KW47.csv
+69;opens;Bending press/KANT2_KW48.csv
+69;opens;Welding/SCHWEISS1_KW47.csv
+69;opens;Welding/SCHWEISS1_KW48.csv
+69;saves;programs/01_profile.py
+69;saves;programs/01_profile.txt
+95;runs;cat > 02_match.py <<'EOF' ...
+95;opens;programs/02_match.py
+95;opens;programs/02_match.txt
+95;opens;IT/Transportauftraege_KW47.csv
+95;opens;IT/Transportauftraege_KW48.csv
+95;opens;Laser/LASER1_KW47.csv
+95;opens;Laser/LASER1_KW48.csv
+95;opens;Bending press/KANT2_KW47.csv
+95;opens;Bending press/KANT2_KW48.csv
+95;opens;Welding/SCHWEISS1_KW47.csv
+95;opens;Welding/SCHWEISS1_KW48.csv
+112;opens;programs/03_look.py
+112;opens;programs/03_look.txt
+95;saves;programs/02_match.py
+95;saves;programs/02_match.txt
+112;saves;programs/03_look.py
+112;saves;programs/03_look.txt
+112;runs;"cat > 03_look.py <<'EOF' ... ; cd && python3 03_look.py | tee 03_look.txt"
+112;opens;programs/03_look.py
+112;opens;programs/02_match.py
+112;opens;IT/Transportauftraege_KW47.csv
+112;opens;IT/Transportauftraege_KW48.csv
+112;opens;Laser/LASER1_KW47.csv
+112;opens;Laser/LASER1_KW48.csv
+112;opens;Bending press/KANT2_KW47.csv
+112;opens;Bending press/KANT2_KW48.csv
+112;opens;Welding/SCHWEISS1_KW47.csv
+112;opens;Welding/SCHWEISS1_KW48.csv
+112;opens;programs/04_outliers.py
+112;opens;programs/04_outliers.txt
+112;saves;programs/03_look.txt
+112;saves;programs/04_outliers.py
+112;saves;programs/04_outliers.txt
+112;runs;"cat > 04_outliers.py <<'EOF' ... ; cd && python3 04_outliers.py | tee 04_outliers.txt"
+112;opens;programs/04_outliers.py
+113;opens;programs/03_look.py
+113;opens;programs/02_match.py
+113;opens;IT/Transportauftraege_KW47.csv
+113;opens;IT/Transportauftraege_KW48.csv
+113;opens;Laser/LASER1_KW47.csv
+113;opens;Laser/LASER1_KW48.csv
+113;opens;Bending press/KANT2_KW47.csv
+113;opens;Bending press/KANT2_KW48.csv
+113;opens;Welding/SCHWEISS1_KW47.csv
+113;opens;Welding/SCHWEISS1_KW48.csv
+113;saves;programs/04_outliers.txt
+233;opens;programs/05_checks.py
+233;opens;programs/05_checks.txt
+233;saves;programs/05_checks.py
+233;saves;programs/05_checks.txt
+233;runs;cat > 05_checks.py <<'EOF' ...
+233;opens;programs/05_checks.py
+233;opens;programs/02_match.py
+233;opens;IT/Transportauftraege_KW47.csv
+233;opens;IT/Transportauftraege_KW48.csv
+233;opens;Laser/LASER1_KW47.csv
+233;opens;Laser/LASER1_KW48.csv
+233;opens;Bending press/KANT2_KW47.csv
+233;opens;Bending press/KANT2_KW48.csv
+233;opens;Welding/SCHWEISS1_KW47.csv
+233;opens;Welding/SCHWEISS1_KW48.csv
+233;saves;programs/05_checks.txt
+427;runs;"cat > 06_effect.py <<'EOF' ... ; cd && python3 06_effect.py | tee 06_effect.txt; echo; for c in soffice libreoffice chromium chromium-browser google-chrome wkhtmltoimage pdftoppm; do printf ""%s: "" $c; command -v $c || echo no; done; python3 -c "" ; import openpyxl; print('openpyxl', openpyxl.__version__) ; try: ; import playwright; print('playwrigh"
+427;opens;programs/06_effect.py
+427;opens;programs/06_effect.txt
+427;opens;programs/02_match.py
+427;opens;IT/Transportauftraege_KW47.csv
+427;opens;IT/Transportauftraege_KW48.csv
+427;opens;Laser/LASER1_KW47.csv
+427;opens;Laser/LASER1_KW48.csv
+427;opens;Bending press/KANT2_KW47.csv
+427;opens;Bending press/KANT2_KW48.csv
+427;opens;Welding/SCHWEISS1_KW47.csv
+427;opens;Welding/SCHWEISS1_KW48.csv
+427;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+427;saves;programs/06_effect.py
+427;saves;programs/06_effect.txt
+729;opens;programs/10_build_list.txt
+729;opens;programs/10_build_list.py
+729;opens;IT/Transportauftraege_KW47.csv
+729;opens;IT/Transportauftraege_KW48.csv
+729;opens;Laser/LASER1_KW47.csv
+729;opens;Laser/LASER1_KW48.csv
+729;opens;Bending press/KANT2_KW47.csv
+729;opens;Bending press/KANT2_KW48.csv
+729;opens;Welding/SCHWEISS1_KW47.csv
+729;opens;Welding/SCHWEISS1_KW48.csv
+729;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+729;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+729;opens;IT/Aenderungen_FLS_2026.xlsx
+729;opens;IT/Rechnerliste_Blech.xlsx
+731;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+732;opens;programs/10_figures.json
+728;saves;programs/10_build_list.py
+729;saves;programs/10_build_list.txt
+731;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+732;saves;programs/10_figures.json
+847;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py | tee 10_build_list.txt | grep -n -i -E ""written|tabs|stood|look like"" "
+847;opens;programs/10_build_list.py
+847;opens;programs/10_build_list.txt
+847;opens;IT/Transportauftraege_KW47.csv
+847;opens;IT/Transportauftraege_KW48.csv
+847;opens;Laser/LASER1_KW47.csv
+847;opens;Laser/LASER1_KW48.csv
+847;opens;Bending press/KANT2_KW47.csv
+847;opens;Bending press/KANT2_KW48.csv
+847;opens;Welding/SCHWEISS1_KW47.csv
+847;opens;Welding/SCHWEISS1_KW48.csv
+847;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+847;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+847;opens;IT/Aenderungen_FLS_2026.xlsx
+847;opens;IT/Rechnerliste_Blech.xlsx
+849;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+850;opens;programs/10_figures.json
+850;opens;programs/11_build_report.txt
+847;saves;programs/10_build_list.py
+850;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+850;saves;programs/10_figures.json
+850;saves;programs/10_build_list.txt
+850;saves;programs/11_build_report.py
+850;saves;programs/11_build_report.txt
+850;runs;"cd && python3 11_build_report.py | tee 11_build_report.txt && mkdir -p _view && cd _view && google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=_view/chrome --hide-scrollbars --window-size=1000,6800 --screenshot=_view/report_light.png ""file://results/Lift-report_24-Nov-2026.html"" 2>&1 | tail -2; ls -la _view"
+850;opens;programs/11_build_report.py
+850;opens;programs/10_figures.json
+850;opens;results/Lift-report_24-Nov-2026.html
+850;saves;results/Lift-report_24-Nov-2026.html
+850;saves;programs/11_build_report.txt
+855;runs;"cd _view && python3 -c "" ; from PIL import Image ; im=Image.open('report_light.png'); print(im.size) ; h=im.size[1] ; for i,(a,b) in enumerate([(0,1500),(1500,3000),(3000,4500),(4500,6000),(6000,6800)]): ; im.crop((0,a,1000,min(b,h))).save(f'r{i}.png') ; """
+889;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && head -3 10_build_list.txt && python3 11_build_report.py | tee 11_build_report.txt ; cd _view && R=""file://results/Lift-report_24-Nov-2026.html"" ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=_view/chrome --hide-scrollbars --window-size=1000,6800 --screenshot=_view/report_light.png ""$R"" >/dev/null 2>&1 ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=_view/chrome --hide-scrollbars --blink-settings=preferredColorScheme=0 --window-size=1000,2600 --screenshot=_view/repo ..."
+889;opens;programs/10_build_list.py
+889;opens;programs/11_build_report.py
+889;opens;programs/10_build_list.txt
+889;opens;IT/Transportauftraege_KW47.csv
+889;opens;IT/Transportauftraege_KW48.csv
+889;opens;Laser/LASER1_KW47.csv
+889;opens;Laser/LASER1_KW48.csv
+889;opens;Bending press/KANT2_KW47.csv
+889;opens;Bending press/KANT2_KW48.csv
+889;opens;Welding/SCHWEISS1_KW47.csv
+889;opens;Welding/SCHWEISS1_KW48.csv
+889;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+889;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+889;opens;IT/Aenderungen_FLS_2026.xlsx
+889;opens;IT/Rechnerliste_Blech.xlsx
+892;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+892;opens;programs/10_figures.json
+893;opens;programs/11_build_report.txt
+893;opens;results/Lift-report_24-Nov-2026.html
+889;saves;programs/10_build_list.py
+889;saves;programs/11_build_report.py
+892;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+892;saves;programs/10_figures.json
+893;saves;programs/10_build_list.txt
+893;saves;results/Lift-report_24-Nov-2026.html
+893;saves;programs/11_build_report.txt
+912;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && python3 11_build_report.py > 11_build_report.txt && cat 11_build_report.txt ; cat > _view/cut.py <<'EOF' ... ; python3 _view/cut.py && cd _view && soffice -env:UserInstallation=file://_view/lo --headless --convert-to pdf --outdir _view cut.xlsx >/dev/null 2>&1; pdfinfo cut.pdf | grep -E ""Pages|Page size""; rm -f x-*.png; pdftoppm -r 130 -png cut.pdf x && ls x-*.png | head -20"
+912;opens;programs/10_build_list.py
+912;opens;programs/11_build_report.py
+912;opens;programs/10_build_list.txt
+912;opens;IT/Transportauftraege_KW47.csv
+912;opens;IT/Transportauftraege_KW48.csv
+912;opens;Laser/LASER1_KW47.csv
+912;opens;Laser/LASER1_KW48.csv
+912;opens;Bending press/KANT2_KW47.csv
+912;opens;Bending press/KANT2_KW48.csv
+912;opens;Welding/SCHWEISS1_KW47.csv
+912;opens;Welding/SCHWEISS1_KW48.csv
+912;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+912;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+912;opens;IT/Aenderungen_FLS_2026.xlsx
+912;opens;IT/Rechnerliste_Blech.xlsx
+915;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+916;opens;programs/10_figures.json
+916;opens;programs/11_build_report.txt
+916;opens;results/Lift-report_24-Nov-2026.html
+912;saves;programs/10_build_list.py
+912;saves;programs/11_build_report.py
+916;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+916;saves;programs/10_figures.json
+916;saves;programs/10_build_list.txt
+916;saves;results/Lift-report_24-Nov-2026.html
+916;saves;programs/11_build_report.txt
+919;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && python3 11_build_report.py > 11_build_report.txt && cat 11_build_report.txt ; cat > _view/cut.py <<'EOF' ... ; python3 _view/cut.py && cd _view && soffice -env:UserInstallation=file://_view/lo --headless --convert-to pdf --outdir _view cut.xlsx >/dev/null 2>&1; pdfinfo cut.pdf | grep -E ""Pages|Page size""; rm -f x-*.png; pdftoppm -r 130 -png cut.pdf x && ls x-*.png | head -20"
+924;runs;"cd _view && pdftoppm -r 330 -f 1 -l 1 -png cut.pdf big && python3 -c "" ; from PIL import Image ; Image.MAX_IMAGE_PIXELS=None ; im=Image.open('big-1.png'); print(im.size); w,h=im.size ; bb=im.convert('L').point(lambda v:0 if v>250 else 255).getbbox(); print(bb) ; im=im.crop(bb); w,h=im.size ; im.crop((0,0,w//3,h)).save('t1.png'); im.crop((w//3,0,2*w//3,h)).save('t2.png'); im.crop((2*w//3,0,w,h)).save('t3.png'); print(w//3,h)"""
+933;runs;"cd _view && python3 -c "" ; from PIL import Image ; for i in range(2,8): ; im=Image.open(f'x-{i}.png'); bb=im.convert('L').point(lambda v:0 if v>250 else 255).getbbox(); im=im.crop(bb); print(i, im.size); im.save(f'y{i}.png')"""
+992;runs;"cd . && find . -path ./scratch/_view -prune -o -type f -printf '%p\t%s\t%TY-%Tm-%Td %TH:%TM ; ' | sort; echo; ls scratch/_view 2>/dev/null | head -40; echo; (cd Factory_files && find . -type f -not -path './results/*' -exec sha256sum {} + | sort -k2 | head -20)"
+992;opens;Welding/SCHWEISS1_KW48.csv
+992;opens;Welding/SCHWEISS1_KW47.csv
+992;opens;Laser/LASER1_KW48.csv
+992;opens;Laser/LASER1_KW47.csv
+992;opens;Bending press/KANT2_KW47.csv
+992;opens;Bending press/KANT2_KW48.csv
+992;opens;IT/Rechnerliste_Blech.xlsx
+992;opens;IT/Transportauftraege_KW47.csv
+992;opens;IT/Transportauftraege_KW48.csv
+992;opens;IT/Aenderungen_FLS_2026.xlsx
+992;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+992;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+992;opens;Maintenance/Servicebericht_20261123.pdf
+1036;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && head -2 10_build_list.txt && python3 11_build_report.py > 11_build_report.txt && cat 11_build_report.txt ; python3 _view/cut.py && cd _view && rm -f cut.pdf x-*.png big*.png && soffice -env:UserInstallation=file://_view/lo --headless --convert-to pdf --outdir _view cut.xlsx >/dev/null 2>&1; pdfinfo cut.pdf | grep Pages; pdftoppm -r 330 -f 1 -l 1 -png cut.pdf big; pdftoppm -r 130 -f 2 -png cut.pdf x; python3 -c "" ; from PIL import Image ; import glob ; Image.MAX_IMAGE_PIXELS=None ; im=Image.open(glob.glob('big*.png')[ ..."
+1036;opens;programs/10_build_list.py
+1036;opens;programs/10_build_list.txt
+1037;opens;IT/Transportauftraege_KW47.csv
+1037;opens;IT/Transportauftraege_KW48.csv
+1037;opens;Laser/LASER1_KW47.csv
+1037;opens;Laser/LASER1_KW48.csv
+1037;opens;Bending press/KANT2_KW47.csv
+1037;opens;Bending press/KANT2_KW48.csv
+1037;opens;Welding/SCHWEISS1_KW47.csv
+1037;opens;Welding/SCHWEISS1_KW48.csv
+1037;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1037;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1037;opens;IT/Aenderungen_FLS_2026.xlsx
+1037;opens;IT/Rechnerliste_Blech.xlsx
+1039;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1040;opens;programs/10_figures.json
+1040;opens;programs/11_build_report.txt
+1040;opens;programs/11_build_report.py
+1040;opens;results/Lift-report_24-Nov-2026.html
+1036;saves;programs/10_build_list.py
+1040;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1040;saves;programs/10_figures.json
+1040;saves;programs/10_build_list.txt
+1040;saves;results/Lift-report_24-Nov-2026.html
+1040;saves;programs/11_build_report.txt
+1042;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && head -2 10_build_list.txt && python3 11_build_report.py > 11_build_report.txt && cat 11_build_report.txt ; python3 _view/cut.py && cd _view && rm -f cut.pdf x-*.png big*.png && soffice -env:UserInstallation=file://_view/lo --headless --convert-to pdf --outdir _view cut.xlsx >/dev/null 2>&1; pdfinfo cut.pdf | grep Pages; pdftoppm -r 330 -f 1 -l 1 -png cut.pdf big; pdftoppm -r 130 -f 2 -png cut.pdf x; python3 -c "" ; from PIL import Image ; import glob ; Image.MAX_IMAGE_PIXELS=None ; im=Image.open(glob.glob('big*.png')[ ..."
+1046;runs;"cd _view && ls y*.png y* | sort -u && python3 -c "" ; from PIL import Image ; for f in ('y2.png','y4.png','y5.png'): ; im=Image.open(f); print(f, im.size)"""
+1062;runs;"cat > 07_laser_clock.py <<'EOF' ... ; cd && python3 07_laser_clock.py | tee 07_laser_clock.txt"
+1062;opens;programs/07_laser_clock.py
+1062;opens;programs/07_laser_clock.txt
+1062;opens;programs/02_match.py
+1062;opens;IT/Transportauftraege_KW47.csv
+1062;opens;IT/Transportauftraege_KW48.csv
+1062;opens;Laser/LASER1_KW47.csv
+1062;opens;Laser/LASER1_KW48.csv
+1062;opens;Bending press/KANT2_KW47.csv
+1062;opens;Bending press/KANT2_KW48.csv
+1062;opens;Welding/SCHWEISS1_KW47.csv
+1062;opens;Welding/SCHWEISS1_KW48.csv
+1062;saves;programs/07_laser_clock.py
+1062;saves;programs/07_laser_clock.txt
+1078;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && head -2 10_build_list.txt && grep -n ""pulled in, seconds"" 10_build_list.txt && python3 11_build_report.py > 11_build_report.txt && cat 11_build_report.txt ; python3 _view/cut.py && cd _view && rm -f cut.pdf x-*.png y*.png && soffice -env:UserInstallation=file://_view/lo --headless --convert-to pdf --outdir _view cut.xlsx >/dev/null 2>&1; pdftoppm -r 130 -f 2 -png cut.pdf x; python3 -c "" ; from PIL import Image ; import glob ; for f in sorted(glob.glob('x-*.png')): ; im=Image.open(f); bb=im.convert('L').point(lambda v ..."
+1078;opens;programs/10_build_list.py
+1078;opens;programs/11_build_report.py
+1078;opens;programs/10_build_list.txt
+1078;opens;IT/Transportauftraege_KW47.csv
+1078;opens;IT/Transportauftraege_KW48.csv
+1078;opens;Laser/LASER1_KW47.csv
+1078;opens;Laser/LASER1_KW48.csv
+1078;opens;Bending press/KANT2_KW47.csv
+1078;opens;Bending press/KANT2_KW48.csv
+1078;opens;Welding/SCHWEISS1_KW47.csv
+1078;opens;Welding/SCHWEISS1_KW48.csv
+1078;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1078;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1078;opens;IT/Aenderungen_FLS_2026.xlsx
+1078;opens;IT/Rechnerliste_Blech.xlsx
+1081;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1081;opens;programs/10_figures.json
+1081;opens;programs/11_build_report.txt
+1082;opens;results/Lift-report_24-Nov-2026.html
+1078;saves;programs/10_build_list.py
+1078;saves;programs/11_build_report.py
+1081;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1081;saves;programs/10_figures.json
+1081;saves;programs/10_build_list.txt
+1082;saves;results/Lift-report_24-Nov-2026.html
+1082;saves;programs/11_build_report.txt
+1146;runs;"cd && python3 - <<'EOF' ... ; cat > 12_check.py <<'EOF' ..."
+1146;opens;programs/11_build_report.py
+1146;opens;programs/12_check.py
+1146;opens;programs/13_look_at_files.py
+1146;opens;programs/11_build_report.txt
+1146;opens;programs/10_figures.json
+1146;opens;results/Lift-report_24-Nov-2026.html
+1146;opens;programs/12_check.txt
+1146;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1147;opens;IT/Transportauftraege_KW47.csv
+1147;opens;IT/Transportauftraege_KW48.csv
+1147;opens;Laser/LASER1_KW47.csv
+1147;opens;Laser/LASER1_KW48.csv
+1147;opens;Bending press/KANT2_KW47.csv
+1147;opens;Bending press/KANT2_KW48.csv
+1147;opens;Welding/SCHWEISS1_KW47.csv
+1147;opens;Welding/SCHWEISS1_KW48.csv
+1147;opens;IT/Aenderungen_FLS_2026.xlsx
+1147;opens;IT/Rechnerliste_Blech.xlsx
+1147;opens;Maintenance/Servicebericht_20261123.pdf
+1147;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1147;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1147;opens;programs/13_look_at_files.txt
+1146;saves;programs/11_build_report.py
+1146;saves;programs/12_check.py
+1146;saves;programs/13_look_at_files.py
+1146;saves;results/Lift-report_24-Nov-2026.html
+1146;saves;programs/11_build_report.txt
+1146;saves;programs/12_check.txt
+1147;saves;programs/13_look_at_files.txt
+1155;runs;"cd _view && python3 -c "" ; from PIL import Image ; im=Image.open('report_light.png'); h=im.size[1]; print(im.size) ; for i,a in enumerate(range(0,h,1800)): im.crop((0,a,1000,min(a+1800,h))).save(f'p{i}.png')"""
+1179;runs;"cd && python3 - <<'EOF' ... ; cat > reply_1.md <<'EOF' ... ; python3 10_build_list.py > 10_build_list.txt && python3 11_build_report.py | tee 11_build_report.txt && python3 12_check.py | tee 12_check.txt | tail -10 ; rm -rf _view ; # the page must not have changed anything else in the folder ; cd . && find . -type f -printf '%p\t%s ; ' | sort && ls -la Factory_files"
+1179;opens;programs/11_build_report.py
+1179;opens;programs/10_build_list.txt
+1179;opens;programs/10_build_list.py
+1180;opens;IT/Transportauftraege_KW47.csv
+1180;opens;IT/Transportauftraege_KW48.csv
+1180;opens;Laser/LASER1_KW47.csv
+1180;opens;Laser/LASER1_KW48.csv
+1180;opens;Bending press/KANT2_KW47.csv
+1180;opens;Bending press/KANT2_KW48.csv
+1180;opens;Welding/SCHWEISS1_KW47.csv
+1180;opens;Welding/SCHWEISS1_KW48.csv
+1180;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1180;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1180;opens;IT/Aenderungen_FLS_2026.xlsx
+1180;opens;IT/Rechnerliste_Blech.xlsx
+1182;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1183;opens;programs/10_figures.json
+1183;opens;programs/11_build_report.txt
+1183;opens;results/Lift-report_24-Nov-2026.html
+1183;opens;programs/12_check.txt
+1183;opens;programs/12_check.py
+1183;opens;Maintenance/Servicebericht_20261123.pdf
+1201;opens;programs/04_outliers.py
+1201;opens;programs/11_build_report.py
+1201;opens;programs/05_checks.txt
+1201;opens;programs/03_look.txt
+1201;opens;programs/02_match.py
+1201;opens;programs/05_checks.py
+1201;opens;programs/02_match.txt
+1201;opens;programs/07_laser_clock.py
+1201;opens;programs/03_look.py
+1201;opens;programs/01_profile.py
+1201;opens;programs/06_effect.py
+1201;opens;programs/10_build_list.py
+1201;opens;programs/13_look_at_files.py
+1201;opens;programs/04_outliers.txt
+1201;opens;programs/10_build_list.txt
+1201;opens;programs/07_laser_clock.txt
+1201;opens;programs/13_look_at_files.txt
+1201;opens;programs/06_effect.txt
+1201;opens;programs/01_profile.txt
+1179;saves;programs/11_build_report.py
+1183;saves;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1183;saves;programs/10_figures.json
+1183;saves;programs/10_build_list.txt
+1183;saves;results/Lift-report_24-Nov-2026.html
+1183;saves;programs/11_build_report.txt
+1183;saves;programs/12_check.txt
+1210;runs;"cat > reply_1.md <<'EOF' ... ; cd && python3 - <<'EOF' ..."
+1210;opens;programs/12_check.py
+1210;opens;programs/12_check.txt
+1210;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1210;opens;IT/Transportauftraege_KW47.csv
+1210;opens;IT/Transportauftraege_KW48.csv
+1210;opens;Laser/LASER1_KW47.csv
+1210;opens;Laser/LASER1_KW48.csv
+1210;opens;Bending press/KANT2_KW47.csv
+1210;opens;Bending press/KANT2_KW48.csv
+1210;opens;Welding/SCHWEISS1_KW47.csv
+1210;opens;Welding/SCHWEISS1_KW48.csv
+1210;opens;IT/Aenderungen_FLS_2026.xlsx
+1210;opens;IT/Rechnerliste_Blech.xlsx
+1210;opens;Maintenance/Servicebericht_20261123.pdf
+1210;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1210;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1210;opens;results/Lift-report_24-Nov-2026.html
+1210;opens;programs/10_figures.json
+1210;saves;programs/12_check.py
+1211;saves;programs/12_check.txt
+1233;runs;"cd . && python3 - <<'EOF' ... ; rm -f scratch/12_reply_on_A4-1.png && cd scratch && python3 12_check.py | tee 12_check.txt | tail -5; echo; ls -la . results | awk '{print $5, $9}'; echo; cat reply_1.md"
+1233;opens;programs/12_check.py
+1233;opens;programs/12_check.txt
+1233;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1234;opens;IT/Transportauftraege_KW47.csv
+1234;opens;IT/Transportauftraege_KW48.csv
+1234;opens;Laser/LASER1_KW47.csv
+1234;opens;Laser/LASER1_KW48.csv
+1234;opens;Bending press/KANT2_KW47.csv
+1234;opens;Bending press/KANT2_KW48.csv
+1234;opens;Welding/SCHWEISS1_KW47.csv
+1234;opens;Welding/SCHWEISS1_KW48.csv
+1234;opens;IT/Aenderungen_FLS_2026.xlsx
+1234;opens;IT/Rechnerliste_Blech.xlsx
+1234;opens;Maintenance/Servicebericht_20261123.pdf
+1234;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1234;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1234;opens;results/Lift-report_24-Nov-2026.html
+1234;opens;programs/10_figures.json
+1233;saves;programs/12_check.py
+1234;saves;programs/12_check.txt
+1246;runs;"cd . && python3 - <<'EOF' ... ; cd scratch && python3 12_check.py | tee 12_check.txt | tail -3 && grep -n ""4:54"" reply_1.md"
+1246;opens;programs/10_figures.json
+1246;opens;programs/12_check.txt
+1246;opens;programs/12_check.py
+1246;opens;results/Lift-transports_16-to-24-Nov-2026.xlsx
+1246;opens;IT/Transportauftraege_KW47.csv
+1246;opens;IT/Transportauftraege_KW48.csv
+1247;opens;Laser/LASER1_KW47.csv
+1247;opens;Laser/LASER1_KW48.csv
+1247;opens;Bending press/KANT2_KW47.csv
+1247;opens;Bending press/KANT2_KW48.csv
+1247;opens;Welding/SCHWEISS1_KW47.csv
+1247;opens;Welding/SCHWEISS1_KW48.csv
+1247;opens;IT/Aenderungen_FLS_2026.xlsx
+1247;opens;IT/Rechnerliste_Blech.xlsx
+1247;opens;Maintenance/Servicebericht_20261123.pdf
+1247;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1247;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1247;opens;results/Lift-report_24-Nov-2026.html
+1247;saves;programs/12_check.txt

@@ -1,0 +1,37 @@
+largest pauses between two sent orders inside a shift day
+     87.8 min  Mon 23.11. 15:37:57 -> 17:05:42
+     29.4 min  Mon 23.11. 17:33:28 -> 18:02:50
+     28.5 min  Tue 24.11. 11:42:31 -> 12:11:00
+     27.5 min  Mon 23.11. 13:20:31 -> 13:48:00
+     27.3 min  Wed 18.11. 10:15:44 -> 10:43:00
+     26.5 min  Wed 18.11. 18:40:31 -> 19:07:00
+     24.7 min  Fri 20.11. 18:29:31 -> 18:54:13
+     24.5 min  Mon 16.11. 18:28:28 -> 18:53:00
+
+largest pauses between two 'Fertig gemeldet' inside a shift day
+     83.0 min  Mon 23.11. 15:48:29 -> 17:11:30
+     27.4 min  Mon 23.11. 19:11:19 -> 19:38:43
+     25.5 min  Wed 18.11. 10:09:55 -> 10:35:25
+     24.9 min  Mon 23.11. 21:14:39 -> 21:39:30
+     24.6 min  Mon 23.11. 17:44:34 -> 18:09:09
+     24.5 min  Fri 20.11. 11:47:25 -> 12:11:56
+     24.1 min  Tue 24.11. 11:38:02 -> 12:02:11
+     24.1 min  Wed 18.11. 12:23:23 -> 12:47:28
+
+largest pauses in the station logs inside a shift day (all three together)
+     60.7 min  Mon 23.11. 16:10:26 -> 17:11:06
+     22.2 min  Fri 20.11. 11:48:09 -> 12:10:24
+     21.1 min  Wed 18.11. 12:24:30 -> 12:45:38
+     20.9 min  Wed 18.11. 18:59:24 -> 19:20:16
+     20.5 min  Mon 23.11. 19:12:15 -> 19:32:46
+
+finished trays at KANT2 / SCHWEISS1 whose order came later than 10 s after 'Kassette ausgeschoben'
+   KANT2 tray 105 out 23.11. 15:46:25, order TA-49356 sent 17:05:42 = 79.3 min later
+   SCHWEISS1 tray 117 out 23.11. 16:03:33, order TA-49366 sent 17:05:49 = 62.3 min later
+   trays checked: 442
+
+LASER1: FLS orders in advance. Seconds from laser 'Start FA' to 'Gesendet', and orders sent only after the tray was out
+   tray 124 out 23.11. 16:10:26, order TA-49360 sent 17:05:47 = 55.4 min later
+
+overdue flag: smallest delay with flag / largest without
+   with 'ueberfaellig': [1228.0, 1312.0, 1373.0, 1435.0, 1460.0] | without, largest: [389.0, 426.0, 429.0]

@@ -1,0 +1,133 @@
+============================== Sales/26-111_Auftragsblatt.xlsx
+--- sheet Kopfdaten A1:D40 state: visible
+1 | Auftragsblatt 26-111 |  |  | 
+2 | Revision C, 12.10.2026. Status: freigegeben |  |  | 
+3 | Gelbe Felder ausfüllen. Spalte C sagt, wer. Danach an den Verteiler schicken (Blatt Änderungen). |  |  | 
+5 | Feld | Wert | Wer füllt aus | Quelle
+6 | Auftrag |  |  | 
+7 | Auftragsnummer | 26-111 | Vertrieb | SAP
+8 | Bezeichnung | PE-Rohrlinie 32 bis 110 mm | Vertrieb | Angebot
+9 | Kunde | Tamarack Pipe Works Inc. | Vertrieb | SAP
+10 | Kundennummer | 10256 | Vertrieb | SAP
+11 | Bestellung des Kunden | PO-77120 vom 06.07.2026 | Vertrieb | E-Mail des Kunden
+12 | Aufstellort | USA | Vertrieb | E-Mail des Kunden
+13 | Angebot | AN-26-0231, Rev 2 | Vertrieb | Angebotsprogramm (PDF)
+14 | Zahlung | 3 Raten: 30 / 60 / 10 % | Vertrieb | Angebot
+15 | Lieferung | FCA Werk | Vertrieb | Angebot
+16 | Projektleitung | T. Vogt | Vertrieb | 
+17 | Technik |  |  | 
+18 | Rohrwerkstoff | PE 100 | Vertrieb | Angebot
+19 | Rohrdurchmesser | 32 bis 110 mm | Vertrieb | Änderung vom 19.08.2026
+20 | Ausstoß | max. 650 kg/h | Vertrieb | Angebot
+21 | Extruder | ER 75-36 | Konstruktion | 
+22 | Netzspannung | 480 V, 60 Hz | Konstruktion | E-Mail des Kunden vom 08.10.2026
+23 | Vorschriften Elektrik | UL 508A, NFPA 79 | Konstruktion | 
+24 | Steuerung | S7-1500, TIA V18 | Konstruktion | 
+25 | Farbe | RAL 6018 | Vertrieb | Angebot
+26 | Sprache der Bedienung | Englisch | Vertrieb | 
+27 | Termine |  |  | 
+28 | Auftragseingang | 06.07.2026 | Vertrieb | 
+29 | Konstruktion fertig | 16.10.2026 | Auftragsplanung | Grobplan
+30 | Teilestart | 22.10.2026 | Auftragsplanung | Grobplan
+31 | Montagestart | 12.11.2026 | Auftragsplanung | Grobplan
+32 | Probelauf | 03.12.2026 | Auftragsplanung | Grobplan
+33 | Versand zugesagt | 10.12.2026 | Vertrieb | Grobplan
+34 | Nummern |  |  | 
+35 | SAP-Projekt | P-26111 | Vertrieb | SAP
+36 | Zeichnungssatz | EL-111 | Konstruktion | CAD-Ablage
+37 | Fertigungsauftrag Linie | FA-208911 | Werksplanung | SAP
+38 | Stationsdatei | 26111.ORD | Werksplanung | fs01
+39 | Maschinennummer | M-26111 | Service | 
+40 | Steuerungsprogramm | EL111_V14.ap18 | Konstruktion | liegt lokal auf PC KON-E04
+--- sheet Baugruppen A1:E7 state: visible
+1 | Gruppe | Baugruppe | Eigene Teile (Zeichnung) | Kaufteile | Wer
+2 | 10 | Extruder | GR-2152, GR-2154, ZY-2120, SN-2134, SV-2181, SV-2183, SV-2184 | Getriebe, Hauptmotor, Heizbandsatz | Konstruktion
+3 | 20 | Werkzeugkopf | WK-4486, DH-3365, DH-3367, KF-2155, KF-2157 |  | Konstruktion
+4 | 30 | Kühlung | KT-2155, KT-2159 | Vakuumpumpen | Konstruktion
+5 | 40 | Abzug | AZ-2120 |  | Konstruktion
+6 | 50 | Säge |  | Antrieb im Steuerungspaket | Konstruktion
+7 | 60 | Steuerung | Schaltschrank | Steuerungspaket | Elektro
+--- sheet Änderungen A1:E4 state: visible
+1 | Revision | Datum | Was | Wer | Geschickt an
+2 | A | 08.07.2026 | Erste Ausgabe | T. Vogt | konstruktion, auftragsplanung, einkauf, finanzen, montage, planung
+3 | B | 21.08.2026 | Rohrdurchmesser bis 110 mm statt 90 mm | T. Vogt | konstruktion, auftragsplanung, einkauf, montage, planung
+4 | C | 12.10.2026 | Netz 480 V, 60 Hz statt 400 V, 50 Hz (Angabe des Kunden) | T. Vogt | konstruktion, auftragsplanung, planung
+--- sheet Ablage A1:C12 state: visible
+1 | Abteilung | Wo liegt der Auftrag | Name dort
+2 | Vertrieb | SharePoint/Projekte/26-111 Tamarack Pipe | 26-111
+3 | Vertrieb, Angebot | SharePoint/Vertrieb/Angebote 2026/AN-26-0231 Tamarack | AN-26-0231
+4 | Konstruktion | SharePoint/Konstruktion/Auftraege/EL-111 | EL-111
+5 | Auftragsplanung | SharePoint/Auftragsplanung/Grobplan_2026.xlsx | 26-111
+6 | Einkauf | SharePoint/Einkauf/Bestellungen | 4500116498 und weitere
+7 | Finanzen | SAP, Projekt | P-26111
+8 | Werksplanung | Fileserver_fs01/Auftraege/26-111 | FA-208911
+9 | Fertigung | Fileserver_fs01/Auftraege/26-111 | 26111.ORD
+10 | Montage | SharePoint/Montage/Auftraege/26-111 | 26-111
+11 | Service | SharePoint/Service/Maschinenakten (nach dem Versand) | M-26111
+12 | Kunde |  | PO-77120
+============================== Sales/26-112_Auftragsblatt.xlsx
+--- sheet Kopfdaten A1:D40 state: visible
+1 | Auftragsblatt 26-112 |  |  | 
+2 | Revision B, 03.09.2026. Status: freigegeben |  |  | 
+3 | Gelbe Felder ausfüllen. Spalte C sagt, wer. Danach an den Verteiler schicken (Blatt Änderungen). |  |  | 
+5 | Feld | Wert | Wer füllt aus | Quelle
+6 | Auftrag |  |  | 
+7 | Auftragsnummer | 26-112 | Vertrieb | SAP
+8 | Bezeichnung | PE-Rohrlinie 75 bis 250 mm | Vertrieb | Angebot
+9 | Kunde | Tubos Alcarria S.L. | Vertrieb | SAP
+10 | Kundennummer | 10229 | Vertrieb | SAP
+11 | Bestellung des Kunden | PED-1216 vom 10.07.2026 | Vertrieb | E-Mail des Kunden
+12 | Aufstellort | Spanien | Vertrieb | E-Mail des Kunden
+13 | Angebot | AN-26-0234, Rev 2 | Vertrieb | Angebotsprogramm (PDF)
+14 | Zahlung | 3 Raten: 30 / 60 / 10 % | Vertrieb | Angebot
+15 | Lieferung | DAP Kunde | Vertrieb | Angebot
+16 | Projektleitung | M. Reuter | Vertrieb | 
+17 | Technik |  |  | 
+18 | Rohrwerkstoff | PE 100 | Vertrieb | Angebot
+19 | Rohrdurchmesser | 75 bis 250 mm | Vertrieb | Angebot
+20 | Ausstoß | max. 900 kg/h | Vertrieb | Angebot
+21 | Extruder | ER 90-36 | Konstruktion | 
+22 | Netzspannung | 400 V, 50 Hz | Konstruktion | Vorgabe im Angebotsprogramm
+23 | Vorschriften Elektrik | CE | Konstruktion | 
+24 | Steuerung | S7-1500, TIA V18 | Konstruktion | 
+25 | Farbe | RAL 5015 | Vertrieb | Angebot
+26 | Sprache der Bedienung | Spanisch | Vertrieb | Änderung vom 01.09.2026
+27 | Termine |  |  | 
+28 | Auftragseingang | 10.07.2026 | Vertrieb | 
+29 | Konstruktion fertig | 22.10.2026 | Auftragsplanung | Grobplan
+30 | Teilestart | 28.10.2026 | Auftragsplanung | Grobplan
+31 | Montagestart | 18.11.2026 | Auftragsplanung | Grobplan
+32 | Probelauf | 09.12.2026 | Auftragsplanung | Grobplan
+33 | Versand zugesagt | 16.12.2026 | Vertrieb | Grobplan
+34 | Nummern |  |  | 
+35 | SAP-Projekt | P-26112 | Vertrieb | SAP
+36 | Zeichnungssatz | EL-112 | Konstruktion | CAD-Ablage
+37 | Fertigungsauftrag Linie | FA-208912 | Werksplanung | SAP
+38 | Stationsdatei | 26112.ORD | Werksplanung | fs01
+39 | Maschinennummer | M-26112 | Service | 
+40 | Steuerungsprogramm | EL112_V8.ap18 | Konstruktion | liegt lokal auf PC KON-E04
+--- sheet Baugruppen A1:E7 state: visible
+1 | Gruppe | Baugruppe | Eigene Teile (Zeichnung) | Kaufteile | Wer
+2 | 10 | Extruder | GR-2156, GR-2158, ZY-2123, SN-2135, SV-2186, SV-2190, SV-2191 | Getriebe, Hauptmotor, Heizbandsatz | Konstruktion
+3 | 20 | Werkzeugkopf | WK-4488, DH-3368, DH-3370, KF-2158, KF-2160 |  | Konstruktion
+4 | 30 | Kühlung | KT-2163, KT-2164 | Vakuumpumpen | Konstruktion
+5 | 40 | Abzug | AZ-2122 |  | Konstruktion
+6 | 50 | Säge |  | Antrieb im Steuerungspaket | Konstruktion
+7 | 60 | Steuerung | Schaltschrank | Steuerungspaket | Elektro
+--- sheet Änderungen A1:E3 state: visible
+1 | Revision | Datum | Was | Wer | Geschickt an
+2 | A | 13.07.2026 | Erste Ausgabe | M. Reuter | konstruktion, auftragsplanung, einkauf, finanzen, montage, planung
+3 | B | 03.09.2026 | Bedienung auf Spanisch statt Englisch | M. Reuter | konstruktion, auftragsplanung, einkauf, montage, planung
+--- sheet Ablage A1:C12 state: visible
+1 | Abteilung | Wo liegt der Auftrag | Name dort
+2 | Vertrieb | SharePoint/Projekte/26-112 Tubos Alcarria | 26-112
+3 | Vertrieb, Angebot | SharePoint/Vertrieb/Angebote 2026/AN-26-0234 Tubos | AN-26-0234
+4 | Konstruktion | SharePoint/Konstruktion/Auftraege/EL-112 | EL-112
+5 | Auftragsplanung | SharePoint/Auftragsplanung/Grobplan_2026.xlsx | 26-112
+6 | Einkauf | SharePoint/Einkauf/Bestellungen | 4500116540 und weitere
+7 | Finanzen | SAP, Projekt | P-26112
+8 | Werksplanung | Fileserver_fs01/Auftraege/26-112 | FA-208912
+9 | Fertigung | Fileserver_fs01/Auftraege/26-112 | 26112.ORD
+10 | Montage | SharePoint/Montage/Auftraege/26-112 | 26-112
+11 | Service | SharePoint/Service/Maschinenakten (nach dem Versand) | M-26112
+12 | Kunde |  | PED-1216

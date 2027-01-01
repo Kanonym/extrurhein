@@ -1,0 +1,33 @@
+October, bored after more than 300 running minutes: 30, max |Y| 0.013, within 0.015: 30
+October, bored after more than 360 running minutes: 27, max |Y| 0.013, within 0.015: 27
+October, bored after more than 400 running minutes: 24, max |Y| 0.013, within 0.015: 24
+rejects by shift: {'early': 2, 'late': 11}
+service mode minutes: 130
+new parts bored between service and remote session (log gap starts 5 Nov 09:11 wall clock): 14  above UCL: 4
+reports without order number: 32 of 128
+programs without the 1,040-1,050 rpm step: 11 of 107
+near-limit passes by order type:
+   part  k     y  order
+WK-4619  0 0.024 E-3435
+DH-3365  0 0.025 26-111
+DH-3508  0 0.022 E-3437
+DH-3512  0 0.024 E-3442
+WK-4631  1 0.025 E-3448
+DH-3516  0 0.024 E-3453
+quality notifications on seat hole position: 13 ['QM-26-307', 'QM-26-308', 'QM-26-310', 'QM-26-311', 'QM-26-313', 'QM-26-315', 'QM-26-316', 'QM-26-317', 'QM-26-318', 'QM-26-319', 'QM-26-320', 'QM-26-321', 'QM-26-322']
+  before 9 Nov 2026: 0
+filter elements in the stock movements:
+Materialbeleg Buchungsdatum BwA    Material             Materialkurztext  Menge Auftrag/Kostenstelle
+   4900318433    08.10.2026 201 FLT-2200-05 Filtermatte Schaltschrank G4 4,000-             KST 4410
+   4900318499    19.10.2026 201 FLT-3105-25          Filterelement 25 µm 1,000-             KST 4410
+   4900318529    22.10.2026 201 FLT-2210-01   Zuluftfilter Lackierkabine 6,000-             KST 4410
+   5000071383    28.10.2026 101 FLT-4711-10          Filterelement 10 µm  2,000                  NaN
+   4900318598    29.10.2026 201 FLT-4711-10          Filterelement 10 µm 1,000-             KST 4410
+   4900318700    10.11.2026 201 FLT-2200-05 Filtermatte Schaltschrank G4 2,000-             KST 4410
+FLT-4711-10 balance: 1.0
+FLT-4711-25 movements: 0
+working days until below 16: 2026-11-02 10:00:00
+parts waiting: bored, not measured: ['DH3370_OP20', 'WK4488_NA', 'WK4639_OP20']
+age of T14 alone: corr with Y after service 0.22
+3310 messages (guideway oil): ['2026-10-20', '2026-10-21', '2026-11-06', '2026-11-09', '2026-11-17', '2026-11-19']
+new parts in tolerance first time since 9 Nov: 10 of 23

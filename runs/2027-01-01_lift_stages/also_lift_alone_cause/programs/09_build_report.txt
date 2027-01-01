@@ -1,0 +1,2 @@
+written: /srv/desk/g/Factory_files/results/Lift_diagnosis_2026-11-24.html 93287 characters
+written: /srv/desk/g/Factory_files/results/Lift_downtime-record_2026-11-23.yaml

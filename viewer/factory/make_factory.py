@@ -1,4 +1,4 @@
-"""python3 viewer/factory/make_factory.py  ->  viewer/factory/index.html
+"""python3 viewer/factory/make_factory.py  ->  viewer/factory/factory.html, the whole factory behind the story of the lift (index.html, see make_start.py)
 Takes lines out of out/company and puts them into template.html, so that the page quotes the data set and cannot drift from it."""
 import csv, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -55,6 +55,7 @@ def real(f, d, need, order, rows=None):
 opl = real("SharePoint/Montage/Offene Punkte/OPL_26-108.xlsx", "", ["offen"], "26-108"); k = sum(x.endswith("offen") for x in opl["l"]); opl["d"] = f"{k} open points"
 FILES.update(assemble=opl, test=real("SharePoint/Montage/Probelauf/Probelaufprotokoll_26-107.pdf", "212 °C · 380 kg/h", ["212 °C", "380 kg/h"], "26-107"), prepare=real("SharePoint/Montage/Checklisten/Vormontage_26-110_Scan.pdf", "85 Nm · signed", ["85 Nm", "Unterschrift"], "26-110"),
              wire=real("SharePoint/Konstruktion/Auftraege/EL-109/Elektro/Stromlaufplan_EL-109_V3.pdf", "wiring plan · version 3", ["Version 3"], "26-109"))
+LIFT = json.load(open(f"{here}/../../out/lift.json", encoding="utf-8")); FILES["lift"] = [f"factory: tray {LIFT['tray']} gone at {LIFT['gone']}", f"lift: started at {LIFT['start_own']}, on time"]
 FILES["late"] = ["The supplier wrote: it comes on 8 Dec", "SAP still says: 13 Nov"]; FILES["lost"] = [f"{X['nc']} saved under order 26-108"]      # both checked in sim/company.py
 def gloss(name): return next((e for g, e in GLOSS if g in name or g in name + "/"), "")
 HOT = ("26-111", "EL-111", "AN-26-0231", "M-26107", "20261103", "26-107")
@@ -115,6 +116,7 @@ def content(p):
     if "t" in v: return "\n".join(";".join(map(str, r)) for _, R in v["t"] for r in R if isinstance(r, list))
     return " ".join(re.findall(r">([^<]+)</text>", " ".join(v["v"])))
 make_files.KEEP.update(asks.keep())
+make_files.KEEP.setdefault("Fileserver_fs01/Maschinen/BAZ3/Meldungen/MELDUNGEN_BAZ3_EXPORT.txt", []); make_files.KEEP["Fileserver_fs01/Maschinen/BAZ3/Meldungen/MELDUNGEN_BAZ3_EXPORT.txt"] = [*make_files.KEEP["Fileserver_fs01/Maschinen/BAZ3/Meldungen/MELDUNGEN_BAZ3_EXPORT.txt"], " 7041 ", " 9001 "]      # all 96 notes about the flow, and the restart of the PC
 def stands(p, w):
     for x in asks.words(w): assert x in content(p), (p, x)
 ASKS = []
@@ -124,20 +126,10 @@ for a in asks.ASKS:
     for d in a["doors"]:
         p, w, text = d["clue"]; stands(p, w); assert can(a["by"], p) == bool(d.get("use")), (a["k"], p); m = C["doors"][d.setdefault("m", d["d"])]; body = content(m)
         assert d["de"] in body and d["until"] in body and d["kind"] in ("political", "legal", "time", "technical") and d["d"] in KEY, d
-        D_.append(dict(d=d["d"], m=d["m"], kind=d["kind"], why=d["why"], what=d["what"], said=d["said"], full=d["full"], law=d.get("law"), mail=m, de=d["de"], until=f"{int(d['until'].split('.')[0])} {MON[int(d['until'].split('.')[1]) - 1]}" if d["until"] else "", fix=d["fix"], p=p, w=asks.words(w), text=text))
+        D_.append(dict(d=d["d"], m=d["m"], kind=d["kind"], why=d["why"], what=d["what"], said=d["said"], full=d["full"], law=d.get("law"), mail=m, de=d["de"], until=f"{int(d['until'].split('.')[0])} {MON[int(d['until'].split('.')[1]) - 1]}" if d["until"] else "", fix=d["fix"], p=p, w=asks.words(w), text=text, spare=d.get("spare", 0)))
     note = a.get("note"); note and stands(*note[1:])
     ASKS.append(dict(k=a["k"], by=a["by"], spot=a.get("spot"), q=a["q"], tag=a["tag"], tag2=a.get("tag2"), good=a["good"], now=a["now"], src=a["src"], then=a["then"], src2=a.get("src2"), nodoor=a.get("nodoor"), asked=a.get("asked"), note=note and note[0], open=[[p, asks.words(w), n, t] for p, w, n, t in a["open"]], doors=D_))
 assert sorted(d["m"] for a in ASKS for d in a["doors"]) == sorted(C["doors"])                        # every request for access in the files is on the page
-stands(*asks.WARM[:2]); assert {m for _, L in asks.CHAIN for m in L} - {"x"} == {d["m"] for a in ASKS if a["k"] == "holes" for d in a["doors"]} > set(asks.LACKS)   # and every door of the last question is a link in the chain
-for day, text, p, w, _ in asks.COST: p and stands(p, w)
-# the numbers in the way out: holes finished since the service, before and after 10:30 (joined table, which the AI did not have)
-from datetime import datetime, timedelta
-ROWS = [dict(t=datetime.strptime(x["program_end_utc"], "%Y-%m-%dT%H:%MZ") + timedelta(hours=1), y=float(x["bore_y_um"]), new=x["run"] == "first run", ok="in tol" in x["result_tol_25um"], late=x["shift_at_program_end"] == "late") for x in csv.DictReader(open(f"{here}/../../out/plant_aligned/cnc3_runs.csv", encoding="utf-8")) if x["bore_y_um"] and x["program_end_utc"] > "2026-10-29T12"]
-early = lambda r: (r["t"].hour, r["t"].minute) < (10, 30)
-A_, B_ = [r for r in ROWS if early(r)], [r for r in ROWS if not early(r)]; assert (len(A_), sum(r["ok"] for r in A_), len(B_), sum(not r["ok"] and r["new"] for r in B_), sum(not r["ok"] and not r["new"] for r in B_)) == (17, 17, 40, 13, 6) and "All 17" in asks.PROVEN
-N_ = [r for r in ROWS if r["new"] and r["t"] > datetime(2026, 11, 9)]; assert (len(N_), sum(not r["ok"] for r in N_)) == (22, 13) and "13 of 22" in str(asks.TALE)
-assert [(sum(r["late"] == k for r in N_), sum(r["late"] == k and not r["ok"] for r in N_)) for k in (True, False)] == [(14, 11), (8, 2)] and not any(early(r) for r in N_ if not r["ok"])
-W_ = [r["y"] for r in ROWS if r["new"] and datetime(2026, 11, 2) < r["t"] < datetime(2026, 11, 7)]; assert len(W_) == 16 and round(sum(W_) / 16 / 1000, 3) == .012 and min(W_) >= 0 and W_[-1] == 24
 # files of order 26-111 that a search for its number does not find: other names of the order, its purchase orders, its drawings
 mine = [x.split(";") for x in lines(COOIS) if f";{order};" in x]; other = {n for *_, n in NAMES if n not in (order, "FA-208911", "26111.ORD")} - {next(n for *_, n in NAMES if ", +" in n)} | {x.split(";")[0] for x in lines("SAP_Exporte/ME2M_Bestellungen.csv") if "P-26111" in x} | {x[2] for x in mine if x[1] != "Extrusionslinie"}
 def mine_(q):
@@ -146,6 +138,7 @@ def mine_(q):
     if q.endswith(".eml"): v = make_files.view(q)[0]["m"]; t = f"{q} {v[3]} {v[4]}"; shown = f"{q} {make_files.what(q, v[3])}"
     else: shown = q
     return order not in shown and any(re.search(rf"(?<![A-Z\d]){re.escape(n)}(?!\d)", t) for n in (other | ({order} if q.endswith(".eml") else set())))
+from datetime import datetime
 # the twelve stops of CNC 1: read from the messages of the machine, not from the program that wrote them
 L_ = [x.split(None, 4) for x in lines("Fileserver_fs01/Maschinen/BAZ1/Meldungen/MELDUNGEN_BAZ1_EXPORT.txt") if "  4417  " in x]; T_ = [datetime.strptime(x[0] + x[1], "%Y%m%d%H%M%S") for x in L_]; assert len(L_) == 24 and [x[4].split()[0] for x in L_] == ["KOMMT", "GEHT"] * 12
 STOPS = [((a.date() - datetime(2026, 10, 5).date()).days, round((b - a).total_seconds() / 60 - 480 * (b.date() - a.date()).days, 1)) for a, b in zip(T_[::2], T_[1::2])]; S_ = [m for _, m in STOPS if m < 5]; Z_ = [m for d, m in STOPS if d > 25]
@@ -156,10 +149,10 @@ for a in asks.ASKS: a.get("askedw") and stands(a["open"][0][0], a["askedw"])    
 ALSO = sorted(q for r, _, F in os.walk(CO) for f in F for q in [os.path.relpath(os.path.join(r, f), CO)] if mine_(q)); assert len(ALSO) > 10; print(len(ALSO), "files of the order under other names,", sum(q.endswith(".eml") for q in ALSO), "of them mails")
 import run
 RUN = run.load(C, make_files.what)
-YES = dict(also=ALSO, asks=ASKS, cost=[[a, b, c, [d], e] for a, b, c, d, e in asks.COST], costh=asks.COST_H, costt=asks.COST_T, first=asks.FIRST, tale=asks.TALE, chain=asks.CHAIN, who=asks.WHO_ASKS, found=asks.FOUND, proven=asks.PROVEN, lacks=asks.LACKS, short=asks.SHORT, warm=dict(p=asks.WARM[0], w=asks.WARM[1], text=asks.WARM[2]), about=asks.ABOUT, by=asks.BY, host=asks.HOST, source=FROM, run=RUN, stops=[[d, m, int(d > 25)] for d, m in STOPS], stopst=asks.STOPS_T, stopsa=asks.STOPS_A, stopsb=asks.STOPS_B, stopsl=asks.STOPS_L, rights={r: "".join(v[d["k"]] or "-" for d in C["depts"]) for r, v in RIGHTS.items()}, total=C["files"])
+YES = dict(also=ALSO, asks=ASKS, about=asks.ABOUT, by=asks.BY, host=asks.HOST, source=FROM, run=RUN, stops=[[d, m, int(d > 25)] for d, m in STOPS], stopst=asks.STOPS_T, stopsa=asks.STOPS_A, stopsb=asks.STOPS_B, stopsl=asks.STOPS_L, rights={r: "".join(v[d["k"]] or "-" for d in C["depts"]) for r, v in RIGHTS.items()}, total=C["files"])
 assert all(any(re.search(g, os.path.relpath(os.path.join(r, f), CO)) for g, _ in FROM) for r, _, F in os.walk(CO) for f in F if f != "README.md")      # every file has a source
 t = open(f"{here}/template.html", encoding="utf-8").read(); assert t.count("/*FILES*/{}") == t.count("/*COMPANY*/{}") == t.count("/*YES*/{}") == 1
-open(f"{here}/index.html", "w", encoding="utf-8").write(t.replace("/*FILES*/{}", json.dumps(FILES, ensure_ascii=False)).replace("/*COMPANY*/{}", json.dumps(COMPANY, ensure_ascii=False, separators=(",", ":"))).replace("/*YES*/{}", json.dumps(YES, ensure_ascii=False, separators=(",", ":"))))
+open(f"{here}/factory.html", "w", encoding="utf-8").write(t.replace("/*FILES*/{}", json.dumps(FILES, ensure_ascii=False)).replace("/*COMPANY*/{}", json.dumps(COMPANY, ensure_ascii=False, separators=(",", ":"))).replace("/*YES*/{}", json.dumps(YES, ensure_ascii=False, separators=(",", ":"))))
 make_files.write(); run.docs(RUN["docs"], make_files.OUT)
 for k, v in FILES.items(): print(f"{k:9}", v["d"] if isinstance(v, dict) else v)
 if "-v" in __import__("sys").argv: [print("\n" + d["n"] + "\n" + "\n".join(d["tree"])) for d in C["depts"]]

@@ -1,0 +1,129 @@
+=== P. Shelf: walk through the log in order; where is each tray, what is in each compartment
+problems {}
+first pick of each tray (start stock, not in any file): 24
+trays at the end: {'0101': '4-09', '0102': '2-11', '0103': '2-10', '0104': '1-05', '0105': '3-01', '0106': '1-09', '0107': 'ST02', '0108': '3-03', '0109': '3-10', '0110': '2-12', '0111': '3-11', '0112': '4-10', '0113': '2-07', '0114': '2-08', '0115': '4-03', '0116': '1-03', '0117': 'ST01', '0118': '4-02', '0119': '1-10', '0120': '1-04', '0121': '1-12', '0122': '3-09', '0123': 'ST03', '0124': '2-01'}
+
+=== Q. Tray path on the server list: does every tray alternate out / in with the same place?
+breaks in the path: 0
+
+=== R. Trips overlap in the lift log? earliest start time first (handbook 3.3)?
+overlaps 0 trips started although an earlier order was due: 0
+
+=== S. Around the fault E-117 (18.11.)
+    LiftControl_20261118.log 425 18.11.2026 10:09:53;LHM_AB;ID=47953;LHM=0124;2-09
+    LiftControl_20261118.log 426 18.11.2026 10:09:54;FERTIG;ID=47953;LHM=0124;
+    LiftControl_20261118.log 427 18.11.2026 10:10:26;GRUNDSTELLUNG;;;1-05
+    LiftControl_20261118.log 428 18.11.2026 10:11:13;PLATZ_BELEGT;;LHM=0121;ST02
+    LiftControl_20261118.log 429 18.11.2026 10:11:17;AUFTRAG_EIN;ID=47956;LHM=0121;Q=ST02 Z=2-02 START=18.11.2026 10:12:00
+    LiftControl_20261118.log 430 18.11.2026 10:11:17;AUFTRAG_EIN;ID=47959;LHM=0124;Q=2-09 Z=ST02 START=18.11.2026 10:14:30
+    LiftControl_20261118.log 431 18.11.2026 10:11:30;FAHRT_START;ID=47954;LHM=0113;
+    LiftControl_20261118.log 432 18.11.2026 10:11:58;LHM_AUF;ID=47954;LHM=0113;2-11
+    LiftControl_20261118.log 433 18.11.2026 10:12:07;STOERUNG;;;E-117 Kassette schief auf Gabel, Lampe rot
+    LiftControl_20261118.log 434 18.11.2026 10:15:41;PLATZ_BELEGT;;LHM=0104;ST03
+    LiftControl_20261118.log 435 18.11.2026 10:15:43;AUFTRAG_EIN;ID=47961;LHM=0104;Q=ST03 Z=4-09 START=18.11.2026 10:16:30
+    LiftControl_20261118.log 436 18.11.2026 10:15:44;AUFTRAG_EIN;ID=47963;LHM=0107;Q=1-08 Z=ST03 START=18.11.2026 10:19:00
+    LiftControl_20261118.log 437 18.11.2026 10:27:32;BETRIEBSART;;;Hand
+    LiftControl_20261118.log 438 18.11.2026 10:34:24;QUITTIERT;;;E-117
+    LiftControl_20261118.log 439 18.11.2026 10:34:45;BETRIEBSART;;;Automatik
+    LiftControl_20261118.log 440 18.11.2026 10:35:22;LHM_AB;ID=47954;LHM=0113;ST01
+    LiftControl_20261118.log 441 18.11.2026 10:35:23;FERTIG;ID=47954;LHM=0113;
+    LiftControl_20261118.log 442 18.11.2026 10:35:25;FAHRT_START;ID=47956;LHM=0121;
+    LiftControl_20261118.log 443 18.11.2026 10:35:43;PLATZ_FREI;;LHM=0113;ST01
+    LiftControl_20261118.log 444 18.11.2026 10:35:53;LHM_AUF;ID=47956;LHM=0121;ST02
+    LiftControl_20261118.log 445 18.11.2026 10:35:54;PLATZ_FREI;;LHM=0121;ST02
+    LiftControl_20261118.log 446 18.11.2026 10:36:19;LHM_AB;ID=47956;LHM=0121;2-02
+   last time compartment 2-11 was used before: ['17.11.2026 21:50:25;LHM_AUF;ID=47829;LHM=0120;2-11', '18.11.2026 09:26:23;LHM_AB;ID=47935;LHM=0113;2-11', '18.11.2026 10:11:58;LHM_AUF;ID=47954;LHM=0113;2-11']
+
+=== T. Around the PC change (23.11.) and the restart (24.11.)
+    954 23.11.2026 15:46:21;GRUNDSTELLUNG;;;1-05
+    955 23.11.2026 15:46:26;PLATZ_BELEGT;;LHM=0105;ST02
+    956 23.11.2026 15:47:30;FAHRT_START;ID=49352;LHM=0124;
+    957 23.11.2026 15:47:55;LHM_AUF;ID=49352;LHM=0124;1-09
+    958 23.11.2026 15:48:27;LHM_AB;ID=49352;LHM=0124;ST01
+    959 23.11.2026 15:48:28;FERTIG;ID=49352;LHM=0124;
+    960 23.11.2026 15:48:50;PLATZ_FREI;;LHM=0124;ST01
+    961 23.11.2026 15:49:00;GRUNDSTELLUNG;;;1-05
+    962 23.11.2026 15:49:10;BETRIEBSART;;;Service
+    963 23.11.2026 15:50:25;PROGRAMMENDE;;;
+    964 23.11.2026 16:48:10;PROGRAMMSTART;;;LiftControl 3.2
+    965 23.11.2026 16:48:18;BETRIEBSART;;;Hand
+    966 23.11.2026 16:51:47;FAHRT_HAND;;;nach 1-01
+    967 23.11.2026 16:52:57;FAHRT_HAND;;;nach 4-12
+    968 23.11.2026 16:53:59;FAHRT_HAND;;;nach ST01
+    969 23.11.2026 16:55:15;FAHRT_HAND;;;nach ST02
+    970 23.11.2026 16:56:27;FAHRT_HAND;;;nach ST03
+    971 23.11.2026 17:00:20;BETRIEBSART;;;Automatik
+    972 23.11.2026 17:00:50;GRUNDSTELLUNG;;;1-05
+    973 23.11.2026 17:01:32;AUFTRAG_EIN;ID=49356;LHM=0105;Q=ST02 Z=2-10 START=23.11.2026 17:06:30
+    974 23.11.2026 17:01:34;AUFTRAG_EIN;ID=49357;LHM=0102;Q=1-05 Z=ST02 START=23.11.2026 17:09:00
+    975 23.11.2026 17:01:37;AUFTRAG_EIN;ID=49360;LHM=0124;Q=ST01 Z=2-09 START=23.11.2026 17:07:00
+    976 23.11.2026 17:01:38;AUFTRAG_EIN;ID=49363;LHM=0104;Q=3-12 Z=ST01 START=23.11.2026 17:09:30
+    977 23.11.2026 17:01:39;AUFTRAG_EIN;ID=49366;LHM=0117;Q=ST03 Z=3-08 START=23.11.2026 17:07:00
+    978 23.11.2026 17:01:41;AUFTRAG_EIN;ID=49367;LHM=0120;Q=3-01 Z=ST03 START=23.11.2026 17:09:30
+    979 23.11.2026 17:06:30;FAHRT_START;ID=49356;LHM=0105;
+    980 23.11.2026 17:06:55;LHM_AUF;ID=49356;LHM=0105;ST02
+    981 23.11.2026 17:06:56;PLATZ_FREI;;LHM=0105;ST02
+    982 23.11.2026 17:07:19;LHM_AB;ID=49356;LHM=0105;2-10
+    983 23.11.2026 17:07:20;FERTIG;ID=49356;LHM=0105;
+    984 23.11.2026 17:07:22;FAHRT_START;ID=49360;LHM=0124;
+    116 24.11.2026 07:09:02;LHM_AB;ID=49508;LHM=0124;ST03
+    117 24.11.2026 07:09:03;FERTIG;ID=49508;LHM=0124;
+    118 24.11.2026 07:09:05;FAHRT_START;ID=49500;LHM=0116;
+    119 24.11.2026 07:09:17;PLATZ_FREI;;LHM=0124;ST03
+    120 24.11.2026 07:09:28;LHM_AUF;ID=49500;LHM=0116;2-12
+    121 24.11.2026 07:10:03;LHM_AB;ID=49500;LHM=0116;ST01
+    122 24.11.2026 07:10:04;FERTIG;ID=49500;LHM=0116;
+    123 24.11.2026 07:10:10;PROGRAMMENDE;;;
+    124 24.11.2026 07:12:55;PROGRAMMSTART;;;LiftControl 3.2
+    125 24.11.2026 07:13:03;BETRIEBSART;;;Automatik
+    126 24.11.2026 07:13:35;GRUNDSTELLUNG;;;1-05
+    127 24.11.2026 07:20:51;AUFTRAG_EIN;ID=49512;LHM=0109;Q=2-03 Z=ST01 START=24.11.2026 07:42:00
+    128 24.11.2026 07:20:52;AUFTRAG_EIN;ID=49510;LHM=0116;Q=ST01 Z=3-12 START=24.11.2026 07:39:30
+    129 24.11.2026 07:23:21;PLATZ_BELEGT;;LHM=0101;ST02
+    130 24.11.2026 07:23:23;AUFTRAG_EIN;ID=49513;LHM=0101;Q=ST02 Z=2-12 START=24.11.2026 07:28:30
+    131 24.11.2026 07:23:26;AUFTRAG_EIN;ID=49514;LHM=0118;Q=1-09 Z=ST02 START=24.11.2026 07:31:00
+    132 24.11.2026 07:28:30;FAHRT_START;ID=49513;LHM=0101;
+    133 24.11.2026 07:28:51;LHM_AUF;ID=49513;LHM=0101;ST02
+    134 24.11.2026 07:28:52;PLATZ_FREI;;LHM=0101;ST02
+
+=== U. Which transports were due but not finished when a note was written (server clock)
+   [16.11.2026 13:46] Schichtltg. Früh: Laser läuft, Tafeln für morgen liegen bereit
+       due and not finished: []
+   [17.11.2026 21:51] Schichtltg. Spät: kantbank 2 hat neues werkzeug drin, passt
+       due and not finished: [('TA-47820', 'K107', 'PUFFER>LASER1', '21:50:30', '21:51:45')]
+   [18.11.2026 10:14] Schichtltg. Früh: Lift rot!! Kassette hängt schief. Instandhaltung kommt
+       due and not finished: [('TA-47954', 'K113', 'PUFFER>LASER1', '10:11:30', '10:35:25'), ('TA-47956', 'K121', 'KANT2>PUFFER', '10:12:00', '10:36:20'), ('TA-47959', 'K124', 'PUFFER>KANT2', '10:14:30', '10:37:23')]
+   [18.11.2026 10:35] Schichtltg. Früh: geht wieder
+       due and not finished: [('TA-47954', 'K113', 'PUFFER>LASER1', '10:11:30', '10:35:25'), ('TA-47956', 'K121', 'KANT2>PUFFER', '10:12:00', '10:36:20'), ('TA-47959', 'K124', 'PUFFER>KANT2', '10:14:30', '10:37:23'), ('TA-47961', 'K104', 'SCHWEISS1>PUFFER', '10:16:30', '10:38:22'), ('TA-47963', 'K107', 'PUFFER>SCHWEISS1', '10:19:00', '10:39:28')]
+   [19.11.2026 13:44] Schichtltg. Früh: Lichtschranke am Laser war dreckig, ist geputzt
+       due and not finished: [('TA-48456', 'K116', 'PUFFER>KANT2', '13:43:00', '13:44:28')]
+   [20.11.2026 13:50] Schichtltg. Früh: ab Montag neuer Kollege am Laser, wird noch eingewiesen
+       due and not finished: []
+   [23.11.2026 13:48] Schichtltg. Früh: heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+       due and not finished: []
+   [23.11.2026 15:47] Schichtltg. Spät: Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+       due and not finished: [('TA-49352', 'K124', 'PUFFER>LASER1', '15:47:30', '15:48:29')]
+   [23.11.2026 17:22] Schichtltg. Spät: lift läuft wieder, Techniker ist weg
+       due and not finished: []
+   [23.11.2026 19:42] Schichtltg. Spät: Lift ist heut irgendwie träge, kantbank wartet dauernd
+       due and not finished: [('TA-49412', 'K123', 'PUFFER>KANT2', '19:37:00', '19:42:51'), ('TA-49416', 'K104', 'PUFFER>SCHWEISS1', '19:38:00', '19:43:42')]
+   [23.11.2026 19:44] Instandhaltung: rote Lampe?
+       due and not finished: []
+   [23.11.2026 19:44] Schichtltg. Spät: ne, grün
+       due and not finished: []
+   [23.11.2026 21:49] Schichtltg. Spät: Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+       due and not finished: []
+   [24.11.2026 06:38] Schichtltg. Früh: Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+       due and not finished: [('TA-49487', 'K108', 'PUFFER>LASER1', '06:34:30', '06:39:41'), ('TA-49489', 'K107', 'KANT2>PUFFER', '06:33:00', '06:38:08'), ('TA-49490', 'K106', 'PUFFER>KANT2', '06:35:30', '06:40:36')]
+   [24.11.2026 07:10] Schichtltg. Früh: hersteller angerufen, keiner da. rufen zurück
+       due and not finished: [('TA-49497', 'K108', 'LASER1>PUFFER', '07:06:00', '07:11:45'), ('TA-49500', 'K116', 'PUFFER>LASER1', '07:08:30', '07:14:15'), ('TA-49506', 'K104', 'SCHWEISS1>PUFFER', '07:05:30', '07:10:44'), ('TA-49508', 'K124', 'PUFFER>SCHWEISS1', '07:08:00', '07:13:13')]
+   [24.11.2026 07:19] Instandhaltung: Lift mal aus und ein gemacht
+       due and not finished: []
+   [24.11.2026 07:52] Schichtltg. Früh: hat nix gebracht, schon wieder
+       due and not finished: []
+   [24.11.2026 08:41] Schichtltg. Früh: Instandhaltung findet nix. Lichtschranke noch mal geputzt
+       due and not finished: [('TA-49543', 'K118', 'PUFFER>SCHWEISS1', '08:37:00', '08:42:11')]
+   [24.11.2026 08:43] Schichtltg. Früh: liegt das vielleicht am update von gestern abend?
+       due and not finished: []
+   [24.11.2026 09:31] Schichtltg. Früh: Lift steht wieder, alle warten. IT angerufen, Jens kommt
+       due and not finished: [('TA-49560', 'K101', 'SCHWEISS1>PUFFER', '09:30:30', '09:35:44')]

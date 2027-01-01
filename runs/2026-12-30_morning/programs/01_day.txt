@@ -1,0 +1,101 @@
+=== 1 Freshness
+Rueckmeldungen_KW47   521 rows, first start 2026-11-16 06:06:00, last end 2026-11-20 21:45:00
+Rueckmeldungen_KW48    93 rows, first start 2026-11-20 21:39:00, last end 2026-11-23 21:37:00
+Stillstaende_KW47      29 rows, first start 2026-11-16 07:34:00, last end 2026-11-20 20:32:00
+Stillstaende_KW48      35 rows, first start 2026-11-23 06:10:00, last end 2026-11-23 21:47:00
+cells per row: Counter({9: 614}) Counter({7: 64})
+KW48 days by Ende: Counter({'2026-11-23': 93})
+
+=== 2 Matching plan and bookings (station + order)
+plan rows 105 distinct keys 105 | booking rows Monday 93 distinct keys 93
+double bookings: []
+booked, not in plan: []
+in plan, not booked: 12
+matched steps where drawing, name or pieces (good + scrap) differ: []
+Monday's steps already booked in week 47: []
+
+=== 3 Output against plan
+LASER1     steps 31 of 35 | good pieces 348 of 401 (-53), scrap 0 | early list 17/17 done, late list 14/18 done | ended by 14:00: 17
+           first end FA-209789 2026-11-23 06:13:00, last end FA-209866 2026-11-23 21:36:00
+KANT2      steps 31 of 35 | good pieces 340 of 402 (-62), scrap 11 | early list 18/18 done, late list 13/17 done | ended by 14:00: 18
+           first end FA-209762 2026-11-23 06:01:00, last end FA-209856 2026-11-23 21:33:00
+SCHWEISS1  steps 31 of 35 | good pieces 368 of 417 (-49), scrap 1 | early list 18/18 done, late list 13/17 done | ended by 14:00: 18
+           first end FA-209772 2026-11-23 06:08:00, last end FA-209850 2026-11-23 21:37:00
+total {'steps_done': 93, 'steps_plan': 105, 'good': 1056, 'scrap': 12, 'pieces_plan': 1220, 'early_done': 53, 'early_plan': 53, 'late_done': 40, 'late_plan': 52, 'by14': 53} 88.6 % of steps
+early list steps with their end time after 14:00: []
+late list steps ended by 14:00: []
+
+Pieces by product and station (good / plan):
+  Grundrahmen        LASER1 80/80 | KANT2 89/89 | SCHWEISS1 79/89
+  Abzugsrahmen       LASER1 123/123 | KANT2 111/123 | SCHWEISS1 111/122
+  Schutzverkleidung  LASER1 84/115 | KANT2 91/118 | SCHWEISS1 133/147
+  Kalibriertank      LASER1 61/83 | KANT2 49/72 | SCHWEISS1 45/59
+
+=== 4 Steps of Monday's plan not finished
+list of open orders: rows 12 same set as plan minus bookings: True
+  needed 24.11.2026 line 26-113 | FA-209864 KT-2119 Kalibriertank, 14 pieces | open at KANT2 (plan row 68, no. 32) | Montage wartet darauf | list row 2
+  needed 24.11.2026 line 26-113 | FA-209868 KT-2132 Kalibriertank, 13 pieces | open at LASER1 (plan row 33, no. 32) | Montage wartet darauf | list row 3
+  needed 24.11.2026 line 26-113 | FA-209864 KT-2119 Kalibriertank, 14 pieces | open at SCHWEISS1 (plan row 105, no. 34) | Montage wartet darauf | list row 10
+  needed 26.11.2026 line 26-115 | FA-209866 AZ-2166 Abzugsrahmen, 12 pieces | open at KANT2 (plan row 69, no. 33) | None | list row 6
+  needed 26.11.2026 line 26-114 | FA-209872 SV-2127 Schutzverkleidung, 19 pieces | open at LASER1 (plan row 35, no. 34) | None | list row 8
+  needed 26.11.2026 line 26-116 | FA-209823 SV-2141 Schutzverkleidung, 14 pieces | open at SCHWEISS1 (plan row 103, no. 32) | None | list row 4
+  needed 26.11.2026 line 26-115 | FA-209842 GR-2164 Grundrahmen, 10 pieces | open at SCHWEISS1 (plan row 106, no. 35) | None | list row 12
+  needed 27.11.2026 line 26-115 | FA-209827 SV-2155 Schutzverkleidung, 16 pieces | open at KANT2 (plan row 70, no. 34) | None | list row 9
+  needed 27.11.2026 line 26-114 | FA-209860 KT-2176 Kalibriertank, 9 pieces | open at KANT2 (plan row 71, no. 35) | None | list row 11
+  needed 27.11.2026 line 26-114 | FA-209870 SV-2122 Schutzverkleidung, 12 pieces | open at LASER1 (plan row 34, no. 33) | None | list row 5
+  needed 27.11.2026 line 26-116 | FA-209876 KT-2152 Kalibriertank, 9 pieces | open at LASER1 (plan row 36, no. 35) | None | list row 13
+  needed 27.11.2026 line 26-116 | FA-209856 AZ-2122 Abzugsrahmen, 10 pieces | open at SCHWEISS1 (plan row 104, no. 33) | None | list row 7
+where the two urgent orders were booked on Monday:
+   FLS/Rueckmeldungen_KW48.csv line 91 LASER1;FA-209864;KT-2119;Kalibriertank;23.11.2026 20:46;23.11.2026 21:03;14;0;
+due dates: Counter({'27.11.2026': 5, '26.11.2026': 4, '24.11.2026': 3}) Counter({('24.11.2026', '26-113'): 3, ('27.11.2026', '26-114'): 2, ('26.11.2026', '26-115'): 2, ('27.11.2026', '26-116'): 2, ('26.11.2026', '26-116'): 1, ('26.11.2026', '26-114'): 1, ('27.11.2026', '26-115'): 1})
+
+=== 5 Scrap
+  line 5 KANT2 FA-209785 SV-2133: 2 scrap of 17, 'Winkel außer Toleranz', ended 06:28 | standard cost 17.94 (SAP line 141) = 35.88 EUR
+  line 17 KANT2 FA-209781 SV-2180: 5 scrap of 17, 'Winkel außer Toleranz', ended 08:09 | standard cost 16.53 (SAP line 162) = 82.65 EUR
+  line 30 KANT2 FA-209802 SV-2147: 4 scrap of 24, 'Winkel außer Toleranz', ended 09:49 | standard cost 19.27 (SAP line 148) = 77.08 EUR
+  line 63 SCHWEISS1 FA-209821 AZ-2160: 1 scrap of 10, 'Naht porig', ended 15:09 | standard cost 34.55 (SAP line 34) = 34.55 EUR
+scrap pieces 12, at standard cost 230.16 EUR
+at KANT2: 11 pieces, 195.61 EUR
+the same orders at welding (good booked) against good from bending:
+  FA-209785 bending good 15 scrap 2 -> welding good 17 (line 47)
+  FA-209781 bending good 12 scrap 5 -> welding good 17 (line 38)
+  FA-209802 bending good 20 scrap 4 -> welding good 24 (line 72)
+
+=== 6 Stops recorded on Monday
+rows 35 minutes 520 flags Counter({'': 35})
+stated minus (end - start): Counter({0: 27, 1: 4, -1: 4})
+events whose span lies outside Monday 06:00-22:00: []
+by minutes:
+  ('99', '(no text)')                      24 events  241 min
+  ('40', 'Lift gesperrt, Fa. Ohlwein')      3 events  229 min
+  ('12', 'Werkzeug gewechselt')             3 events   19 min
+  ('12', 'Düse gewechselt')                 2 events   13 min
+  ('18', 'Brenner gereinigt')               2 events   11 min
+  ('17', 'Winkel nachgestellt')             1 events    7 min
+by frequency:
+  ('99', '(no text)')                      24 events  241 min
+  ('12', 'Werkzeug gewechselt')             3 events   19 min
+  ('40', 'Lift gesperrt, Fa. Ohlwein')      3 events  229 min
+  ('18', 'Brenner gereinigt')               2 events   11 min
+  ('12', 'Düse gewechselt')                 2 events   13 min
+  ('17', 'Winkel nachgestellt')             1 events    7 min
+without usable reason (99, no text): 24 of 35 events (69 %), 241 of 520 min (46 %), first 2026-11-23 17:33:00 last 2026-11-23 21:47:00
+  LASER1     {'12': (2, 13), '17': (0, 0), '18': (0, 0), '40': (1, 66), '99': (8, 76)} all 155
+  KANT2      {'12': (3, 19), '17': (1, 7), '18': (0, 0), '40': (1, 89), '99': (8, 84)} all 199
+  SCHWEISS1  {'12': (0, 0), '17': (0, 0), '18': (2, 11), '40': (1, 74), '99': (8, 81)} all 166
+40 and 99 together: 27 events, 470 min of 520 = 90 %
+
+=== 7 Money (machine hour rates 2026, released by Finance)
+{'LASER1': (148, 2, 'Finanzen, 12.01.2026'), 'KANT2': (92, 3, 'Finanzen, 12.01.2026'), 'SCHWEISS1': (78, 4, 'Finanzen, 12.01.2026')}
+  reason 40: 395.47 EUR
+  reason 99: 421.57 EUR
+  reason 12: 61.20 EUR
+  reason 17: 10.73 EUR
+  reason 18: 14.30 EUR
+  all stops: 903.27 EUR
+
+=== 8 OEE per station
+planned time per station = 2 shifts x 8 h - 2 breaks x 30 min = 900 min
+  LASER1     stops 155 -> run time 745 | A 82.8 % | P 31 steps x 21.0 min / 745 = 87.4 % | Q 348/(348+0) = 100.0 % | OEE 72.3 %
+  KANT2      stops 199 -> run time 701 | A 77.9 % | P 31 steps x 19.5 min / 701 = 86.2 % | Q 340/(340+11) = 96.9 % | OEE 65.1 %
+  SCHWEISS1  stops 166 -> run time 734 | A 81.6 % | P 31 steps x 19.5 min / 734 = 82.4 % | Q 368/(368+1) = 99.7 % | OEE 67.0 %

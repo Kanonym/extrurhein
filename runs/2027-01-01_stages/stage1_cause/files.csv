@@ -1,0 +1,413 @@
+seconds;what;detail
+8;runs;"cd . && ls -la && echo ""-----"" && find . -type f -printf '%p\t%s bytes\t%TY-%Tm-%Td %TH:%TM ; ' | sort"
+14;runs;cd . && python3 -I PLUGIN/skills/root-cause-capa/../../shared/scripts/plant_setup.py find
+28;opens;IT/20261026_Zeitumstellung.eml
+28;runs;"cd ""IT"" && echo ""### EML""; file 20261026_Zeitumstellung.eml; cat 20261026_Zeitumstellung.eml; echo; echo; for f in ""MES (FLS)/Import/""*.log; do echo ""### $f""; file ""$f""; cat ""$f""; echo; done; echo ""### Signalliste""; file ""Machine data/Signalliste_BAZ3.csv""; cat ""Machine data/Signalliste_BAZ3.csv"""
+28;opens;IT/20261026_Zeitumstellung.eml
+28;opens;IT/MES (FLS)/Import/Import_20261005.log
+28;opens;IT/MES (FLS)/Import/Import_20261008.log
+28;opens;IT/MES (FLS)/Import/Import_20261015.log
+28;opens;IT/MES (FLS)/Import/Import_20261022.log
+28;opens;IT/MES (FLS)/Import/Import_20261028.log
+28;opens;IT/MES (FLS)/Import/Import_20261103.log
+28;opens;IT/MES (FLS)/Import/Import_20261109.log
+28;opens;IT/MES (FLS)/Import/Import_20261116.log
+28;opens;IT/MES (FLS)/Import/Import_20261120.log
+28;opens;IT/Machine data/Signalliste_BAZ3.csv
+28;opens;IT/Stationen_und_Anlagen_2026.xlsx
+28;runs;"cd ""IT/Machine data"" && file MELDUNGEN_BAZ3_EXPORT.txt MELDUNGEN_BAZ1_EXPORT.txt BAZ3_LOG_2026_KW41.csv && echo ""### BAZ3"" && cat MELDUNGEN_BAZ3_EXPORT.txt"
+28;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+28;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+28;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+36;runs;"cd ""IT/Machine data"" && for f in BAZ3_LOG_2026_KW4*.csv; do echo ""### $f""; head -5 ""$f""; echo ...; tail -3 ""$f""; wc -l ""$f""; done; echo; echo ""KW41 first 60 lines""; sed -n '1,60p' BAZ3_LOG_2026_KW41.csv"
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+36;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+36;runs;"cd ""IT/MES (FLS)"" && file FLS_Arbeitspakete.csv FLS_Buchungen_20261005_20261120_ohne_Personal.csv && head -20 FLS_Arbeitspakete.csv | iconv -f iso-8859-1 -t utf-8 && wc -l FLS_Arbeitspakete.csv && echo ---- && head -30 FLS_Buchungen_20261005_20261120_ohne_Personal.csv | iconv -f iso-8859-1 -t utf-8 && wc -l FLS_Buchungen_20261005_20261120_ohne_Personal.csv && tail -15 FLS_Buchungen_20261005_20261120_ohne_Personal.csv | iconv -f iso-8859-1 -t utf-8"
+36;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+36;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+58;opens;programs/01_profile_files.py
+58;opens;programs/01_profile_files.txt
+58;saves;programs/01_profile_files.py
+58;saves;programs/01_profile_files.txt
+58;runs;"mkdir -p && cat > 01_profile_files.py <<'EOF' ... ; cd && python3 01_profile_files.py | tee 01_profile_files.txt"
+58;opens;programs/01_profile_files.py
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+58;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+58;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+58;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+71;opens;programs/02_log_by_day.py
+71;opens;programs/02_log_by_day.txt
+92;opens;programs/03_runs_segments.py
+92;opens;programs/03_runs_segments.txt
+58;saves;programs/01_profile_files.txt
+71;saves;programs/02_log_by_day.py
+71;saves;programs/02_log_by_day.txt
+92;saves;programs/03_runs_segments.py
+92;saves;programs/03_runs_segments.txt
+92;runs;"cat > 03_runs_segments.py <<'EOF' ... ; cd && python3 03_runs_segments.py | tee 03_runs_segments.txt"
+92;opens;programs/03_runs_segments.py
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+92;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+98;opens;programs/03_runs_segments.txt
+111;opens;programs/04_mes_trace.py
+111;opens;programs/04_mes_trace.txt
+92;saves;programs/03_runs_segments.txt
+111;saves;programs/04_mes_trace.py
+111;saves;programs/04_mes_trace.txt
+111;runs;"cat > 04_mes_trace.py <<'EOF' ... ; cd && python3 04_mes_trace.py | tee 04_mes_trace.txt"
+111;opens;programs/04_mes_trace.py
+111;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+111;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+153;opens;IT/20261026_Zeitumstellung.eml
+153;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+153;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+153;opens;IT/MES (FLS)/Import/Import_20261005.log
+153;opens;IT/MES (FLS)/Import/Import_20261008.log
+153;opens;IT/MES (FLS)/Import/Import_20261015.log
+153;opens;IT/MES (FLS)/Import/Import_20261022.log
+153;opens;IT/MES (FLS)/Import/Import_20261028.log
+153;opens;IT/MES (FLS)/Import/Import_20261103.log
+153;opens;IT/MES (FLS)/Import/Import_20261109.log
+153;opens;IT/MES (FLS)/Import/Import_20261116.log
+153;opens;IT/MES (FLS)/Import/Import_20261120.log
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+153;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+153;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+153;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+153;opens;IT/Machine data/Signalliste_BAZ3.csv
+153;opens;IT/Stationen_und_Anlagen_2026.xlsx
+111;saves;programs/04_mes_trace.txt
+222;opens;programs/05_clock_check.py
+222;opens;programs/05_clock_check.txt
+222;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+222;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+234;opens;programs/06_baz1_booking.py
+222;saves;programs/05_clock_check.py
+222;saves;programs/05_clock_check.txt
+234;saves;programs/06_baz1_booking.py
+234;runs;"cat > 06_baz1_booking.py <<'EOF' ... ; cd && python3 06_baz1_booking.py | tee 06_baz1_booking.txt"
+234;opens;programs/06_baz1_booking.txt
+234;opens;programs/06_baz1_booking.py
+234;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+256;opens;programs/07_outcomes.py
+234;saves;programs/06_baz1_booking.py
+234;saves;programs/06_baz1_booking.txt
+256;saves;programs/07_outcomes.py
+256;runs;cat > 07_outcomes.py <<'EOF' ...
+256;opens;programs/07_outcomes.txt
+256;opens;programs/07_outcomes.py
+256;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+256;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+300;opens;programs/08_outcome_stats.py
+300;opens;programs/08_outcome_stats.txt
+256;saves;programs/07_outcomes.txt
+300;saves;programs/08_outcome_stats.py
+300;saves;programs/08_outcome_stats.txt
+300;runs;"cat > 08_outcome_stats.py <<'EOF' ... ; cd && python3 08_outcome_stats.py | tee 08_outcome_stats.txt"
+300;opens;programs/08_outcome_stats.py
+324;opens;programs/09_rule_out.py
+324;opens;programs/09_rule_out.txt
+324;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+324;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+324;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+324;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+301;saves;programs/08_outcome_stats.txt
+324;saves;programs/09_rule_out.py
+324;saves;programs/09_rule_out.txt
+346;runs;"cat > 10_thermal_model.py <<'EOF' ... ; cd && python3 10_thermal_model.py | tee 10_thermal_model.txt"
+346;opens;programs/10_thermal_model.py
+346;opens;programs/10_thermal_model.txt
+346;saves;programs/10_thermal_model.py
+346;saves;programs/10_thermal_model.txt
+435;opens;programs/11_robustness_and_now.py
+435;opens;programs/11_robustness_and_now.txt
+435;saves;programs/11_robustness_and_now.py
+435;saves;programs/11_robustness_and_now.txt
+435;runs;cat > 11_robustness_and_now.py <<'EOF' ...
+435;opens;programs/11_robustness_and_now.py
+435;saves;programs/11_robustness_and_now.txt
+500;opens;programs/12_spc.py
+500;opens;programs/12_spc.txt
+500;saves;programs/12_spc.py
+500;saves;programs/12_spc.txt
+500;runs;"cat > 12_spc.py <<'EOF' ... ; cd && python3 12_spc.py | tee 12_spc.txt"
+500;opens;programs/12_spc.py
+500;saves;programs/12_spc.txt
+598;opens;programs/13_load_by_speed.py
+598;saves;programs/13_load_by_speed.py
+598;runs;"cat > 13_load_by_speed.py <<'EOF' ... ; cd && python3 13_load_by_speed.py | tee 13_load_by_speed.txt"
+598;opens;programs/13_load_by_speed.txt
+598;opens;programs/13_load_by_speed.py
+598;saves;programs/13_load_by_speed.py
+598;saves;programs/13_load_by_speed.txt
+688;runs;cat > 20_figures.py <<'EOF' ...
+688;opens;programs/20_figures.py
+688;opens;programs/20_figures.txt
+689;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+689;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+689;opens;programs/10_thermal_model.txt
+689;opens;programs/figures.json
+701;opens;programs/14_flow_shape.py
+688;saves;programs/20_figures.py
+688;saves;programs/20_figures.txt
+689;saves;programs/figures.json
+701;saves;programs/14_flow_shape.py
+701;runs;"cat > 14_flow_shape.py <<'EOF' ... ; cd && python3 14_flow_shape.py | tee 14_flow_shape.txt"
+701;opens;programs/14_flow_shape.txt
+701;opens;programs/14_flow_shape.py
+701;saves;programs/14_flow_shape.py
+701;saves;programs/14_flow_shape.txt
+730;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py | tee 20_figures.txt | grep -E ""f_shape|f_s1|m_err|hotpass""; grep -c . 20_figures.txt; grep -n ""h_model"" 20_figures.py"
+730;opens;programs/20_figures.py
+730;opens;programs/20_figures.txt
+731;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+731;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+731;opens;programs/10_thermal_model.txt
+731;opens;programs/figures.json
+731;opens;programs/21_charts.py
+731;opens;programs/21_charts.txt
+730;saves;programs/20_figures.py
+731;saves;programs/figures.json
+731;saves;programs/20_figures.txt
+731;saves;programs/21_charts.py
+731;saves;programs/21_charts.txt
+744;runs;"cd && python3 - <<'EOF' ... ; python3 21_charts.py | tee 21_charts.txt"
+744;opens;programs/21_charts.py
+744;opens;programs/21_charts.txt
+744;saves;programs/21_charts.py
+745;saves;programs/21_charts.txt
+835;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py | tee 20_figures.txt | tail -12 && grep -c . 20_figures.txt"
+835;opens;programs/20_figures.py
+835;opens;programs/20_figures.txt
+836;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+836;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+836;opens;programs/10_thermal_model.txt
+836;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+836;opens;programs/13_load_by_speed.txt
+836;opens;programs/figures.json
+835;saves;programs/20_figures.py
+836;saves;programs/figures.json
+836;saves;programs/20_figures.txt
+882;opens;programs/30_excel.py
+882;opens;programs/30_excel.txt
+882;saves;programs/30_excel.py
+882;saves;programs/30_excel.txt
+882;runs;mkdir -p results && cat > 30_excel.py <<'EOF' ...
+882;opens;programs/30_excel.py
+882;opens;programs/figures.json
+882;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+883;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+883;saves;results/measuring-list-CNC3-2026-11-20.xlsx
+883;saves;programs/30_excel.txt
+891;runs;"cd check && soffice --headless --convert-to xlsx:""Calc MS Excel 2007 XML"" --outdir recalc test_filled.ods >/dev/null 2>&1; soffice --headless --convert-to xlsx:""Calc MS Excel 2007 XML"" --outdir recalc2 results/measuring-list-CNC3-2026-11-20.xlsx >/dev/null 2>&1; python3 - <<'EOF' ... ; pdftoppm -r 60 -png measuring-list-CNC3-2026-11-20.pdf pg >/dev/null; ls pg* | head -30; pdftotext -layout measuring-list-CNC3-2026-11-20.pdf - | head -40"
+892;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+897;runs;"cd check && python3 - <<'EOF' ... ; sed 's/ws.print_area=""A1:J%d""%end/ws.print_area=""A1:W%d""%end/' ../30_excel.py > t30.py && python3 t30.py check/test_chart.xlsx test >/dev/null && soffice --headless --convert-to pdf --outdir . test_chart.xlsx >/dev/null 2>&1 && pdftoppm -r 90 -f 1 -l 1 -png test_chart.pdf chart && ls chart*"
+897;opens;programs/30_excel.py
+897;opens;programs/figures.json
+897;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+902;runs;"cd check && pdftoppm -r 75 -png measuring-list-CNC3-2026-11-20.pdf pg >/dev/null; python3 - <<'EOF' ... ; python3 - <<'EOF' ..."
+953;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py | tee 20_figures.txt | grep -E ""^h_"" && python3 30_excel.py | tee 30_excel.txt && cd check && rm -f pg-*.png && soffice --headless --convert-to pdf --outdir . results/measuring-list-CNC3-2026-11-20.xlsx >/dev/null 2>&1 && pdftoppm -r 80 -png measuring-list-CNC3-2026-11-20.pdf pg && ls pg-*"
+953;opens;programs/20_figures.py
+953;opens;programs/30_excel.py
+953;opens;programs/20_figures.txt
+953;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+953;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+953;opens;programs/10_thermal_model.txt
+953;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+953;opens;programs/13_load_by_speed.txt
+953;opens;programs/figures.json
+954;opens;programs/30_excel.txt
+954;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+953;saves;programs/20_figures.py
+953;saves;programs/30_excel.py
+953;saves;programs/figures.json
+954;saves;programs/20_figures.txt
+954;saves;results/measuring-list-CNC3-2026-11-20.xlsx
+954;saves;programs/30_excel.txt
+1038;runs;"cd && sed -i 's/""The measuring room let them pass. Please confirm for each that the seat hole itself was measured, and where the part is now.""/""No return to CNC 3 is booked for them. Please confirm for each that the seat hole itself was measured, and where the part is now.""/' 30_excel.py && python3 30_excel.py | tee 30_excel.txt ; cat > 31_report.py <<'EOF' ..."
+1038;opens;programs/30_excel.py
+1038;opens;programs/30_excel.txt
+1038;opens;programs/figures.json
+1038;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1038;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+1038;opens;programs/31_report.py
+1038;opens;programs/31_report.txt
+1038;opens;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1038;saves;programs/30_excel.py
+1038;saves;results/measuring-list-CNC3-2026-11-20.xlsx
+1038;saves;programs/30_excel.txt
+1038;saves;programs/31_report.py
+1038;saves;programs/31_report.txt
+1038;saves;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1116;runs;cd && python3 - <<'EOF' ...
+1116;opens;programs/20_figures.py
+1116;opens;programs/21_charts.py
+1116;opens;programs/31_report.py
+1116;opens;programs/20_figures.txt
+1117;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1117;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1116;saves;programs/20_figures.py
+1116;saves;programs/21_charts.py
+1116;saves;programs/31_report.py
+1117;saves;programs/20_figures.txt
+1121;runs;"cd && sed -i 's/tx=open(W+""heat model (program 10)"").read()/tx=open(W+""10_thermal_model.txt"").read()/' 20_figures.py && grep -n 'open(W+' 20_figures.py && python3 20_figures.py > 20_figures.txt && python3 21_charts.py | tee 21_charts.txt && python3 30_excel.py | tee 30_excel.txt && python3 31_report.py | tee 31_report.txt && cd check && soffice --headless --convert-to pdf --outdir . results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx >/dev/null 2>&1 && rm -f rp-*.png && pdftoppm -r 80 -png root-cause-CNC3-seat-hole-DRAFT-2026-11-20.pdf rp && ls rp-*"
+1121;opens;programs/20_figures.txt
+1121;opens;programs/20_figures.py
+1122;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1122;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1122;opens;programs/10_thermal_model.txt
+1122;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1122;opens;programs/13_load_by_speed.txt
+1122;opens;programs/figures.json
+1122;opens;programs/21_charts.txt
+1122;opens;programs/21_charts.py
+1123;opens;programs/30_excel.txt
+1123;opens;programs/30_excel.py
+1123;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+1123;opens;programs/31_report.txt
+1123;opens;programs/31_report.py
+1123;opens;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1141;opens;programs/40_cross_check.py
+1141;opens;programs/40_cross_check.txt
+1122;saves;programs/figures.json
+1122;saves;programs/20_figures.txt
+1123;saves;programs/21_charts.txt
+1123;saves;results/measuring-list-CNC3-2026-11-20.xlsx
+1123;saves;programs/30_excel.txt
+1123;saves;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1123;saves;programs/31_report.txt
+1141;saves;programs/40_cross_check.py
+1141;saves;programs/40_cross_check.txt
+1141;runs;"cat > 40_cross_check.py <<'EOF' ... ; cd && python3 40_cross_check.py | tee 40_cross_check.txt"
+1141;opens;programs/40_cross_check.py
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1141;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1141;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1141;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1141;saves;programs/40_cross_check.txt
+1162;runs;"cd && python3 - <<'EOF' ... ; cat > 00_run_all.sh <<'EOF' ... ; cp 20_figures.txt /tmp/fig_before.txt; rm -f *.pkl figures.json chart1.png chart2.png; sh 00_run_all.sh && cmp 20_figures.txt /tmp/fig_before.txt && echo ""figures identical after a full re-run""; rm -f /tmp/fig_before.txt ; cd check && soffice --headless --convert-to pdf --outdir . results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx >/dev/null 2>&1 && rm -f rp-*.png && pdftoppm -r 80 -png root-cause-CNC3-seat-hole-DRAFT-2026-11-20.pdf rp && ls rp-*"
+1162;opens;programs/21_charts.py
+1162;opens;programs/31_report.py
+1162;opens;programs/20_figures.txt
+1162;opens;programs/01_profile_files.txt
+1162;opens;programs/01_profile_files.py
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1162;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1162;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1162;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1162;opens;programs/02_log_by_day.txt
+1162;opens;programs/02_log_by_day.py
+1163;opens;programs/03_runs_segments.txt
+1163;opens;programs/03_runs_segments.py
+1163;opens;programs/04_mes_trace.txt
+1163;opens;programs/04_mes_trace.py
+1163;opens;programs/05_clock_check.txt
+1163;opens;programs/05_clock_check.py
+1163;opens;programs/06_baz1_booking.txt
+1163;opens;programs/06_baz1_booking.py
+1163;opens;programs/07_outcomes.txt
+1163;opens;programs/07_outcomes.py
+1163;opens;programs/08_outcome_stats.txt
+1163;opens;programs/08_outcome_stats.py
+1164;opens;programs/09_rule_out.txt
+1164;opens;programs/09_rule_out.py
+1164;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1164;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1164;opens;programs/10_thermal_model.txt
+1164;opens;programs/10_thermal_model.py
+1167;opens;programs/11_robustness_and_now.txt
+1167;opens;programs/11_robustness_and_now.py
+1167;opens;programs/12_spc.txt
+1167;opens;programs/12_spc.py
+1167;opens;programs/13_load_by_speed.txt
+1167;opens;programs/13_load_by_speed.py
+1167;opens;programs/14_flow_shape.txt
+1167;opens;programs/14_flow_shape.py
+1167;opens;programs/20_figures.py
+1168;opens;programs/figures.json
+1169;opens;programs/21_charts.txt
+1169;opens;programs/30_excel.txt
+1169;opens;programs/30_excel.py
+1169;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+1169;opens;programs/31_report.txt
+1170;opens;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1170;opens;programs/40_cross_check.txt
+1170;opens;programs/40_cross_check.py
+1162;saves;programs/21_charts.py
+1162;saves;programs/31_report.py
+1162;saves;programs/01_profile_files.txt
+1163;saves;programs/02_log_by_day.txt
+1163;saves;programs/03_runs_segments.txt
+1163;saves;programs/04_mes_trace.txt
+1163;saves;programs/05_clock_check.txt
+1163;saves;programs/06_baz1_booking.txt
+1163;saves;programs/07_outcomes.txt
+1164;saves;programs/08_outcome_stats.txt
+1164;saves;programs/09_rule_out.txt
+1167;saves;programs/10_thermal_model.txt
+1167;saves;programs/11_robustness_and_now.txt
+1167;saves;programs/12_spc.txt
+1167;saves;programs/13_load_by_speed.txt
+1167;saves;programs/14_flow_shape.txt
+1168;saves;programs/figures.json
+1169;saves;programs/20_figures.txt
+1169;saves;programs/21_charts.txt
+1169;saves;results/measuring-list-CNC3-2026-11-20.xlsx
+1169;saves;programs/30_excel.txt
+1170;saves;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1170;saves;programs/31_report.txt
+1170;saves;programs/40_cross_check.txt
+1187;runs;"cd && python3 - <<'EOF' ... ; python3 30_excel.py > 30_excel.txt; cat 30_excel.txt; python3 31_report.py > 31_report.txt; cat 31_report.txt ; python3 - <<'EOF' ..."
+1187;opens;programs/31_report.py
+1187;opens;programs/30_excel.py
+1187;opens;programs/30_excel.txt
+1187;opens;programs/figures.json
+1187;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1187;opens;results/measuring-list-CNC3-2026-11-20.xlsx
+1187;opens;programs/31_report.txt
+1187;opens;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1187;saves;programs/31_report.py
+1187;saves;programs/30_excel.py
+1187;saves;results/measuring-list-CNC3-2026-11-20.xlsx
+1187;saves;programs/30_excel.txt
+1187;saves;results/root-cause-CNC3-seat-hole-DRAFT-2026-11-20.docx
+1187;saves;programs/31_report.txt
+1223;runs;"cd check && wc -w reply_1.md && which pandoc; python3 - <<'EOF' ... ; soffice --headless --convert-to pdf:writer_web_pdf_Export --outdir . reply.html >/dev/null 2>&1; pdfinfo reply.pdf 2>/dev/null | grep -E ""Pages|Page size""; pdftoppm -r 70 -png reply.pdf reply && ls reply*"
+1253;runs;"cd check && rm -f reply* && wc -w reply_1.md && printf '<style>@page{size:A4;margin:1.9cm}body{font-family:Carlito;font-size:11pt;line-height:1.15}h3{font-family:Carlito;font-size:12.5pt;margin:8pt 0 2pt}p{margin:0 0 5pt}li{margin:0 0 2pt}ul,ol{margin:0 0 4pt}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:3px 6px;text-align:left}</style>' > st.html && pandoc -f gfm -t html5 -s --metadata title="" "" -H st.html reply_1.md -o reply.html 2>/dev/null; soffice --headless --convert-to pdf:writer_web_pdf_Export --outdir . reply.html >/dev/null 2>&1; pdfinfo reply.pdf | grep Pages; p ..."
+1273;runs;"cd check && rm -f reply* && wc -w reply_1.md && pandoc -f gfm -t html5 -s --metadata title="" "" -H st.html reply_1.md -o reply.html 2>/dev/null; soffice --headless --convert-to pdf:writer_web_pdf_Export --outdir . reply.html >/dev/null 2>&1; pdfinfo reply.pdf | grep Pages; pdftoppm -r 75 -png reply.pdf reply && ls reply*"
+1299;runs;"cd . && python3 - <<'EOF' ... ; cat > 41_reply_numbers.py <<'EOF' ... ; python3 41_reply_numbers.py | tee 41_reply_numbers.txt"
+1299;opens;programs/41_reply_numbers.py
+1299;opens;programs/41_reply_numbers.txt
+1299;opens;programs/figures.json
+1299;saves;programs/41_reply_numbers.py
+1299;saves;programs/41_reply_numbers.txt

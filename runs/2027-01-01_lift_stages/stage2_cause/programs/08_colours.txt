@@ -1,0 +1,3 @@
+light contrast on page: before 7.1, since 6.6 | distance {'normal': 24.6, 'protan': 15.6, 'deutan': 19.2, 'tritan': 28.1}
+dark contrast on page: before 6.3, since 5.9 | distance {'normal': 19.6, 'protan': 13.4, 'deutan': 14.6, 'tritan': 25.5}
+marks also differ in shape: circle = before, diamond = since

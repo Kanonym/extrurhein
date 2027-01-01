@@ -1,0 +1,29 @@
+# For the daily production report. The lift runs, but each tray waits about 4 minutes longer: not a full stop.
+# started_at is the first start time the lift missed, in FLS time (order 49356). ended_at stays empty until the clock is set.
+# site: the files name only the company, not the plant.
+contract_version: 3
+site: ExtruRhein GmbH
+asset_id: PLB-21-0447
+asset_id_verbatim: Pufferlager Blech, PLB-21-0447
+started_at: 2026-11-23T17:06:30+01:00
+ended_at: null
+duration_minutes: null
+reason_code: null
+reason_text: Steht zeitweise, keine Störung
+production_wo: null
+production_wo_verbatim: null
+shift: Spät
+production_day: 2026-11-23
+source_system: breakdown_diagnosis
+source_ref: diagnosis/2026-11-24/PLB-21-0447
+diagnosis_ref: diagnosis/2026-11-24/PLB-21-0447
+leading_cause: Clock of the lift's new control PC is 250 s behind the order computer (FLS) since the PC swap on 23 November
+leading_cause_confidence: high
+cited_work_orders:
+- 'Wartungsliste 2026, 23.11.26: Steuerungs-PC getauscht (list has no numbers)'
+safety_flagged: true
+safety_reason: Fault was answered by switching off and on (24 November, 07:10 to 07:13 on the lift's clock), not fixed, and came back. The lift stands in automatic and starts by itself. The log shows no hand or service mode on 24 November, although a light barrier was cleaned that morning.
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: advisory
+technician_step: pending

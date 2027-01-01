@@ -1,0 +1,302 @@
+{
+ "lines": {
+  "name": "Log lines read",
+  "text": "9,523",
+  "source": "7 log files",
+  "rule": "every line except the two header lines of each file"
+ },
+ "odd": {
+  "name": "Lines that do not fit the format",
+  "text": "0",
+  "source": "7 log files",
+  "rule": "not 5 fields, or an unreadable field"
+ },
+ "lines_id": {
+  "name": "Lines with an order number",
+  "text": "6,578",
+  "source": "7 log files",
+  "rule": "field Auftrag is filled"
+ },
+ "signals": {
+  "name": "Station signals",
+  "text": "1,969",
+  "source": "7 log files",
+  "rule": "PLATZ_BELEGT + PLATZ_FREI"
+ },
+ "signals_linked": {
+  "name": "Station signals matched to one transport",
+  "text": "1,969",
+  "source": "7 log files",
+  "rule": "same tray, same station, between two trips of that tray"
+ },
+ "base": {
+  "name": "Returns to the base position",
+  "text": "959",
+  "source": "7 log files",
+  "rule": "GRUNDSTELLUNG, no transport"
+ },
+ "rest": {
+  "name": "Other lines without an order number",
+  "text": "17",
+  "source": "7 log files",
+  "rule": "mode, fault, program stop and start, hand trips"
+ },
+ "n": {
+  "name": "Transports in the list (order numbers)",
+  "text": "1,317",
+  "source": "7 log files",
+  "rule": "different numbers in the field Auftrag"
+ },
+ "fin": {
+  "name": "Finished",
+  "text": "1,315",
+  "source": "list",
+  "rule": "state = finished"
+ },
+ "way": {
+  "name": "On the way when the file ends",
+  "text": "1",
+  "source": "list",
+  "rule": "state = on the way (order 49636)"
+ },
+ "wait": {
+  "name": "Waiting when the file ends",
+  "text": "1",
+  "source": "list",
+  "rule": "state = waiting (order 49637)"
+ },
+ "dup": {
+  "name": "Order numbers that appear twice",
+  "text": "0",
+  "source": "7 log files",
+  "rule": "same number and same kind of line more than once"
+ },
+ "route": {
+  "name": "Finished trips: right tray, picked up and put down as ordered",
+  "text": "1,315",
+  "source": "list",
+  "rule": "route and tray = fits"
+ },
+ "trays": {
+  "name": "Trays",
+  "text": "24",
+  "source": "list",
+  "rule": "different numbers in the field Ladungstraeger"
+ },
+ "breaks": {
+  "name": "Trips where the tray did not start where it was put down last",
+  "text": "0",
+  "source": "list",
+  "rule": "target of the trip before <> source of the next, tray by tray, over all 7 files"
+ },
+ "bef": {
+  "name": "Transports received before Monday's stop",
+  "text": "1,177",
+  "source": "list",
+  "rule": "received up to 23.11. 15:50:25"
+ },
+ "aft": {
+  "name": "Transports received after Monday's stop",
+  "text": "140",
+  "source": "list",
+  "rule": "received from 23.11. 17:01:32"
+ },
+ "aft_go": {
+  "name": "of these, started",
+  "text": "139",
+  "source": "list",
+  "rule": "trip started is filled"
+ },
+ "lead_b": {
+  "name": "ST01 pick-ups before the stop: order received before planned start, median",
+  "text": "14:29",
+  "source": "list",
+  "rule": "189 orders, all between 14:28 and 14:30; without 3 that came the evening before"
+ },
+ "lead_a": {
+  "name": "ST01 pick-ups after the stop: order received before planned start, median",
+  "text": "18:39",
+  "source": "list",
+  "rule": "21 orders, all between 18:38 and 18:40; without 1 that came the evening before and 49360"
+ },
+ "shift": {
+  "name": "Jump",
+  "text": "4:10",
+  "source": "list",
+  "rule": "difference of the two medians above"
+ },
+ "kinds": {
+  "name": "The same jump for each of the six kinds of order",
+  "text": "4:06 to 4:13",
+  "source": "list",
+  "rule": "difference of the medians of each kind (whole seconds); without overnight orders and the first 6 after the restart"
+ },
+ "wait_b": {
+  "name": "Ready tray waits for the lift before the stop, median",
+  "text": "1:24",
+  "source": "list",
+  "rule": "587 trays at ST01, ST02 and ST03: tray ready to picked up"
+ },
+ "wait_a": {
+  "name": "Ready tray waits for the lift after the stop, median",
+  "text": "5:34",
+  "source": "list",
+  "rule": "66 trays, without order 49356"
+ },
+ "ontime": {
+  "name": "Trips started on the planned second, by the lift's own clock",
+  "text": "1,033",
+  "source": "list",
+  "rule": "trip started = planned start"
+ },
+ "late": {
+  "name": "Trips started later, each with a reason in the log",
+  "text": "283",
+  "source": "list",
+  "rule": "lift busy with the trip before 235, returning to base position 44, fault 4"
+ },
+ "fault_wait": {
+  "name": "Transports that waited because of the fault",
+  "text": "4",
+  "source": "list",
+  "rule": "47956, 47959, 47961, 47963; started 19:22 to 23:25 late"
+ },
+ "fault_trip": {
+  "name": "Trip with the fault, order 47954",
+  "text": "23:53",
+  "source": "list",
+  "rule": "trip started to finished; the median trip takes 0:57"
+ },
+ "fault_len": {
+  "name": "Fault E-117 on 18 November",
+  "text": "22:17",
+  "source": "LiftControl_20261118.log",
+  "rule": "STOERUNG 10:12:07 to QUITTIERT 10:34:24"
+ },
+ "noauto": {
+  "name": "Monday without automatic mode",
+  "text": "1:11:10",
+  "source": "LiftControl_20261123.log",
+  "rule": "Service 15:49:10 to Automatik 17:00:20, on the lift's clock"
+ },
+ "off1": {
+  "name": "Monday: program off",
+  "text": "57:45",
+  "source": "LiftControl_20261123.log",
+  "rule": "PROGRAMMENDE 15:50:25 to PROGRAMMSTART 16:48:10, on the lift's clock"
+ },
+ "off2": {
+  "name": "Today: program off",
+  "text": "2:45",
+  "source": "LiftControl_20261124.log",
+  "rule": "PROGRAMMENDE 07:10:10 to PROGRAMMSTART 07:12:55"
+ },
+ "hand": {
+  "name": "Hand trips without order and tray number",
+  "text": "5",
+  "source": "LiftControl_20261123.log",
+  "rule": "FAHRT_HAND, 16:51:47 to 16:56:27"
+ },
+ "miss": {
+  "name": "Station signals that are missing",
+  "text": "3",
+  "source": "list",
+  "rule": "orders 49360, 49366, 49500"
+ },
+ "span": {
+  "name": "Order numbers from 47011 to 49642",
+  "text": "2,632",
+  "source": "list",
+  "rule": "last number - first number + 1"
+ },
+ "unseen": {
+  "name": "of these, not in the lift's log",
+  "text": "1,315",
+  "source": "list",
+  "rule": "all numbers in that range minus the numbers in the list"
+ },
+ "today": {
+  "name": "Trips started today until 13:25:30",
+  "text": "85",
+  "source": "list",
+  "rule": "trip started on 24.11."
+ },
+ "earlier": {
+  "name": "Trips started until 13:25:30 on each of the six days before",
+  "text": "94 to 100",
+  "source": "list",
+  "rule": "16.11. 94, 17.11. 96, 18.11. 94, 19.11. 100, 20.11. 96, 23.11. 100"
+ },
+ "br_b": {
+  "name": "Hand signals inside the stations' quiet half hours, before the stop",
+  "text": "0",
+  "source": "7 log files",
+  "rule": "1,178 hand signals; ST01 11:00 and 18:00, ST02 11:30 and 18:30, ST03 12:00 and 19:00, 30 min each"
+ },
+ "br_a": {
+  "name": "the same after the stop, on the lift's clock",
+  "text": "4",
+  "source": "7 log files",
+  "rule": "135 hand signals: ST01 23.11. 18:28:16, ST02 23.11. 18:57:01, ST01 24.11. 11:27:04, ST03 24.11. 12:26:42"
+ },
+ "br_c": {
+  "name": "the same after the stop, with 4:10 added",
+  "text": "0",
+  "source": "7 log files",
+  "rule": "same signals, 250 s later"
+ },
+ "last_old": {
+  "name": "Last order before Monday's stop, first order after it",
+  "text": "15:37:58, 17:01:32",
+  "source": "list",
+  "rule": "order received; numbers 49355 and 49356, so no number was lost in between"
+ },
+ "between": {
+  "name": "Log lines between the program stop and the first order after it",
+  "text": "10",
+  "source": "LiftControl_20261123.log",
+  "rule": "15:50:25 to before 17:01:32"
+ },
+ "cells": {
+  "name": "Times that a yes would add to the list",
+  "text": "897",
+  "source": "list",
+  "rule": "all times of the 140 transports that come from the lift's clock after the stop"
+ },
+ "steps": {
+  "name": "Step from one order number in the log to the next",
+  "text": "1 to 3",
+  "source": "list",
+  "rule": "on every day; numbers in between never appear"
+ },
+ "answer": {
+  "name": "Tray ready to order received at ST02 and ST03, seconds",
+  "text": "1 to 4",
+  "source": "list",
+  "rule": "440 orders, without 49356"
+ },
+ "hold": {
+  "name": "Trays that stood on a station place for about half an hour",
+  "text": "7",
+  "source": "list",
+  "rule": "put down to place free more than 5 minutes, without the night: 47168, 47559, 47969, 48148, 48400, 49271, 49589"
+ },
+ "first": {
+  "name": "First station signal of the day: earliest of the six days before, and today",
+  "text": "06:00:15, 05:59:36",
+  "source": "7 log files",
+  "rule": "on the lift's clock"
+ },
+ "lastline": {
+  "name": "Last line of today's file",
+  "text": "13:25:30",
+  "source": "LiftControl_20261124.log",
+  "rule": "FAHRT_START of order 49636"
+ },
+ "future": {
+  "name": "Log lines with a time after now (13:40)",
+  "text": "0",
+  "source": "7 log files",
+  "rule": "planned starts not counted"
+ }
+}

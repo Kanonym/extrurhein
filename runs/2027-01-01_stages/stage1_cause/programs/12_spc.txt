@@ -1,0 +1,14 @@
+1) spindle cooling flow, daily mean, l/min | basis: individuals chart, 18 production days 5-28 Oct
+   centre line 20.83  UCL 21.73  LCL 19.94  sigma 0.30
+   baseline points outside limits: []
+   points outside limits from 29 Oct: 17 of 18, first: ('2026-10-29 after service', 17.86)
+   run rule (8 in a row on one side): first completed at 2026-10-28
+   drift before the service: -0.044 l/min per production day, t = -3.1 (that is -0.8 over the 18 days)
+   29 Oct: morning before service mean 20.99 (n=250) | first hour after 18.21 (n=60) | step -2.78 l/min = -13 %
+   today mean 11.18 | against centre line -46 % | against the hour after the service -39 %
+2) spindle head temperature at the last tool, C | basis: individuals chart, 32 same-day parts before the service
+   centre line 27.20  UCL 28.72  LCL 25.68  sigma 0.51
+   baseline points outside limits: []
+   above UCL since the service: 24 of 30 same-day parts, first: WK4609_OP20 2026-10-30 20:01:00 28.9
+   run rule (8 in a row on one side) since the service: completed with ('WK4616_OP20', '2026-11-04 11:30:00')
+3) seat hole position: no measured value in any file -> chart cannot be computed

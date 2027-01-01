@@ -1,0 +1,66 @@
+driving times, s
+phase            new PC  old PC
+to_source count   138.0  1177.0
+          mean     27.4    27.8
+          std       4.4     4.3
+          min      19.0    18.0
+          25%      24.0    24.0
+          50%      27.0    28.0
+          75%      30.0    31.0
+          max      37.0    38.0
+to_dest   count   138.0  1177.0
+          mean     29.1    29.7
+          std       4.5    40.3
+          min      19.0    19.0
+          25%      26.0    25.0
+          50%      29.0    29.0
+          75%      32.8    32.0
+          max      38.0  1404.0
+same route, loaded leg, new minus old PC: n=133 mean -5.07 s, sd 59.43
+
+tray reported -> order from the order computer received, s
+             count  min  50%  max
+st   phase                       
+ST02 new PC   23.0  1.0  3.0  4.0
+     old PC  196.0  1.0  2.0  4.0
+ST03 new PC   22.0  1.0  2.5  4.0
+     old PC  199.0  1.0  3.0  4.0
+
+after the swap: faults 0 | mode entries [[Timestamp('2026-11-23 16:48:18'), 'Hand'], [Timestamp('2026-11-23 17:00:20'), 'Automatik'], [Timestamp('2026-11-24 07:13:03'), 'Automatik']]
+faults in all files: [[Timestamp('2026-11-18 10:12:07'), 'E-117 Kassette schief auf Gabel, Lampe rot']]
+program starts: [[Timestamp('2026-11-23 16:48:10'), 'LiftControl 3.2'], [Timestamp('2026-11-24 07:12:55'), 'LiftControl 3.2']] | header lines: {'# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447'}
+Monday 23.11. before the swap: trips 132 | longest time with only START missing: 103 s
+
+pick-ups after the swap that waited more than 4 min
+                   sum  count
+shift        q               
+early 24.11. ST01   14     14
+             ST02   15     15
+             ST03   14     14
+late 23.11.  ST01    8      8
+             ST02    8      8
+             ST03    8      8
+all: 67 of 67 | old PC: 2 of 587
+          id              belegt               start               fahrt  tray_wait
+477  47956.0 2026-11-18 10:11:13 2026-11-18 10:12:00 2026-11-18 10:35:25     1452.0
+479  47961.0 2026-11-18 10:15:41 2026-11-18 10:16:30 2026-11-18 10:37:23     1302.0
+
+tray delivered -> taken by the worker, s
+             count   50%      max
+st   phase                       
+ST01 new PC   22.0  19.5   1817.0
+     old PC  193.0  16.0   1748.0
+ST02 new PC   24.0  17.0     25.0
+     old PC  197.0  17.0  28817.0
+ST03 new PC   23.0  17.0     25.0
+     old PC  200.0  17.0   1737.0
+          id    st                  ab                frei        s   phase
+40   47168.0  ST03 2026-11-16 12:02:26 2026-11-16 12:31:23   1737.0  old PC
+140  47559.0  ST01 2026-11-17 11:03:28 2026-11-17 11:30:21   1613.0  old PC
+242  47969.0  ST01 2026-11-18 11:01:07 2026-11-18 11:30:15   1748.0  old PC
+289  48148.0  ST01 2026-11-18 18:03:36 2026-11-18 18:31:01   1645.0  old PC
+312  48248.0  ST02 2026-11-18 21:59:58 2026-11-19 06:00:15  28817.0  old PC
+350  48400.0  ST02 2026-11-19 11:33:07 2026-11-19 12:01:21   1694.0  old PC
+564  49271.0  ST03 2026-11-23 12:02:58 2026-11-23 12:30:48   1670.0  old PC
+625  49500.0  ST01 2026-11-24 07:10:03 2026-11-24 07:39:56   1793.0  new PC
+647  49589.0  ST01 2026-11-24 10:56:47 2026-11-24 11:27:04   1817.0  new PC

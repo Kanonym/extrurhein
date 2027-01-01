@@ -1,0 +1,513 @@
+{
+ "V": {
+  "n_orders": "1,317",
+  "n_station": "3,288",
+  "n_fault": "5",
+  "n_before": "1,172",
+  "n_before_all": "1,177",
+  "n_since_sent": "140",
+  "n_since": "138",
+  "n_open": "2",
+  "late_before": "0:43 / 1:00 / 2:30",
+  "slow_before": "2:30",
+  "late_since": "4:54 / 5:12 / 7:09",
+  "fast_since": "4:54",
+  "slow_since": "7:09",
+  "over4": "0 of 1,172 / 138 of 138",
+  "shift": "250.5 s, about 4:10",
+  "shift_ci": "248 to 252 s",
+  "drift": "0.01 s per hour, give or take 0.2",
+  "hours": "20 hours",
+  "trip_before": "1:00",
+  "trip_since": "1:01",
+  "sp_start": "4:54 to 5:27",
+  "sp_sent": "5:42 to 22:22",
+  "model": "all 138 within 17 s, 95 % within 13 s",
+  "model_max": "17 seconds",
+  "n_pre_update": "54",
+  "h_pre_update": "5 hours",
+  "upd": "5:08 / 5:08",
+  "pow": "5:11 / 5:07",
+  "ack": "0 to 3 s, none missing of 1,317",
+  "barrier": "median 1:00, n = 35",
+  "places": "5:09 / 5:04 / 5:13",
+  "clocks": "collect -29 / -30 s, deliver +15 / +15 s",
+  "leads": "45 to 74 s / 45 to 74 s",
+  "lead_min": "45 seconds",
+  "lead_max": "8 hours",
+  "tray_ready": "67 of 67",
+  "room": "18 to 44 seconds",
+  "flag_from": "20:28",
+  "noflag_to": "7:09",
+  "lim3": "0 of 1,172 / 138 of 138",
+  "lim3_at": "17:09",
+  "chg": "4:41 / 8:55",
+  "n_chg": "65",
+  "loss_min": "280 minutes",
+  "loss_h": "4.7 hours",
+  "shift_ci_ms": "4:08 to 4:12",
+  "about": "4:10",
+  "about_words": "4 minutes 10 seconds",
+  "lies": "5:34 / 7:06",
+  "loss_tab": [
+   [
+    "LASER1",
+    20,
+    "4:17",
+    "8:32",
+    "86"
+   ],
+   [
+    "KANT2",
+    23,
+    "4:50",
+    "8:56",
+    "99"
+   ],
+   [
+    "SCHWEISS1",
+    22,
+    "4:49",
+    "9:07",
+    "95"
+   ]
+  ],
+  "jobs": "42 / 46 to 50",
+  "jobs_today": "42",
+  "jobs_prev": "46 to 50",
+  "mnt": "7 / 0",
+  "mnt_dup": "0",
+  "mnt_rows": [
+   [
+    "14.07.26",
+    "Lift Pufferlager",
+    "Kette nachgespannt, Führungen geschmiert",
+    "Ha",
+    "1,5",
+    ""
+   ],
+   [
+    "02.10.26",
+    "Lift Pufferlager",
+    "Schaltschrank: Filtermatte neu",
+    "Ha",
+    "0,5",
+    ""
+   ],
+   [
+    "18.11.26",
+    "Lift Pufferlager",
+    "Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet",
+    "Kö",
+    "0,5",
+    "Anschlag am Fach 2-11 gerichtet"
+   ],
+   [
+    "19.11.26",
+    "Lift Pufferlager",
+    "Lichtschranke am Laser schwach, Reflektor geputzt",
+    "Ha",
+    "0,5",
+    "Signal wieder gut"
+   ],
+   [
+    "23.11.26",
+    "Lift Pufferlager",
+    "Steuerungs-PC getauscht",
+    "Fa. Ohlwein",
+    "1,5",
+    "Probelauf gut, Bericht liegt bei"
+   ],
+   [
+    "24.11.26",
+    "Lift Pufferlager",
+    "Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet",
+    "Kö",
+    "0,1",
+    "keine Änderung"
+   ],
+   [
+    "24.11.26",
+    "Lift Pufferlager",
+    "Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung",
+    "Kö",
+    "0,5",
+    "Ursache nicht gefunden"
+   ]
+  ],
+  "since_s": 250.5151515151515,
+  "open": [
+   [
+    "TA-49636",
+    "13:25:30",
+    "13:30"
+   ],
+   [
+    "TA-49637",
+    "13:28:00",
+    "13:33"
+   ]
+  ],
+  "end_orders": "13:24",
+  "end_station": "13:25"
+ },
+ "rows": [
+  [
+   "n_orders",
+   "Transport orders in the files",
+   "1,317",
+   "order files FLS, KW47 and KW48",
+   "all rows"
+  ],
+  [
+   "n_station",
+   "Station messages in the files",
+   "3,288",
+   "station files laser, press, welding",
+   "all rows"
+  ],
+  [
+   "n_fault",
+   "Orders caught in the red-lamp fault of 18 Nov",
+   "5",
+   "order files FLS, KW47 and KW48",
+   "Meldung = 'ueberfaellig'"
+  ],
+  [
+   "n_before",
+   "Normal orders before the swap",
+   "1,172",
+   "order files FLS, KW47 and KW48",
+   "sent before 23 Nov 15:42, without the five above"
+  ],
+  [
+   "n_before_all",
+   "All orders before the swap, the five included",
+   "1,177",
+   "order files FLS, KW47 and KW48",
+   "sent before 23 Nov 15:42"
+  ],
+  [
+   "n_since_sent",
+   "Orders sent since the swap",
+   "140",
+   "order files FLS, KW47 and KW48",
+   "sent from 23 Nov 15:42 on"
+  ],
+  [
+   "n_since",
+   "Orders finished since the swap",
+   "138",
+   "order files FLS, KW47 and KW48",
+   "same, 'Fertig gemeldet' filled"
+  ],
+  [
+   "n_open",
+   "Orders still open at the end of the file",
+   "2",
+   "order files FLS, KW47 and KW48",
+   "'Fertig gemeldet' empty"
+  ],
+  [
+   "late_before",
+   "Done after 'Start ab', before the swap: fastest / median / slowest",
+   "0:43 / 1:00 / 2:30",
+   "order files FLS, KW47 and KW48",
+   "normal orders before the swap"
+  ],
+  [
+   "slow_before",
+   "Slowest normal order before the swap",
+   "2:30",
+   "order files FLS, KW47 and KW48",
+   "same"
+  ],
+  [
+   "late_since",
+   "Done after 'Start ab', since the swap: fastest / median / slowest",
+   "4:54 / 5:12 / 7:09",
+   "order files FLS, KW47 and KW48",
+   "finished since the swap"
+  ],
+  [
+   "fast_since",
+   "Fastest order since the swap",
+   "4:54",
+   "order files FLS, KW47 and KW48",
+   "same"
+  ],
+  [
+   "slow_since",
+   "Slowest order since the swap",
+   "7:09",
+   "order files FLS, KW47 and KW48",
+   "same"
+  ],
+  [
+   "over4",
+   "Orders done more than 4:00 after 'Start ab': before / since",
+   "0 of 1,172 / 138 of 138",
+   "order files FLS, KW47 and KW48",
+   "late > 240 s"
+  ],
+  [
+   "shift",
+   "Extra wait per order",
+   "250.5 s, about 4:10",
+   "order files FLS, KW47 and KW48",
+   "orders that found the lift free (n = 973 before, 99 since), median per route, weighted"
+  ],
+  [
+   "shift_ci",
+   "Extra wait, 95 % range",
+   "248 to 252 s",
+   "order files FLS, KW47 and KW48",
+   "bootstrap, 2,000 draws"
+  ],
+  [
+   "drift",
+   "Change of the extra wait over time",
+   "0.01 s per hour, give or take 0.2",
+   "order files FLS, KW47 and KW48",
+   "straight line through 99 orders over 20 hours"
+  ],
+  [
+   "hours",
+   "Time span of that line",
+   "20 hours",
+   "order files FLS, KW47 and KW48",
+   "first to last of these orders"
+  ],
+  [
+   "trip_before",
+   "One trip, before",
+   "1:00",
+   "order files FLS, KW47 and KW48",
+   "done to done when the next order was already due, n = 149"
+  ],
+  [
+   "trip_since",
+   "One trip, since",
+   "1:01",
+   "order files FLS, KW47 and KW48",
+   "same, n = 25"
+  ],
+  [
+   "sp_start",
+   "Done measured from 'Start ab': shortest to longest",
+   "4:54 to 5:27",
+   "order files FLS, KW47 and KW48",
+   "orders since the swap that found the lift free, same day, n = 98"
+  ],
+  [
+   "sp_sent",
+   "Done measured from 'Gesendet': shortest to longest",
+   "5:42 to 22:22",
+   "order files FLS, KW47 and KW48",
+   "orders since the swap that found the lift free, same day, n = 98"
+  ],
+  [
+   "model",
+   "Finish times explained by one changed number (lift clock 4:10 back)",
+   "all 138 within 17 s, 95 % within 13 s",
+   "order files FLS, KW47 and KW48",
+   "start = later of (previous trip done, 'Start ab' + 4:10), then the usual trip"
+  ],
+  [
+   "model_max",
+   "Largest miss of that model",
+   "17 seconds",
+   "order files FLS, KW47 and KW48",
+   "same"
+  ],
+  [
+   "n_pre_update",
+   "Late orders finished before the FLS update",
+   "54",
+   "order files FLS, KW47 and KW48",
+   "since the swap, done before 23 Nov 22:15"
+  ],
+  [
+   "h_pre_update",
+   "First late order came before the update by",
+   "5 hours",
+   "order files FLS, KW47 and KW48",
+   "'Start ab' of TA-49356 to 22:15"
+  ],
+  [
+   "upd",
+   "Done after 'Start ab', before / after the FLS update",
+   "5:08 / 5:08",
+   "order files FLS, KW47 and KW48",
+   "median, orders that found the lift free"
+  ],
+  [
+   "pow",
+   "Same, before / after switching off and on",
+   "5:11 / 5:07",
+   "order files FLS, KW47 and KW48",
+   "Tuesday only, split at 07:19"
+  ],
+  [
+   "ack",
+   "Lift PC accepts an order after",
+   "0 to 3 s, none missing of 1,317",
+   "order files FLS, KW47 and KW48",
+   "'Angenommen' minus 'Gesendet', before and since"
+  ],
+  [
+   "barrier",
+   "Laser orders on 19 Nov while the light barrier was dirty",
+   "median 1:00, n = 35",
+   "order files FLS, KW47 and KW48",
+   "19 Nov, 06:00 to 13:44"
+  ],
+  [
+   "places",
+   "Done after 'Start ab' since the swap: laser / press / welding",
+   "5:09 / 5:04 / 5:13",
+   "order files FLS, KW47 and KW48",
+   "median, orders that found the lift free"
+  ],
+  [
+   "clocks",
+   "Station clock against FLS clock, before / since",
+   "collect -29 / -30 s, deliver +15 / +15 s",
+   "order files and station files",
+   "median of 'Platz frei' or 'Kassette eingezogen' minus 'Fertig gemeldet'"
+  ],
+  [
+   "leads",
+   "FLS sets 'Start ab' after sending: press and welding, before / since",
+   "45 to 74 s / 45 to 74 s",
+   "order files FLS, KW47 and KW48",
+   "collect orders"
+  ],
+  [
+   "lead_min",
+   "Shortest notice since the swap",
+   "45 seconds",
+   "order files FLS, KW47 and KW48",
+   "'Start ab' minus 'Gesendet'"
+  ],
+  [
+   "lead_max",
+   "Longest notice since the swap",
+   "8 hours",
+   "order files FLS, KW47 and KW48",
+   "TA-49470 and TA-49471, sent in the evening for the next morning"
+  ],
+  [
+   "tray_ready",
+   "Trays already out at 'Start ab' since the swap",
+   "67 of 67",
+   "order files and station files",
+   "'Kassette ausgeschoben' before 'Start ab', collect orders from 17:20 on"
+  ],
+  [
+   "room",
+   "Laser: tray is out before 'Start ab' by",
+   "18 to 44 seconds",
+   "order files and station files",
+   "laser collect orders planned 14:30 ahead, n = 210"
+  ],
+  [
+   "flag_from",
+   "FLS flagged orders as 'ueberfaellig' from",
+   "20:28",
+   "order files FLS, KW47 and KW48",
+   "shortest delay with the flag, 18 Nov"
+  ],
+  [
+   "noflag_to",
+   "Latest order without that flag",
+   "7:09",
+   "order files FLS, KW47 and KW48",
+   "longest delay without the flag"
+  ],
+  [
+   "lim3",
+   "Test: FLS warns from 3:00. Warnings before / since",
+   "0 of 1,172 / 138 of 138",
+   "order files FLS, KW47 and KW48",
+   "late > 180 s"
+  ],
+  [
+   "lim3_at",
+   "First such warning would have come at",
+   "17:09",
+   "order files FLS, KW47 and KW48",
+   "'Start ab' of TA-49356 plus 3:00"
+  ],
+  [
+   "chg",
+   "Tray change at a place, before / since",
+   "4:41 / 8:55",
+   "station files laser, press, welding",
+   "'Kassette ausgeschoben' to next 'Kassette eingezogen', median, n = 575 / 65, without changes where the delivered tray was pulled in more than 2 minutes later (looks like staff breaks)"
+  ],
+  [
+   "n_chg",
+   "Tray changes since 23 Nov 17:20",
+   "65",
+   "station files laser, press, welding",
+   "same"
+  ],
+  [
+   "loss_min",
+   "Extra waiting at the three places together",
+   "280 minutes",
+   "station files laser, press, welding",
+   "sum of (change minus median before) per place"
+  ],
+  [
+   "loss_h",
+   "Same in hours",
+   "4.7 hours",
+   "station files laser, press, welding",
+   "same"
+  ],
+  [
+   "lies",
+   "A tray lies pushed out since the swap: median / longest",
+   "5:34 / 7:06",
+   "station files laser, press, welding",
+   "'Kassette ausgeschoben' to 'Platz frei', from 23 Nov 17:20 on"
+  ],
+  [
+   "jobs",
+   "Jobs finished 06:00 to 13:25 today / on the six working days before",
+   "42 / 46 to 50",
+   "station files laser, press, welding",
+   "message 'Fertig', all three places"
+  ],
+  [
+   "jobs_today",
+   "Jobs today",
+   "42",
+   "station files laser, press, welding",
+   "same"
+  ],
+  [
+   "jobs_prev",
+   "Jobs on the days before",
+   "46 to 50",
+   "station files laser, press, welding",
+   "same"
+  ],
+  [
+   "mnt",
+   "Maintenance records for this lift / for other machines",
+   "7 / 0",
+   "maintenance list 2026",
+   "Anlage = 'Lift Pufferlager'"
+  ],
+  [
+   "mnt_dup",
+   "Same note text on more than one record",
+   "0",
+   "maintenance list 2026",
+   "grouped by exact text"
+  ]
+ ]
+}

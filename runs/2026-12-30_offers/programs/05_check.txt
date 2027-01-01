@@ -1,0 +1,123 @@
+1 QUOTES
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              Filter Spindelkühlung BAZ3, dringend
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Filterelement Spindelkühlung BAZ3
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               FLT-4711-25
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              Es muss bis Freitag, 11.12. hier sein.
+  ok    Request/20261126_Anfrage_Filterelement.eml           spätestens Freitag, 11.12.2026, frei Haus
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              vier Stück: eins zum Einbauen, drei auf Lager
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              jeder Tag kostet uns eine Schicht (8 Stunden zu 165 Euro)
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              Neue Lieferanten nur nach Freigabe durch uns, das geht an einem Tag, wenn Zeugnis und Datenblatt da sind.
+  ok    Request/20261126_Anfrage_Filterelement.eml           Anfrage 26-318: Filterelement nach KT-0417 Rev. C
+  ok    Request/20261126_Anfrage_Filterelement.eml           4 Stück, bitte zusätzlich Preis für 10 Stück
+  ok    Request/20261126_Anfrage_Filterelement.eml           Abweichungen vom Kaufteilblatt
+  ok    Request/20261126_Anfrage_Filterelement.eml           angebote@lohsiepen-filterbau.example
+  ok    Request/20261126_Anfrage_Filterelement.eml           anfragen@norderau-filtertechnik.example
+  ok    Request/20261126_Anfrage_Filterelement.eml           info@hasselbrink-filter.example
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Revision C Datum 11.06.2026
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Erstellt Instandhaltung
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Länge 254 statt 250 mm (neues Filtergehäuse seit Umbau 06/2026), Kollapsdruck 10 statt 6 bar
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Filterfeinheit 25 µm absolut, ISO 16889 (Beta 25 mindestens 200)
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Nominale Angaben zur Filterfeinheit reichen nicht. Feinere Elemente sind nicht zulässig: der Durchfluss sinkt.
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Länge 254 mm ± 0,5
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Durchmesser außen / innen 62 mm / 26 mm
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Kollapsdruck mindestens 10 bar
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Durchfluss 24 l/min bei höchstens 0,3 bar Druckverlust
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Medium Wasser-Glykol 70/30, 20 bis 40 °C
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Dichtungen EPDM
+  ok    Request/Kaufteilblatt_KT-0417_RevC.pdf               Nachweis Werkszeugnis 2.2 mit jeder Lieferung
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     gemäß Ihren hinterlegten Stammdaten
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     FLT-4711-25, Rev. B, L = 250 mm, 25 µm absolut, EPDM
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     Kollapsdruck 6 bar. Werkszeugnis 2.2: im Preis enthalten.
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     Lieferzeit: KW 3 / 2027 (Engpass beim Filtermedium).
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     46,80 EUR
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     187,20 EUR
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     43,90 EUR
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     439,00 EUR
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     Frachtfrei ab 150 EUR.
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     Gültig bis 31.12.2026.
+  ok    Offers/20261201_Hasselbrink.eml                      haben wir liegen.
+  ok    Offers/20261201_Hasselbrink.eml                      25 my absolut, Beta 25 = 200, Länge 254 wie auf Ihrem Blatt, EPDM.
+  ok    Offers/20261201_Hasselbrink.eml                      geht morgen raus, wenn Sie heute bestellen
+  ok    Offers/20261201_Hasselbrink.eml                      4 Stück zusammen 238,- frei Haus
+  ok    Offers/20261201_Hasselbrink.eml                      Bei 10 Stück 520,-.
+  ok    Offers/20261201_Hasselbrink.eml                      Preis gilt diese und nächste Woche.
+  ok    Offers/20261201_Hasselbrink.eml                      Tue, 01 Dec 2026 09:47:00 +0100
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Lohsiepen Filterbau GmbH
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Norderau Filtertechnik GmbH
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Hydraulik Tannweiler GmbH
+  ok    Offers/20261202_Norderau_Angebot.xlsx                Filterelement 25 µm nominal, L = 254, 62/26, EPDM
+  ok    Offers/20261202_Norderau_Angebot.xlsx                10 bar
+  ok    Offers/20261202_Norderau_Angebot.xlsx                10 Stück
+  ok    Offers/20261202_Norderau_Angebot.xlsx                41,50 EUR je Stück
+  ok    Offers/20261202_Norderau_Angebot.xlsx                12,90 EUR
+  ok    Offers/20261202_Norderau_Angebot.xlsx                18,00 EUR je Lieferung
+  ok    Offers/20261202_Norderau_Angebot.xlsx                6 Arbeitstage nach Bestellung
+  ok    Offers/20261202_Norderau_Angebot.xlsx                18.12.2026
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Norderau Filtertechnik GmbH
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        30.09.2026
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Verlängerung offen
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Lohsiepen Filterbau GmbH
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        Filterelemente
+  ok    Purchasing/Freigegebene_Lieferanten_2026.xlsx        30.06.2027
+  ok    SAP/Materialstamm_FLT.csv                            FLT-4711-25;Filterelement 25 µm L=250;B;KT-0417
+  ok    SAP/Materialstamm_FLT.csv                            14.10.2025
+  ok    SAP/Bestellungen_FLT.csv                             28.10.2026
+  ok    SAP/Bestellungen_FLT.csv                             09.10.2024;Lohsiepen Filterbau GmbH;FLT-4711-25;1,000;ST
+  ok    SAP/Bestellungen_FLT.csv                             14.10.2025;Lohsiepen Filterbau GmbH;FLT-4711-25;1,000;ST
+  ok    SAP/Materialstamm_FLT.csv                            FLT-4711-10;Filterelement 10 µm L=250;A;;1,000
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              steckt seit dem 29.10. ein 10er Element statt 25. Daher kommen die schiefen Bohrungen.
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     Angebot LA-26-2207 vom 30.11.2026
+  ok    Offers/20261201_Hasselbrink.eml                      Tue, 01 Dec 2026
+  ok    Offers/20261202_Norderau_Angebot.xlsx                Angebot N-7731
+  ok    Offers/20261201_Hasselbrink.eml                      4 Stück zusammen 238,-
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     187,20 EUR
+  ok    Quality/20261125_Berger_Filter_BAZ3.eml              das geht an einem Tag
+  ok    Offers/20261201_Hasselbrink.eml                      geht morgen raus, wenn Sie heute bestellen
+  74 quotes
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     none of these words: Beta, 62, 26 mm, Durchmesser, l/min, Druckverlust, Glykol, Wasser 
+  ok    Offers/20261201_Hasselbrink.eml                      none of these words: Kollaps, bar, 62, 26 mm, Durchmesser, l/min, Druckverlust, Glykol, Wasser, Zeugnis, 2.2 
+  ok    Offers/20261202_Norderau_Angebot.xlsx                none of these words: l/min, Druckverlust, Durchfluss, Glykol, Wasser, Medium 
+  ok    Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf     none of these words: Abweich 
+  ok    Offers/20261201_Hasselbrink.eml                      none of these words: Abweich 
+  ok    Offers/20261202_Norderau_Angebot.xlsx                none of these words: Abweich 
+
+2 REFERENCES
+  ok    43 rows, 43 of them referenced on the page
+
+3 NUMBERS IN STATEMENTS
+  72 statements with references, 71 numbers tested
+
+4 PAGE
+  ok    evidence table is the last element of the page
+  ok    no link and no file from outside
+
+5 MAILS
+  draft_1_today_Hasselbrink.eml -> ['info@hasselbrink-filter.example'] | AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C
+  ok    one recipient, address from the case files
+  ok    marked as unsent, no date
+  ok    no other supplier named 
+  ok    no price and no order number from SAP
+  ok    nothing about other offers, a target price or our loss
+  ok    says that it is not an order
+  draft_2_today_Quality.eml -> ['qualitaet@extrurhein.example'] | AW: Filter Spindelkühlung BAZ3, dringend: Freigabe für Hasselbrink bis Freitag, 4.12.?
+  ok    one recipient, address from the case files
+  ok    marked as unsent, no date
+  draft_3_today_Norderau.eml -> ['anfragen@norderau-filtertechnik.example'] | AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C (Ihr Angebot N-7731)
+  ok    one recipient, address from the case files
+  ok    marked as unsent, no date
+  ok    no other supplier named 
+  ok    no price and no order number from SAP
+  ok    nothing about other offers, a target price or our loss
+  ok    says that it is not an order
+  draft_4_hold_Lohsiepen.eml -> ['angebote@lohsiepen-filterbau.example'] | AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C (Ihr Angebot LA-26-2207)
+  ok    one recipient, address from the case files
+  ok    marked as unsent, no date
+  ok    no other supplier named 
+  ok    no price and no order number from SAP
+  ok    nothing about other offers, a target price or our loss
+  ok    attachment identical with Request/Kaufteilblatt_KT-0417_RevC.pdf
+
+6 REPLY
+  ok    78 words in reply_1.md, all lines counted
+
+RESULT: everything passed

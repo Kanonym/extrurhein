@@ -1,0 +1,146 @@
+runs with a result: all 104  since first reject 37  first cuts 22 bad 13  rework 15 bad 6
+
+1. HOT HEAD (last 30 min >= 30.0) against result, all runs since 5 Oct
+[[19, 5], [0, 80]] Fisher p=1.4e-16
+only since first reject [[19, 4], [0, 14]] Fisher p=5.0e-07  AUC 0.94
+permutation test on the AUC (no threshold chosen): 0 of 20000 shuffles as good
+rework only: hot 6 bad of 8, cool 0 bad of 7
+
+2. REWORK BY START TIME
+           Z  no                   a                   b    n   h_last30  res
+70   WK-4623   1 2026-11-10 06:05:00 2026-11-10 07:56:00  112  26.800000   ok
+72   DH-3367   1 2026-11-10 13:41:00 2026-11-10 15:17:00   97  28.883333   ok
+76   WK-4625   1 2026-11-11 13:49:00 2026-11-11 16:07:00  139  30.496667  bad
+79   WK-4625   2 2026-11-12 11:02:00 2026-11-12 13:09:00  128  31.066667  bad
+81   WK-4486   1 2026-11-12 17:40:00 2026-11-12 19:54:00  135  31.346667  bad
+83   WK-4627   1 2026-11-13 08:05:00 2026-11-13 09:31:00   87  28.436667   ok
+85   WK-4486   2 2026-11-13 14:53:00 2026-11-13 17:38:00  166  31.100000  bad
+87   WK-4630   1 2026-11-13 21:20:00 2026-11-16 07:20:00  121  25.723333   ok
+89   DH-3514   1 2026-11-16 17:00:00 2026-11-16 18:51:00  112  30.343333   ok
+91   WK-4631   1 2026-11-17 07:17:00 2026-11-17 09:37:00  141  29.820000   ok
+95   WK-4634   1 2026-11-18 06:19:00 2026-11-18 08:09:00  111  28.186667   ok
+96   WK-4635   1 2026-11-18 08:21:00 2026-11-18 10:27:00  127  31.326667   ok
+100  DH-3519   1 2026-11-19 08:10:00 2026-11-19 09:44:00   95  28.583333   ok
+101  WK-4638   1 2026-11-19 10:00:00 2026-11-19 12:37:00  158  31.063333  bad
+103  WK-4638   2 2026-11-19 18:23:00 2026-11-19 20:30:00  128  31.783333  bad
+finished or started before 09:00: 7 good of 7 ; later: 2 good of 8
+
+3. SHIFT in which the run ended (early 06-14, late 14-22)
+            sum  size
+op   shift           
+NA   early    2     9
+     late     4     6
+OP20 early    2     8
+     late    11    14
+before the service, late shift: 21 runs, bad 0
+inside the early shift: hot 4 bad of 5, cool 0 bad of 12
+inside the late shift: hot 15 bad of 18, cool 0 bad of 2
+
+4. PART TYPE, first cuts
+              sum  size
+typ                    
+Dornhalter      3    11
+Werkzeugkopf   10    11
+              count   mean   std    min    25%    50%    75%    max
+typ                                                                
+Dornhalter     11.0  29.14  2.14  24.32  28.38  29.88  30.23  31.56
+Werkzeugkopf   11.0  31.09  1.70  26.47  30.84  31.57  31.95  33.08
+Dornhalter hot 3 bad of 6, cool 0 bad of 8
+Werkzeugkopf hot 16 bad of 17, cool 0 bad of 6
+drawings with a reject 13  customer orders 12
+
+5. TOOL T14
+0   2026-10-06 09:00:16
+1   2026-10-09 18:20:45
+2   2026-10-15 11:01:34
+3   2026-10-22 09:16:27
+4   2026-10-28 09:43:12
+5   2026-11-05 08:27:49
+6   2026-11-12 18:49:08
+7   2026-11-20 13:23:15
+   2026-10-06 09:00:16 log program '' rpm 0 load 0.0 ST 1
+   2026-10-09 18:20:45 log program '' rpm 0 load 0.0 ST 1
+   2026-10-15 11:01:34 log program 'DH3453_OP20' rpm 1200 load 56.7 ST 2
+   2026-10-22 09:16:27 log program 'DH3463_OP20' rpm 0 load 0.0 ST 2
+   2026-10-28 09:43:12 log program 'DH3354_OP20' rpm 1700 load 64.8 ST 2
+   2026-11-05 08:27:49 log program 'DH3361_OP20' rpm 1700 load 47.1 ST 2
+   2026-11-12 18:49:08 log program 'WK4486_NA' rpm 1700 load 52.3 ST 2
+   2026-11-20 13:23:15 log program 'WK4639_OP20' rpm 6810 load 36.2 ST 2
+running hours since last T14 message: bad median 52.1, ok median 46.1, AUC 0.58
+                         sum  size
+b                                 
+5 Nov to 12 Nov message    7    14
+after 12 Nov message      12    23
+T14 messages before the first rejected run started: 6
+
+6. SPINDLE LOAD in the first step (same in every program, ~1195 rpm): dull tool or harder material would show here
+                          mean   std  size
+per                                       
+before service           49.98  0.92    46
+service to first reject  50.15  0.91    20
+since first reject       50.00  0.73    40
+since first reject, bad 50.2 ok 49.7
+
+7. PALLET MESSAGES 5204
+   2026-10-08 15:06:55 WK-4472 OP20 ok
+   2026-10-13 12:16:55 WK-4586 OP20 ok
+   2026-10-14 19:32:33 between programs
+   2026-10-21 18:54:26 WK-4595 OP20 ok
+   2026-11-02 08:43:48 between programs
+   2026-11-06 19:17:40 WK-4619 OP20 ok
+
+8. MEASURING ROOM: hours from end of program to start of measuring
+bad: min 4.5 median 12.6 ; ok: min 4.5 median 4.8 ; missing 0
+parts from other machines measured since 9 Nov: 27 rejected 0
+                  n  bad
+Materialkurztext        
+Grundrahmen       4  0.0
+Kalibriertank     5  0.0
+Kopfflansch       8  0.0
+Schnecke          5  0.0
+Zylinder          5  0.0
+
+9. COLD RAW PART: hours from goods-in (WE) booking-off to start on BAZ3, first cuts
+           Z     we  res
+98   WK-4638   -7.0  bad
+78   WK-4486   -0.7  bad
+67   WK-4623    0.0  bad
+99   DH-3368    1.7   ok
+94   DH-3516    3.4   ok
+102  WK-4488    4.7  bad
+68   DH-3365    5.2   ok
+69   DH-3367    7.4  bad
+93   WK-4635    8.2  bad
+97   DH-3519   13.0  bad
+92   WK-4634   13.6  bad
+75   DH-3511   22.2   ok
+77   DH-3512   22.6   ok
+74   DH-3510   23.2   ok
+71   DH-3508   24.6   ok
+73   WK-4625   31.1  bad
+80   WK-4627   39.6  bad
+84   WK-4630   45.3  bad
+86   DH-3514   45.8  bad
+82   WK-4628   47.6   ok
+88   WK-4631   93.5  bad
+90   DH-3515  101.2   ok
+AUC (short storage -> bad) 0.57
+
+10. WRONG MACHINE IN THE BOOKING
+               Buchung      FA-Nr   Bezeichnung Platz Art Terminal                   t
+1239  10.11.2026 15:30  FA-205432  Werkzeugkopf  BAZ1  AN      T09 2026-11-10 15:30:00
+1257  10.11.2026 21:48  FA-205432  Werkzeugkopf  BAZ1  AB      T09 2026-11-10 21:48:00
+BAZ3 log, program WK4625_OP20: 2026-11-10 15:30:00 to 2026-11-10 20:37:00
+    Buchungsdatum         FA Vorgang Arbeitsplatz
+644    11.11.2026  FA-205432    0020         BAZ3
+work plan stations of the BAZ3 orders that are in the work package file: {'WE': 18, 'BAZ3': 18, 'MESSR': 18}
+BAZ3 orders with a BAZ1 booking: <StringArray>
+['FA-205432']
+Length: 1, dtype: str
+
+11. MESSAGE 7041 low flow: flow reading at the message
+messages 96 class <StringArray>
+['HINWEIS']
+Length: 1, dtype: str  first 2026-11-02 10:31:33  flow at first 16.1, highest flow at any message 16.1
+first time the 10-minute mean flow is under 16.0: 2026-11-02 13:19:00
+messages per working day since 2 Nov 6.4

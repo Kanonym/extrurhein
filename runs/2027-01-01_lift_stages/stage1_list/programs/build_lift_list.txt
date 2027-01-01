@@ -1,0 +1,43 @@
+FIGURES
+- Files in the folder: 2   [Factory_files; all files outside results]
+- Chat messages: 20   [Chat; lines that start with [date time]]
+- First and last message: 16 Nov 13:46, 24 Nov 09:31   [Chat; smallest and largest time]
+- Age of the last message at 13:40: 4 h 09 min   [Chat; 13:40 minus 09:31]
+- Maintenance entries: 7: 5 since 16 Nov, 2 older   [Maintenance list; rows with a date, split at 16 Nov]
+- Transport, order or tray numbers in the texts: 0   [both; search for Transport, Fahrt, Auftrag, Order, Kassette + number in all message, work and remark texts]
+- Lines in the list: 15 = 6 fit + 1 in part + 6 only in the chat + 2 not about the lift   [Excel list; column "Do the two files fit?"]
+- Chat messages by partner: 20 = 10 with a partner + 8 without + 2 not about the lift   [Excel list; messages behind the lines above]
+- Maintenance entries with a partner: 5 of 5   [Excel list; entries since 16 Nov that stand in a line with a message]
+- 18 Nov, red lamp until it works again: 21 min (maintenance list: 0.5 h)   [both; 10:14 to 10:35, row 4]
+- 23 Nov, blocked until it runs again: 95 min (maintenance list: 1.5 h)   [both; 15:47 to 17:22, row 6]
+- 23 Nov, from "runs again" to "slow": 2 h 20 min   [Chat; 17:22 to 19:42]
+- Messages today that say the lift stands: 3: 06:38, 07:52, 09:31   [Chat; lines 16, 19, 22]
+- Lines in which a tray or transport was hit but is not named: 6   [Excel list; column "Which transport?" starts with "Not named"]
+- Missing files: 4   [Excel list; tab "Missing files"]
+
+THE LIST
+ 1 | Mon 16 Nov | 13:46          | Not about the lift       | Handover note about the laser | Chat line 3
+ 2 | Tue 17 Nov | 21:51          | Not about the lift       | New tool in bending press 2 | Chat line 4
+ 3 | Wed 18 Nov | 10:14 to 10:35 | Fits (proposed)          | Lift stops: red lamp, tray crooked | Chat lines 5, 6 + Maintenance row 4
+ 4 | Thu 19 Nov | 13:44          | Fits (proposed)          | Light barrier at the laser cleaned | Chat line 7 + Maintenance row 5
+ 5 | Fri 20 Nov | 13:50          | Only in the chat         | New colleague at the laser announced for Monday | Chat line 8
+ 6 | Mon 23 Nov | 13:48 to 17:22 | Fits (proposed)          | Control PC replaced, lift blocked | Chat lines 9, 10, 11 + Maintenance row 6
+ 7 | Mon 23 Nov | 19:42 to 19:44 | Only in the chat         | Lift slow, bending press keeps waiting, lamp green | Chat lines 12, 13, 14
+ 8 | Mon 23 Nov | 21:49          | Only in the chat         | Backlog at the welding place | Chat line 15
+ 9 | Tue 24 Nov | 06:38          | Fits (proposed)          | Lift stands, tray lies at the laser, lamp green | Chat line 16 + Maintenance row 7
+10 | Tue 24 Nov | 07:10          | Only in the chat         | Manufacturer called, nobody reached | Chat line 17
+11 | Tue 24 Nov | 07:19          | Fits (proposed)          | Lift switched off and on | Chat line 18 + Maintenance row 7
+12 | Tue 24 Nov | 07:52          | Fits (proposed)          | Lift stands again | Chat line 19 + Maintenance row 7
+13 | Tue 24 Nov | 08:41          | Fits in part (proposed)  | Maintenance looks for the cause and finds nothing | Chat line 20 + Maintenance row 8
+14 | Tue 24 Nov | 08:43          | Only in the chat         | Question of the shift leader: is it the update? | Chat line 21
+15 | Tue 24 Nov | 09:31          | Only in the chat         | Lift stands again, everyone waits, IT is called | Chat line 22
+
+MISSING FILES
+- Transport list of the lift: needed for lines [3, 6, 7, 8, 9, 12, 15]
+- Ohlwein's report of 23 November: needed for lines [6, 7, 14]
+- Fault list of the lift: needed for lines [3, 9, 12, 15]
+- Transport orders with the time they were sent: needed for lines [7, 8, 9, 12, 15]
+
+WRITTEN
+- Factory_files/results/Lift_list_2026-11-24.xlsx 15873 bytes
+- Factory_files/results/Lift_report_2026-11-24.html 22356 bytes

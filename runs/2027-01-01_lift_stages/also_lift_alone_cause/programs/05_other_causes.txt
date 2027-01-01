@@ -1,0 +1,59 @@
+A. Mechanics: seconds from departure to pick-up and from pick-up to set-down
+   departure -> pick-up   before n=1177  min  18  median 28.0  p95  36  max   38
+   departure -> pick-up   after  n= 138  min  19  median 27.0  p95  35  max   37
+   pick-up -> set-down    before n=1177  min  19  median 29.0  p95  35  max 1404
+   pick-up -> set-down    after  n= 138  min  19  median 29.0  p95  36  max   38
+   trips above 120 s: [('47954', '2026-11-18 10:11:30', 1404.0)]
+
+B. Faults and modes in all seven files (every line that is not a normal transport line)
+    2026-11-18 10:12:07 STOERUNG       E-117 Kassette schief auf Gabel, Lampe rot
+    2026-11-18 10:27:32 BETRIEBSART    Hand
+    2026-11-18 10:34:24 QUITTIERT      E-117
+    2026-11-18 10:34:45 BETRIEBSART    Automatik
+    2026-11-23 15:49:10 BETRIEBSART    Service
+    2026-11-23 15:50:25 PROGRAMMENDE   
+    2026-11-23 16:48:10 PROGRAMMSTART  LiftControl 3.2
+    2026-11-23 16:48:18 BETRIEBSART    Hand
+    2026-11-23 16:51:47 FAHRT_HAND     nach 1-01
+    2026-11-23 16:52:57 FAHRT_HAND     nach 4-12
+    2026-11-23 16:53:59 FAHRT_HAND     nach ST01
+    2026-11-23 16:55:15 FAHRT_HAND     nach ST02
+    2026-11-23 16:56:27 FAHRT_HAND     nach ST03
+    2026-11-23 17:00:20 BETRIEBSART    Automatik
+    2026-11-24 07:10:10 PROGRAMMENDE   
+    2026-11-24 07:12:55 PROGRAMMSTART  LiftControl 3.2
+    2026-11-24 07:13:03 BETRIEBSART    Automatik
+   fault lines (STOERUNG) since the service stop: 0 | E-131 (no connection to the order computer) in all files: 0 | E-109 (light barrier) in all files: 0
+
+C. Network and order computer: seconds from 'tray put on ST02 or ST03' to 'order arrives'
+   before n=395 min 1 median 2.0 max 4 s
+   after  n=45 min 1 median 3.0 max 4 s
+
+D. Blocked stations: how long a tray brought by the lift stayed on the station
+   before n=590 median 17 s, longer than 2 min: [('47168', 'ST03', 'tray 0102', '2026-11-16 12:02:26', '28:57'), ('47559', 'ST01', 'tray 0113', '2026-11-17 11:03:28', '26:53'), ('47969', 'ST01', 'tray 0105', '2026-11-18 11:01:07', '29:08'), ('48148', 'ST01', 'tray 0102', '2026-11-18 18:03:36', '27:25'), ('48248', 'ST02', 'tray 0103', '2026-11-18 21:59:58', '480:17'), ('48400', 'ST02', 'tray 0110', '2026-11-19 11:33:07', '28:14'), ('49271', 'ST03', 'tray 0116', '2026-11-23 12:02:58', '27:50')]
+   after  n=69 median 17 s, longer than 2 min: [('49500', 'ST01', 'tray 0116', '2026-11-24 07:10:03', '29:53'), ('49589', 'ST01', 'tray 0110', '2026-11-24 10:56:47', '30:17')]
+   never logged as taken off: []
+   trips for which 'target free' was the last condition: 0 of 1316
+
+E. Planning setting: the planned lead for ST01 and the size of the step
+   START times not on a full or half minute: 0 of 1317
+   step 250 s / 30 s = 8.333333333333334 -> not a whole number of half minutes, so not a changed lead in the order computer alone
+
+F. Seconds on the lift clock at a departure out of standstill (START was the last condition)
+   before exactly on :00 or :30: 935, a few seconds later (drive home in progress): 42
+   after  exactly on :00 or :30: 98, a few seconds later (drive home in progress): 2
+
+G. First and last lines made by people or machines at the stations, per day (not by the lift, not by the order computer)
+   2026-11-16 first 06:05:19 PLATZ_FREI ST03 | first line of the file 06:03:14 AUFTRAG_EIN | last station line 21:58:45 | last line 21:59:01
+   2026-11-17 first 06:11:55 PLATZ_BELEGT ST01 | first line of the file 06:11:55 PLATZ_BELEGT | last station line 21:52:06 | last line 21:52:15
+   2026-11-18 first 06:03:17 PLATZ_BELEGT ST02 | first line of the file 06:01:00 AUFTRAG_EIN | last station line 21:56:52 | last line 21:59:59
+   2026-11-19 first 06:00:15 PLATZ_FREI ST02 | first line of the file 06:00:15 PLATZ_FREI | last station line 21:59:45 | last line 21:59:55
+   2026-11-20 first 06:03:36 PLATZ_BELEGT ST02 | first line of the file 06:01:01 AUFTRAG_EIN | last station line 21:49:03 | last line 21:59:33
+   2026-11-23 first 06:01:35 PLATZ_BELEGT ST02 | first line of the file 06:01:35 PLATZ_BELEGT | last station line 21:42:19 | last line 21:45:51
+   2026-11-24 first 05:59:36 PLATZ_BELEGT ST01 | first line of the file 05:59:36 PLATZ_BELEGT | last station line 13:20:56 | last line 13:25:30
+
+H. Shelf book-keeping: was the tray really in the slot the order named? (a wrong slot would show a changed set-up)
+   checked 635 | wrong: []
+
+I. Orders per hour of automatic operation, before and after
+   orders before 1177, after 140, open at the end of the file: [('49636', 'ST01', '1-08', '2026-11-24 13:25:30', 'under way'), ('49637', '2-07', 'ST01', '2026-11-24 13:28:00', 'waiting')]

@@ -1,0 +1,476 @@
+
+====================================================================================================
+FILE IT/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf  (4878 bytes, sha256 34a445d34b68c331)
+====================================================================================================
+metadata: {'/Author': 'ExtruRhein GmbH', '/CreationDate': "D:20170313230000+00'00'", '/Creator': '(unspecified)', '/Keywords': '', '/ModDate': "D:20170313230000+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': '(unspecified)', '/Title': 'BAZ3 Betriebsanleitung, Auszug', '/Trapped': '/False'}
+pages: 2
+--- page 1, images 0
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+             Bearbeitungszentrum       5-Achs,   Betriebsanleitung                
+                                                                                  
+                                    (Auszug)                                      
+                                                                                  
+                                                                                  
+        Kapitel 5: Zentralschmierung der Führungen                                
+        5.1 Die Führungen werden taktweise mit Gleitbahnöl versorgt. Verbrauch etwa 0,8 l je 100 Betriebsstunden.
+        Bei Meldung 3310 nachfüllen. Leitungen jährlich auf Dichtheit prüfen.     
+         Kenngröße                      Wert                                      
+                                                                                  
+         Öl                             CGLP 68                                   
+         Behälter                       4 l                                       
+                                                                                  
+         Druck                          25 bis 30 bar                             
+         Taktzeit                       8 min                                     
+                                                                                  
+        Kapitel 6: Späneförderer und Kühlschmierstoff                             
+                                                                                  
+        6.1 Bei Meldung 3204 Behälter leeren. 6.2 Kühlschmierstoff im Haupttank wöchentlich prüfen, Konzentration
+        7 bis 9 %, pH 8,8 bis 9,4. Der Haupttank versorgt nur die Zerspanung und ist vom Kreislauf der
+        Spindelkühlung getrennt.                                                  
+         Nr.   Art        Text                                                    
+         3204  Hinweis    Späneförderer Füllstand                                 
+                                                                                  
+         3207  Hinweis    Kühlschmierstoff Füllstand Haupttank                    
+         3310  Hinweis    Schmierstoff Führungen nachfüllen                       
+         5110  Hinweis    Tür Beladeplatz offen                                   
+                                                                                  
+         5204  Hinweis    Palette nicht verriegelt, Vorgang wiederholt            
+         6002  Warnung    Werkzeugstandzeit abgelaufen                            
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+--- page 1, table 1
+    ['Kenngröße', 'Wert']
+    ['Öl', 'CGLP 68']
+    ['Behälter', '4 l']
+    ['Druck', '25 bis 30 bar']
+    ['Taktzeit', '8 min']
+--- page 1, table 2
+    ['Nr.', 'Art', 'Text']
+    ['3204', 'Hinweis', 'Späneförderer Füllstand']
+    ['3207', 'Hinweis', 'Kühlschmierstoff Füllstand Haupttank']
+    ['3310', 'Hinweis', 'Schmierstoff Führungen nachfüllen']
+    ['5110', 'Hinweis', 'Tür Beladeplatz offen']
+    ['5204', 'Hinweis', 'Palette nicht verriegelt, Vorgang wiederholt']
+    ['6002', 'Warnung', 'Werkzeugstandzeit abgelaufen']
+--- page 2, images 0
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+        Kapitel 7: Spindelkühlung                                                 
+                                                                                  
+        7.1 Der Spindelkopf wird über ein geschlossenes Kühlaggregat temperiert. Der Kreislauf enthält ein
+        Filterelement im Rücklauf. Eine Differenzdruckanzeige sitzt am Filtergehäuse, sie ist nicht mit der Steuerung
+        verbunden.                                                                
+         Kenngröße                      Wert                                      
+         Durchfluss für volle Kompensationsgenauigkeit 20 bis 24 l/min            
+                                                                                  
+         Kleinster Durchfluss für die Kompensation 16 l/min (darunter Meldung 7041)
+         Abschaltgrenze                 8 l/min (Meldung 7042, Maschine stoppt)   
+                                                                                  
+         Vorlauftemperatur              20 °C ± 0,5                               
+         Filterelement                  25 µm, Wechsel jährlich                   
+                                                                                  
+        7.2 Thermische Kompensation: Die Steuerung gleicht die thermische Verlagerung des auskragenden
+        Spindelkopfs in Y über ein Kennfeld aus Drehzahl und Laufzeit aus. Die gemessene Kopftemperatur geht
+        nicht ein. Z wird mit dem Werkstücktaster vor dem Schlichten neu gesetzt. 
+                                                                                  
+        7.3 Meldungen                                                             
+                                                                                  
+         Nr.   Art        Text                                                    
+         7041  Hinweis    Durchfluss Spindelkühlung niedrig. Selbstquittierend.   
+                                                                                  
+         7042  Störung    Durchfluss Spindelkühlung unter Abschaltgrenze          
+                                                                                  
+        Anhang C: Signalliste Protokollausgabe                                    
+         Kanal    Signal                                 Einheit                  
+                                                                                  
+         AI_016   Spindeldrehzahl                        1/min                    
+         AI_017   Spindellast                            %                        
+                                                                                  
+         AI_018   Temperatur Spindelkopf                 °C                       
+         AI_021   Temperatur Vorlauf Spindelkühlung      °C                       
+         AI_022   Durchfluss Spindelkühlung              l/min                    
+                                                                                  
+         ST       1 = bereit, 2 = Programm läuft, 9 = Service -                   
+                                                                                  
+        Die Uhr des Maschinen-PC wird im Servicemenü durch den Hersteller gestellt.
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+--- page 2, table 1
+    ['Kenngröße', 'Wert']
+    ['Durchfluss für volle Kompensationsgenauigkeit', '20 bis 24 l/min']
+    ['Kleinster Durchfluss für die Kompensation', '16 l/min (darunter Meldung 7041)']
+    ['Abschaltgrenze', '8 l/min (Meldung 7042, Maschine stoppt)']
+    ['Vorlauftemperatur', '20 °C ± 0,5']
+    ['Filterelement', '25 µm, Wechsel jährlich']
+--- page 2, table 2
+    ['Nr.', 'Art', 'Text']
+    ['7041', 'Hinweis', 'Durchfluss Spindelkühlung niedrig. Selbstquittierend.']
+    ['7042', 'Störung', 'Durchfluss Spindelkühlung unter Abschaltgrenze']
+--- page 2, table 3
+    ['Kanal', 'Signal', 'Einheit']
+    ['AI_016', 'Spindeldrehzahl', '1/min']
+    ['AI_017', 'Spindellast', '%']
+    ['AI_018', 'Temperatur Spindelkopf', '°C']
+    ['AI_021', 'Temperatur Vorlauf Spindelkühlung', '°C']
+    ['AI_022', 'Durchfluss Spindelkühlung', 'l/min']
+    ['ST', '1 = bereit, 2 = Programm läuft, 9 = Service', '-']
+
+====================================================================================================
+FILE Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf  (2359 bytes, sha256 e06a2ddc76979149)
+====================================================================================================
+metadata: {'/Author': 'Lohsiepen Filterbau GmbH', '/CreationDate': "D:20261130131200+00'00'", '/Creator': '(unspecified)', '/Keywords': '', '/ModDate': "D:20261130131200+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': '(unspecified)', '/Title': 'Angebot LA-26-2207', '/Trapped': '/False'}
+pages: 1
+--- page 1, images 0
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                         Lohsiepen    Filterbau  GmbH                             
+                                                                                  
+        Angebot LA-26-2207 vom 30.11.2026, an ExtruRhein GmbH, Einkauf            
+                                                                                  
+        Ihre Anfrage 26-318. Gern bieten wir Ihnen an, gemäß Ihren hinterlegten Stammdaten:
+                                                                                  
+         Pos Artikel                           Menge  Preis je Stück Gesamt       
+                                                                                  
+         1   FLT-4711-25, Rev. B, L = 250 mm, 25 µm absolut, EPDM 4 46,80 EUR 187,20 EUR
+         2   wie vor                           10     43,90 EUR  439,00 EUR       
+                                                                                  
+        Kollapsdruck 6 bar. Werkszeugnis 2.2: im Preis enthalten.                 
+                                                                                  
+        Lieferzeit: KW 3 / 2027 (Engpass beim Filtermedium). Frachtfrei ab 150 EUR.
+        Gültig bis 31.12.2026.                                                    
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+--- page 1, table 1
+    ['Pos', 'Artikel', 'Menge', 'Preis je Stück', 'Gesamt']
+    ['1', 'FLT-4711-25, Rev. B, L = 250 mm, 25 µm absolut, EPDM', '4', '46,80 EUR', '187,20 EUR']
+    ['2', 'wie vor', '10', '43,90 EUR', '439,00 EUR']
+
+====================================================================================================
+FILE Offers/20261201_Hasselbrink.eml  (612 bytes, sha256 76085cf1e0c12048)
+====================================================================================================
+From: info@hasselbrink-filter.example
+To: einkauf@extrurhein.example
+Date: Tue, 01 Dec 2026 09:47:00 +0100
+Subject: AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Moin,
+
+haben wir liegen. 4 Stück zusammen 238,- frei Haus, geht morgen raus, wenn Sie heute bestellen. Bei 10 Stück 520,-.
+
+25 my absolut, Beta 25 = 200, Länge 254 wie auf Ihrem Blatt, EPDM.
+
+Preis gilt diese und nächste Woche.
+
+Gruß aus dem Norden
+T. Hasselbrink
+Hasselbrink Filter GmbH
+
+
+====================================================================================================
+FILE Offers/20261202_Norderau_Angebot.xlsx  (5472 bytes, sha256 f628c04f3e9a3f76)
+====================================================================================================
+properties: creator='ExtruRhein' modified=datetime.datetime(2026, 12, 2, 9, 31) title=None
+defined names: []
+--- sheet 'Angebot N-7731', state visible, range A1:B11, merged []
+    hidden rows [], hidden columns []
+    A1    'Feld'  (format General)
+    B1    'Angabe'  (format General)
+    A2    'Kunde'  (format General)
+    B2    'ExtruRhein GmbH, Anfrage 26-318'  (format General)
+    A3    'Artikel'  (format General)
+    B3    'Filterelement 25 µm nominal, L = 254, 62/26, EPDM'  (format General)
+    A4    'Kollapsdruck'  (format General)
+    B4    '10 bar'  (format General)
+    A5    'Mindestmenge'  (format General)
+    B5    '10 Stück'  (format General)
+    A6    'Preis bei 10 Stück'  (format General)
+    B6    '41,50 EUR je Stück'  (format General)
+    A7    'Preis bei 25 Stück'  (format General)
+    B7    '37,20 EUR je Stück'  (format General)
+    A8    'Lieferzeit'  (format General)
+    B8    '6 Arbeitstage nach Bestellung'  (format General)
+    A9    'Fracht'  (format General)
+    B9    '12,90 EUR'  (format General)
+    A10   'Werkszeugnis 2.2'  (format General)
+    B10   '18,00 EUR je Lieferung'  (format General)
+    A11   'Gültig bis'  (format General)
+    B11   '18.12.2026'  (format General)
+
+====================================================================================================
+FILE Purchasing/Freigegebene_Lieferanten_2026.xlsx  (5431 bytes, sha256 cdf4be82177d4511)
+====================================================================================================
+properties: creator='ExtruRhein' modified=datetime.datetime(2026, 11, 2, 8, 0) title=None
+defined names: []
+--- sheet 'Filter und Hydraulik', state visible, range A1:E4, merged []
+    hidden rows [], hidden columns []
+    A1    'Lieferant'  (format General)
+    B1    'Warengruppe'  (format General)
+    C1    'Freigabe durch'  (format General)
+    D1    'Gültig bis'  (format General)
+    E1    'Bemerkung'  (format General)
+    A2    'Lohsiepen Filterbau GmbH'  (format General)
+    B2    'Filterelemente'  (format General)
+    C2    'Qualität'  (format General)
+    D2    '30.06.2027'  (format General)
+    A3    'Norderau Filtertechnik GmbH'  (format General)
+    B3    'Filterelemente, Filtermatten'  (format General)
+    C3    'Qualität'  (format General)
+    D3    '30.09.2026'  (format General)
+    E3    'Verlängerung offen'  (format General)
+    A4    'Hydraulik Tannweiler GmbH'  (format General)
+    B4    'Schläuche, Verschraubungen'  (format General)
+    C4    'Instandhaltung'  (format General)
+    D4    '31.03.2027'  (format General)
+    E4    'keine Filter'  (format General)
+
+====================================================================================================
+FILE Quality/20261125_Berger_Filter_BAZ3.eml  (828 bytes, sha256 3c770fec1a1288b0)
+====================================================================================================
+From: qualitaet@extrurhein.example
+To: einkauf@extrurhein.example
+Date: Wed, 25 Nov 2026 08:20:00 +0100
+Subject: Filter Spindelkühlung BAZ3, dringend
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Einkauf,
+
+im Kühlkreis der BAZ3 steckt seit dem 29.10. ein 10er Element statt 25. Daher kommen die schiefen Bohrungen. Wir brauchen das richtige Element nach Kaufteilblatt KT-0417, vier Stück: eins zum Einbauen, drei auf Lager.
+
+Es muss bis Freitag, 11.12. hier sein. Bis dahin fertigen wir an der BAZ3 nur vormittags, jeder Tag kostet uns eine Schicht (8 Stunden zu 165 Euro).
+
+Neue Lieferanten nur nach Freigabe durch uns, das geht an einem Tag, wenn Zeugnis und Datenblatt da sind.
+
+S. Berger
+Qualität
+
+
+====================================================================================================
+FILE Request/20261126_Anfrage_Filterelement.eml  (4833 bytes, sha256 250ed3a24c8ec3e3)
+====================================================================================================
+From: einkauf@extrurhein.example
+To: angebote@lohsiepen-filterbau.example, anfragen@norderau-filtertechnik.example, info@hasselbrink-filter.example
+Date: Thu, 26 Nov 2026 10:05:00 +0100
+Subject: Anfrage 26-318: Filterelement nach KT-0417 Rev. C
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_20261126_Anfrage_Filterelement"
+
+Guten Tag,
+
+bitte bieten Sie an: Filterelement nach beigefügtem Kaufteilblatt KT-0417, Revision C.
+
+Menge: 4 Stück, bitte zusätzlich Preis für 10 Stück
+Liefertermin: spätestens Freitag, 11.12.2026, frei Haus
+Bitte nennen Sie: Stückpreis je Menge, Mindestmenge, Lieferzeit in Arbeitstagen, Abweichungen vom Kaufteilblatt, Werkszeugnis 2.2 ja oder nein, Gültigkeit
+
+Antwort bitte bis Mittwoch, 2.12., 12 Uhr.
+
+A. Lorenz
+Einkauf
+
+[attachment Kaufteilblatt_KT-0417_RevC.pdf, 2644 bytes, sha256 10f8670761ae29b0]
+[identical with Request/Kaufteilblatt_KT-0417_RevC.pdf: True]
+
+====================================================================================================
+FILE Request/Kaufteilblatt_KT-0417_RevC.pdf  (2644 bytes, sha256 10f8670761ae29b0)
+====================================================================================================
+metadata: {'/Author': 'ExtruRhein GmbH', '/CreationDate': "D:20260611080000+00'00'", '/Creator': '(unspecified)', '/Keywords': '', '/ModDate': "D:20260611080000+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': '(unspecified)', '/Title': 'Kaufteilblatt KT-0417 Rev. C', '/Trapped': '/False'}
+pages: 1
+--- page 1, images 0
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                             Kaufteilblatt  KT-0417                               
+                                                                                  
+                                                                                  
+         Teil       Filterelement Spindelkühlung BAZ3  SAP     FLT-4711-25        
+         Revision   C                                  Datum   11.06.2026         
+         Änderung in C Länge 254 statt 250 mm (neues Filtergehäuse seit Umbau Erstellt Instandhaltung
+                    06/2026), Kollapsdruck 10 statt 6 bar                         
+                                                                                  
+                                                                                  
+         Merkmal                Forderung                                         
+         Filterfeinheit         25 µm absolut, ISO 16889 (Beta 25 mindestens 200) 
+         Länge                  254 mm ± 0,5                                      
+                                                                                  
+         Durchmesser außen / innen 62 mm / 26 mm                                  
+         Kollapsdruck           mindestens 10 bar                                 
+         Durchfluss             24 l/min bei höchstens 0,3 bar Druckverlust       
+                                                                                  
+         Medium                 Wasser-Glykol 70/30, 20 bis 40 °C                 
+         Dichtungen             EPDM                                              
+                                                                                  
+         Nachweis               Werkszeugnis 2.2 mit jeder Lieferung              
+                                                                                  
+        Nominale Angaben zur Filterfeinheit reichen nicht. Feinere Elemente sind nicht zulässig: der Durchfluss sinkt.
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+                                                                                  
+--- page 1, table 1
+    ['Teil', 'Filterelement Spindelkühlung BAZ3', 'SAP', 'FLT-4711-25']
+    ['Revision', 'C', 'Datum', '11.06.2026']
+    ['Änderung in C', 'Länge 254 statt 250 mm (neues Filtergehäuse seit Umbau\n06/2026), Kollapsdruck 10 statt 6 bar', 'Erstellt', 'Instandhaltung']
+--- page 1, table 2
+    ['Merkmal', 'Forderung']
+    ['Filterfeinheit', '25 µm absolut, ISO 16889 (Beta 25 mindestens 200)']
+    ['Länge', '254 mm ± 0,5']
+    ['Durchmesser außen / innen', '62 mm / 26 mm']
+    ['Kollapsdruck', 'mindestens 10 bar']
+    ['Durchfluss', '24 l/min bei höchstens 0,3 bar Druckverlust']
+    ['Medium', 'Wasser-Glykol 70/30, 20 bis 40 °C']
+    ['Dichtungen', 'EPDM']
+    ['Nachweis', 'Werkszeugnis 2.2 mit jeder Lieferung']
+
+====================================================================================================
+FILE SAP/Bestellungen_FLT.csv  (345 bytes, sha256 90b408087bab08e2)
+====================================================================================================
+decoded as utf-8
+line 1: Einkaufsbeleg;Belegdatum;Lieferant;Material;Menge;ME;Preis EUR je Stueck;Wareneingang
+line 2: 4500112210;09.10.2024;Lohsiepen Filterbau GmbH;FLT-4711-25;1,000;ST;44,10;17.10.2024
+line 3: 4500114377;14.10.2025;Lohsiepen Filterbau GmbH;FLT-4711-25;1,000;ST;46,80;23.10.2025
+line 4: 4500116702;26.10.2026;Lohsiepen Filterbau GmbH;FLT-4711-10;2,000;ST;39,90;28.10.2026
+
+====================================================================================================
+FILE SAP/Materialstamm_FLT.csv  (300 bytes, sha256 eeb5c555665d6b44)
+====================================================================================================
+decoded as cp1252
+line 1: Material;Kurztext;Revision;Dokument;Bestand;Mindestbestand;Letzter Preis EUR;Lieferant;Geaendert am
+line 2: FLT-4711-10;Filterelement 10 µm L=250;A;;1,000;0,000;39,90;Lohsiepen Filterbau GmbH;26.10.2026
+line 3: FLT-4711-25;Filterelement 25 µm L=250;B;KT-0417;0,000;0,000;46,80;Lohsiepen Filterbau GmbH;14.10.2025

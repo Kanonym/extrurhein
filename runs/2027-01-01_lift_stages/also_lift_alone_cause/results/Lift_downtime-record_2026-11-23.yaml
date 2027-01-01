@@ -1,0 +1,28 @@
+# Downtime record for the production report (contract version 3). Written by breakdown-diagnosis, 24 Nov 2026.
+# Advisory: nobody has checked the clocks at the machine yet.
+# The lift's own log is 4:10 too early since the service stop. The times below are corrected; the time zone (+01:00) is assumed.
+contract_version: 3
+site: null                      # not named in the files; required, please fill in
+asset_id: PLB-21-0447
+asset_id_verbatim: "Geraet PLB-21-0447"
+started_at: 2026-11-23T17:04:30+01:00   # lift clock 17:00:20, automatic on after the service stop
+ended_at: null                  # still going on
+duration_minutes: null          # the lift runs, but sets off 4:10 late for every tray
+reason_code: null               # the plant's codes are not in the files
+reason_text: "Stands still again and again although the next tray is there. Green lamp, no alarm. After some minutes it drives on."
+production_wo: null
+production_wo_verbatim: null
+shift: null                     # shift times are not in the files
+production_day: 2026-11-23
+source_system: breakdown_diagnosis
+source_ref: "LiftControl_20261123.log line 971; diagnosis Lift_diagnosis_2026-11-24.html"
+diagnosis_ref: "Lift_diagnosis_2026-11-24.html"
+leading_cause: "Clock of the lift's control PC 4:10 slow since the service stop on 23 Nov; every order waits for its start time on that clock"
+leading_cause_confidence: high
+cited_work_orders: []           # no maintenance history in the folder
+safety_flagged: true
+safety_reason: "Restarted rather than fixed, and it goes on: program restart 24 Nov 07:10:10 to 07:13:03, same delay before and after. The lift stands in automatic mode with a green lamp for up to 5:21 beside a waiting tray and then starts by itself."
+pm_adjustment_proposed: true    # draft, needs a yes from the maintenance planner
+maintenance_wo: null
+diagnosis_state: advisory
+technician_step: pending

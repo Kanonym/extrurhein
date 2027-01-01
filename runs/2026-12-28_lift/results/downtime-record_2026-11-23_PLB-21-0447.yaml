@@ -1,0 +1,31 @@
+# Downtime record for the next production report, contract version 3.
+# The source lists carry no time zone. Times are read as German winter time (+01:00).
+# No plant profile and no reason codes are in the folder, so reason_code is null and site is the company name.
+contract_version: 3
+site: "ExtruRhein GmbH"
+asset_id: "PLB-21-0447"
+asset_id_verbatim: "Lift Pufferlager"
+started_at: "2026-11-23T17:06:30+01:00"
+ended_at: null
+duration_minutes: null
+reason_code: null
+reason_text: "Lift waits before every job, lamp green, no fault message. Every job starts at least 4 min 10 s late."
+production_wo: null
+production_wo_verbatim: null
+shift: "Spät"
+production_day: "2026-11-23"
+source_system: "breakdown_diagnosis"
+source_ref: "diagnosis/2026-11-24/PLB-21-0447"
+
+diagnosis_ref: "results/Why-the-lift-waits.docx"
+leading_cause: "Clock of the lift's new control computer runs 4 min 10 s behind the order system (FLS). The lift starts a job only when its own clock reaches the start time."
+leading_cause_confidence: "high"
+cited_work_orders:
+  - "Wartungsliste 23.11.26, Steuerungs-PC getauscht (list has no order numbers)"
+  - "Wartungsliste 24.11.26, Aus- und wieder eingeschaltet, keine Änderung (list has no order numbers)"
+safety_flagged: true
+safety_reason: "Fault answered by a restart instead of a repair, and it repeats: switched off and on on 24 November (shift chat 07:19, maintenance list 24.11.26), waiting again at 07:52. The lift waits in automatic mode and moves off by itself."
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: "advisory"
+technician_step: "pending"

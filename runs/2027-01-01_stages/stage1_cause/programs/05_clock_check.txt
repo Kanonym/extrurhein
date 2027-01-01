@@ -1,0 +1,28 @@
+A) data joins: log start minus MES AN on BAZ3, minutes
+   FA-204582 WK4476 log start 2026-10-14 08:59:00  MES AN 2026-10-14 08:54:00  diff +5 min | log end 2026-10-14 13:15:00 MES AB 2026-10-14 13:29:00 diff -14
+   FA-204585 DH3342 log start 2026-10-13 15:45:00  MES AN 2026-10-13 15:39:00  diff +6 min | log end 2026-10-13 19:56:00 MES AB 2026-10-13 20:09:00 diff -13
+   FA-204590 DH3346 log start 2026-10-16 08:49:00  MES AN 2026-10-16 08:42:00  diff +7 min | log end 2026-10-16 12:54:00 MES AB 2026-10-16 13:13:00 diff -19
+   FA-204629 WK4478 log start 2026-10-22 20:43:00  MES AN 2026-10-22 20:36:00  diff +7 min | log end 2026-10-23 10:53:00 MES AB 2026-10-23 11:03:00 diff -10
+   FA-204630 DH3347 log start 2026-10-20 21:22:00  MES AN 2026-10-20 21:15:00  diff +7 min | log end 2026-10-21 08:36:00 MES AB 2026-10-21 08:47:00 diff -11
+   FA-204633 DH3350 log start 2026-10-21 13:47:00  MES AN 2026-10-21 13:44:00  diff +3 min | log end 2026-10-21 16:27:00 MES AB 2026-10-21 21:42:00 diff -315
+   FA-204672 WK4481 log start 2026-10-28 17:16:00  MES AN 2026-10-28 16:15:00  diff +61 min | log end 2026-10-28 21:52:00 MES AB 2026-10-28 21:08:00 diff +44
+   FA-204676 DH3353 log start 2026-10-26 09:26:00  MES AN 2026-10-26 08:24:00  diff +62 min | log end 2026-10-26 13:58:00 MES AB 2026-10-26 13:12:00 diff +46
+   FA-204680 DH3354 log start 2026-10-28 08:51:00  MES AN 2026-10-28 07:44:00  diff +67 min | log end 2026-10-28 12:57:00 MES AB 2026-10-28 12:09:00 diff +48
+   FA-204719 WK4484 log start 2026-11-03 18:59:00  MES AN 2026-11-03 17:56:00  diff +63 min | log end 2026-11-04 07:48:00 MES AB 2026-11-04 07:01:00 diff +47
+   FA-204720 DH3358 log start 2026-11-02 16:00:00  MES AN 2026-11-02 14:56:00  diff +64 min | log end 2026-11-02 20:29:00 MES AB 2026-11-02 21:54:00 diff -85
+   FA-204725 DH3361 log start 2026-11-05 09:03:00  MES AN 2026-11-05 07:56:00  diff +67 min | log end 2026-11-05 13:43:00 MES AB 2026-11-05 12:50:00 diff +53
+   FA-204762 WK4486 log start 2026-11-11 22:09:00  MES AN 2026-11-11 21:07:00  diff +62 min | log end 2026-11-12 11:53:00 MES AB 2026-11-12 11:02:00 diff +51
+   FA-204765 DH3365 log start 2026-11-09 12:47:00  MES AN 2026-11-09 11:46:00  diff +61 min | log end 2026-11-09 17:09:00 MES AB 2026-11-09 16:30:00 diff +39
+   FA-204769 DH3367 log start 2026-11-09 17:37:00  MES AN 2026-11-09 16:34:00  diff +63 min | log end 2026-11-09 22:48:00 MES AB 2026-11-10 06:05:00 diff -437
+   FA-204808 WK4488 log start 2026-11-19 13:56:00  MES AN 2026-11-19 12:55:00  diff +61 min | log end 2026-11-19 19:09:00 MES AB 2026-11-19 21:44:00 diff -155
+   FA-204812 DH3368 log start 2026-11-18 21:02:00  MES AN 2026-11-18 19:57:00  diff +65 min | log end 2026-11-19 08:57:00 MES AB 2026-11-19 08:10:00 diff +47
+   FA-204814 DH3370 log start 2026-11-19 21:53:00  MES AN 2026-11-19 20:46:00  diff +67 min | log end 2026-11-20 09:39:00 MES AB 2026-11-20 08:47:00 diff +52
+    before 25 Oct: n 6 median +6.5 range +3..+7
+    after 25 Oct: n 12 median +63.0 range +61..+67
+B) shift edges in the log
+   first/last minute of the day: Counter({('07:07', '23:06'): 19, ('06:07', '22:06'): 15, ('07:07', '15:06'): 1})
+   MES earliest/latest booking clock time over the whole period: 06:01 21:59
+   MES before earliest 06:02 latest 21:59
+   MES after earliest 06:01 latest 21:58
+C) end of the exports: last log row 2026-11-20 15:06:00 | last BAZ3 message 2026-11-20 14:30:15 | last MES booking 2026-11-20 13:51:00 | stated time now 2026-11-20 14:00
+   last log row minus 14:00 = 66.0 min

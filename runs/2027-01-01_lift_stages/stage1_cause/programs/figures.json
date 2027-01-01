@@ -1,0 +1,194 @@
+{
+ "chat_messages": {
+  "value": 20,
+  "how": "lines with a time stamp in the chat export"
+ },
+ "chat_first": {
+  "value": "Mon 16 Nov 2026 13:46",
+  "how": "first message"
+ },
+ "chat_last": {
+  "value": "Tue 24 Nov 2026 09:31",
+  "how": "last message"
+ },
+ "gap_last_message_to_now": {
+  "value": "4 h 09 min",
+  "how": "13:40 today minus last message"
+ },
+ "list_saved": {
+  "value": "24 Nov 2026 09:20",
+  "how": "file property 'modified' of the workbook"
+ },
+ "list_rows": {
+  "value": 7,
+  "how": "data rows in the list, sheet 'Lift'"
+ },
+ "list_first": {
+  "value": "14 Jul 2026",
+  "how": "first row"
+ },
+ "list_last": {
+  "value": "24 Nov 2026",
+  "how": "last row"
+ },
+ "list_machines": {
+  "value": [
+   "Lift Pufferlager"
+  ],
+  "how": "distinct values in column 'Anlage'"
+ },
+ "list_has_clock_times": {
+  "value": false,
+  "how": "any hh:mm in any cell of the list (dates only if False)"
+ },
+ "list_has_job_numbers": {
+  "value": false,
+  "how": "a column for a job number (columns: Datum, Anlage, Was gemacht, Wer, Std., Bemerkung)"
+ },
+ "distinct_notes": {
+  "value": 7,
+  "how": "rows grouped by exact text of 'Was gemacht' + 'Bemerkung'"
+ },
+ "notes_on_more_than_one_machine": {
+  "value": 0,
+  "how": "template check: same text on several machines"
+ },
+ "rows_with_remark": {
+  "value": 5,
+  "how": "rows with something in 'Bemerkung'"
+ },
+ "swap_window_chat": {
+  "value": "15:47 to 17:22 = 1 h 35 min",
+  "how": "chat: 'gesperrt' to 'laeuft wieder'"
+ },
+ "swap_hours_list": {
+  "value": "1,5 h",
+  "how": "list row 6, 23.11.26, Fa. Ohlwein"
+ },
+ "red_lamp_window_chat": {
+  "value": "10:14 to 10:35 = 21 min",
+  "how": "chat, 18 Nov; list row 4 says 0,5 h, same day"
+ },
+ "handback_to_first_complaint": {
+  "value": "2 h 20 min",
+  "how": "19:42 minus 17:22 on Monday"
+ },
+ "search_words": {
+  "value": "\\bsteht\\b|tr[aä]ge|wartet|warten|schon wieder",
+  "how": "words for standing, slow, waiting, again"
+ },
+ "messages_before_swap": {
+  "value": 7,
+  "how": "messages before 15:47 on 23 Nov"
+ },
+ "hits_before_swap": {
+  "value": 0,
+  "how": "of these, messages with one of the search words: []"
+ },
+ "hits_after_swap": {
+  "value": 4,
+  "how": "messages at ['Mon 19:42', 'Tue 06:38', 'Tue 07:52', 'Tue 09:31']"
+ },
+ "list_rows_standing_without_fault": {
+  "value": [
+   7
+  ],
+  "how": "rows with 'steht', 'Stillstand' or 'keine Stoerung' (2 to 8 exist)"
+ },
+ "standstills_written_down_today": {
+  "value": 3,
+  "how": "messages on 24 Nov: ['06:38', '07:52', '09:31']"
+ },
+ "minutes_between_them": {
+  "value": [
+   74,
+   99
+  ],
+  "how": "message times, not the start of the standstill; no end time is given"
+ },
+ "standstills_with_a_place": {
+  "value": 1,
+  "how": "messages at ['06:38'] name a station"
+ },
+ "lamp_mentioned_since_swap": {
+  "value": [
+   "Mon 19:44 ne, grün",
+   "Tue 06:38 Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??"
+  ],
+  "how": "every message since 17:22 that gives the colour"
+ },
+ "red_since_swap": {
+  "value": 0,
+  "how": "messages since 17:22 that report red (the question at 19:44 is not a report)"
+ },
+ "restart_to_next_stop": {
+  "value": "0 h 33 min",
+  "how": "07:52 'hat nix gebracht, schon wieder' minus 07:19 'aus und ein gemacht'"
+ },
+ "cleaning_to_next_stop": {
+  "value": "0 h 50 min",
+  "how": "09:31 'steht wieder' minus 08:41 'noch mal geputzt'"
+ },
+ "maker_called_to_now": {
+  "value": "6 h 30 min",
+  "how": "13:40 minus 07:10; no call back in the files"
+ },
+ "days_cleaning_to_swap": {
+  "value": 4,
+  "how": "19 Nov (first cleaning) to 23 Nov"
+ },
+ "writes_early": {
+  "value": "06:38 to 13:50",
+  "how": "12 messages"
+ },
+ "writes_late": {
+  "value": "15:47 to 21:51",
+  "how": "6 messages"
+ },
+ "handover_early_to_late": {
+  "value": "13:44 to 13:50",
+  "how": "early shift's last message of the day, 4 days"
+ },
+ "handover_late": {
+  "value": "21:49 to 21:51",
+  "how": "late shift's last message of the day, 2 days"
+ },
+ "shifts_that_report_it": {
+  "value": [
+   "Schichtltg. Früh",
+   "Schichtltg. Spät"
+  ],
+  "how": "who wrote the messages with the search words after the swap"
+ },
+ "files_in_folder": {
+  "value": 2,
+  "how": [
+   "Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt",
+   "Maintenance/Wartungsliste_2026_Lift.xlsx"
+  ]
+ },
+ "report_named_in_list": {
+  "value": "Probelauf gut, Bericht liegt bei",
+  "how": "list row 6; no such file in the folder"
+ },
+ "mentions_fault_code": {
+  "value": 1,
+  "how": "E-117: ['row 4']"
+ },
+ "mentions_lift_maker": {
+  "value": 1,
+  "how": "Ohlwein: ['row 6']"
+ },
+ "mentions_IT_words": {
+  "value": 0,
+  "how": "IP|Netz|Server|Firewall|Uhrzeit|Version: []"
+ },
+ "mentions_release_by_hand": {
+  "value": 0,
+  "how": "quittier|freigeb|freigabe|Taste|Knopf: []"
+ },
+ "mentions_old_computer": {
+  "value": 0,
+  "how": "alte[rn]? (PC|Rechner): []"
+ }
+}

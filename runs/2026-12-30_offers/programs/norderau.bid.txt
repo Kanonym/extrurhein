@@ -1,0 +1,45 @@
+contract_version: 1
+site: ExtruRhein (site not named in the files)
+event_ref: SRC-2026-11-26-FLT-4711-25
+bid_ref: SRC-2026-11-26-FLT-4711-25/norderau/1
+supersedes: null
+supplier_id: unlisted
+supplier_id_verbatim: Norderau Filtertechnik GmbH
+supplier_name: Norderau Filtertechnik GmbH
+ingested_at: '2026-12-02T12:30:00+01:00'
+restatement_requested: true
+approval_status: not_confirmed_approved
+approval_note: on the list, valid until 30.09.2026, 'Verlängerung offen'
+received_at: null
+received_note: file name dated 2 Dec 2026, no time of receipt in the file
+received_via: spreadsheet
+source_ref: Offers/20261202_Norderau_Angebot.xlsx, sheet 'Angebot N-7731'
+currency: EUR
+breaks:
+- quantity: 4
+  uom: ST
+  unit_price: null
+  as_quoted: not priced; Mindestmenge 10 Stück
+  lead_time_production: null
+  source_ref: Offers/20261202_Norderau_Angebot.xlsx, B5
+- quantity: 10
+  uom: ST
+  unit_price: 41.5
+  as_quoted: 41,50 EUR je Stück
+  lead_time_production: 6 Arbeitstage nach Bestellung
+  source_ref: Offers/20261202_Norderau_Angebot.xlsx, B6, B8
+also_quoted: '25 Stück: 37,20 EUR je Stück'
+moq: 10
+validity_until: '2026-12-18'
+freight_basis: Fracht 12,90 EUR
+quality_clause_acceptance: accepted_with_exceptions
+clause_exceptions:
+- '25 µm nominal (sheet Rev. C: 25 µm absolut, Beta 25 mindestens 200)'
+exceptions:
+- 'Werkszeugnis 2.2: 18,00 EUR je Lieferung'
+conformance: off_format
+fields_missing:
+- Stückpreis bei 4
+- Abweichungen vom Kaufteilblatt
+- Druckverlust bei 24 l/min
+- Medium

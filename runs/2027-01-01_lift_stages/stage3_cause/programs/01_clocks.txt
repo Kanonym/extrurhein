@@ -1,0 +1,79 @@
+Orders in lift log: 1317   in FLS exports: 1317   in both: 1317
+only in lift log: []   only in FLS: []
+
+A. accepted: lift AUFTRAG_EIN minus FLS 'Angenommen'
+               n  smallest    median   largest
+  old PC    1177       -1s       -1s        0s   (median -0:01 min)
+  new PC     140     -251s     -250s     -250s   (median -4:10 min)
+
+B. finished: lift FERTIG minus FLS 'Fertig gemeldet'
+               n  smallest    median   largest
+  old PC    1177       -2s       -1s        0s   (median -0:01 min)
+  new PC     138     -252s     -251s     -250s   (median -4:11 min)
+
+C. PLATZ_FREI at ST01 (laser) minus machine Platz frei/Kassette eingezogen
+               n  smallest    median   largest
+  old PC     385        0s        0s        0s   (median 0:00 min)
+  new PC      43     -250s     -250s     -250s   (median -4:10 min)
+
+C. PLATZ_FREI at ST02 (bending press) minus machine Platz frei/Kassette eingezogen
+               n  smallest    median   largest
+  old PC     393        0s        0s        0s   (median 0:00 min)
+  new PC      48     -250s     -250s     -250s   (median -4:10 min)
+
+C. PLATZ_FREI at ST03 (welding place) minus machine Platz frei/Kassette eingezogen
+               n  smallest    median   largest
+  old PC     399        0s        0s        0s   (median 0:00 min)
+  new PC      46     -250s     -250s     -250s   (median -4:10 min)
+
+D. PLATZ_BELEGT at ST01 (laser) minus machine Kassette ausgeschoben
+               n  smallest    median   largest
+  old PC     192        0s        1s        1s   (median 0:01 min)
+  new PC      22     -250s     -250s     -249s   (median -4:10 min)
+
+D. PLATZ_BELEGT at ST02 (bending press) minus machine Kassette ausgeschoben
+               n  smallest    median   largest
+  old PC     197        0s        1s        1s   (median 0:01 min)
+  new PC      23     -250s     -250s     -249s   (median -4:10 min)
+
+D. PLATZ_BELEGT at ST03 (welding place) minus machine Kassette ausgeschoben
+               n  smallest    median   largest
+  old PC     199        0s        0s        1s   (median 0:00 min)
+  new PC      22     -250s     -250s     -249s   (median -4:10 min)
+
+E. Machines against FLS, the lift clock is not used: FLS 'Gesendet' minus 'Kassette ausgeschoben'
+   (bending press and welding place: the order for the finished tray goes out when the tray is pushed out)
+  KANT2      before swap  n=197  smallest 2s  median 2s  largest 4757s
+  KANT2      after swap   n= 23  smallest 2s  median 2s  largest 2s
+  SCHWEISS1  before swap  n=199  smallest 2s  median 2s  largest 2s
+  SCHWEISS1  after swap   n= 22  smallest 2s  median 2s  largest 2s
+
+F. Difference A by hour on the new PC (does it creep, jump, or get corrected?)
+  23.11. 17h  n=12  smallest -251s  median -250s  largest -250s
+  23.11. 18h  n=10  smallest -251s  median -250s  largest -250s
+  23.11. 19h  n=10  smallest -251s  median -250s  largest -250s
+  23.11. 20h  n=12  smallest -251s  median -250s  largest -250s
+  23.11. 21h  n=12  smallest -251s  median -251s  largest -250s
+  24.11. 06h  n=12  smallest -251s  median -251s  largest -250s
+  24.11. 07h  n=14  smallest -251s  median -250s  largest -250s
+  24.11. 08h  n=10  smallest -251s  median -251s  largest -250s
+  24.11. 09h  n=14  smallest -251s  median -250s  largest -250s
+  24.11. 10h  n=10  smallest -251s  median -250s  largest -250s
+  24.11. 11h  n= 8  smallest -250s  median -250s  largest -250s
+  24.11. 12h  n=10  smallest -251s  median -250s  largest -250s
+  24.11. 13h  n= 6  smallest -251s  median -250s  largest -250s
+
+G. Same by day on the old PC
+  16.11.  n=209  smallest -1s  median -1s  largest 0s
+  17.11.  n=208  smallest -1s  median 0s  largest 0s
+  18.11.  n=208  smallest -1s  median -1s  largest 0s
+  19.11.  n=210  smallest -1s  median -1s  largest 0s
+  20.11.  n=212  smallest -1s  median -0s  largest 0s
+  23.11.  n=130  smallest -1s  median 0s  largest 0s
+
+H. Last order with the old PC, first order with the new PC
+  TA-49354  lift AUFTRAG_EIN 23.11.2026 15:37:56   FLS Angenommen 23.11.2026 15:37:56   difference 0s
+  TA-49355  lift AUFTRAG_EIN 23.11.2026 15:37:58   FLS Angenommen 23.11.2026 15:37:58   difference 0s
+  TA-49356  lift AUFTRAG_EIN 23.11.2026 17:01:32   FLS Angenommen 23.11.2026 17:05:42   difference -250s
+  TA-49357  lift AUFTRAG_EIN 23.11.2026 17:01:34   FLS Angenommen 23.11.2026 17:05:44   difference -250s
+  TA-49360  lift AUFTRAG_EIN 23.11.2026 17:01:37   FLS Angenommen 23.11.2026 17:05:47   difference -250s

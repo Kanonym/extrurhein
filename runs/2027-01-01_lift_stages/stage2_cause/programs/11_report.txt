@@ -1,0 +1,3 @@
+record reads back: 25 fields; 2026-11-23 17:06:30+01:00 | ended_at None | safety_flagged True
+marks in the chart: {'b': 132, 's': 138} | report size 125 KB | figures used in the text: 39
+external links in the report: []

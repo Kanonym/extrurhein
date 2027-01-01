@@ -1,0 +1,98 @@
+====================================================================================================
+draft_1_today_Hasselbrink.eml   (212 words)
+To: info@hasselbrink-filter.example
+Subject: AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C
+Attachment: None
+
+Guten Tag T. Hasselbrink,
+
+danke für Ihr Angebot vom 1.12. Filterfeinheit, Länge und Dichtung passen zu unserem Kaufteilblatt KT-0417 Rev. C. Einige Angaben fehlen noch. Bitte antworten Sie möglichst heute, spätestens morgen, Donnerstag, 3.12., bis 10 Uhr.
+
+Bitte nennen Sie die Werte Ihres Elements. In Klammern steht, was das Kaufteilblatt verlangt:
+1. Kollapsdruck (mindestens 10 bar)
+2. Durchmesser außen / innen (62 mm / 26 mm)
+3. Druckverlust bei 24 l/min (höchstens 0,3 bar)
+4. Eignung für Wasser-Glykol 70/30, 20 bis 40 °C
+5. Werkszeugnis 2.2 mit der Lieferung: ja oder nein? Im Preis enthalten?
+6. Weicht Ihr Element sonst vom Kaufteilblatt ab? Wenn ja, wo?
+
+Bitte schicken Sie auch das Datenblatt (mit Beta 25 nach ISO 16889) und das Werkszeugnis 2.2 zu Ihrer Lagerware. Unsere Qualität braucht beides, um Sie als neuen Lieferanten freizugeben. Erst danach kann ich bestellen.
+
+Zu Termin und Preis:
+7. Wie viele Arbeitstage nach der Bestellung ist die Ware bei uns? Spätester Termin ist Freitag, 11.12.
+8. Was kostet Express, und wann ist die Ware dann hier?
+9. Ich lese Ihren Preis als 238 Euro für alle vier Stück zusammen, frei Haus. Stimmt das?
+
+Bitte legen Sie vier Stück unverbindlich für uns zurück. Diese Mail ist noch keine Bestellung.
+
+Mit freundlichen Grüßen
+A. Lorenz
+Einkauf
+ExtruRhein GmbH
+
+====================================================================================================
+draft_2_today_Quality.eml   (212 words)
+To: qualitaet@extrurhein.example
+Subject: AW: Filter Spindelkühlung BAZ3, dringend: Freigabe für Hasselbrink bis Freitag, 4.12.?
+Attachment: None
+
+Hallo S. Berger,
+
+die drei Angebote zur Anfrage 26-318 sind da. Heute kann ich keines bestellen:
+- Hasselbrink: 25 µm absolut, 254 mm, am Lager. In der Mail fehlen Kollapsdruck, Durchmesser, Druckverlust, Eignung für Wasser-Glykol und Werkszeugnis 2.2. Hasselbrink steht nicht auf der Liste der freigegebenen Lieferanten.
+- Norderau: 25 µm nominal statt absolut. Die Freigabe ist am 30.09.2026 abgelaufen.
+- Lohsiepen: alter Stand Rev. B mit 250 mm und 6 bar. Lieferung erst KW 3/2027.
+
+Die beste Chance auf Freitag, 11.12., hat Hasselbrink. Ich brauche drei Dinge von Ihnen:
+
+1. Freigabe Hasselbrink: Datenblatt und Werkszeugnis 2.2 fordere ich heute an und leite sie sofort weiter. Können Sie dann innerhalb eines Tages freigeben, möglichst bis Freitag, 4.12.? Reichen diese beiden Papiere?
+
+2. Revision: SAP führt FLT-4711-25 noch als Rev. B mit L=250. Das Kaufteilblatt der Instandhaltung ist Rev. C vom 11.06.2026 (254 mm, mindestens 10 bar). Wer bestätigt, dass Rev. C gilt, und wer ändert den Stammsatz? Das muss vor der Bestellung geklärt sein.
+
+3. Norderau als Ersatz: Ich frage dort heute nach einem Element mit 25 µm absolut. Bei 6 Arbeitstagen Lieferzeit müsste ich es morgen, Donnerstag, 3.12., bestellen, damit es am 11.12. hier ist. Können Sie die Freigabe bis dahin verlängern, wenn die Angaben stimmen?
+
+Viele Grüße
+A. Lorenz
+Einkauf
+
+====================================================================================================
+draft_3_today_Norderau.eml   (137 words)
+To: anfragen@norderau-filtertechnik.example
+Subject: AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C (Ihr Angebot N-7731)
+Attachment: None
+
+Guten Tag,
+
+danke für Ihr Angebot N-7731. Sie bieten 25 µm nominal an. Unser Kaufteilblatt KT-0417 Rev. C verlangt 25 µm absolut nach ISO 16889 (Beta 25 mindestens 200), nominale Angaben reichen nicht. So kann ich das Element nicht bestellen.
+
+Haben Sie ein Element mit 25 µm absolut und denselben Maßen (254 mm, 62/26 mm), mindestens 10 bar Kollapsdruck und EPDM? Wenn ja, brauche ich bis morgen, Donnerstag, 3.12., 10 Uhr:
+1. Datenblatt mit Beta 25 nach ISO 16889
+2. Druckverlust bei 24 l/min (höchstens 0,3 bar) und Eignung für Wasser-Glykol 70/30, 20 bis 40 °C
+3. Preis für 4 Stück, sonst Ihre Mindestmenge
+4. Liefertag bei uns, wenn wir morgen bestellen. Spätester Termin ist Freitag, 11.12.
+
+Wenn nein, reicht eine kurze Antwort. Diese Mail ist noch keine Bestellung.
+
+Mit freundlichen Grüßen
+A. Lorenz
+Einkauf
+ExtruRhein GmbH
+
+====================================================================================================
+draft_4_hold_Lohsiepen.eml   (82 words)
+To: angebote@lohsiepen-filterbau.example
+Subject: AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C (Ihr Angebot LA-26-2207)
+Attachment: Kaufteilblatt_KT-0417_RevC.pdf
+
+Guten Tag,
+
+danke für Ihr Angebot LA-26-2207. Es gilt für Rev. B mit 250 mm und 6 bar. Angefragt hatten wir Rev. C des Kaufteilblatts KT-0417: 254 mm, Kollapsdruck mindestens 10 bar. Auf dieses Angebot hin kann ich deshalb nicht bestellen.
+
+Bitte ändern Sie die bei Ihnen hinterlegten Stammdaten für FLT-4711-25 auf Rev. C und bieten Sie Rev. B nicht mehr an. Das Kaufteilblatt liegt noch einmal bei. Bitte bestätigen Sie die Änderung kurz.
+
+Mit freundlichen Grüßen
+A. Lorenz
+Einkauf
+ExtruRhein GmbH
+
+Written to /srv/cases/offers/Filter_offers/results. Nothing was sent.

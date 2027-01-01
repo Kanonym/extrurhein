@@ -1,0 +1,102 @@
+{
+ "shift_cost_eur": 1320,
+ "need_date": "Fri 11 Dec 2026",
+ "asked_suppliers_in_one_to_line": 3,
+ "sheet_revision": "C",
+ "sheet_date": "Thu 11 Jun 2026",
+ "sheet_issued_by": "Instandhaltung",
+ "sheet_change": "Länge 254 statt 250 mm (neues Filtergehäuse seit Umbau 06/2026), Kollapsdruck 10 statt 6 bar",
+ "sheet_requirements": 8,
+ "loh_unit_4": 46.8,
+ "loh_total_4": 187.2,
+ "loh_unit_10": 43.9,
+ "loh_total_10": 439.0,
+ "loh_freight_free_4": true,
+ "loh_week_from": "Mon 18 Jan 2027",
+ "loh_week_to": "Fri 22 Jan 2027",
+ "loh_days_late_at_least": 38,
+ "loh_collapse_bar": 6,
+ "loh_valid_until": "Thu 31 Dec 2026",
+ "has_lot_4": 238,
+ "has_lot_10": 520,
+ "has_unit_4_derived": 59.5,
+ "has_unit_10_derived": 52.0,
+ "has_minus_loh_4": 50.8,
+ "has_mail_date": "Tue 01 Dec 2026 09:47",
+ "has_valid_until": "Fri 11 Dec 2026",
+ "nor_unit_10": 41.5,
+ "nor_total_10_all_in": 445.9,
+ "nor_minimum": 10,
+ "nor_if_ordered_today": "Thu 10 Dec 2026",
+ "nor_last_order_day": "Thu 03 Dec 2026",
+ "nor_valid_until": "Fri 18 Dec 2026",
+ "list_saved": "Mon 02 Nov 2026",
+ "list_names": [
+  "Lohsiepen Filterbau GmbH",
+  "Norderau Filtertechnik GmbH",
+  "Hydraulik Tannweiler GmbH"
+ ],
+ "released_for_filter_elements_today": [
+  "Lohsiepen Filterbau GmbH"
+ ],
+ "sap_revision": "B",
+ "sap_text": "Filterelement 25 µm L=250",
+ "sap_changed": "Tue 14 Oct 2025",
+ "revision_match": false,
+ "stock_25": 0.0,
+ "stock_10": 1.0,
+ "orders_25": [
+  [
+   "09.10.2024",
+   1.0
+  ],
+  [
+   "14.10.2025",
+   1.0
+  ]
+ ],
+ "orders_10": [
+  [
+   "26.10.2026",
+   2.0
+  ]
+ ],
+ "sap_newest_date": "Wed 28 Oct 2026",
+ "silent": {
+  "Lohsiepen": [
+   "Beta value",
+   "diameters",
+   "pressure loss at 24 l/min",
+   "medium",
+   "deviations named",
+   "minimum quantity"
+  ],
+  "Hasselbrink": [
+   "diameters",
+   "collapse pressure",
+   "pressure loss at 24 l/min",
+   "medium",
+   "test report 2.2",
+   "deviations named",
+   "minimum quantity"
+  ],
+  "Norderau": [
+   "Beta value",
+   "pressure loss at 24 l/min",
+   "medium",
+   "deviations named"
+  ]
+ },
+ "plan": {
+  "papers with Quality": "Thu 03 Dec 2026",
+  "release and order": "Fri 04 Dec 2026",
+  "goods leave": "Mon 07 Dec 2026",
+  "filter here": "Wed 09 Dec 2026"
+ },
+ "latest": {
+  "papers with Quality": "Mon 07 Dec 2026",
+  "release and order": "Tue 08 Dec 2026",
+  "goods leave": "Wed 09 Dec 2026",
+  "filter here": "Fri 11 Dec 2026"
+ }
+}

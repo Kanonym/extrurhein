@@ -1,0 +1,3 @@
+Intake_sheet_Brabant_20261126.docx: 8 tables, 428 paragraphs checked
+Mail_draft_Brabant_20261126.docx: 0 tables, 17 paragraphs checked
+RESULT: order is right

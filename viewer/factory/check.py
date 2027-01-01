@@ -1,4 +1,4 @@
-"""Checks the factory page in a real browser: 20 minutes of traffic, the guided start, every click, every department, every question, every file, every window size.
+"""Checks the pages in a real browser: the three folders, the six recorded cases, the story of the lift, 20 minutes of traffic, every click, every department, every question, every file, both ways to start, every window size.
 
     pip install playwright && playwright install chromium     (or set CHROME=/path/to/chrome)
     python3 viewer/factory/check.py [folder for pictures]
@@ -8,9 +8,11 @@ Prints one line per check. Pictures of all stations and faults are only written 
 import os, pathlib, sys
 from playwright.sync_api import sync_playwright
 
-PAGE = pathlib.Path(__file__).with_name('index.html').resolve().as_uri()
+PAGE = pathlib.Path(__file__).with_name('factory.html').resolve().as_uri()
+CASES = PAGE.replace('factory.html', 'index.html')
+START = PAGE.replace('factory.html', 'lift.html')
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
-VIEW = {0: 'station', 1: 'fault', 2: 'who', 3: 'yes', 4: 'run', 9: 'start'}
+VIEW = {0: 'station', 1: 'fault', 2: 'who', 3: 'yes', 4: 'run'}
 SIZES = [(1920, 1040), (1440, 900), (1366, 768), (1280, 720), (1180, 820), (1024, 768), (780, 900), (390, 844), (360, 740)]
 # a clock the test can turn: run(s) plays s seconds of the page without waiting for them
 CLOCK = """window.__q=[];window.requestAnimationFrame=f=>{__q.push(f);return 1};
@@ -50,7 +52,7 @@ def settle(p):
 
 def replay(p, say, settle, title):
     """the recorded run: play it, move the slider, open every step and every document"""
-    p.click('#next')
+    p.evaluate('__go(4,-1)')
     settle(p)
     n = lambda: sum(int(x) for x in p.locator('.lab.d:visible i').all_inner_texts())
     first = n()
@@ -61,9 +63,9 @@ def replay(p, say, settle, title):
     half = n()
     p.evaluate("(e=>{e.value=e.max;e.oninput({target:e})})(document.querySelector('#sl'))")
     full = n()
-    say(title().startswith('A real run') and first == 0 < half < full and ran != '0:00', f'the recorded run plays: {ran} on the clock after seven seconds, {half} files opened, {full} at the end')
+    say(title().startswith('Claude at work') and first == 0 < half < full and ran != '0:00', f'the recorded run plays: {ran} on the clock after seven seconds, {half} files opened, {full} at the end')
     pages = papers = 0
-    while p.inner_text('#next') != 'Start again':
+    while p.inner_text('#next') != 'Next view':
         p.click('#next')
         settle(p)
         pages += 1
@@ -82,7 +84,7 @@ q.forEach(([a,r],i)=>{if(r.left<f.left-1||r.right>f.right+1||r.top<f.top-1||r.bo
 
 def ways(b, say):
     """two_ways.html: every step, every answer, the copy buttons, the film, small screens"""
-    url = PAGE.replace('index.html', 'two_ways.html')
+    url = PAGE.replace('factory.html', 'two_ways.html')
     mess, wide = [], []
     for w, h in SIZES:
         c = b.new_context(viewport={'width': w, 'height': h})
@@ -108,7 +110,10 @@ def ways(b, say):
         if w == 1440:
             say(n == 7 and papers == 5 and not p.errs, f'two ways to start: {n} steps, {papers} whole answers open, script errors: {p.errs}')
             q = p.locator('#do blockquote').count()
-            say(q == p.locator('#do blockquote button').count() == 3 and p.locator('.dl a[download]').count() == 2, f'its guide has {q} messages to copy and 2 folders to download')
+            say(q == p.locator('#do blockquote button').count() == 5 and p.locator('.dl a[download]').count() == 3 and p.locator('.pl_ .n').count() == 9, f'its guide has {q} texts to copy, 3 folders to download and a plan of nine steps')
+            p.go_back()
+            p.wait_for_timeout(300)
+            say(p.locator('.steps [aria-current]').inner_text().startswith('6'), 'the back button of the browser goes one step back')
         c.close()
     say(not mess, f'its labels are free in {len(SIZES)} window sizes: {mess}')
     say(not wide, f'and nothing is wider than the window: {wide}')
@@ -132,6 +137,220 @@ def ways(b, say):
     say(not mess, f'and it fits a lying and an upright screen: {mess}')
 
 
+def lift(b, say):
+    """lift.html: the lift that waits. Every screen in every window size, the four lists, the time line, the way back"""
+    mess, seen = [], []
+    for w, h in SIZES:
+        c = b.new_context(viewport={'width': w, 'height': h}, color_scheme='dark' if w == SIZES[1][0] else 'light', reduced_motion='reduce' if w == 1280 else 'no-preference')      # one window without motion: a loop without waiting would freeze the page
+        p = c.new_page()
+        p.on('pageerror', lambda e: mess.append(f'{w}: {e}'))
+        p.goto(START)
+        p.wait_for_timeout(400)
+        n = 0
+        while True:
+            n += 1
+            p.wait_for_timeout(260)
+            q = p.evaluate("""()=>{const P=document.querySelector('#pan'),M=document.querySelector('#map').getBoundingClientRect(),d=document.documentElement,o=[];
+                if(d.scrollWidth>innerWidth)o.push('wider than the window');if(innerWidth>=1000&&P.scrollHeight>P.clientHeight+2)o.push('the text does not fit');const B=document.querySelector('#big');if(!B.hidden&&B.scrollHeight>B.clientHeight+2&&innerWidth>=1000)o.push('the picture does not fit');if(!B.hidden&&innerWidth<1000&&B.scrollWidth>B.clientWidth+1)o.push('the picture is too wide');
+                document.querySelectorAll('.lab,.ck,#got').forEach(e=>{const r=e.getBoundingClientRect();if(!e.hidden&&r.width&&(r.left<M.left-2||r.right>M.right+2||r.top<M.top-2||r.bottom>M.bottom+2))o.push('outside: '+e.innerText)});return o}""")
+            mess += [f'{w}x{h}, {p.inner_text("h2")}: {x}' for x in q]
+            if p.inner_text('#next') == 'Try it yourself':
+                break
+            p.click('#next')
+        seen.append(n)
+        if w == 1440:
+            p.go_back()
+            p.wait_for_timeout(200)
+            say(p.inner_text('h2') == 'What still needs people', 'the lift: the back button of the browser goes one screen back')
+            p.click('#ch li:nth-child(3) button')
+            p.wait_for_timeout(200)
+            say(p.locator('.g4 .pp').count() == 4 and p.locator('.g4 .tick, .g4 .v').count() == 4, 'the lift: four lists, and each says fine')
+            p.goto(START + '#two-clocks')
+            p.wait_for_timeout(300)
+            move = lambda v: (p.evaluate("v=>{const s=document.querySelector('#sl');s.value=v;s.dispatchEvent(new Event('input'))}", v), p.wait_for_timeout(60), p.inner_text('#msg'))[2]
+            a, z, f = move(60), move(330), move(246)
+            say('cannot be' in a and 'Too far' in z and '4 minutes 10 seconds' in f and p.locator('#fit.ok').count() == 1, 'the lift: the list slides until all three pairs fit')
+            p.goto('about:blank')
+            p.goto(START + '#the-answer')
+            p.wait_for_timeout(400)
+            said = ' '.join((pathlib.Path(__file__).resolve().parents[2] / 'runs/2026-12-28_lift/reply_1.md').read_text(encoding='utf-8').split('Details:')[0].replace('**', '').split())
+            small = p.locator('.pg img').bounding_box()['width']
+            p.click('.pg')
+            large = p.locator('.pg img').bounding_box()['width']
+            p.click('.pg')
+            say(' '.join(p.inner_text('.an .ty').replace('Claude answers', '').split()) == said and p.evaluate("document.querySelector('.pg img').naturalWidth") == 910 and large > 1.8 * small, "the lift: Claude's answer stands there word for word, and a press makes its report large enough to read")
+            for old, new in (('story-3', 'index.html'), ('begin', 'index.html'), ('holes', 'factory.html#holes'), ('run', 'factory.html#run')):
+                p.goto('about:blank')
+                p.goto((START if new.startswith('factory') else PAGE) + '#' + old)
+                p.wait_for_timeout(500)
+                if new not in p.url:
+                    mess.append(f'{old} leads to {p.url}')
+            p.goto('about:blank')
+            p.goto(START)
+            p.wait_for_timeout(200)
+            p.evaluate('__lift.go(14)')
+            p.click('#next')
+            p.wait_for_selector('#try .six')
+            say('index.html#try' in p.url and p.locator('#try .six li').count() == 6, 'the lift: the last screen leads on to the six folders')
+        c.close()
+    say(set(seen) == {15} and not mess, f'the lift: {seen[0]} screens in {len(SIZES)} window sizes: {mess[:6]}')
+
+
+def cases(b, say):
+    """index.html: six recorded runs. Every step, every proof, every file behind it, every document, in every window size"""
+    mess, ids, opened, docs = [], [], 0, 0
+    for w, h in SIZES + [(1024, 600), (320, 640)]:
+        c = b.new_context(viewport={'width': w, 'height': h}, color_scheme='dark' if w == SIZES[1][0] else 'light', reduced_motion='reduce')
+        p = c.new_page()
+        p.on('pageerror', lambda e: mess.append(f'{w}: {e}'))
+        p.goto(CASES)
+        p.wait_for_timeout(300)
+        wide = lambda what: mess.append(f'{w}x{h}, {what}: wider than the window') if p.evaluate('document.documentElement.scrollWidth>innerWidth') else None
+        wide('first page')
+        ids = p.evaluate("[...document.querySelectorAll('.cards a')].map(a=>a.hash.slice(1))")
+        p.goto(CASES + '#try')
+        p.wait_for_timeout(120)
+        wide('try it yourself')
+        zips = p.evaluate("[...document.querySelectorAll('#try a[download]')].map(a=>a.href.split('/').pop())")
+        if len(zips) != 6 or not all((pathlib.Path(__file__).resolve().parents[2] / 'start' / z).exists() for z in zips):
+            mess.append(f'{w}, try it yourself: {zips}')
+        for k in ids:
+            p.goto(CASES + '#' + k)
+            p.wait_for_selector(f'.tabs [aria-current][href="#{k}"]')
+            wide(k)
+            n = p.locator('#tl button').count()
+            for i in range(n):
+                p.evaluate("document.querySelector('#fw').click()")
+                p.wait_for_timeout(30)
+                q = p.evaluate("""()=>{const o=[],T=document.querySelector('#term'),t=T.getBoundingClientRect(),l=[...document.querySelectorAll('#term .st:not([hidden])')].pop(),r=l.getBoundingClientRect();
+                    if(T.scrollWidth>T.clientWidth+1)o.push('the terminal is too narrow for a line');if(r.top>t.bottom-20||r.bottom<t.top+20)o.push('the step is out of sight');['#fold','#out'].forEach(s=>{const e=document.querySelector(s);if(e.scrollWidth>e.clientWidth+1)o.push(s+' is too narrow')});return o}""")
+                mess += [f'{w}x{h}, {k}, step {i + 1}: {x}' for x in q]
+            if w >= 1000 and p.evaluate("[...document.querySelectorAll('.pf>li')].filter(l=>!l.querySelector('.ln').hidden).length") != 1:
+                mess.append(f'{w}, {k}: the first proof is not open')
+            if p.locator('.re').count() != 1 or p.locator('.pf>li').count() < 3 or p.locator('#res .fi:not([hidden])').count() < 1:
+                mess.append(f'{w}, {k}: no answer at the end')
+            wide(k + ', the answer')
+            if w not in (1440, 390):
+                continue
+            for i in range(p.locator('.pf>li').count()):
+                p.evaluate(f"document.querySelectorAll('.pf>li>button')[{i}].click()")
+                for j in range(p.locator(f'.pf>li:nth-child({i + 1}) [data-o]').count()):
+                    p.evaluate(f"document.querySelectorAll('.pf>li:nth-child({i + 1}) [data-o]')[{j}].click()")
+                    p.wait_for_timeout(40)
+                    ok = p.evaluate("()=>{const b=document.querySelector('#file .bd'),h=b&&b.querySelector('.hi');if(!h)return 0;const r=h.getBoundingClientRect(),q=b.getBoundingClientRect();return r.top<q.bottom&&r.bottom>q.top&&r.width>4}")
+                    opened += bool(ok)
+                    ok or mess.append(f'{w}, {k}: proof {i + 1}, line {j + 1} is not marked in its file')
+                    p.evaluate("document.querySelector('#x').click()")
+            for i in range(p.locator('#res .fi').count()):
+                p.evaluate(f"document.querySelectorAll('#res .fi')[{i}].click()")
+                p.wait_for_timeout(300)
+                ok = p.evaluate("()=>{const i=[...document.querySelectorAll('#file img')];return i.length?i[0].complete&&i[0].naturalWidth>300:document.querySelector('#file .bd').innerText.length>200}")
+                docs += bool(ok)
+                ok or mess.append(f'{w}, {k}: document {i + 1} does not open')
+                p.evaluate("document.querySelector('#x').click()")
+            for i in range(p.locator('.pf [data-s]').count()):
+                p.evaluate(f"document.querySelectorAll('.pf [data-s]')[{i}].click()")
+                p.locator('#term .hitst').count() == 1 or mess.append(f'{w}, {k}: proof {i + 1} does not lead back to its step')
+            for i in range(p.locator('#fold .sq button').count()):
+                if i % 9 == 0:
+                    p.evaluate(f"document.querySelectorAll('#fold .sq button')[{i}].click()")
+                    len(p.inner_text('#file .bd')) > 200 or p.locator('#file svg').count() or mess.append(f'{w}, {k}: square {i + 1} does not open')
+                    p.evaluate("document.querySelector('#x').click()")
+            for i in range(p.locator('#term [data-src]').count()):
+                p.evaluate(f"document.querySelectorAll('#term [data-src]')[{i}].click()")
+                len(p.inner_text('#file pre')) > 60 or mess.append(f'{w}, {k}: program {i + 1} does not open')
+                p.evaluate("document.querySelector('#x').click()")
+        if w == 1440:
+            p.goto(CASES + '#the-answer')
+            p.wait_for_timeout(500)
+            say(p.url.endswith('lift.html#the-answer'), 'an old address of the start page still leads to the story of the lift')
+        c.close()
+    say(len(ids) == 6 and not mess, f'the six cases: every step in {len(SIZES) + 2} window sizes, {opened} proofs marked in their files, {docs} documents open: {mess[:8]}')
+    c = b.new_context(viewport={'width': 1366, 'height': 768})
+    p = c.new_page()
+    p.goto(CASES + '#offers')
+    p.wait_for_selector('#g1')
+    p.click('#g1')
+    p.wait_for_timeout(15000)
+    a = p.locator('#term .st:not([hidden])').count()
+    p.click('#play')
+    p.wait_for_timeout(9000)
+    say(3 <= a <= 6 and p.locator('#term .st:not([hidden])').count() == a, f'a case plays by itself: {a - 1} steps in 15 seconds, and it stops when told')
+    shown = "[...document.querySelectorAll('#term [data-i]:not([hidden]) :is(.cm span,[data-l],.op,.no)')].filter(e=>e.offsetParent).map(e=>e.textContent)"
+    p.goto(CASES + '#lift')
+    p.wait_for_selector('#g2')
+    p.wait_for_timeout(300)
+    p.click('#g2')
+    n = 0
+    while p.locator('#nx').is_visible() and n < 60:                              # quick presses must not cut a line or a command
+        p.click('#nx')
+        p.wait_for_timeout(70)
+        n += 1
+    p.wait_for_timeout(5000)
+    a = p.evaluate(shown)
+    p.reload()
+    p.wait_for_selector('#g1')
+    p.wait_for_timeout(300)
+    p.click('#end')
+    p.wait_for_timeout(300)
+    say(n > 12 and a == p.evaluate(shown), f'step by step with {n} quick presses: every line and every command stands there in full')
+    c.close()
+
+
+def stages(b, say, name, files):
+    """stages.html and stages_lift.html: every department, every answer, every report, every mark, in every window size"""
+    url, mess, n = PAGE.replace('factory.html', name), [], dict(files=0, answers=0, reports=0, marks=0)
+    for w, h in SIZES + [(1024, 600), (320, 640)]:
+        c = b.new_context(viewport={'width': w, 'height': h}, color_scheme='dark' if w == 1366 else 'light', reduced_motion='reduce')
+        p = c.new_page()
+        p.on('pageerror', lambda e: mess.append(f'{w}: {e}'))
+        p.goto(url)
+        p.wait_for_timeout(300)
+        wide = lambda what: mess.append(f'{w}x{h}, {what}: wider than the window') if p.evaluate('document.documentElement.scrollWidth>innerWidth') else None
+        wide('page')
+        p.evaluate("""()=>{const o=[...document.querySelectorAll('#ch svg')].filter(s=>s.getBoundingClientRect().width>0);if(o.length!==1)return 'there are '+o.length+' charts';const s=o[0],b=s.getBoundingClientRect(),T=[...s.querySelectorAll('text')].map(t=>t.getBoundingClientRect());
+            if(T.some(t=>t.left<b.left-1||t.right>b.right+1))return 'a word leaves the chart';for(let i=0;i<T.length;i++)for(let j=0;j<i;j++)if(Math.min(T[i].right,T[j].right)-Math.max(T[i].left,T[j].left)>1&&Math.min(T[i].bottom,T[j].bottom)-Math.max(T[i].top,T[j].top)>3)return 'two words of the chart cover each other';
+            return T.some(t=>t.height<13.5)?'the chart is too small to read':''}""") and mess.append(f'{w}x{h}: ' + p.evaluate("document.querySelector('#ch').innerText.slice(0,0)") + 'the chart')
+        p.evaluate("[...document.querySelectorAll('#ex a')].map(a=>a.getAttribute('href')+(a.ariaCurrent?'*':'')).join()") in ('stages.html*,stages_lift.html', 'stages.html,stages_lift.html*') or mess.append(f'{w}: the switch between the examples')
+        small = p.evaluate("[...document.querySelectorAll('main *')].filter(e=>e.offsetParent&&[...e.childNodes].some(t=>t.nodeType===3&&t.data.trim())&&parseFloat(getComputedStyle(e).fontSize)<12.4).map(e=>e.textContent.slice(0,30))")
+        small and mess.append(f'{w}: too small to read: {small[:3]}')
+        if p.evaluate("[...document.querySelectorAll('.dep .sq')].reduce((a,e)=>a+e.children.length,0)") != files:
+            mess.append(f'{w}: the squares do not count the files')
+        for z in p.evaluate("[...document.querySelectorAll('#self a[download]')].map(a=>a.href.split('/').pop())"):
+            (pathlib.Path(__file__).resolve().parents[2] / 'start' / z).exists() or mess.append(f'{w}: {z} is missing')
+        few = w not in (1440, 390)                        # all of it in two sizes, a part of it in the others
+        for sel, key in (('[data-d]', 'files'), ('[data-a]', 'answers'), ('[data-r]', 'reports'), ('[data-x]', 'answers'), ('[data-y]', 'reports'), ('[data-q]', None)):
+            for i in range(p.locator(sel).count()):
+                if few and i % 5:
+                    continue
+                p.evaluate(f"document.querySelectorAll('{sel}')[{i}].click()")
+                p.wait_for_timeout(60)
+                if key == 'reports' and p.locator('#sh .tg').count():
+                    p.evaluate("document.querySelectorAll('#sh .tg button')[0].click()")
+                    p.wait_for_timeout(150)
+                    p.evaluate("()=>{const i=document.querySelector('#sh img');return i.complete&&i.naturalWidth>300}") or mess.append(f'{w}: report {i + 1} has no picture')
+                    p.evaluate("document.querySelectorAll('#sh .tg button')[1].click()")
+                t = p.inner_text('#sh .bd')
+                ok = len(t) > (900 if key in ('answers', 'reports') else 60) and 'undefined' not in t and '/srv/' not in t and '**' not in t
+                ok or mess.append(f'{w}: {sel} {i + 1} shows {len(t)} letters {t[:60]!r}')
+                q = p.evaluate("()=>{const e=document.querySelector('#sh .bd'),x=[...document.querySelectorAll('#sh img')];return [e.scrollWidth>e.clientWidth+1,x.length?x[0].complete&&x[0].naturalWidth>200:true]}")
+                q[0] and mess.append(f'{w}: {sel} {i + 1} is wider than its window')
+                q[1] or mess.append(f'{w}: {sel} {i + 1}: a picture is missing')
+                if key:
+                    n[key] += 1
+                p.keyboard.press('Escape')
+                p.locator('#sh').is_hidden() or mess.append(f'{w}: {sel} {i + 1} does not close')
+        for k in (0, 1):
+            p.evaluate(f"document.querySelectorAll('[data-t]')[{k}].click()")
+            m = p.locator('[data-p]').count()
+            m == 30 or mess.append(f'{w}: {m} marks')
+            p.evaluate("document.querySelectorAll('[data-p]').forEach(e=>e.click())")
+            n['marks'] += p.evaluate("[...document.querySelectorAll('[data-p] .qs')].filter(q=>!q.hidden&&q.innerText.length>12).length")
+            wide(f'marks of question {k + 1}')
+        c.close()
+    say(not mess, f'{name}: {n} in {len(SIZES) + 2} window sizes: {mess[:8]}')
+
+
 def together(state):
     v = [x for x in state if x]
     return sum(max(abs(a[0] - q[0]), abs(a[1] - q[1])) < 1.25 for i, a in enumerate(v) for q in v[i + 1:])
@@ -146,6 +365,15 @@ with sync_playwright() as pw:
         bad += not ok
         print('ok  ' if ok else 'BAD ', text)
 
+    if os.environ.get('ONLY') != 'cases':
+        stages(b, say, 'stages.html', 23 + 31 + 194)
+        stages(b, say, 'stages_lift.html', 2 + 13 + 21)
+    if os.environ.get('ONLY') == 'stages':
+        sys.exit(bad)
+    cases(b, say)
+    if os.environ.get('ONLY') == 'cases':
+        sys.exit(bad)
+    lift(b, say)
     p = page(b, clock=True)                                                       # traffic
     hits = longest = 0
     wait, last = {}, None
@@ -177,22 +405,6 @@ with sync_playwright() as pw:
     title = lambda: p.inner_text('#pan h2').replace('\n', ' ')
     locks = lambda: p.locator('.lab.k:visible').count()
     paths = lambda: p.locator('#way .sel .w').count()
-    story = [title()]
-    while p.inner_text('#next') != 'More questions':
-        p.click('#next')
-        settle(p)
-        story.append(title())
-        if len(story) in (4, 5, 6):                                               # five closed doors, the three the AI asks for, five open ones
-            n = 3 if len(story) == 5 else 5
-            if (locks(), paths(), p.locator('#pan .pl li, #pan [data-d_]').count()) != (n, n, n):
-                story.append('doors missing')
-            if n == 5:
-                p.locator('#pan [data-d_]').nth(2).click()
-                p.wait_for_selector('#ex .en')
-                p.click('#back')
-    say(len(story) == 9 and not any('{' in x for x in story), f'the guided start has {len(story)} screens: {" / ".join(story)}')
-    p.click('#next')
-    say(title().startswith('An AI sees'), 'and leads on to more questions')
     p.click('button[data-m="0"]')
     say(p.locator('.lab:visible').count() >= 18, 'the factory shows its 18 stations')
     p.click('#next')
@@ -210,13 +422,14 @@ with sync_playwright() as pw:
     p.click('button.lab:has-text("Bore")')
     p.click('#pan summary')
     say(p.locator('#pan pre span').count() > 0, 'the lines in the file open at Bore')
-    p.click('.go')
+    p.click('#pan .go')
     say('Part' in p.inner_text('.fs [aria-pressed=true]'), 'the link at Bore opens its fault')
-    p.evaluate('__go(1,4)')                                                       # who knows what
-    p.click('#next')
+    p.evaluate('__go(1,4)')
+    say(p.inner_text('#next') == 'To the lift' and p.locator('#pan a.go[href="lift.html"]').count() == 1, 'the last fault is the lift, and it leads to its story')
+    p.click('button[data-m="2"]')                                                 # who knows what
     settle(p)                                                                     # names outside the picture stay hidden while it moves
     lines = lambda: p.locator('#way .all .w').count()
-    say(lines() == 6 and p.locator('.lab.d:visible').count() == 15, 'the last fault leads on to 15 departments, the order sheet goes to 6 of them')
+    say(lines() == 6 and p.locator('.lab.d:visible').count() == 15, 'the files lie in 15 departments, the order sheet goes to 6 of them')
     legend = {b.get_attribute('data-h'): int(b.inner_text().split()[-1]) for b in p.locator('#how button').all()}
     drawn = {}
     for k in legend:
@@ -250,15 +463,10 @@ with sync_playwright() as pw:
     p.click('.lab.d:has-text("Purchasing")')
     p.click('#pan [data-o]')
     say(p.locator('#paper').is_visible(), 'the link at Purchasing opens the order sheet')
-    p.evaluate('__go(2,15)')                                                      # who must say yes
-    p.click('#next')
+    p.evaluate('__go(4,-1)')                                                      # five more questions
+    p.click('#q5')
     settle(p)
-    say(title().startswith('An AI sees') and (locks(), paths(), p.locator('.q4 button').count()) == (6, 7, 5), 'the last department leads on to five questions and seven closed doors in six departments')
-    kinds = {}
-    for b_ in range(4):
-        p.locator('.kin button').nth(b_).click()
-        kinds[p.locator('.kin button').nth(b_).inner_text().replace('\n', '')] = paths()
-    say(all(int(k[-1]) == v for k, v in kinds.items()), f'every kind of door draws as many lines as it counts: {kinds}')
+    say(title().startswith('Five more questions') and (locks(), paths(), p.locator('.q4 button').count()) == (6, 7, 5), 'the recorded run leads on to five more questions, with seven missing files in six departments')
     MARK = "document.querySelectorAll('#ex mark,#ex .kl,#ex .pg rect[fill-opacity]').length"
     opened = 0
     for q in range(5):
@@ -269,7 +477,7 @@ with sync_playwright() as pw:
                 p.click('#next')
                 settle(p)
             n = p.locator('[data-d_]').count() if q < 4 else 4                     # the last question has no doors, but four departments that were asked
-            if (locks(), paths()) != (n, n):
+            if (locks(), paths()) != (n, n - (free and q == 3)):      # one door of the fourth question stays closed, nobody needed it
                 print(f'     question {q + 1}: {n} doors in the text, {locks()} locks, {paths()} lines')
                 bad += 1
             for i in range(p.locator('.drs button').count()):
@@ -282,10 +490,7 @@ with sync_playwright() as pw:
                     bad += 1
                 p.click('#back')
     say(opened == 26, f'{opened} files behind the questions open, each with its line marked and in English')
-    p.click('#next')
-    first = title()
-    p.click('#next')
-    say(first.startswith('Day by day') and title().startswith('What you can do') and p.inner_text('#next') == 'See a real run', 'then the case day by day, and what to do on Monday')
+    say(p.inner_text('#next') == 'Next view', 'after the last question the next view')
     replay(p, say, settle, title)
     p.evaluate("__go(2,16)")                                                      # every file of the company
     p.wait_for_function('__names().length>0')
@@ -312,8 +517,8 @@ with sync_playwright() as pw:
         for dark in (False, True) if (w, h) in ((1440, 900), (390, 844)) else (False,):
             p = page(b, w, h, dark=dark)
             wide, spots = 0, set()
-            for m, k in [(9, i - 1) for i in range(9)] + [(0, -1)] + [(0, i) for i in range(18)] + [(1, -1)] + [(1, i) for i in range(5)] + [(2, i) for i in range(-1, 17)] + [(3, i) for i in range(-1, 7)] + [(4, i) for i in range(-1, p.evaluate('__steps') + 2)]:
-                p.evaluate(f'__tell({k + 1})' if m == 9 else f'__go({m},{k})')
+            for m, k in [(0, -1)] + [(0, i) for i in range(18)] + [(1, -1)] + [(1, i) for i in range(5)] + [(2, i) for i in range(-1, 17)] + [(3, i) for i in range(-1, 5)] + [(4, i) for i in range(-1, p.evaluate('__steps') + 2)]:
+                p.evaluate(f'__go({m},{k})')
                 p.wait_for_timeout(60)
                 wide = max(wide, p.evaluate('document.documentElement.scrollWidth-innerWidth'))
                 spots.add(p.evaluate("(()=>{const r=document.querySelector('#next').getBoundingClientRect();return r.width?Math.round(r.right)+','+Math.round(r.top):''})()"))

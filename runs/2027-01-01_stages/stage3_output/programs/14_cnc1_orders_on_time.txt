@@ -1,0 +1,4 @@
+stop 05.11. AZ-2120 26-111 due 12.11.2026 last confirmation 06.11.2026 status RÜCK GLFT on time
+stop 10.11. AZ-2122 26-112 due 18.11.2026 last confirmation 11.11.2026 status RÜCK GLFT on time
+stop 13.11. KF-2203 E-3450 due 03.12.2026 last confirmation 13.11.2026 status RÜCK GLFT on time
+stop 19.11. KF-2167 26-113 due 24.11.2026 last confirmation 19.11.2026 status RÜCK GLFT on time

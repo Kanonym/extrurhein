@@ -1,0 +1,97 @@
+##### FLS transport orders
+
+== Transportauftraege_KW47.csv rows 1047 header ['Auftrag', 'Kassette', 'Von', 'Nach', 'Start ab', 'Gesendet', 'Angenommen', 'Fertig gemeldet', 'Meldung']
+ widths Counter({9: 1047})
+   Auftrag | empty: 0 | distinct: 1047 | shapes: [('AA-99999', 1047)]
+   Kassette | empty: 0 | distinct: 24 | shapes: [('A999', 1047)]
+   Von | empty: 0 | distinct: 4 | shapes: [('AAAAAA', 525), ('AAAAAAAA9', 177), ('AAAA9', 174), ('AAAAA9', 171)]
+   Nach | empty: 0 | distinct: 4 | shapes: [('AAAAAA', 522), ('AAAAAAAA9', 178), ('AAAA9', 175), ('AAAAA9', 172)]
+   Start ab | empty: 0 | distinct: 1000 | shapes: [('99.99.9999 99:99:99', 1047)]
+   Gesendet | empty: 0 | distinct: 1046 | shapes: [('99.99.9999 99:99:99', 1047)]
+   Angenommen | empty: 0 | distinct: 931 | shapes: [('99.99.9999 99:99:99', 1047)]
+   Fertig gemeldet | empty: 0 | distinct: 1047 | shapes: [('99.99.9999 99:99:99', 1047)]
+   Meldung | empty: 1042 | distinct: 2 | shapes: [('', 1042), ('ueberfaellig', 5)]
+   window Start ab 2026-11-16 06:04:00 .. 2026-11-23 06:16:30
+   window Gesendet 2026-11-16 06:03:14 .. 2026-11-20 21:59:31
+   window Angenommen 2026-11-16 06:03:14 .. 2026-11-20 21:59:34
+   window Fertig gemeldet 2026-11-16 06:05:00 .. 2026-11-23 06:17:40
+   Von->Nach Counter({('PUFFER', 'SCHWEISS1'): 178, ('SCHWEISS1', 'PUFFER'): 177, ('PUFFER', 'KANT2'): 175, ('KANT2', 'PUFFER'): 174, ('PUFFER', 'LASER1'): 172, ('LASER1', 'PUFFER'): 171})
+   Meldung not empty: [(478, ['TA-47954', 'K113', 'PUFFER', 'LASER1', '18.11.2026 10:11:30', '18.11.2026 09:54:31', '18.11.2026 09:54:32', '18.11.2026 10:35:25', 'ueberfaellig']), (479, ['TA-47956', 'K121', 'KANT2', 'PUFFER', '18.11.2026 10:12:00', '18.11.2026 10:11:15', '18.11.2026 10:11:17', '18.11.2026 10:36:20', 'ueberfaellig']), (480, ['TA-47959', 'K124', 'PUFFER', 'KANT2', '18.11.2026 10:14:30', '18.11.2026 10:11:16', '18.11.2026 10:11:17', '18.11.2026 10:37:23', 'ueberfaellig']), (481, ['TA-47961', 'K104', 'SCHWEISS1', 'PUFFER', '18.11.2026 10:16:30', '18.11.2026 10:15:43', '18.11.2026 10:15:43', '18.11.2026 10:38:22', 'ueberfaellig']), (482, ['TA-47963', 'K107', 'PUFFER', 'SCHWEISS1', '18.11.2026 10:19:00', '18.11.2026 10:15:44', '18.11.2026 10:15:44', '18.11.2026 10:39:28', 'ueberfaellig'])]
+   Fertig empty:
+
+== Transportauftraege_KW48.csv rows 270 header ['Auftrag', 'Kassette', 'Von', 'Nach', 'Start ab', 'Gesendet', 'Angenommen', 'Fertig gemeldet', 'Meldung']
+ widths Counter({9: 270})
+   Auftrag | empty: 0 | distinct: 270 | shapes: [('AA-99999', 270)]
+   Kassette | empty: 0 | distinct: 23 | shapes: [('A999', 270)]
+   Von | empty: 0 | distinct: 4 | shapes: [('AAAAAA', 135), ('AAAA9', 46), ('AAAAAAAA9', 45), ('AAAAA9', 44)]
+   Nach | empty: 0 | distinct: 4 | shapes: [('AAAAAA', 135), ('AAAA9', 46), ('AAAAAAAA9', 45), ('AAAAA9', 44)]
+   Start ab | empty: 0 | distinct: 256 | shapes: [('99.99.9999 99:99:99', 270)]
+   Gesendet | empty: 0 | distinct: 270 | shapes: [('99.99.9999 99:99:99', 270)]
+   Angenommen | empty: 0 | distinct: 234 | shapes: [('99.99.9999 99:99:99', 270)]
+   Fertig gemeldet | empty: 2 | distinct: 269 | shapes: [('99.99.9999 99:99:99', 268), ('', 2)]
+   Meldung | empty: 270 | distinct: 1 | shapes: [('', 270)]
+   window Start ab 2026-11-23 06:02:30 .. 2026-11-24 13:28:00
+   window Gesendet 2026-11-23 06:01:36 .. 2026-11-24 13:15:53
+   window Angenommen 2026-11-23 06:01:39 .. 2026-11-24 13:15:54
+   window Fertig gemeldet 2026-11-23 06:03:17 .. 2026-11-24 13:24:26
+   Von->Nach Counter({('KANT2', 'PUFFER'): 46, ('PUFFER', 'KANT2'): 46, ('SCHWEISS1', 'PUFFER'): 45, ('PUFFER', 'SCHWEISS1'): 45, ('LASER1', 'PUFFER'): 44, ('PUFFER', 'LASER1'): 44})
+   Meldung not empty: []
+   Fertig empty:
+     line 268 ['TA-49636', 'K117', 'LASER1', 'PUFFER', '24.11.2026 13:25:30', '24.11.2026 13:11:00', '24.11.2026 13:11:01', '', '']
+     line 269 ['TA-49637', 'K113', 'PUFFER', 'LASER1', '24.11.2026 13:28:00', '24.11.2026 13:11:01', '24.11.2026 13:11:02', '', '']
+
+duplicate order numbers: []
+order numbers ascending in file order: True first 47011 last 49642 count 1317
+steps between order numbers: [(2, 445), (1, 436), (3, 435)]
+per day (Gesendet): Counter({'2026-11-20': 212, '2026-11-19': 210, '2026-11-16': 209, '2026-11-17': 208, '2026-11-18': 208, '2026-11-23': 186, '2026-11-24': 84})
+sent order ascending: True
+
+##### machine logs
+
+== LASER1_KW47.csv rows 852 header ['Zeit', 'Platz', 'Kassette', 'Meldung'] widths Counter({4: 852})
+   window 2026-11-16 06:07:13 .. 2026-11-20 21:49:49 ascending: True
+   Platz Counter({'LASER1': 852})
+   tray shapes Counter({'999': 852})
+   messages Counter({'Kassette eingezogen': 171, 'Start FA-#': 171, 'Fertig FA-#': 170, 'Kassette ausgeschoben': 170, 'Platz frei': 170})
+   follow-ups Counter({('Kassette eingezogen', 'Start'): 171, ('Start', 'Fertig'): 170, ('Fertig', 'Kassette ausgeschoben'): 170, ('Kassette ausgeschoben', 'Platz frei'): 170, ('Platz frei', 'Kassette eingezogen'): 170})
+   odd messages: []
+
+== LASER1_KW48.csv rows 222 header ['Zeit', 'Platz', 'Kassette', 'Meldung'] widths Counter({4: 222})
+   window 2026-11-23 06:13:19 .. 2026-11-24 13:25:06 ascending: True
+   Platz Counter({'LASER1': 222})
+   tray shapes Counter({'999': 222})
+   messages Counter({'Fertig FA-#': 45, 'Kassette ausgeschoben': 45, 'Platz frei': 44, 'Kassette eingezogen': 44, 'Start FA-#': 44})
+   follow-ups Counter({('Fertig', 'Kassette ausgeschoben'): 45, ('Kassette ausgeschoben', 'Platz frei'): 44, ('Platz frei', 'Kassette eingezogen'): 44, ('Kassette eingezogen', 'Start'): 44, ('Start', 'Fertig'): 44})
+   odd messages: []
+
+== KANT2_KW47.csv rows 872 header ['Zeit', 'Platz', 'Kassette', 'Meldung'] widths Counter({4: 872})
+   window 2026-11-16 06:06:07 .. 2026-11-20 21:39:05 ascending: True
+   Platz Counter({'KANT2': 872})
+   tray shapes Counter({'999': 872})
+   messages Counter({'Kassette eingezogen': 175, 'Start FA-#': 175, 'Fertig FA-#': 174, 'Kassette ausgeschoben': 174, 'Platz frei': 174})
+   follow-ups Counter({('Kassette eingezogen', 'Start'): 175, ('Start', 'Fertig'): 174, ('Fertig', 'Kassette ausgeschoben'): 174, ('Kassette ausgeschoben', 'Platz frei'): 174, ('Platz frei', 'Kassette eingezogen'): 174})
+   odd messages: []
+
+== KANT2_KW48.csv rows 230 header ['Zeit', 'Platz', 'Kassette', 'Meldung'] widths Counter({4: 230})
+   window 2026-11-23 06:01:30 .. 2026-11-24 13:25:24 ascending: True
+   Platz Counter({'KANT2': 230})
+   tray shapes Counter({'999': 230})
+   messages Counter({'Fertig FA-#': 46, 'Kassette ausgeschoben': 46, 'Platz frei': 46, 'Kassette eingezogen': 46, 'Start FA-#': 46})
+   follow-ups Counter({('Fertig', 'Kassette ausgeschoben'): 46, ('Kassette ausgeschoben', 'Platz frei'): 46, ('Platz frei', 'Kassette eingezogen'): 46, ('Kassette eingezogen', 'Start'): 46, ('Start', 'Fertig'): 45})
+   odd messages: []
+
+== SCHWEISS1_KW47.csv rows 887 header ['Zeit', 'Platz', 'Kassette', 'Meldung'] widths Counter({4: 887})
+   window 2026-11-16 06:05:19 .. 2026-11-20 21:48:40 ascending: True
+   Platz Counter({'SCHWEISS1': 887})
+   tray shapes Counter({'999': 887})
+   messages Counter({'Kassette eingezogen': 178, 'Start FA-#': 178, 'Fertig FA-#': 177, 'Kassette ausgeschoben': 177, 'Platz frei': 177})
+   follow-ups Counter({('Kassette eingezogen', 'Start'): 178, ('Start', 'Fertig'): 177, ('Fertig', 'Kassette ausgeschoben'): 177, ('Kassette ausgeschoben', 'Platz frei'): 177, ('Platz frei', 'Kassette eingezogen'): 177})
+   odd messages: []
+
+== SCHWEISS1_KW48.csv rows 225 header ['Zeit', 'Platz', 'Kassette', 'Meldung'] widths Counter({4: 225})
+   window 2026-11-23 06:08:10 .. 2026-11-24 13:12:30 ascending: True
+   Platz Counter({'SCHWEISS1': 225})
+   tray shapes Counter({'999': 225})
+   messages Counter({'Fertig FA-#': 45, 'Kassette ausgeschoben': 45, 'Platz frei': 45, 'Kassette eingezogen': 45, 'Start FA-#': 45})
+   follow-ups Counter({('Fertig', 'Kassette ausgeschoben'): 45, ('Kassette ausgeschoben', 'Platz frei'): 45, ('Platz frei', 'Kassette eingezogen'): 45, ('Kassette eingezogen', 'Start'): 45, ('Start', 'Fertig'): 44})
+   odd messages: []

@@ -1,0 +1,1 @@
+written /srv/desk/k/Factory_files/results/downtime-record_PLB-21-0447_2026-11-23.yaml | fields 25 | required fields missing: [] | started_at 2026-11-23 17:06:30+01:00 | zone +01:00

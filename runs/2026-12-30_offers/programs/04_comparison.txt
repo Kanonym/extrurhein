@@ -1,0 +1,2 @@
+Written /srv/cases/offers/Filter_offers/results/bid-comparison.html, 42428 bytes
+Evidence rows: 43, all used on the page

@@ -1,0 +1,13 @@
+ok   the 5 source files are unchanged
+ok   results/ holds the list and the report, nothing else
+ok   sheet Every entry: all 45 entries word for word, with line or row and date as written
+ok   sheet List: 18 lines, no empty cell, results {'one file only': 7, 'fits': 9, 'does not fit': 2}
+ok   sheet List: every entry from the period is quoted in German
+ok   sheet Read first: LibreOffice calculates the 8 formulas to the same values: [18, 9, 2, 7, 45, 37, 4, 4]
+ok   no formula error in the workbook
+ok   report: no link to the outside, every German quote is word for word, the time spans are the computed ones
+ok   reply: every number and time in it comes from the files or the counts; both file names are right
+     words in the reply: 547
+ok   the reply takes 1 A4 page(s) at 11 point
+
+all checks passed

@@ -1,0 +1,29 @@
+== Sources unchanged (fingerprint taken before the build, in read_sources.txt) ==
+ok    Teams-Export_Schichtuebergabe_Blech.txt 
+ok    Wartungsliste_2026_Lift.xlsx 
+
+== Excel against the sources ==
+ok    tabs ['List', 'Missing files', 'Chat', 'Maintenance']
+ok    all chat messages, word for word 20
+ok    all maintenance entries, word for word 7
+ok    every chat message stands in exactly one line of the list 15 lines
+ok    every maintenance entry since 16 Nov stands in the list [4, 5, 6, 7, 8]
+ok    day and time of every line 
+ok    no formula and no error value 
+     {'Not about the lift': 2, 'Fits (proposed)': 6, 'Only in the chat': 6, 'Fits in part (proposed)': 1}
+ok    nothing is marked as settled without a yes 
+
+== Report ==
+ok    loads nothing from outside 
+ok    every time of day in the report comes from a source 
+ok    every German quote is word for word in a source 26
+
+== Reply ==
+     words without the last line: 510
+ok    every time in the reply is a time of a message ['06:38', '07:10', '07:52', '08:41', '09:31', '19:42']
+ok    five pairs, 15 lines, two files 
+ok    2 h 20 min from 'runs again' to 'slow' 2:20:00
+ok    both file names in the reply exist 
+ok    nothing but the one line stands under the three dashes 
+
+problems: 0

@@ -1,0 +1,1504 @@
+seconds;what;detail
+5;runs;ls -laR . | head -200
+8;runs;"cd . && find Factory_files -type f | sort | tail -n +60 | head -250; echo; find Factory_files -type f | wc -l; ls -la Factory_files/Quality Factory_files/Purchasing Factory_files/Sales Factory_files/results scratch"
+41;runs;"P=""PLUGIN""; cd && python3 -I ""$P/shared/scripts/plant_setup.py"" find | head -40; echo ---; which pdftotext pdftoppm libreoffice soffice python3; python3 -c "" ; import importlib ; for m in ['openpyxl','pandas','numpy','scipy','matplotlib','pypdf','pdfplumber','fitz','docx','reportlab','statsmodels']: ; try: ; mod=importlib.import_module(m); print(m, getattr(mod,'__version__','ok')) ; except Exception as e: print(m,'MISSING',e) ; """
+42;opens;Assembly/20261118_Probelauf_3_12.eml
+42;opens;Assembly/20261119_WK-4486_wann_frei.eml
+42;opens;IT/20261026_Zeitumstellung.eml
+42;opens;Maintenance/20261026_Kleinteile_KW44.eml
+42;opens;Purchasing/20261110_Charge_S-2611_Haertewerte.eml
+42;opens;Purchasing/20261116_AW_Charge_S-2611.eml
+42;opens;Quality/20261110_Bohrungslage_Charge_gesperrt.eml
+42;opens;Quality/20261112_Auswertung_Bohrungslage.eml
+42;runs;"cd """" && for f in Assembly/*.eml IT/*.eml Maintenance/*.eml Purchasing/*.eml Quality/*.eml ""Factory management""/*.eml; do echo ""=================== $f""; cat ""$f""; echo; done"
+42;opens;Quality/20261116_Charge_wieder_frei.eml
+42;opens;Factory management/20261120_Linien_26-111_und_26-112.eml
+42;opens;Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt
+42;runs;"cd ""IT"" && echo ""== Signalliste""; cat ""Machine data/Signalliste_BAZ3.csv""; echo; echo ""== BAZ3 Meldungen""; cat ""Machine data/MELDUNGEN_BAZ3_EXPORT.txt""; echo; echo ""== BAZ1 Meldungen""; cat ""Machine data/MELDUNGEN_BAZ1_EXPORT.txt"""
+42;opens;IT/Machine data/Signalliste_BAZ3.csv
+42;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+42;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+57;opens;Maintenance/BAZ1_Betriebsanleitung_Kap9_Auszug.pdf
+57;runs;"cd """" && for f in Maintenance/*.pdf; do echo ""=================== $f""; pdftotext -layout ""$f"" - ; done"
+57;opens;Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+58;opens;programs/dump_xlsx.py
+58;opens;programs/dump_xlsx_1.txt
+58;saves;programs/dump_xlsx.py
+58;saves;programs/dump_xlsx_1.txt
+58;runs;"cd """" && cat > dump_xlsx.py <<'EOF' ... ; python3 dump_xlsx.py Maintenance/Wartungsliste_2026.xlsx ""IT/Stationen_und_Anlagen_2026.xlsx"" Quality/QM-Meldungen_2026.xlsx Manufacturing/Schichtplan_KW47.xlsx | tee dump_xlsx_1.txt"
+58;opens;programs/dump_xlsx.py
+58;opens;Maintenance/Wartungsliste_2026.xlsx
+58;opens;IT/Stationen_und_Anlagen_2026.xlsx
+58;opens;Quality/QM-Meldungen_2026.xlsx
+58;opens;Manufacturing/Schichtplan_KW47.xlsx
+58;opens;Quality/Qualitaetsrunde_KW47.pdf
+58;saves;programs/dump_xlsx_1.txt
+58;runs;"cd """" && for f in Quality/*.pdf ""Factory management""/*.pdf; do echo ""=================== $f""; pdftotext -layout ""$f"" - ; done; python3 - <<'EOF' ..."
+58;opens;Factory management/Shopfloor_KW47.pdf
+58;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+69;runs;"cd """" && python3 dump_xlsx.py ""Logistics/Wareneingang_2026.xlsx"" ""Logistics/Stellplaetze_Teilelager.xlsx"" ""Factory management/Feinplan_KW47.xlsx"" ""Factory management/Stillstaende_Mechanik_2026.xlsx"" Finance/Maschinenstundensaetze_2026_Mechanik.xlsx | tee dump_xlsx_2.txt; echo; cat Finance/Standardkosten_Mechanik_2026.csv"
+69;opens;programs/dump_xlsx_2.txt
+69;opens;programs/dump_xlsx.py
+69;opens;Logistics/Wareneingang_2026.xlsx
+69;opens;Logistics/Stellplaetze_Teilelager.xlsx
+69;opens;Factory management/Feinplan_KW47.xlsx
+69;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+69;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+69;opens;Finance/Standardkosten_Mechanik_2026.csv
+69;opens;programs/dump_xlsx_3.txt
+69;saves;programs/dump_xlsx_2.txt
+69;saves;programs/dump_xlsx_3.txt
+69;runs;"cd """" && python3 dump_xlsx.py ""Factory management/Ausbeute_Mechanik_2026.xlsx"" ""Factory management/Tagesbericht_Mechanik_2026.xlsx"" | tee dump_xlsx_3.txt | head -260"
+69;opens;programs/dump_xlsx.py
+69;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+69;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+69;opens;programs/dump_xlsx_4.txt
+69;saves;programs/dump_xlsx_3.txt
+69;saves;programs/dump_xlsx_4.txt
+69;runs;"cd """" && python3 dump_xlsx.py Sales/26-111_Auftragsblatt.xlsx Sales/26-112_Auftragsblatt.xlsx | tee dump_xlsx_4.txt | head -220"
+69;opens;programs/dump_xlsx.py
+69;opens;Sales/26-111_Auftragsblatt.xlsx
+69;opens;Sales/26-112_Auftragsblatt.xlsx
+69;opens;Engineering/WK-4486.pdf
+69;saves;programs/dump_xlsx_4.txt
+69;runs;"cd """" && for f in Engineering/WK-4486.pdf Engineering/DH-3365.pdf Engineering/Messplan_WK-4486.pdf Engineering/Messplan_DH-3367.pdf; do echo ""=================== $f""; pdftotext -layout ""$f"" - ; done"
+69;opens;Engineering/DH-3365.pdf
+69;opens;Engineering/Messplan_WK-4486.pdf
+69;opens;Engineering/Messplan_DH-3367.pdf
+81;runs;"cd ""Measuring room"" && ls | wc -l; for f in 20261005_DH-3433.pdf 20261109_WK-4623.pdf 20261110_WK-4623_NA.pdf 20261112_WK-4625_NA2.pdf 20261120_WK-4488.pdf 20261120_WK-4638_NA2.pdf 20261014_KF-2139.pdf; do echo ""=================== $f""; pdftotext -layout ""$f"" - ; done"
+81;opens;Measuring room/20261005_DH-3433.pdf
+81;opens;Measuring room/20261109_WK-4623.pdf
+81;opens;Measuring room/20261110_WK-4623_NA.pdf
+81;opens;Measuring room/20261112_WK-4625_NA2.pdf
+81;opens;Measuring room/20261120_WK-4488.pdf
+81;opens;Measuring room/20261120_WK-4638_NA2.pdf
+81;opens;Measuring room/20261014_KF-2139.pdf
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+81;runs;"cd ""IT/Machine data"" && head -5 BAZ3_LOG_2026_KW41.csv; echo ...; tail -3 BAZ3_LOG_2026_KW41.csv; for f in BAZ3_LOG_*.csv; do echo ""$f $(wc -l < $f) lines""; head -3 ""$f"" | cat -A | head -3; tail -1 ""$f""; done; file *"
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+81;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+81;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+81;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+81;opens;IT/Machine data/Signalliste_BAZ3.csv
+82;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+82;runs;"cd ""IT/MES (FLS)"" && head -8 FLS_Buchungen_20261005_20261120_ohne_Personal.csv; echo ...; tail -4 FLS_Buchungen_20261005_20261120_ohne_Personal.csv; wc -l *.csv; echo; head -8 FLS_Arbeitspakete.csv; echo; for f in Import/*.log; do echo ""== $f""; cat ""$f""; echo; done; file *.csv"
+82;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+82;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+82;opens;IT/MES (FLS)/Import/Import_20261005.log
+82;opens;IT/MES (FLS)/Import/Import_20261008.log
+82;opens;IT/MES (FLS)/Import/Import_20261015.log
+82;opens;IT/MES (FLS)/Import/Import_20261022.log
+82;opens;IT/MES (FLS)/Import/Import_20261028.log
+82;opens;IT/MES (FLS)/Import/Import_20261103.log
+82;opens;IT/MES (FLS)/Import/Import_20261109.log
+82;opens;IT/MES (FLS)/Import/Import_20261116.log
+82;opens;IT/MES (FLS)/Import/Import_20261120.log
+82;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+82;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+82;opens;Logistics/MB51_Materialbelege.csv
+82;runs;"cd """" && head -6 ""Factory management/SAP/COOIS_FAUF_EXPORT.csv""; wc -l ""Factory management/SAP/""*.csv; head -6 ""Factory management/SAP/CO_Rueckmeldungen.csv""; echo; head -12 Logistics/MB51_Materialbelege.csv; wc -l Logistics/MB51_Materialbelege.csv; file Logistics/MB51_Materialbelege.csv ""Factory management/SAP/""*.csv; grep -n -i ""FLT\|filter\|INSTH\|Instand"" Logistics/MB51_Materialbelege.csv"
+82;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+82;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+82;opens;Logistics/MB51_Materialbelege.csv
+112;runs;"mkdir -p && cat > common.py <<'EOF' ... ; cat > 01_measurements.py <<'EOF' ..."
+112;opens;programs/common.py
+112;opens;programs/01_measurements.py
+112;opens;programs/01_measurements.txt
+113;opens;Measuring room/20261005_DH-3433.pdf
+113;opens;Measuring room/20261005_KF-2128.pdf
+113;opens;Measuring room/20261005_WK-4470.pdf
+113;opens;Measuring room/20261005_WK-4569.pdf
+113;opens;Measuring room/20261006_WK-4572.pdf
+113;opens;Measuring room/20261006_WK-4574.pdf
+113;opens;Measuring room/20261007_DH-3336.pdf
+113;opens;Measuring room/20261007_DH-3435.pdf
+113;opens;Measuring room/20261007_KF-2132.pdf
+113;opens;Measuring room/20261007_WK-4575.pdf
+113;opens;Measuring room/20261008_DH-3439.pdf
+113;opens;Measuring room/20261008_WK-4577.pdf
+113;opens;Measuring room/20261008_WK-4581.pdf
+113;opens;Measuring room/20261009_DH-3337.pdf
+113;opens;Measuring room/20261009_WK-4472.pdf
+113;opens;Measuring room/20261009_WK-4583.pdf
+113;opens;Measuring room/20261012_DH-3441.pdf
+113;opens;Measuring room/20261012_DH-3445.pdf
+113;opens;Measuring room/20261013_DH-3449.pdf
+113;opens;Measuring room/20261013_KF-2135.pdf
+113;opens;Measuring room/20261013_KF-2191.pdf
+113;opens;Measuring room/20261013_WK-4586.pdf
+113;opens;Measuring room/20261014_DH-3338.pdf
+113;opens;Measuring room/20261014_DH-3342.pdf
+113;opens;Measuring room/20261014_KF-2139.pdf
+113;opens;Measuring room/20261014_WK-4476.pdf
+113;opens;Measuring room/20261015_DH-3450.pdf
+113;opens;Measuring room/20261015_DH-3453.pdf
+113;opens;Measuring room/20261016_DH-3364.pdf
+113;opens;Measuring room/20261016_DH-3454.pdf
+113;opens;Measuring room/20261016_DH-3455.pdf
+113;opens;Measuring room/20261016_KF-2145.pdf
+113;opens;Measuring room/20261019_WK-4589.pdf
+113;opens;Measuring room/20261020_DH-3458.pdf
+113;opens;Measuring room/20261020_KF-2141.pdf
+113;opens;Measuring room/20261021_DH-3347.pdf
+113;opens;Measuring room/20261021_DH-3460.pdf
+113;opens;Measuring room/20261021_WK-4592.pdf
+113;opens;Measuring room/20261022_DH-3350.pdf
+113;opens;Measuring room/20261022_DH-3463.pdf
+113;opens;Measuring room/20261022_DH-3465.pdf
+113;opens;Measuring room/20261022_WK-4595.pdf
+113;opens;Measuring room/20261023_DH-3468.pdf
+113;opens;Measuring room/20261023_WK-4478.pdf
+113;opens;Measuring room/20261023_WK-4599.pdf
+113;opens;Measuring room/20261026_DH-3353.pdf
+113;opens;Measuring room/20261026_DH-3472.pdf
+113;opens;Measuring room/20261026_DH-3476.pdf
+113;opens;Measuring room/20261026_KF-2148.pdf
+113;opens;Measuring room/20261026_KF-2149.pdf
+113;opens;Measuring room/20261027_DH-3477.pdf
+113;opens;Measuring room/20261027_KF-2195.pdf
+113;opens;Measuring room/20261027_KF-2198.pdf
+113;opens;Measuring room/20261027_WK-4602.pdf
+113;opens;Measuring room/20261027_WK-4606.pdf
+113;opens;Measuring room/20261028_DH-3354.pdf
+113;opens;Measuring room/20261028_DH-3478.pdf
+113;opens;Measuring room/20261028_DH-3481.pdf
+113;opens;Measuring room/20261029_KF-2152.pdf
+113;opens;Measuring room/20261029_KF-2154.pdf
+113;opens;Measuring room/20261029_WK-4481.pdf
+113;opens;Measuring room/20261030_DH-3485.pdf
+113;opens;Measuring room/20261030_WK-4607.pdf
+113;opens;Measuring room/20261030_WK-4608.pdf
+113;opens;Measuring room/20261102_DH-3487.pdf
+113;opens;Measuring room/20261102_WK-4609.pdf
+113;opens;Measuring room/20261102_WK-4611.pdf
+113;opens;Measuring room/20261103_DH-3358.pdf
+113;opens;Measuring room/20261103_DH-3489.pdf
+113;opens;Measuring room/20261103_WK-4614.pdf
+113;opens;Measuring room/20261104_DH-3490.pdf
+113;opens;Measuring room/20261104_KF-2157.pdf
+113;opens;Measuring room/20261104_WK-4484.pdf
+113;opens;Measuring room/20261104_WK-4616.pdf
+113;opens;Measuring room/20261105_DH-3361.pdf
+113;opens;Measuring room/20261105_DH-3491.pdf
+113;opens;Measuring room/20261105_DH-3494.pdf
+113;opens;Measuring room/20261105_KF-2155.pdf
+113;opens;Measuring room/20261106_DH-3496.pdf
+113;opens;Measuring room/20261106_DH-3499.pdf
+113;opens;Measuring room/20261106_DH-3503.pdf
+113;opens;Measuring room/20261106_DH-3504.pdf
+113;opens;Measuring room/20261109_WK-4619.pdf
+113;opens;Measuring room/20261109_WK-4623.pdf
+113;opens;Measuring room/20261110_DH-3365.pdf
+113;opens;Measuring room/20261110_DH-3367.pdf
+113;opens;Measuring room/20261110_DH-3367_NA.pdf
+113;opens;Measuring room/20261110_DH-3508.pdf
+113;opens;Measuring room/20261110_KF-2160.pdf
+113;opens;Measuring room/20261110_KF-2200.pdf
+113;opens;Measuring room/20261110_WK-4623_NA.pdf
+113;opens;Measuring room/20261111_DH-3510.pdf
+113;opens;Measuring room/20261111_DH-3511.pdf
+113;opens;Measuring room/20261111_KF-2158.pdf
+113;opens;Measuring room/20261111_WK-4625.pdf
+113;opens;Measuring room/20261111_WK-4625_NA.pdf
+113;opens;Measuring room/20261112_DH-3512.pdf
+113;opens;Measuring room/20261112_WK-4486.pdf
+113;opens;Measuring room/20261112_WK-4625_NA2.pdf
+113;opens;Measuring room/20261113_KF-2203.pdf
+113;opens;Measuring room/20261113_WK-4486_NA.pdf
+113;opens;Measuring room/20261113_WK-4627.pdf
+113;opens;Measuring room/20261113_WK-4627_NA.pdf
+113;opens;Measuring room/20261113_WK-4630.pdf
+113;opens;Measuring room/20261113_WK-4682.pdf
+113;opens;Measuring room/20261116_DH-3514.pdf
+113;opens;Measuring room/20261116_WK-4486_NA2.pdf
+113;opens;Measuring room/20261116_WK-4630_NA.pdf
+113;opens;Measuring room/20261117_DH-3514_NA.pdf
+113;opens;Measuring room/20261117_DH-3515.pdf
+113;opens;Measuring room/20261117_WK-4631.pdf
+113;opens;Measuring room/20261117_WK-4631_NA.pdf
+113;opens;Measuring room/20261117_WK-4634.pdf
+113;opens;Measuring room/20261118_DH-3516.pdf
+113;opens;Measuring room/20261118_DH-3519.pdf
+113;opens;Measuring room/20261118_KF-2163.pdf
+113;opens;Measuring room/20261118_KF-2205.pdf
+113;opens;Measuring room/20261118_WK-4634_NA.pdf
+113;opens;Measuring room/20261118_WK-4635.pdf
+113;opens;Measuring room/20261118_WK-4635_NA.pdf
+113;opens;Measuring room/20261119_DH-3368.pdf
+113;opens;Measuring room/20261119_DH-3519_NA.pdf
+113;opens;Measuring room/20261119_KF-2167.pdf
+113;opens;Measuring room/20261119_KF-2206.pdf
+113;opens;Measuring room/20261119_WK-4638.pdf
+113;opens;Measuring room/20261119_WK-4638_NA.pdf
+113;opens;Measuring room/20261120_WK-4488.pdf
+113;opens;Measuring room/20261120_WK-4638_NA2.pdf
+130;opens;programs/02_log_overview.py
+130;opens;programs/02_log_overview.txt
+112;saves;programs/common.py
+112;saves;programs/01_measurements.py
+112;saves;programs/01_measurements.txt
+130;saves;programs/02_log_overview.py
+130;saves;programs/02_log_overview.txt
+130;runs;"cat > 02_log_overview.py <<'EOF' ... ; cd && python3 02_log_overview.py | tee 02_log_overview.txt"
+130;opens;programs/02_log_overview.py
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+130;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+131;saves;programs/02_log_overview.txt
+131;runs;"cat > 03_programs.py <<'EOF' ... ; cd && python3 03_programs.py | tee 03_programs.txt | head -230"
+131;opens;programs/03_programs.py
+131;opens;programs/03_programs.txt
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+131;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+131;saves;programs/03_programs.py
+131;saves;programs/03_programs.txt
+147;runs;"cat > 04_segments.py <<'EOF' ... ; cd && python3 04_segments.py | tee 04_segments.txt"
+147;opens;programs/04_segments.py
+147;opens;programs/04_segments.txt
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+147;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+153;opens;Assembly/20261118_Probelauf_3_12.eml
+153;opens;Assembly/20261119_WK-4486_wann_frei.eml
+153;opens;Engineering/DH-3365.pdf
+153;opens;Engineering/DH-3367.pdf
+153;opens;Engineering/DH-3368.pdf
+153;opens;Engineering/DH-3370.pdf
+153;opens;Engineering/Messplan_DH-3365.pdf
+153;opens;Engineering/Messplan_DH-3367.pdf
+153;opens;Engineering/Messplan_DH-3368.pdf
+153;opens;Engineering/Messplan_DH-3370.pdf
+153;opens;Engineering/Messplan_WK-4486.pdf
+153;opens;Engineering/Messplan_WK-4488.pdf
+153;opens;Engineering/WK-4486.pdf
+153;opens;Engineering/WK-4488.pdf
+153;opens;Factory management/20261120_Linien_26-111_und_26-112.eml
+153;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+153;opens;Factory management/Feinplan_KW47.xlsx
+153;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+153;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+153;opens;Factory management/Shopfloor_KW47.pdf
+153;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+153;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+153;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+153;opens;Finance/Standardkosten_Mechanik_2026.csv
+153;opens;IT/20261026_Zeitumstellung.eml
+153;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+153;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+153;opens;IT/MES (FLS)/Import/Import_20261005.log
+153;opens;IT/MES (FLS)/Import/Import_20261008.log
+153;opens;IT/MES (FLS)/Import/Import_20261015.log
+153;opens;IT/MES (FLS)/Import/Import_20261022.log
+153;opens;IT/MES (FLS)/Import/Import_20261028.log
+153;opens;IT/MES (FLS)/Import/Import_20261103.log
+153;opens;IT/MES (FLS)/Import/Import_20261109.log
+153;opens;IT/MES (FLS)/Import/Import_20261116.log
+153;opens;IT/MES (FLS)/Import/Import_20261120.log
+153;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+153;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+153;opens;IT/Machine data/Signalliste_BAZ3.csv
+153;opens;IT/Stationen_und_Anlagen_2026.xlsx
+153;opens;Logistics/MB51_Materialbelege.csv
+153;opens;Logistics/Stellplaetze_Teilelager.xlsx
+153;opens;Logistics/Wareneingang_2026.xlsx
+153;opens;Maintenance/20261026_Kleinteile_KW44.eml
+153;opens;Maintenance/BAZ1_Betriebsanleitung_Kap9_Auszug.pdf
+153;opens;Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+153;opens;Maintenance/Wartungsliste_2026.xlsx
+153;opens;Manufacturing/Schichtplan_KW47.xlsx
+153;opens;Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt
+153;opens;Measuring room/20261005_DH-3433.pdf
+153;opens;Measuring room/20261005_KF-2128.pdf
+153;opens;Measuring room/20261005_WK-4470.pdf
+153;opens;Measuring room/20261005_WK-4569.pdf
+153;opens;Measuring room/20261006_WK-4572.pdf
+153;opens;Measuring room/20261006_WK-4574.pdf
+153;opens;Measuring room/20261007_DH-3336.pdf
+153;opens;Measuring room/20261007_DH-3435.pdf
+153;opens;Measuring room/20261007_KF-2132.pdf
+153;opens;Measuring room/20261007_WK-4575.pdf
+153;opens;Measuring room/20261008_DH-3439.pdf
+153;opens;Measuring room/20261008_WK-4577.pdf
+153;opens;Measuring room/20261008_WK-4581.pdf
+153;opens;Measuring room/20261009_DH-3337.pdf
+153;opens;Measuring room/20261009_WK-4472.pdf
+153;opens;Measuring room/20261009_WK-4583.pdf
+153;opens;Measuring room/20261012_DH-3441.pdf
+153;opens;Measuring room/20261012_DH-3445.pdf
+153;opens;Measuring room/20261013_DH-3449.pdf
+153;opens;Measuring room/20261013_KF-2135.pdf
+153;opens;Measuring room/20261013_KF-2191.pdf
+153;opens;Measuring room/20261013_WK-4586.pdf
+153;opens;Measuring room/20261014_DH-3338.pdf
+153;opens;Measuring room/20261014_DH-3342.pdf
+153;opens;Measuring room/20261014_KF-2139.pdf
+153;opens;Measuring room/20261014_WK-4476.pdf
+153;opens;Measuring room/20261015_DH-3450.pdf
+153;opens;Measuring room/20261015_DH-3453.pdf
+153;opens;Measuring room/20261016_DH-3364.pdf
+153;opens;Measuring room/20261016_DH-3454.pdf
+153;opens;Measuring room/20261016_DH-3455.pdf
+153;opens;Measuring room/20261016_KF-2145.pdf
+153;opens;Measuring room/20261019_WK-4589.pdf
+153;opens;Measuring room/20261020_DH-3458.pdf
+153;opens;Measuring room/20261020_KF-2141.pdf
+153;opens;Measuring room/20261021_DH-3347.pdf
+153;opens;Measuring room/20261021_DH-3460.pdf
+153;opens;Measuring room/20261021_WK-4592.pdf
+153;opens;Measuring room/20261022_DH-3350.pdf
+153;opens;Measuring room/20261022_DH-3463.pdf
+153;opens;Measuring room/20261022_DH-3465.pdf
+153;opens;Measuring room/20261022_WK-4595.pdf
+153;opens;Measuring room/20261023_DH-3468.pdf
+153;opens;Measuring room/20261023_WK-4478.pdf
+153;opens;Measuring room/20261023_WK-4599.pdf
+153;opens;Measuring room/20261026_DH-3353.pdf
+153;opens;Measuring room/20261026_DH-3472.pdf
+153;opens;Measuring room/20261026_DH-3476.pdf
+153;opens;Measuring room/20261026_KF-2148.pdf
+153;opens;Measuring room/20261026_KF-2149.pdf
+153;opens;Measuring room/20261027_DH-3477.pdf
+153;opens;Measuring room/20261027_KF-2195.pdf
+153;opens;Measuring room/20261027_KF-2198.pdf
+153;opens;Measuring room/20261027_WK-4602.pdf
+153;opens;Measuring room/20261027_WK-4606.pdf
+153;opens;Measuring room/20261028_DH-3354.pdf
+153;opens;Measuring room/20261028_DH-3478.pdf
+153;opens;Measuring room/20261028_DH-3481.pdf
+153;opens;Measuring room/20261029_KF-2152.pdf
+153;opens;Measuring room/20261029_KF-2154.pdf
+153;opens;Measuring room/20261029_WK-4481.pdf
+153;opens;Measuring room/20261030_DH-3485.pdf
+153;opens;Measuring room/20261030_WK-4607.pdf
+153;opens;Measuring room/20261030_WK-4608.pdf
+153;opens;Measuring room/20261102_DH-3487.pdf
+153;opens;Measuring room/20261102_WK-4609.pdf
+153;opens;Measuring room/20261102_WK-4611.pdf
+153;opens;Measuring room/20261103_DH-3358.pdf
+153;opens;Measuring room/20261103_DH-3489.pdf
+153;opens;Measuring room/20261103_WK-4614.pdf
+153;opens;Measuring room/20261104_DH-3490.pdf
+153;opens;Measuring room/20261104_KF-2157.pdf
+153;opens;Measuring room/20261104_WK-4484.pdf
+153;opens;Measuring room/20261104_WK-4616.pdf
+153;opens;Measuring room/20261105_DH-3361.pdf
+153;opens;Measuring room/20261105_DH-3491.pdf
+153;opens;Measuring room/20261105_DH-3494.pdf
+153;opens;Measuring room/20261105_KF-2155.pdf
+153;opens;Measuring room/20261106_DH-3496.pdf
+153;opens;Measuring room/20261106_DH-3499.pdf
+153;opens;Measuring room/20261106_DH-3503.pdf
+153;opens;Measuring room/20261106_DH-3504.pdf
+153;opens;Measuring room/20261109_WK-4619.pdf
+153;opens;Measuring room/20261109_WK-4623.pdf
+153;opens;Measuring room/20261110_DH-3365.pdf
+153;opens;Measuring room/20261110_DH-3367.pdf
+153;opens;Measuring room/20261110_DH-3367_NA.pdf
+153;opens;Measuring room/20261110_DH-3508.pdf
+153;opens;Measuring room/20261110_KF-2160.pdf
+153;opens;Measuring room/20261110_KF-2200.pdf
+153;opens;Measuring room/20261110_WK-4623_NA.pdf
+153;opens;Measuring room/20261111_DH-3510.pdf
+153;opens;Measuring room/20261111_DH-3511.pdf
+153;opens;Measuring room/20261111_KF-2158.pdf
+153;opens;Measuring room/20261111_WK-4625.pdf
+153;opens;Measuring room/20261111_WK-4625_NA.pdf
+153;opens;Measuring room/20261112_DH-3512.pdf
+153;opens;Measuring room/20261112_WK-4486.pdf
+153;opens;Measuring room/20261112_WK-4625_NA2.pdf
+153;opens;Measuring room/20261113_KF-2203.pdf
+153;opens;Measuring room/20261113_WK-4486_NA.pdf
+153;opens;Measuring room/20261113_WK-4627.pdf
+153;opens;Measuring room/20261113_WK-4627_NA.pdf
+153;opens;Measuring room/20261113_WK-4630.pdf
+153;opens;Measuring room/20261113_WK-4682.pdf
+153;opens;Measuring room/20261116_DH-3514.pdf
+153;opens;Measuring room/20261116_WK-4486_NA2.pdf
+153;opens;Measuring room/20261116_WK-4630_NA.pdf
+153;opens;Measuring room/20261117_DH-3514_NA.pdf
+153;opens;Measuring room/20261117_DH-3515.pdf
+153;opens;Measuring room/20261117_WK-4631.pdf
+153;opens;Measuring room/20261117_WK-4631_NA.pdf
+153;opens;Measuring room/20261117_WK-4634.pdf
+153;opens;Measuring room/20261118_DH-3516.pdf
+153;opens;Measuring room/20261118_DH-3519.pdf
+153;opens;Measuring room/20261118_KF-2163.pdf
+153;opens;Measuring room/20261118_KF-2205.pdf
+153;opens;Measuring room/20261118_WK-4634_NA.pdf
+153;opens;Measuring room/20261118_WK-4635.pdf
+153;opens;Measuring room/20261118_WK-4635_NA.pdf
+153;opens;Measuring room/20261119_DH-3368.pdf
+153;opens;Measuring room/20261119_DH-3519_NA.pdf
+153;opens;Measuring room/20261119_KF-2167.pdf
+153;opens;Measuring room/20261119_KF-2206.pdf
+153;opens;Measuring room/20261119_WK-4638.pdf
+153;opens;Measuring room/20261119_WK-4638_NA.pdf
+153;opens;Measuring room/20261120_WK-4488.pdf
+153;opens;Measuring room/20261120_WK-4638_NA2.pdf
+153;opens;Purchasing/20261110_Charge_S-2611_Haertewerte.eml
+153;opens;Purchasing/20261116_AW_Charge_S-2611.eml
+153;opens;Quality/20261110_Bohrungslage_Charge_gesperrt.eml
+153;opens;Quality/20261112_Auswertung_Bohrungslage.eml
+153;opens;Quality/20261116_Charge_wieder_frei.eml
+153;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+153;opens;Quality/QM-Meldungen_2026.xlsx
+153;opens;Quality/Qualitaetsrunde_KW47.pdf
+153;opens;Sales/26-111_Auftragsblatt.xlsx
+153;opens;Sales/26-112_Auftragsblatt.xlsx
+166;opens;programs/05_clock.py
+166;opens;programs/05_clock.txt
+147;saves;programs/04_segments.py
+147;saves;programs/04_segments.txt
+166;saves;programs/05_clock.py
+166;saves;programs/05_clock.txt
+166;runs;"cat > 05_clock.py <<'EOF' ... ; cd && python3 05_clock.py | tee 05_clock.txt"
+166;opens;programs/05_clock.py
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+167;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+167;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+167;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+167;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+184;opens;programs/05_clock.txt
+185;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+210;opens;Logistics/MB51_Materialbelege.csv
+210;opens;programs/06_lookup_typos.py
+210;opens;programs/06_lookup_typos.txt
+167;saves;programs/05_clock.txt
+184;saves;programs/05_clock.py
+210;saves;programs/06_lookup_typos.py
+210;saves;programs/06_lookup_typos.txt
+210;runs;"cat > 06_lookup_typos.py <<'EOF' ... ; cd && python3 06_lookup_typos.py | tee 06_lookup_typos.txt"
+210;opens;programs/06_lookup_typos.py
+211;opens;Measuring room/20261005_DH-3433.pdf
+211;opens;Measuring room/20261005_KF-2128.pdf
+211;opens;Measuring room/20261005_WK-4470.pdf
+211;opens;Measuring room/20261005_WK-4569.pdf
+211;opens;Measuring room/20261006_WK-4572.pdf
+211;opens;Measuring room/20261006_WK-4574.pdf
+211;opens;Measuring room/20261007_DH-3336.pdf
+211;opens;Measuring room/20261007_DH-3435.pdf
+211;opens;Measuring room/20261007_KF-2132.pdf
+211;opens;Measuring room/20261007_WK-4575.pdf
+211;opens;Measuring room/20261008_DH-3439.pdf
+211;opens;Measuring room/20261008_WK-4577.pdf
+211;opens;Measuring room/20261008_WK-4581.pdf
+211;opens;Measuring room/20261009_DH-3337.pdf
+211;opens;Measuring room/20261009_WK-4472.pdf
+211;opens;Measuring room/20261009_WK-4583.pdf
+211;opens;Measuring room/20261012_DH-3441.pdf
+211;opens;Measuring room/20261012_DH-3445.pdf
+211;opens;Measuring room/20261013_DH-3449.pdf
+211;opens;Measuring room/20261013_KF-2135.pdf
+211;opens;Measuring room/20261013_KF-2191.pdf
+211;opens;Measuring room/20261013_WK-4586.pdf
+211;opens;Measuring room/20261014_DH-3338.pdf
+211;opens;Measuring room/20261014_DH-3342.pdf
+211;opens;Measuring room/20261014_KF-2139.pdf
+211;opens;Measuring room/20261014_WK-4476.pdf
+211;opens;Measuring room/20261015_DH-3450.pdf
+211;opens;Measuring room/20261015_DH-3453.pdf
+211;opens;Measuring room/20261016_DH-3364.pdf
+211;opens;Measuring room/20261016_DH-3454.pdf
+211;opens;Measuring room/20261016_DH-3455.pdf
+211;opens;Measuring room/20261016_KF-2145.pdf
+211;opens;Measuring room/20261019_WK-4589.pdf
+211;opens;Measuring room/20261020_DH-3458.pdf
+211;opens;Measuring room/20261020_KF-2141.pdf
+211;opens;Measuring room/20261021_DH-3347.pdf
+211;opens;Measuring room/20261021_DH-3460.pdf
+211;opens;Measuring room/20261021_WK-4592.pdf
+211;opens;Measuring room/20261022_DH-3350.pdf
+211;opens;Measuring room/20261022_DH-3463.pdf
+211;opens;Measuring room/20261022_DH-3465.pdf
+211;opens;Measuring room/20261022_WK-4595.pdf
+211;opens;Measuring room/20261023_DH-3468.pdf
+211;opens;Measuring room/20261023_WK-4478.pdf
+211;opens;Measuring room/20261023_WK-4599.pdf
+211;opens;Measuring room/20261026_DH-3353.pdf
+211;opens;Measuring room/20261026_DH-3472.pdf
+211;opens;Measuring room/20261026_DH-3476.pdf
+211;opens;Measuring room/20261026_KF-2148.pdf
+211;opens;Measuring room/20261026_KF-2149.pdf
+211;opens;Measuring room/20261027_DH-3477.pdf
+211;opens;Measuring room/20261027_KF-2195.pdf
+211;opens;Measuring room/20261027_KF-2198.pdf
+211;opens;Measuring room/20261027_WK-4602.pdf
+211;opens;Measuring room/20261027_WK-4606.pdf
+211;opens;Measuring room/20261028_DH-3354.pdf
+211;opens;Measuring room/20261028_DH-3478.pdf
+211;opens;Measuring room/20261028_DH-3481.pdf
+211;opens;Measuring room/20261029_KF-2152.pdf
+211;opens;Measuring room/20261029_KF-2154.pdf
+211;opens;Measuring room/20261029_WK-4481.pdf
+211;opens;Measuring room/20261030_DH-3485.pdf
+211;opens;Measuring room/20261030_WK-4607.pdf
+211;opens;Measuring room/20261030_WK-4608.pdf
+211;opens;Measuring room/20261102_DH-3487.pdf
+211;opens;Measuring room/20261102_WK-4609.pdf
+211;opens;Measuring room/20261102_WK-4611.pdf
+211;opens;Measuring room/20261103_DH-3358.pdf
+211;opens;Measuring room/20261103_DH-3489.pdf
+211;opens;Measuring room/20261103_WK-4614.pdf
+211;opens;Measuring room/20261104_DH-3490.pdf
+211;opens;Measuring room/20261104_KF-2157.pdf
+211;opens;Measuring room/20261104_WK-4484.pdf
+211;opens;Measuring room/20261104_WK-4616.pdf
+211;opens;Measuring room/20261105_DH-3361.pdf
+211;opens;Measuring room/20261105_DH-3491.pdf
+211;opens;Measuring room/20261105_DH-3494.pdf
+211;opens;Measuring room/20261105_KF-2155.pdf
+211;opens;Measuring room/20261106_DH-3496.pdf
+211;opens;Measuring room/20261106_DH-3499.pdf
+211;opens;Measuring room/20261106_DH-3503.pdf
+211;opens;Measuring room/20261106_DH-3504.pdf
+211;opens;Measuring room/20261109_WK-4619.pdf
+211;opens;Measuring room/20261109_WK-4623.pdf
+211;opens;Measuring room/20261110_DH-3365.pdf
+211;opens;Measuring room/20261110_DH-3367.pdf
+211;opens;Measuring room/20261110_DH-3367_NA.pdf
+211;opens;Measuring room/20261110_DH-3508.pdf
+211;opens;Measuring room/20261110_KF-2160.pdf
+211;opens;Measuring room/20261110_KF-2200.pdf
+211;opens;Measuring room/20261110_WK-4623_NA.pdf
+211;opens;Measuring room/20261111_DH-3510.pdf
+211;opens;Measuring room/20261111_DH-3511.pdf
+211;opens;Measuring room/20261111_KF-2158.pdf
+211;opens;Measuring room/20261111_WK-4625.pdf
+211;opens;Measuring room/20261111_WK-4625_NA.pdf
+211;opens;Measuring room/20261112_DH-3512.pdf
+211;opens;Measuring room/20261112_WK-4486.pdf
+211;opens;Measuring room/20261112_WK-4625_NA2.pdf
+211;opens;Measuring room/20261113_KF-2203.pdf
+211;opens;Measuring room/20261113_WK-4486_NA.pdf
+211;opens;Measuring room/20261113_WK-4627.pdf
+211;opens;Measuring room/20261113_WK-4627_NA.pdf
+211;opens;Measuring room/20261113_WK-4630.pdf
+211;opens;Measuring room/20261113_WK-4682.pdf
+211;opens;Measuring room/20261116_DH-3514.pdf
+211;opens;Measuring room/20261116_WK-4486_NA2.pdf
+211;opens;Measuring room/20261116_WK-4630_NA.pdf
+211;opens;Measuring room/20261117_DH-3514_NA.pdf
+211;opens;Measuring room/20261117_DH-3515.pdf
+211;opens;Measuring room/20261117_WK-4631.pdf
+211;opens;Measuring room/20261117_WK-4631_NA.pdf
+212;opens;Measuring room/20261117_WK-4634.pdf
+212;opens;Measuring room/20261118_DH-3516.pdf
+212;opens;Measuring room/20261118_DH-3519.pdf
+212;opens;Measuring room/20261118_KF-2163.pdf
+212;opens;Measuring room/20261118_KF-2205.pdf
+212;opens;Measuring room/20261118_WK-4634_NA.pdf
+212;opens;Measuring room/20261118_WK-4635.pdf
+212;opens;Measuring room/20261118_WK-4635_NA.pdf
+212;opens;Measuring room/20261119_DH-3368.pdf
+212;opens;Measuring room/20261119_DH-3519_NA.pdf
+212;opens;Measuring room/20261119_KF-2167.pdf
+212;opens;Measuring room/20261119_KF-2206.pdf
+212;opens;Measuring room/20261119_WK-4638.pdf
+212;opens;Measuring room/20261119_WK-4638_NA.pdf
+212;opens;Measuring room/20261120_WK-4488.pdf
+212;opens;Measuring room/20261120_WK-4638_NA2.pdf
+212;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+212;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+212;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+212;opens;Logistics/MB51_Materialbelege.csv
+240;opens;programs/07_join.py
+240;opens;programs/07_join.txt
+212;saves;programs/06_lookup_typos.txt
+240;saves;programs/07_join.py
+240;saves;programs/07_join.txt
+240;runs;"cat > 07_join.py <<'EOF' ... ; cd && python3 07_join.py | tee 07_join.txt"
+240;opens;programs/07_join.py
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+241;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+241;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+241;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+241;opens;Logistics/MB51_Materialbelege.csv
+241;opens;Measuring room/20261005_DH-3433.pdf
+241;opens;Measuring room/20261005_KF-2128.pdf
+241;opens;Measuring room/20261005_WK-4470.pdf
+241;opens;Measuring room/20261005_WK-4569.pdf
+241;opens;Measuring room/20261006_WK-4572.pdf
+241;opens;Measuring room/20261006_WK-4574.pdf
+241;opens;Measuring room/20261007_DH-3336.pdf
+241;opens;Measuring room/20261007_DH-3435.pdf
+241;opens;Measuring room/20261007_KF-2132.pdf
+241;opens;Measuring room/20261007_WK-4575.pdf
+241;opens;Measuring room/20261008_DH-3439.pdf
+241;opens;Measuring room/20261008_WK-4577.pdf
+241;opens;Measuring room/20261008_WK-4581.pdf
+241;opens;Measuring room/20261009_DH-3337.pdf
+241;opens;Measuring room/20261009_WK-4472.pdf
+241;opens;Measuring room/20261009_WK-4583.pdf
+241;opens;Measuring room/20261012_DH-3441.pdf
+241;opens;Measuring room/20261012_DH-3445.pdf
+241;opens;Measuring room/20261013_DH-3449.pdf
+241;opens;Measuring room/20261013_KF-2135.pdf
+241;opens;Measuring room/20261013_KF-2191.pdf
+241;opens;Measuring room/20261013_WK-4586.pdf
+241;opens;Measuring room/20261014_DH-3338.pdf
+241;opens;Measuring room/20261014_DH-3342.pdf
+241;opens;Measuring room/20261014_KF-2139.pdf
+241;opens;Measuring room/20261014_WK-4476.pdf
+241;opens;Measuring room/20261015_DH-3450.pdf
+241;opens;Measuring room/20261015_DH-3453.pdf
+241;opens;Measuring room/20261016_DH-3364.pdf
+241;opens;Measuring room/20261016_DH-3454.pdf
+241;opens;Measuring room/20261016_DH-3455.pdf
+241;opens;Measuring room/20261016_KF-2145.pdf
+241;opens;Measuring room/20261019_WK-4589.pdf
+241;opens;Measuring room/20261020_DH-3458.pdf
+241;opens;Measuring room/20261020_KF-2141.pdf
+241;opens;Measuring room/20261021_DH-3347.pdf
+241;opens;Measuring room/20261021_DH-3460.pdf
+241;opens;Measuring room/20261021_WK-4592.pdf
+241;opens;Measuring room/20261022_DH-3350.pdf
+241;opens;Measuring room/20261022_DH-3463.pdf
+241;opens;Measuring room/20261022_DH-3465.pdf
+241;opens;Measuring room/20261022_WK-4595.pdf
+241;opens;Measuring room/20261023_DH-3468.pdf
+241;opens;Measuring room/20261023_WK-4478.pdf
+241;opens;Measuring room/20261023_WK-4599.pdf
+241;opens;Measuring room/20261026_DH-3353.pdf
+241;opens;Measuring room/20261026_DH-3472.pdf
+241;opens;Measuring room/20261026_DH-3476.pdf
+241;opens;Measuring room/20261026_KF-2148.pdf
+241;opens;Measuring room/20261026_KF-2149.pdf
+241;opens;Measuring room/20261027_DH-3477.pdf
+241;opens;Measuring room/20261027_KF-2195.pdf
+241;opens;Measuring room/20261027_KF-2198.pdf
+241;opens;Measuring room/20261027_WK-4602.pdf
+241;opens;Measuring room/20261027_WK-4606.pdf
+241;opens;Measuring room/20261028_DH-3354.pdf
+241;opens;Measuring room/20261028_DH-3478.pdf
+241;opens;Measuring room/20261028_DH-3481.pdf
+241;opens;Measuring room/20261029_KF-2152.pdf
+241;opens;Measuring room/20261029_KF-2154.pdf
+241;opens;Measuring room/20261029_WK-4481.pdf
+241;opens;Measuring room/20261030_DH-3485.pdf
+241;opens;Measuring room/20261030_WK-4607.pdf
+241;opens;Measuring room/20261030_WK-4608.pdf
+241;opens;Measuring room/20261102_DH-3487.pdf
+241;opens;Measuring room/20261102_WK-4609.pdf
+241;opens;Measuring room/20261102_WK-4611.pdf
+241;opens;Measuring room/20261103_DH-3358.pdf
+241;opens;Measuring room/20261103_DH-3489.pdf
+241;opens;Measuring room/20261103_WK-4614.pdf
+241;opens;Measuring room/20261104_DH-3490.pdf
+241;opens;Measuring room/20261104_KF-2157.pdf
+241;opens;Measuring room/20261104_WK-4484.pdf
+241;opens;Measuring room/20261104_WK-4616.pdf
+241;opens;Measuring room/20261105_DH-3361.pdf
+241;opens;Measuring room/20261105_DH-3491.pdf
+241;opens;Measuring room/20261105_DH-3494.pdf
+241;opens;Measuring room/20261105_KF-2155.pdf
+241;opens;Measuring room/20261106_DH-3496.pdf
+241;opens;Measuring room/20261106_DH-3499.pdf
+241;opens;Measuring room/20261106_DH-3503.pdf
+241;opens;Measuring room/20261106_DH-3504.pdf
+241;opens;Measuring room/20261109_WK-4619.pdf
+241;opens;Measuring room/20261109_WK-4623.pdf
+241;opens;Measuring room/20261110_DH-3365.pdf
+241;opens;Measuring room/20261110_DH-3367.pdf
+241;opens;Measuring room/20261110_DH-3367_NA.pdf
+241;opens;Measuring room/20261110_DH-3508.pdf
+241;opens;Measuring room/20261110_KF-2160.pdf
+241;opens;Measuring room/20261110_KF-2200.pdf
+241;opens;Measuring room/20261110_WK-4623_NA.pdf
+241;opens;Measuring room/20261111_DH-3510.pdf
+241;opens;Measuring room/20261111_DH-3511.pdf
+241;opens;Measuring room/20261111_KF-2158.pdf
+241;opens;Measuring room/20261111_WK-4625.pdf
+241;opens;Measuring room/20261111_WK-4625_NA.pdf
+241;opens;Measuring room/20261112_DH-3512.pdf
+241;opens;Measuring room/20261112_WK-4486.pdf
+241;opens;Measuring room/20261112_WK-4625_NA2.pdf
+241;opens;Measuring room/20261113_KF-2203.pdf
+241;opens;Measuring room/20261113_WK-4486_NA.pdf
+241;opens;Measuring room/20261113_WK-4627.pdf
+241;opens;Measuring room/20261113_WK-4627_NA.pdf
+241;opens;Measuring room/20261113_WK-4630.pdf
+241;opens;Measuring room/20261113_WK-4682.pdf
+241;opens;Measuring room/20261116_DH-3514.pdf
+241;opens;Measuring room/20261116_WK-4486_NA2.pdf
+241;opens;Measuring room/20261116_WK-4630_NA.pdf
+241;opens;Measuring room/20261117_DH-3514_NA.pdf
+241;opens;Measuring room/20261117_DH-3515.pdf
+241;opens;Measuring room/20261117_WK-4631.pdf
+241;opens;Measuring room/20261117_WK-4631_NA.pdf
+241;opens;Measuring room/20261117_WK-4634.pdf
+241;opens;Measuring room/20261118_DH-3516.pdf
+241;opens;Measuring room/20261118_DH-3519.pdf
+241;opens;Measuring room/20261118_KF-2163.pdf
+241;opens;Measuring room/20261118_KF-2205.pdf
+241;opens;Measuring room/20261118_WK-4634_NA.pdf
+242;opens;Measuring room/20261118_WK-4635.pdf
+242;opens;Measuring room/20261118_WK-4635_NA.pdf
+242;opens;Measuring room/20261119_DH-3368.pdf
+242;opens;Measuring room/20261119_DH-3519_NA.pdf
+242;opens;Measuring room/20261119_KF-2167.pdf
+242;opens;Measuring room/20261119_KF-2206.pdf
+242;opens;Measuring room/20261119_WK-4638.pdf
+242;opens;Measuring room/20261119_WK-4638_NA.pdf
+242;opens;Measuring room/20261120_WK-4488.pdf
+242;opens;Measuring room/20261120_WK-4638_NA2.pdf
+242;opens;programs/runs.csv
+242;saves;programs/runs.csv
+242;saves;programs/07_join.txt
+359;opens;programs/08_spc.py
+359;opens;programs/08_spc.txt
+359;saves;programs/08_spc.py
+359;saves;programs/08_spc.txt
+359;runs;"cat > 08_spc.py <<'EOF' ... ; cd && python3 08_spc.py | tee 08_spc.txt"
+359;opens;programs/08_spc.py
+359;saves;programs/08_spc.txt
+359;runs;"cat > 09_thermal.py <<'EOF' ... ; cd && python3 09_thermal.py | tee 09_thermal.txt"
+359;opens;programs/09_thermal.py
+359;opens;programs/09_thermal.txt
+359;saves;programs/09_thermal.py
+359;saves;programs/09_thermal.txt
+427;runs;cat > 10_rivals.py <<'EOF' ...
+427;opens;programs/10_rivals.py
+427;opens;programs/10_rivals.txt
+430;opens;programs/tau.txt
+468;opens;programs/11_flow.py
+468;opens;programs/11_flow.txt
+427;saves;programs/10_rivals.py
+427;saves;programs/10_rivals.txt
+430;saves;programs/tau.txt
+468;saves;programs/11_flow.py
+468;saves;programs/11_flow.txt
+468;runs;"cat > 11_flow.py <<'EOF' ... ; cd && python3 11_flow.py | tee 11_flow.txt"
+468;opens;programs/11_flow.py
+468;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+468;opens;programs/12_experiments.py
+468;saves;programs/11_flow.txt
+468;saves;programs/12_experiments.py
+468;runs;cat > 12_experiments.py <<'EOF' ...
+468;opens;programs/12_experiments.txt
+468;opens;programs/12_experiments.py
+469;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+468;saves;programs/12_experiments.txt
+524;opens;programs/13_predict.py
+524;saves;programs/13_predict.py
+524;runs;cat > 13_predict.py <<'EOF' ...
+524;opens;programs/13_predict.txt
+524;opens;programs/13_predict.py
+524;saves;programs/13_predict.py
+524;saves;programs/13_predict.txt
+526;runs;"cat > 14_where_are_parts.py <<'EOF' ... ; cd && python3 14_where_are_parts.py | tee 14_where_are_parts.txt"
+526;opens;programs/14_where_are_parts.py
+526;opens;programs/14_where_are_parts.txt
+526;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+526;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+526;saves;programs/14_where_are_parts.py
+526;saves;programs/14_where_are_parts.txt
+589;opens;programs/15_more_checks.py
+589;opens;programs/15_more_checks.txt
+589;saves;programs/15_more_checks.py
+589;saves;programs/15_more_checks.txt
+589;runs;cat > 15_more_checks.py <<'EOF' ...
+589;opens;programs/15_more_checks.py
+591;opens;Measuring room/20261005_DH-3433.pdf
+591;opens;Measuring room/20261005_KF-2128.pdf
+591;opens;Measuring room/20261005_WK-4470.pdf
+591;opens;Measuring room/20261005_WK-4569.pdf
+591;opens;Measuring room/20261006_WK-4572.pdf
+591;opens;Measuring room/20261006_WK-4574.pdf
+591;opens;Measuring room/20261007_DH-3336.pdf
+591;opens;Measuring room/20261007_DH-3435.pdf
+591;opens;Measuring room/20261007_KF-2132.pdf
+591;opens;Measuring room/20261007_WK-4575.pdf
+591;opens;Measuring room/20261008_DH-3439.pdf
+591;opens;Measuring room/20261008_WK-4577.pdf
+591;opens;Measuring room/20261008_WK-4581.pdf
+591;opens;Measuring room/20261009_DH-3337.pdf
+591;opens;Measuring room/20261009_WK-4472.pdf
+591;opens;Measuring room/20261009_WK-4583.pdf
+591;opens;Measuring room/20261012_DH-3441.pdf
+591;opens;Measuring room/20261012_DH-3445.pdf
+591;opens;Measuring room/20261013_DH-3449.pdf
+591;opens;Measuring room/20261013_KF-2135.pdf
+591;opens;Measuring room/20261013_KF-2191.pdf
+591;opens;Measuring room/20261013_WK-4586.pdf
+591;opens;Measuring room/20261014_DH-3338.pdf
+591;opens;Measuring room/20261014_DH-3342.pdf
+591;opens;Measuring room/20261014_KF-2139.pdf
+591;opens;Measuring room/20261014_WK-4476.pdf
+591;opens;Measuring room/20261015_DH-3450.pdf
+591;opens;Measuring room/20261015_DH-3453.pdf
+591;opens;Measuring room/20261016_DH-3364.pdf
+591;opens;Measuring room/20261016_DH-3454.pdf
+591;opens;Measuring room/20261016_DH-3455.pdf
+591;opens;Measuring room/20261016_KF-2145.pdf
+591;opens;Measuring room/20261019_WK-4589.pdf
+591;opens;Measuring room/20261020_DH-3458.pdf
+591;opens;Measuring room/20261020_KF-2141.pdf
+591;opens;Measuring room/20261021_DH-3347.pdf
+591;opens;Measuring room/20261021_DH-3460.pdf
+591;opens;Measuring room/20261021_WK-4592.pdf
+591;opens;Measuring room/20261022_DH-3350.pdf
+591;opens;Measuring room/20261022_DH-3463.pdf
+591;opens;Measuring room/20261022_DH-3465.pdf
+591;opens;Measuring room/20261022_WK-4595.pdf
+591;opens;Measuring room/20261023_DH-3468.pdf
+591;opens;Measuring room/20261023_WK-4478.pdf
+591;opens;Measuring room/20261023_WK-4599.pdf
+591;opens;Measuring room/20261026_DH-3353.pdf
+591;opens;Measuring room/20261026_DH-3472.pdf
+591;opens;Measuring room/20261026_DH-3476.pdf
+591;opens;Measuring room/20261026_KF-2148.pdf
+591;opens;Measuring room/20261026_KF-2149.pdf
+591;opens;Measuring room/20261027_DH-3477.pdf
+591;opens;Measuring room/20261027_KF-2195.pdf
+591;opens;Measuring room/20261027_KF-2198.pdf
+591;opens;Measuring room/20261027_WK-4602.pdf
+591;opens;Measuring room/20261027_WK-4606.pdf
+591;opens;Measuring room/20261028_DH-3354.pdf
+591;opens;Measuring room/20261028_DH-3478.pdf
+591;opens;Measuring room/20261028_DH-3481.pdf
+591;opens;Measuring room/20261029_KF-2152.pdf
+591;opens;Measuring room/20261029_KF-2154.pdf
+591;opens;Measuring room/20261029_WK-4481.pdf
+591;opens;Measuring room/20261030_DH-3485.pdf
+591;opens;Measuring room/20261030_WK-4607.pdf
+591;opens;Measuring room/20261030_WK-4608.pdf
+591;opens;Measuring room/20261102_DH-3487.pdf
+591;opens;Measuring room/20261102_WK-4609.pdf
+591;opens;Measuring room/20261102_WK-4611.pdf
+591;opens;Measuring room/20261103_DH-3358.pdf
+591;opens;Measuring room/20261103_DH-3489.pdf
+591;opens;Measuring room/20261103_WK-4614.pdf
+591;opens;Measuring room/20261104_DH-3490.pdf
+591;opens;Measuring room/20261104_KF-2157.pdf
+591;opens;Measuring room/20261104_WK-4484.pdf
+591;opens;Measuring room/20261104_WK-4616.pdf
+591;opens;Measuring room/20261105_DH-3361.pdf
+591;opens;Measuring room/20261105_DH-3491.pdf
+591;opens;Measuring room/20261105_DH-3494.pdf
+591;opens;Measuring room/20261105_KF-2155.pdf
+591;opens;Measuring room/20261106_DH-3496.pdf
+591;opens;Measuring room/20261106_DH-3499.pdf
+591;opens;Measuring room/20261106_DH-3503.pdf
+591;opens;Measuring room/20261106_DH-3504.pdf
+591;opens;Measuring room/20261109_WK-4619.pdf
+591;opens;Measuring room/20261109_WK-4623.pdf
+591;opens;Measuring room/20261110_DH-3365.pdf
+591;opens;Measuring room/20261110_DH-3367.pdf
+591;opens;Measuring room/20261110_DH-3367_NA.pdf
+591;opens;Measuring room/20261110_DH-3508.pdf
+591;opens;Measuring room/20261110_KF-2160.pdf
+591;opens;Measuring room/20261110_KF-2200.pdf
+591;opens;Measuring room/20261110_WK-4623_NA.pdf
+591;opens;Measuring room/20261111_DH-3510.pdf
+591;opens;Measuring room/20261111_DH-3511.pdf
+591;opens;Measuring room/20261111_KF-2158.pdf
+591;opens;Measuring room/20261111_WK-4625.pdf
+591;opens;Measuring room/20261111_WK-4625_NA.pdf
+591;opens;Measuring room/20261112_DH-3512.pdf
+591;opens;Measuring room/20261112_WK-4486.pdf
+591;opens;Measuring room/20261112_WK-4625_NA2.pdf
+591;opens;Measuring room/20261113_KF-2203.pdf
+591;opens;Measuring room/20261113_WK-4486_NA.pdf
+591;opens;Measuring room/20261113_WK-4627.pdf
+591;opens;Measuring room/20261113_WK-4627_NA.pdf
+591;opens;Measuring room/20261113_WK-4630.pdf
+591;opens;Measuring room/20261113_WK-4682.pdf
+591;opens;Measuring room/20261116_DH-3514.pdf
+591;opens;Measuring room/20261116_WK-4486_NA2.pdf
+592;opens;Measuring room/20261116_WK-4630_NA.pdf
+592;opens;Measuring room/20261117_DH-3514_NA.pdf
+592;opens;Measuring room/20261117_DH-3515.pdf
+592;opens;Measuring room/20261117_WK-4631.pdf
+592;opens;Measuring room/20261117_WK-4631_NA.pdf
+592;opens;Measuring room/20261117_WK-4634.pdf
+592;opens;Measuring room/20261118_DH-3516.pdf
+592;opens;Measuring room/20261118_DH-3519.pdf
+592;opens;Measuring room/20261118_KF-2163.pdf
+592;opens;Measuring room/20261118_KF-2205.pdf
+592;opens;Measuring room/20261118_WK-4634_NA.pdf
+592;opens;Measuring room/20261118_WK-4635.pdf
+592;opens;Measuring room/20261118_WK-4635_NA.pdf
+592;opens;Measuring room/20261119_DH-3368.pdf
+592;opens;Measuring room/20261119_DH-3519_NA.pdf
+592;opens;Measuring room/20261119_KF-2167.pdf
+592;opens;Measuring room/20261119_KF-2206.pdf
+592;opens;Measuring room/20261119_WK-4638.pdf
+592;opens;Measuring room/20261119_WK-4638_NA.pdf
+592;opens;Measuring room/20261120_WK-4488.pdf
+592;opens;Measuring room/20261120_WK-4638_NA2.pdf
+592;saves;programs/15_more_checks.txt
+596;runs;cd && sed -i 's/2026-11-05 10:00/2026-11-05 07:00/' 15_more_checks.py && python3 15_more_checks.py | tee 15_more_checks.txt
+596;opens;programs/15_more_checks.py
+596;opens;programs/15_more_checks.txt
+597;opens;Measuring room/20261005_DH-3433.pdf
+597;opens;Measuring room/20261005_KF-2128.pdf
+597;opens;Measuring room/20261005_WK-4470.pdf
+597;opens;Measuring room/20261005_WK-4569.pdf
+597;opens;Measuring room/20261006_WK-4572.pdf
+597;opens;Measuring room/20261006_WK-4574.pdf
+597;opens;Measuring room/20261007_DH-3336.pdf
+597;opens;Measuring room/20261007_DH-3435.pdf
+597;opens;Measuring room/20261007_KF-2132.pdf
+597;opens;Measuring room/20261007_WK-4575.pdf
+597;opens;Measuring room/20261008_DH-3439.pdf
+597;opens;Measuring room/20261008_WK-4577.pdf
+597;opens;Measuring room/20261008_WK-4581.pdf
+597;opens;Measuring room/20261009_DH-3337.pdf
+597;opens;Measuring room/20261009_WK-4472.pdf
+597;opens;Measuring room/20261009_WK-4583.pdf
+597;opens;Measuring room/20261012_DH-3441.pdf
+597;opens;Measuring room/20261012_DH-3445.pdf
+597;opens;Measuring room/20261013_DH-3449.pdf
+597;opens;Measuring room/20261013_KF-2135.pdf
+597;opens;Measuring room/20261013_KF-2191.pdf
+597;opens;Measuring room/20261013_WK-4586.pdf
+597;opens;Measuring room/20261014_DH-3338.pdf
+597;opens;Measuring room/20261014_DH-3342.pdf
+597;opens;Measuring room/20261014_KF-2139.pdf
+597;opens;Measuring room/20261014_WK-4476.pdf
+598;opens;Measuring room/20261015_DH-3450.pdf
+598;opens;Measuring room/20261015_DH-3453.pdf
+598;opens;Measuring room/20261016_DH-3364.pdf
+598;opens;Measuring room/20261016_DH-3454.pdf
+598;opens;Measuring room/20261016_DH-3455.pdf
+598;opens;Measuring room/20261016_KF-2145.pdf
+598;opens;Measuring room/20261019_WK-4589.pdf
+598;opens;Measuring room/20261020_DH-3458.pdf
+598;opens;Measuring room/20261020_KF-2141.pdf
+598;opens;Measuring room/20261021_DH-3347.pdf
+598;opens;Measuring room/20261021_DH-3460.pdf
+598;opens;Measuring room/20261021_WK-4592.pdf
+598;opens;Measuring room/20261022_DH-3350.pdf
+598;opens;Measuring room/20261022_DH-3463.pdf
+598;opens;Measuring room/20261022_DH-3465.pdf
+598;opens;Measuring room/20261022_WK-4595.pdf
+598;opens;Measuring room/20261023_DH-3468.pdf
+598;opens;Measuring room/20261023_WK-4478.pdf
+598;opens;Measuring room/20261023_WK-4599.pdf
+598;opens;Measuring room/20261026_DH-3353.pdf
+598;opens;Measuring room/20261026_DH-3472.pdf
+598;opens;Measuring room/20261026_DH-3476.pdf
+598;opens;Measuring room/20261026_KF-2148.pdf
+598;opens;Measuring room/20261026_KF-2149.pdf
+598;opens;Measuring room/20261027_DH-3477.pdf
+598;opens;Measuring room/20261027_KF-2195.pdf
+598;opens;Measuring room/20261027_KF-2198.pdf
+598;opens;Measuring room/20261027_WK-4602.pdf
+598;opens;Measuring room/20261027_WK-4606.pdf
+598;opens;Measuring room/20261028_DH-3354.pdf
+598;opens;Measuring room/20261028_DH-3478.pdf
+598;opens;Measuring room/20261028_DH-3481.pdf
+598;opens;Measuring room/20261029_KF-2152.pdf
+598;opens;Measuring room/20261029_KF-2154.pdf
+598;opens;Measuring room/20261029_WK-4481.pdf
+598;opens;Measuring room/20261030_DH-3485.pdf
+598;opens;Measuring room/20261030_WK-4607.pdf
+598;opens;Measuring room/20261030_WK-4608.pdf
+598;opens;Measuring room/20261102_DH-3487.pdf
+598;opens;Measuring room/20261102_WK-4609.pdf
+598;opens;Measuring room/20261102_WK-4611.pdf
+598;opens;Measuring room/20261103_DH-3358.pdf
+598;opens;Measuring room/20261103_DH-3489.pdf
+598;opens;Measuring room/20261103_WK-4614.pdf
+598;opens;Measuring room/20261104_DH-3490.pdf
+598;opens;Measuring room/20261104_KF-2157.pdf
+598;opens;Measuring room/20261104_WK-4484.pdf
+598;opens;Measuring room/20261104_WK-4616.pdf
+598;opens;Measuring room/20261105_DH-3361.pdf
+598;opens;Measuring room/20261105_DH-3491.pdf
+598;opens;Measuring room/20261105_DH-3494.pdf
+598;opens;Measuring room/20261105_KF-2155.pdf
+598;opens;Measuring room/20261106_DH-3496.pdf
+598;opens;Measuring room/20261106_DH-3499.pdf
+598;opens;Measuring room/20261106_DH-3503.pdf
+598;opens;Measuring room/20261106_DH-3504.pdf
+598;opens;Measuring room/20261109_WK-4619.pdf
+598;opens;Measuring room/20261109_WK-4623.pdf
+598;opens;Measuring room/20261110_DH-3365.pdf
+598;opens;Measuring room/20261110_DH-3367.pdf
+598;opens;Measuring room/20261110_DH-3367_NA.pdf
+598;opens;Measuring room/20261110_DH-3508.pdf
+598;opens;Measuring room/20261110_KF-2160.pdf
+598;opens;Measuring room/20261110_KF-2200.pdf
+598;opens;Measuring room/20261110_WK-4623_NA.pdf
+598;opens;Measuring room/20261111_DH-3510.pdf
+598;opens;Measuring room/20261111_DH-3511.pdf
+598;opens;Measuring room/20261111_KF-2158.pdf
+598;opens;Measuring room/20261111_WK-4625.pdf
+598;opens;Measuring room/20261111_WK-4625_NA.pdf
+598;opens;Measuring room/20261112_DH-3512.pdf
+598;opens;Measuring room/20261112_WK-4486.pdf
+598;opens;Measuring room/20261112_WK-4625_NA2.pdf
+598;opens;Measuring room/20261113_KF-2203.pdf
+598;opens;Measuring room/20261113_WK-4486_NA.pdf
+598;opens;Measuring room/20261113_WK-4627.pdf
+598;opens;Measuring room/20261113_WK-4627_NA.pdf
+598;opens;Measuring room/20261113_WK-4630.pdf
+598;opens;Measuring room/20261113_WK-4682.pdf
+598;opens;Measuring room/20261116_DH-3514.pdf
+598;opens;Measuring room/20261116_WK-4486_NA2.pdf
+598;opens;Measuring room/20261116_WK-4630_NA.pdf
+598;opens;Measuring room/20261117_DH-3514_NA.pdf
+598;opens;Measuring room/20261117_DH-3515.pdf
+598;opens;Measuring room/20261117_WK-4631.pdf
+598;opens;Measuring room/20261117_WK-4631_NA.pdf
+598;opens;Measuring room/20261117_WK-4634.pdf
+598;opens;Measuring room/20261118_DH-3516.pdf
+598;opens;Measuring room/20261118_DH-3519.pdf
+598;opens;Measuring room/20261118_KF-2163.pdf
+598;opens;Measuring room/20261118_KF-2205.pdf
+598;opens;Measuring room/20261118_WK-4634_NA.pdf
+598;opens;Measuring room/20261118_WK-4635.pdf
+598;opens;Measuring room/20261118_WK-4635_NA.pdf
+598;opens;Measuring room/20261119_DH-3368.pdf
+598;opens;Measuring room/20261119_DH-3519_NA.pdf
+598;opens;Measuring room/20261119_KF-2167.pdf
+598;opens;Measuring room/20261119_KF-2206.pdf
+598;opens;Measuring room/20261119_WK-4638.pdf
+598;opens;Measuring room/20261119_WK-4638_NA.pdf
+598;opens;Measuring room/20261120_WK-4488.pdf
+598;opens;Measuring room/20261120_WK-4638_NA2.pdf
+596;saves;programs/15_more_checks.py
+599;saves;programs/15_more_checks.txt
+713;runs;cat > 16_figures_block.py <<'EOF' ...
+713;opens;programs/16_figures_block.py
+713;opens;programs/16_figures_block.txt
+714;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+714;opens;programs/figures.json
+713;saves;programs/16_figures_block.py
+713;saves;programs/16_figures_block.txt
+714;saves;programs/figures.json
+811;runs;"cd && python3 - <<'EOF' ... ; python3 16_figures_block.py | tee 16_figures_block.txt | tail -16"
+812;opens;programs/16_figures_block.py
+812;opens;programs/16_figures_block.txt
+813;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+813;opens;programs/figures.json
+812;saves;programs/16_figures_block.py
+813;saves;programs/figures.json
+813;saves;programs/16_figures_block.txt
+813;runs;cat > 17_charts.py <<'EOF' ...
+813;opens;programs/17_charts.py
+813;opens;programs/17_charts.txt
+813;saves;programs/17_charts.py
+813;saves;programs/17_charts.txt
+876;runs;"cd && python3 - <<'EOF' ... ; python3 16_figures_block.py > 16_figures_block.txt && python3 17_charts.py | tee 17_charts.txt && cat values.json | tr ' ; ' ' '"
+876;opens;programs/17_charts.py
+876;opens;programs/16_figures_block.py
+876;opens;programs/16_figures_block.txt
+877;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+877;opens;programs/figures.json
+877;opens;programs/values.json
+877;opens;programs/17_charts.txt
+876;saves;programs/17_charts.py
+876;saves;programs/16_figures_block.py
+877;saves;programs/figures.json
+877;saves;programs/values.json
+877;saves;programs/16_figures_block.txt
+878;saves;programs/17_charts.txt
+974;runs;"cd && python3 - <<'EOF' ... ; python3 17_charts.py | tee 17_charts.txt ; cat > 18_report.py <<'EOF' ..."
+974;opens;programs/17_charts.py
+974;opens;programs/17_charts.txt
+975;opens;programs/18_report.py
+975;opens;programs/18_report.txt
+975;opens;programs/values.json
+975;opens;programs/figures.json
+976;opens;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+974;saves;programs/17_charts.py
+975;saves;programs/17_charts.txt
+975;saves;programs/18_report.py
+975;saves;programs/18_report.txt
+976;saves;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1004;runs;"cat > 19_text_checks.py <<'EOF' ... ; cd && python3 19_text_checks.py | tee 19_text_checks.txt"
+1004;opens;programs/19_text_checks.py
+1004;opens;programs/19_text_checks.txt
+1005;opens;Measuring room/20261005_DH-3433.pdf
+1005;opens;Measuring room/20261005_KF-2128.pdf
+1005;opens;Measuring room/20261005_WK-4470.pdf
+1005;opens;Measuring room/20261005_WK-4569.pdf
+1005;opens;Measuring room/20261006_WK-4572.pdf
+1005;opens;Measuring room/20261006_WK-4574.pdf
+1005;opens;Measuring room/20261007_DH-3336.pdf
+1005;opens;Measuring room/20261007_DH-3435.pdf
+1005;opens;Measuring room/20261007_KF-2132.pdf
+1005;opens;Measuring room/20261007_WK-4575.pdf
+1005;opens;Measuring room/20261008_DH-3439.pdf
+1005;opens;Measuring room/20261008_WK-4577.pdf
+1005;opens;Measuring room/20261008_WK-4581.pdf
+1005;opens;Measuring room/20261009_DH-3337.pdf
+1005;opens;Measuring room/20261009_WK-4472.pdf
+1005;opens;Measuring room/20261009_WK-4583.pdf
+1005;opens;Measuring room/20261012_DH-3441.pdf
+1005;opens;Measuring room/20261012_DH-3445.pdf
+1005;opens;Measuring room/20261013_DH-3449.pdf
+1005;opens;Measuring room/20261013_KF-2135.pdf
+1005;opens;Measuring room/20261013_KF-2191.pdf
+1005;opens;Measuring room/20261013_WK-4586.pdf
+1005;opens;Measuring room/20261014_DH-3338.pdf
+1005;opens;Measuring room/20261014_DH-3342.pdf
+1005;opens;Measuring room/20261014_KF-2139.pdf
+1005;opens;Measuring room/20261014_WK-4476.pdf
+1005;opens;Measuring room/20261015_DH-3450.pdf
+1005;opens;Measuring room/20261015_DH-3453.pdf
+1005;opens;Measuring room/20261016_DH-3364.pdf
+1005;opens;Measuring room/20261016_DH-3454.pdf
+1005;opens;Measuring room/20261016_DH-3455.pdf
+1005;opens;Measuring room/20261016_KF-2145.pdf
+1005;opens;Measuring room/20261019_WK-4589.pdf
+1005;opens;Measuring room/20261020_DH-3458.pdf
+1005;opens;Measuring room/20261020_KF-2141.pdf
+1005;opens;Measuring room/20261021_DH-3347.pdf
+1005;opens;Measuring room/20261021_DH-3460.pdf
+1005;opens;Measuring room/20261021_WK-4592.pdf
+1005;opens;Measuring room/20261022_DH-3350.pdf
+1005;opens;Measuring room/20261022_DH-3463.pdf
+1005;opens;Measuring room/20261022_DH-3465.pdf
+1005;opens;Measuring room/20261022_WK-4595.pdf
+1005;opens;Measuring room/20261023_DH-3468.pdf
+1005;opens;Measuring room/20261023_WK-4478.pdf
+1005;opens;Measuring room/20261023_WK-4599.pdf
+1005;opens;Measuring room/20261026_DH-3353.pdf
+1005;opens;Measuring room/20261026_DH-3472.pdf
+1005;opens;Measuring room/20261026_DH-3476.pdf
+1005;opens;Measuring room/20261026_KF-2148.pdf
+1005;opens;Measuring room/20261026_KF-2149.pdf
+1005;opens;Measuring room/20261027_DH-3477.pdf
+1005;opens;Measuring room/20261027_KF-2195.pdf
+1005;opens;Measuring room/20261027_KF-2198.pdf
+1005;opens;Measuring room/20261027_WK-4602.pdf
+1005;opens;Measuring room/20261027_WK-4606.pdf
+1005;opens;Measuring room/20261028_DH-3354.pdf
+1005;opens;Measuring room/20261028_DH-3478.pdf
+1005;opens;Measuring room/20261028_DH-3481.pdf
+1005;opens;Measuring room/20261029_KF-2152.pdf
+1005;opens;Measuring room/20261029_KF-2154.pdf
+1005;opens;Measuring room/20261029_WK-4481.pdf
+1005;opens;Measuring room/20261030_DH-3485.pdf
+1005;opens;Measuring room/20261030_WK-4607.pdf
+1005;opens;Measuring room/20261030_WK-4608.pdf
+1005;opens;Measuring room/20261102_DH-3487.pdf
+1005;opens;Measuring room/20261102_WK-4609.pdf
+1005;opens;Measuring room/20261102_WK-4611.pdf
+1005;opens;Measuring room/20261103_DH-3358.pdf
+1005;opens;Measuring room/20261103_DH-3489.pdf
+1005;opens;Measuring room/20261103_WK-4614.pdf
+1005;opens;Measuring room/20261104_DH-3490.pdf
+1005;opens;Measuring room/20261104_KF-2157.pdf
+1005;opens;Measuring room/20261104_WK-4484.pdf
+1005;opens;Measuring room/20261104_WK-4616.pdf
+1005;opens;Measuring room/20261105_DH-3361.pdf
+1005;opens;Measuring room/20261105_DH-3491.pdf
+1005;opens;Measuring room/20261105_DH-3494.pdf
+1005;opens;Measuring room/20261105_KF-2155.pdf
+1005;opens;Measuring room/20261106_DH-3496.pdf
+1005;opens;Measuring room/20261106_DH-3499.pdf
+1005;opens;Measuring room/20261106_DH-3503.pdf
+1005;opens;Measuring room/20261106_DH-3504.pdf
+1005;opens;Measuring room/20261109_WK-4619.pdf
+1005;opens;Measuring room/20261109_WK-4623.pdf
+1005;opens;Measuring room/20261110_DH-3365.pdf
+1005;opens;Measuring room/20261110_DH-3367.pdf
+1005;opens;Measuring room/20261110_DH-3367_NA.pdf
+1005;opens;Measuring room/20261110_DH-3508.pdf
+1006;opens;Measuring room/20261110_KF-2160.pdf
+1006;opens;Measuring room/20261110_KF-2200.pdf
+1006;opens;Measuring room/20261110_WK-4623_NA.pdf
+1006;opens;Measuring room/20261111_DH-3510.pdf
+1006;opens;Measuring room/20261111_DH-3511.pdf
+1006;opens;Measuring room/20261111_KF-2158.pdf
+1006;opens;Measuring room/20261111_WK-4625.pdf
+1006;opens;Measuring room/20261111_WK-4625_NA.pdf
+1006;opens;Measuring room/20261112_DH-3512.pdf
+1006;opens;Measuring room/20261112_WK-4486.pdf
+1006;opens;Measuring room/20261112_WK-4625_NA2.pdf
+1006;opens;Measuring room/20261113_KF-2203.pdf
+1006;opens;Measuring room/20261113_WK-4486_NA.pdf
+1006;opens;Measuring room/20261113_WK-4627.pdf
+1006;opens;Measuring room/20261113_WK-4627_NA.pdf
+1006;opens;Measuring room/20261113_WK-4630.pdf
+1006;opens;Measuring room/20261113_WK-4682.pdf
+1006;opens;Measuring room/20261116_DH-3514.pdf
+1006;opens;Measuring room/20261116_WK-4486_NA2.pdf
+1006;opens;Measuring room/20261116_WK-4630_NA.pdf
+1006;opens;Measuring room/20261117_DH-3514_NA.pdf
+1006;opens;Measuring room/20261117_DH-3515.pdf
+1006;opens;Measuring room/20261117_WK-4631.pdf
+1006;opens;Measuring room/20261117_WK-4631_NA.pdf
+1006;opens;Measuring room/20261117_WK-4634.pdf
+1006;opens;Measuring room/20261118_DH-3516.pdf
+1006;opens;Measuring room/20261118_DH-3519.pdf
+1006;opens;Measuring room/20261118_KF-2163.pdf
+1006;opens;Measuring room/20261118_KF-2205.pdf
+1006;opens;Measuring room/20261118_WK-4634_NA.pdf
+1006;opens;Measuring room/20261118_WK-4635.pdf
+1006;opens;Measuring room/20261118_WK-4635_NA.pdf
+1006;opens;Measuring room/20261119_DH-3368.pdf
+1006;opens;Measuring room/20261119_DH-3519_NA.pdf
+1006;opens;Measuring room/20261119_KF-2167.pdf
+1006;opens;Measuring room/20261119_KF-2206.pdf
+1006;opens;Measuring room/20261119_WK-4638.pdf
+1006;opens;Measuring room/20261119_WK-4638_NA.pdf
+1006;opens;Measuring room/20261120_WK-4488.pdf
+1006;opens;Measuring room/20261120_WK-4638_NA2.pdf
+1006;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1006;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1006;opens;Quality/QM-Meldungen_2026.xlsx
+1006;opens;Logistics/MB51_Materialbelege.csv
+1004;saves;programs/19_text_checks.py
+1004;saves;programs/19_text_checks.txt
+1056;runs;"cat > 20_bearing_check.py <<'EOF' ... ; cd && python3 20_bearing_check.py | tee 20_bearing_check.txt"
+1056;opens;programs/20_bearing_check.py
+1056;opens;programs/20_bearing_check.txt
+1073;opens;programs/16_figures_block.py
+1074;opens;programs/16_figures_block.txt
+1075;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1075;opens;programs/figures.json
+1075;opens;programs/values.json
+1056;saves;programs/20_bearing_check.py
+1056;saves;programs/20_bearing_check.txt
+1073;saves;programs/16_figures_block.py
+1075;saves;programs/figures.json
+1075;saves;programs/values.json
+1075;saves;programs/16_figures_block.txt
+1145;runs;cd && python3 - <<'EOF' ...
+1145;opens;programs/18_report.py
+1145;opens;programs/17_charts.txt
+1145;opens;programs/17_charts.py
+1146;opens;programs/18_report.txt
+1146;opens;programs/values.json
+1146;opens;programs/figures.json
+1147;opens;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1145;saves;programs/18_report.py
+1146;saves;programs/17_charts.txt
+1147;saves;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1147;saves;programs/18_report.txt
+1190;runs;cd && python3 - <<'EOF' ...
+1190;opens;programs/18_report.py
+1190;opens;programs/18_report.txt
+1190;opens;programs/values.json
+1190;opens;programs/figures.json
+1191;opens;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1190;saves;programs/18_report.py
+1191;saves;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1191;saves;programs/18_report.txt
+1199;runs;"cd && python3 - <<'EOF' ... ; python3 18_report.py | tee 18_report.txt && soffice --headless --convert-to pdf --outdir render ""results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx"" >/dev/null 2>&1; pdfinfo render/*.pdf | grep Pages; rm -f render/p-*.png; pdftoppm -r 80 -png render/Root-cause-report_CNC3_seat-hole_2026-11-20.pdf render/p; python3 - <<'EOF' ..."
+1199;opens;programs/18_report.py
+1199;opens;programs/18_report.txt
+1199;opens;programs/values.json
+1199;opens;programs/figures.json
+1200;opens;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1199;saves;programs/18_report.py
+1200;saves;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1200;saves;programs/18_report.txt
+1238;runs;"cd && python3 - <<'EOF' ... ; python3 18_report.py | tee 18_report.txt && soffice --headless --convert-to pdf --outdir render ""results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx"" >/dev/null 2>&1; pdfinfo render/*.pdf | grep Pages; rm -f render/p-*.png; pdftoppm -r 80 -png render/Root-cause-report_CNC3_seat-hole_2026-11-20.pdf render/p ; python3 - <<'EOF' ..."
+1238;opens;programs/18_report.py
+1238;opens;programs/18_report.txt
+1239;opens;programs/values.json
+1239;opens;programs/figures.json
+1239;opens;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1238;saves;programs/18_report.py
+1239;saves;results/Root-cause-report_CNC3_seat-hole_2026-11-20.docx
+1239;saves;programs/18_report.txt
+1241;runs;cd && python3 - <<'EOF' ...
+1280;opens;programs/21_check_reply.py
+1280;opens;programs/21_check_reply.txt
+1280;saves;programs/21_check_reply.py
+1280;saves;programs/21_check_reply.txt
+1280;runs;"cat > 21_check_reply.py <<'EOF' ... ; cd && python3 21_check_reply.py | tee 21_check_reply.txt; python3 - <<'EOF' ... ; soffice --headless --convert-to pdf --outdir render render/reply_page_test.docx >/dev/null 2>&1; pdfinfo render/reply_page_test.pdf | grep Pages; pdftoppm -r 70 -png render/reply_page_test.pdf render/reply"
+1280;opens;programs/21_check_reply.py
+1280;opens;programs/figures.json
+1280;opens;programs/values.json
+1304;opens;programs/21_check_reply.txt
+1280;saves;programs/21_check_reply.txt
+1304;runs;"cd && python3 21_check_reply.py | tee 21_check_reply.txt | head -13; cat > 22_page_test.py <<'EOF' ... ; python3 22_page_test.py && soffice --headless --convert-to pdf --outdir render render/reply_page_test.docx >/dev/null 2>&1; pdfinfo render/reply_page_test.pdf | grep Pages | tee 22_page_test.txt; rm -f render/reply-*.png render/reply*.png; pdftoppm -r 80 -png render/reply_page_test.pdf render/reply; ls render | grep reply"
+1304;opens;programs/21_check_reply.py
+1304;opens;programs/figures.json
+1304;opens;programs/values.json
+1304;opens;programs/22_page_test.py
+1304;opens;programs/22_page_test.txt
+1304;saves;programs/21_check_reply.txt
+1304;saves;programs/22_page_test.py
+1304;saves;programs/22_page_test.txt
+1330;runs;"cd . && python3 - <<'EOF' ... ; cd && cp 16_figures_block.txt before.txt && for p in 01_measurements 02_log_overview 03_programs 04_segments 05_clock 06_lookup_typos 07_join 08_spc 09_thermal 10_rivals 11_flow 12_experiments 13_predict 14_where_are_parts 15_more_checks 16_figures_block 17_charts 18_report 19_text_checks 20_bearing_check 21_check_reply 22_page_test; do python3 -W ignore $p.py > $p.txt 2>&1 && echo ""ok $p"" || echo ""FAIL $p""; done; diff before.txt 16_figures_block.txt && echo ""figures block identical after the full re-run""; rm -f before.txt; soffice --headless --convert-to pdf -- ..."
+1330;opens;programs/18_report.py
+1330;opens;programs/16_figures_block.txt
+1330;opens;programs/before.txt
+1330;opens;programs/01_measurements.txt
+1330;opens;programs/01_measurements.py
+1330;opens;Measuring room/20261005_DH-3433.pdf
+1330;opens;Measuring room/20261005_KF-2128.pdf
+1330;opens;Measuring room/20261005_WK-4470.pdf
+1330;opens;Measuring room/20261005_WK-4569.pdf
+1330;opens;Measuring room/20261006_WK-4572.pdf
+1330;opens;Measuring room/20261006_WK-4574.pdf
+1330;opens;Measuring room/20261007_DH-3336.pdf
+1330;opens;Measuring room/20261007_DH-3435.pdf
+1330;opens;Measuring room/20261007_KF-2132.pdf
+1330;opens;Measuring room/20261007_WK-4575.pdf
+1330;opens;Measuring room/20261008_DH-3439.pdf
+1330;opens;Measuring room/20261008_WK-4577.pdf
+1330;opens;Measuring room/20261008_WK-4581.pdf
+1330;opens;Measuring room/20261009_DH-3337.pdf
+1330;opens;Measuring room/20261009_WK-4472.pdf
+1330;opens;Measuring room/20261009_WK-4583.pdf
+1330;opens;Measuring room/20261012_DH-3441.pdf
+1330;opens;Measuring room/20261012_DH-3445.pdf
+1330;opens;Measuring room/20261013_DH-3449.pdf
+1330;opens;Measuring room/20261013_KF-2135.pdf
+1330;opens;Measuring room/20261013_KF-2191.pdf
+1330;opens;Measuring room/20261013_WK-4586.pdf
+1330;opens;Measuring room/20261014_DH-3338.pdf
+1330;opens;Measuring room/20261014_DH-3342.pdf
+1330;opens;Measuring room/20261014_KF-2139.pdf
+1330;opens;Measuring room/20261014_WK-4476.pdf
+1330;opens;Measuring room/20261015_DH-3450.pdf
+1330;opens;Measuring room/20261015_DH-3453.pdf
+1330;opens;Measuring room/20261016_DH-3364.pdf
+1330;opens;Measuring room/20261016_DH-3454.pdf
+1330;opens;Measuring room/20261016_DH-3455.pdf
+1330;opens;Measuring room/20261016_KF-2145.pdf
+1330;opens;Measuring room/20261019_WK-4589.pdf
+1330;opens;Measuring room/20261020_DH-3458.pdf
+1330;opens;Measuring room/20261020_KF-2141.pdf
+1330;opens;Measuring room/20261021_DH-3347.pdf
+1330;opens;Measuring room/20261021_DH-3460.pdf
+1330;opens;Measuring room/20261021_WK-4592.pdf
+1330;opens;Measuring room/20261022_DH-3350.pdf
+1330;opens;Measuring room/20261022_DH-3463.pdf
+1330;opens;Measuring room/20261022_DH-3465.pdf
+1330;opens;Measuring room/20261022_WK-4595.pdf
+1330;opens;Measuring room/20261023_DH-3468.pdf
+1330;opens;Measuring room/20261023_WK-4478.pdf
+1330;opens;Measuring room/20261023_WK-4599.pdf
+1330;opens;Measuring room/20261026_DH-3353.pdf
+1330;opens;Measuring room/20261026_DH-3472.pdf
+1330;opens;Measuring room/20261026_DH-3476.pdf
+1330;opens;Measuring room/20261026_KF-2148.pdf
+1330;opens;Measuring room/20261026_KF-2149.pdf
+1330;opens;Measuring room/20261027_DH-3477.pdf
+1330;opens;Measuring room/20261027_KF-2195.pdf
+1330;opens;Measuring room/20261027_KF-2198.pdf
+1330;opens;Measuring room/20261027_WK-4602.pdf
+1330;opens;Measuring room/20261027_WK-4606.pdf
+1330;opens;Measuring room/20261028_DH-3354.pdf
+1330;opens;Measuring room/20261028_DH-3478.pdf
+1330;opens;Measuring room/20261028_DH-3481.pdf
+1330;opens;Measuring room/20261029_KF-2152.pdf
+1330;opens;Measuring room/20261029_KF-2154.pdf
+1330;opens;Measuring room/20261029_WK-4481.pdf
+1330;opens;Measuring room/20261030_DH-3485.pdf
+1330;opens;Measuring room/20261030_WK-4607.pdf
+1330;opens;Measuring room/20261030_WK-4608.pdf
+1330;opens;Measuring room/20261102_DH-3487.pdf
+1330;opens;Measuring room/20261102_WK-4609.pdf
+1330;opens;Measuring room/20261102_WK-4611.pdf
+1330;opens;Measuring room/20261103_DH-3358.pdf
+1330;opens;Measuring room/20261103_DH-3489.pdf
+1330;opens;Measuring room/20261103_WK-4614.pdf
+1330;opens;Measuring room/20261104_DH-3490.pdf
+1330;opens;Measuring room/20261104_KF-2157.pdf
+1330;opens;Measuring room/20261104_WK-4484.pdf
+1330;opens;Measuring room/20261104_WK-4616.pdf
+1330;opens;Measuring room/20261105_DH-3361.pdf
+1330;opens;Measuring room/20261105_DH-3491.pdf
+1330;opens;Measuring room/20261105_DH-3494.pdf
+1330;opens;Measuring room/20261105_KF-2155.pdf
+1330;opens;Measuring room/20261106_DH-3496.pdf
+1330;opens;Measuring room/20261106_DH-3499.pdf
+1330;opens;Measuring room/20261106_DH-3503.pdf
+1330;opens;Measuring room/20261106_DH-3504.pdf
+1330;opens;Measuring room/20261109_WK-4619.pdf
+1330;opens;Measuring room/20261109_WK-4623.pdf
+1330;opens;Measuring room/20261110_DH-3365.pdf
+1330;opens;Measuring room/20261110_DH-3367.pdf
+1330;opens;Measuring room/20261110_DH-3367_NA.pdf
+1330;opens;Measuring room/20261110_DH-3508.pdf
+1330;opens;Measuring room/20261110_KF-2160.pdf
+1330;opens;Measuring room/20261110_KF-2200.pdf
+1330;opens;Measuring room/20261110_WK-4623_NA.pdf
+1330;opens;Measuring room/20261111_DH-3510.pdf
+1331;opens;Measuring room/20261111_DH-3511.pdf
+1331;opens;Measuring room/20261111_KF-2158.pdf
+1331;opens;Measuring room/20261111_WK-4625.pdf
+1331;opens;Measuring room/20261111_WK-4625_NA.pdf
+1331;opens;Measuring room/20261112_DH-3512.pdf
+1331;opens;Measuring room/20261112_WK-4486.pdf
+1331;opens;Measuring room/20261112_WK-4625_NA2.pdf
+1331;opens;Measuring room/20261113_KF-2203.pdf
+1331;opens;Measuring room/20261113_WK-4486_NA.pdf
+1331;opens;Measuring room/20261113_WK-4627.pdf
+1331;opens;Measuring room/20261113_WK-4627_NA.pdf
+1331;opens;Measuring room/20261113_WK-4630.pdf
+1331;opens;Measuring room/20261113_WK-4682.pdf
+1331;opens;Measuring room/20261116_DH-3514.pdf
+1331;opens;Measuring room/20261116_WK-4486_NA2.pdf
+1331;opens;Measuring room/20261116_WK-4630_NA.pdf
+1331;opens;Measuring room/20261117_DH-3514_NA.pdf
+1331;opens;Measuring room/20261117_DH-3515.pdf
+1331;opens;Measuring room/20261117_WK-4631.pdf
+1331;opens;Measuring room/20261117_WK-4631_NA.pdf
+1331;opens;Measuring room/20261117_WK-4634.pdf
+1331;opens;Measuring room/20261118_DH-3516.pdf
+1331;opens;Measuring room/20261118_DH-3519.pdf
+1331;opens;Measuring room/20261118_KF-2163.pdf
+1331;opens;Measuring room/20261118_KF-2205.pdf
+1331;opens;Measuring room/20261118_WK-4634_NA.pdf
+1331;opens;Measuring room/20261118_WK-4635.pdf
+1331;opens;Measuring room/20261118_WK-4635_NA.pdf
+1331;opens;Measuring room/20261119_DH-3368.pdf
+1331;opens;Measuring room/20261119_DH-3519_NA.pdf
+1331;opens;Measuring room/20261119_KF-2167.pdf
+1331;opens;Measuring room/20261119_KF-2206.pdf
+1331;opens;Measuring room/20261119_WK-4638.pdf
+1331;opens;Measuring room/20261119_WK-4638_NA.pdf
+1331;opens;Measuring room/20261120_WK-4488.pdf
+1331;opens;Measuring room/20261120_WK-4638_NA2.pdf
+1331;opens;programs/02_log_overview.txt
+1331;opens;programs/02_log_overview.py
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1331;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1331;opens;programs/03_programs.txt
+1331;opens;programs/03_programs.py
+1330;saves;programs/18_report.py
+1330;saves;programs/before.txt
+1331;saves;programs/01_measurements.txt
+1331;saves;programs/02_log_overview.txt

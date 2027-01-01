@@ -1,0 +1,331 @@
+
+====================================================================================================
+1  MAILS
+====================================================================================================
+
+##### 20261123_1_Inquiry.eml
+From: purchasing@brabant-leidingen.example
+To: vertrieb@extrurhein.example
+Date: Mon, 23 Nov 2026 09:12:00 +0100
+Subject: Spare parts for line M-19044 and one more
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="=_20261123_1_Inquiry"
+BODY (text/plain):
+   | Dear Sir or Madam,
+   | 
+   | we need spare parts, please see the list and the drawing. Please quote Pos 1 for 2 and for 4 pieces.
+   | 
+   | Delivery at our plant not later than 29 January 2027, we stand still in week 5 and change the parts then.
+   | 
+   | Our purchasing conditions of 2026 apply.
+   | 
+   | Kind regards
+   | J. Verhoeven
+   | Brabant Leidingen B.V.
+ATTACHMENT Spare_parts_list.xlsx: 5416 bytes sha 3a95d64bc5867730; identical to Customer/Spare_parts_list.xlsx: True
+ATTACHMENT SN-1907_RevB.pdf: 2711 bytes sha 1aaeee116c453b55; identical to Customer/SN-1907_RevB.pdf: True
+
+##### 20261124_2_Correction.eml
+From: purchasing@brabant-leidingen.example
+To: vertrieb@extrurhein.example
+Date: Tue, 24 Nov 2026 16:40:00 +0100
+Subject: RE: Spare parts for line M-19044 and one more
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+BODY (text/plain):
+   | Hello again,
+   | 
+   | small correction: we need 3 screws in Pos 1, not 2. The one in the machine is worn more than we thought, we lose output already.
+   | 
+   | Could you send one of them before Christmas?
+   | 
+   | J. Verhoeven
+
+##### 20261125_3_Question.eml
+From: purchasing@brabant-leidingen.example
+To: vertrieb@extrurhein.example
+Date: Wed, 25 Nov 2026 11:03:00 +0100
+Subject: RE: RE: Spare parts for line M-19044 and one more
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+BODY (text/plain):
+   | Good morning,
+   | 
+   | my manager asks for your price until Friday 4 December, then he decides on the budget.
+   | 
+   | The sketch for Pos 3 I send next week, the length is 3450 mm in any case.
+   | 
+   | J. Verhoeven
+
+====================================================================================================
+2  EXCEL FILES
+====================================================================================================
+
+##### Customer/Spare_parts_list.xlsx  sha 3a95d64bc5867730
+-- Spare_parts_list.xlsx (formulas/raw) sheets: [('Spare parts', 'visible', 'A1:F4')]
+   properties: creator='ExtruRhein' created=2026-11-23 07:55:00 modified=2026-11-23 07:55:00 title=None description=None
+   defined names: []
+   [Spare parts] merged=[] hidden rows=[] hidden cols=[]
+   Spare parts!A1    'Pos'  fmt='General'  fill=001C2742
+   Spare parts!B1    'Part'  fmt='General'  fill=001C2742
+   Spare parts!C1    'Drawing'  fmt='General'  fill=001C2742
+   Spare parts!D1    'Qty'  fmt='General'  fill=001C2742
+   Spare parts!E1    'Material'  fmt='General'  fill=001C2742
+   Spare parts!F1    'Remark'  fmt='General'  fill=001C2742
+   Spare parts!A2    1  fmt='General'
+   Spare parts!B2    'Extruder screw 75 mm'  fmt='General'
+   Spare parts!C2    'SN-1907'  fmt='General'
+   Spare parts!D2    2  fmt='General'
+   Spare parts!E2    '1.8550, nitrided'  fmt='General'
+   Spare parts!F2    'for line M-19044'  fmt='General'
+   Spare parts!A3    2  fmt='General'
+   Spare parts!B3    'Barrel 75 mm'  fmt='General'
+   Spare parts!C3    'ZY-1907'  fmt='General'
+   Spare parts!D3    1  fmt='General'
+   Spare parts!E3    '1.8550, nitrided'  fmt='General'
+   Spare parts!F3    'for line M-19044'  fmt='General'
+   Spare parts!A4    3  fmt='General'
+   Spare parts!B4    'Extruder screw 90 mm, length 3450 mm'  fmt='General'
+   Spare parts!C4    'sketch follows'  fmt='General'
+   Spare parts!D4    1  fmt='General'
+   Spare parts!E4    'as Pos 1'  fmt='General'
+   Spare parts!F4    'for our second line, other make'  fmt='General'
+-- Spare_parts_list.xlsx (cached values) sheets: [('Spare parts', 'visible', 'A1:F4')]
+   [Spare parts] merged=[] hidden rows=[] hidden cols=[]
+   Spare parts!A1    'Pos'  fmt='General'  fill=001C2742
+   Spare parts!B1    'Part'  fmt='General'  fill=001C2742
+   Spare parts!C1    'Drawing'  fmt='General'  fill=001C2742
+   Spare parts!D1    'Qty'  fmt='General'  fill=001C2742
+   Spare parts!E1    'Material'  fmt='General'  fill=001C2742
+   Spare parts!F1    'Remark'  fmt='General'  fill=001C2742
+   Spare parts!A2    1  fmt='General'
+   Spare parts!B2    'Extruder screw 75 mm'  fmt='General'
+   Spare parts!C2    'SN-1907'  fmt='General'
+   Spare parts!D2    2  fmt='General'
+   Spare parts!E2    '1.8550, nitrided'  fmt='General'
+   Spare parts!F2    'for line M-19044'  fmt='General'
+   Spare parts!A3    2  fmt='General'
+   Spare parts!B3    'Barrel 75 mm'  fmt='General'
+   Spare parts!C3    'ZY-1907'  fmt='General'
+   Spare parts!D3    1  fmt='General'
+   Spare parts!E3    '1.8550, nitrided'  fmt='General'
+   Spare parts!F3    'for line M-19044'  fmt='General'
+   Spare parts!A4    3  fmt='General'
+   Spare parts!B4    'Extruder screw 90 mm, length 3450 mm'  fmt='General'
+   Spare parts!C4    'sketch follows'  fmt='General'
+   Spare parts!D4    1  fmt='General'
+   Spare parts!E4    'as Pos 1'  fmt='General'
+   Spare parts!F4    'for our second line, other make'  fmt='General'
+
+##### Planning/Belegung_DZ2_KW48_bis_KW5.xlsx  sha 6a6674f40524a834
+-- Belegung_DZ2_KW48_bis_KW5.xlsx (formulas/raw) sheets: [('DZ2', 'visible', 'A1:D12')]
+   properties: creator='ExtruRhein' created=2026-11-25 06:30:00 modified=2026-11-25 06:30:00 title=None description=None
+   defined names: []
+   [DZ2] merged=[] hidden rows=[] hidden cols=[]
+   DZ2!A1    'Woche'  fmt='General'  fill=001C2742
+   DZ2!B1    'Belegt h'  fmt='General'  fill=001C2742
+   DZ2!C1    'Frei h'  fmt='General'  fill=001C2742
+   DZ2!D1    'Bemerkung'  fmt='General'  fill=001C2742
+   DZ2!A2    'KW 48'  fmt='General'
+   DZ2!B2    76  fmt='General'
+   DZ2!C2    4  fmt='General'
+   DZ2!A3    'KW 49'  fmt='General'
+   DZ2!B3    74  fmt='General'
+   DZ2!C3    6  fmt='General'
+   DZ2!A4    'KW 50'  fmt='General'
+   DZ2!B4    60  fmt='General'
+   DZ2!C4    20  fmt='General'
+   DZ2!A5    'KW 51'  fmt='General'
+   DZ2!B5    52  fmt='General'
+   DZ2!C5    28  fmt='General'
+   DZ2!A6    'KW 52'  fmt='General'
+   DZ2!B6    0  fmt='General'
+   DZ2!C6    0  fmt='General'
+   DZ2!D6    'Betriebsruhe ab 24.12.'  fmt='General'
+   DZ2!A7    'KW 53'  fmt='General'
+   DZ2!B7    0  fmt='General'
+   DZ2!C7    0  fmt='General'
+   DZ2!D7    'Betriebsruhe'  fmt='General'
+   DZ2!A8    'KW 1'  fmt='General'
+   DZ2!B8    16  fmt='General'
+   DZ2!C8    24  fmt='General'
+   DZ2!D8    'ab 07.01.'  fmt='General'
+   DZ2!A9    'KW 2'  fmt='General'
+   DZ2!B9    48  fmt='General'
+   DZ2!C9    32  fmt='General'
+   DZ2!A10   'KW 3'  fmt='General'
+   DZ2!B10   44  fmt='General'
+   DZ2!C10   36  fmt='General'
+   DZ2!A11   'KW 4'  fmt='General'
+   DZ2!B11   40  fmt='General'
+   DZ2!C11   40  fmt='General'
+   DZ2!A12   'KW 5'  fmt='General'
+   DZ2!B12   40  fmt='General'
+   DZ2!C12   40  fmt='General'
+-- Belegung_DZ2_KW48_bis_KW5.xlsx (cached values) sheets: [('DZ2', 'visible', 'A1:D12')]
+   [DZ2] merged=[] hidden rows=[] hidden cols=[]
+   DZ2!A1    'Woche'  fmt='General'  fill=001C2742
+   DZ2!B1    'Belegt h'  fmt='General'  fill=001C2742
+   DZ2!C1    'Frei h'  fmt='General'  fill=001C2742
+   DZ2!D1    'Bemerkung'  fmt='General'  fill=001C2742
+   DZ2!A2    'KW 48'  fmt='General'
+   DZ2!B2    76  fmt='General'
+   DZ2!C2    4  fmt='General'
+   DZ2!A3    'KW 49'  fmt='General'
+   DZ2!B3    74  fmt='General'
+   DZ2!C3    6  fmt='General'
+   DZ2!A4    'KW 50'  fmt='General'
+   DZ2!B4    60  fmt='General'
+   DZ2!C4    20  fmt='General'
+   DZ2!A5    'KW 51'  fmt='General'
+   DZ2!B5    52  fmt='General'
+   DZ2!C5    28  fmt='General'
+   DZ2!A6    'KW 52'  fmt='General'
+   DZ2!B6    0  fmt='General'
+   DZ2!C6    0  fmt='General'
+   DZ2!D6    'Betriebsruhe ab 24.12.'  fmt='General'
+   DZ2!A7    'KW 53'  fmt='General'
+   DZ2!B7    0  fmt='General'
+   DZ2!C7    0  fmt='General'
+   DZ2!D7    'Betriebsruhe'  fmt='General'
+   DZ2!A8    'KW 1'  fmt='General'
+   DZ2!B8    16  fmt='General'
+   DZ2!C8    24  fmt='General'
+   DZ2!D8    'ab 07.01.'  fmt='General'
+   DZ2!A9    'KW 2'  fmt='General'
+   DZ2!B9    48  fmt='General'
+   DZ2!C9    32  fmt='General'
+   DZ2!A10   'KW 3'  fmt='General'
+   DZ2!B10   44  fmt='General'
+   DZ2!C10   36  fmt='General'
+   DZ2!A11   'KW 4'  fmt='General'
+   DZ2!B11   40  fmt='General'
+   DZ2!C11   40  fmt='General'
+   DZ2!A12   'KW 5'  fmt='General'
+   DZ2!B12   40  fmt='General'
+   DZ2!C12   40  fmt='General'
+
+##### Planning/Maschinen_und_Grenzen_2026.xlsx  sha 19e4c97577b5e390
+-- Maschinen_und_Grenzen_2026.xlsx (formulas/raw) sheets: [('Grenzen', 'visible', 'A1:E5')]
+   properties: creator='ExtruRhein' created=2026-10-19 07:00:00 modified=2026-10-19 07:00:00 title=None description=None
+   defined names: []
+   [Grenzen] merged=[] hidden rows=[] hidden cols=[]
+   Grenzen!A1    'Platz oder Partner'  fmt='General'  fill=001C2742
+   Grenzen!B1    'Arbeit'  fmt='General'  fill=001C2742
+   Grenzen!C1    'Größte Länge mm'  fmt='General'  fill=001C2742
+   Grenzen!D1    'Größter Durchmesser mm'  fmt='General'  fill=001C2742
+   Grenzen!E1    'Bemerkung'  fmt='General'  fill=001C2742
+   Grenzen!A2    'DZ2'  fmt='General'
+   Grenzen!B2    'Drehen, Wirbeln'  fmt='General'
+   Grenzen!C2    3000  fmt='General'
+   Grenzen!D2    280  fmt='General'
+   Grenzen!E2    'Schnecken und Zylinder'  fmt='General'
+   Grenzen!A3    'Härterei (extern)'  fmt='General'
+   Grenzen!B3    'Gasnitrieren und Schleifen'  fmt='General'
+   Grenzen!C3    3200  fmt='General'
+   Grenzen!D3    400  fmt='General'
+   Grenzen!E3    '15 Arbeitstage, geschlossen 21.12. bis 06.01.'  fmt='General'
+   Grenzen!A4    'BAZ3'  fmt='General'
+   Grenzen!B4    'Bohren, Fräsen'  fmt='General'
+   Grenzen!C4    800  fmt='General'
+   Grenzen!D4    500  fmt='General'
+   Grenzen!E4    'zur Zeit nur vormittags'  fmt='General'
+   Grenzen!A5    'Messraum'  fmt='General'
+   Grenzen!B5    'Rundlauf'  fmt='General'
+   Grenzen!C5    3000  fmt='General'
+   Grenzen!D5    300  fmt='General'
+   Grenzen!E5    'Messunsicherheit 0,01 mm'  fmt='General'
+-- Maschinen_und_Grenzen_2026.xlsx (cached values) sheets: [('Grenzen', 'visible', 'A1:E5')]
+   [Grenzen] merged=[] hidden rows=[] hidden cols=[]
+   Grenzen!A1    'Platz oder Partner'  fmt='General'  fill=001C2742
+   Grenzen!B1    'Arbeit'  fmt='General'  fill=001C2742
+   Grenzen!C1    'Größte Länge mm'  fmt='General'  fill=001C2742
+   Grenzen!D1    'Größter Durchmesser mm'  fmt='General'  fill=001C2742
+   Grenzen!E1    'Bemerkung'  fmt='General'  fill=001C2742
+   Grenzen!A2    'DZ2'  fmt='General'
+   Grenzen!B2    'Drehen, Wirbeln'  fmt='General'
+   Grenzen!C2    3000  fmt='General'
+   Grenzen!D2    280  fmt='General'
+   Grenzen!E2    'Schnecken und Zylinder'  fmt='General'
+   Grenzen!A3    'Härterei (extern)'  fmt='General'
+   Grenzen!B3    'Gasnitrieren und Schleifen'  fmt='General'
+   Grenzen!C3    3200  fmt='General'
+   Grenzen!D3    400  fmt='General'
+   Grenzen!E3    '15 Arbeitstage, geschlossen 21.12. bis 06.01.'  fmt='General'
+   Grenzen!A4    'BAZ3'  fmt='General'
+   Grenzen!B4    'Bohren, Fräsen'  fmt='General'
+   Grenzen!C4    800  fmt='General'
+   Grenzen!D4    500  fmt='General'
+   Grenzen!E4    'zur Zeit nur vormittags'  fmt='General'
+   Grenzen!A5    'Messraum'  fmt='General'
+   Grenzen!B5    'Rundlauf'  fmt='General'
+   Grenzen!C5    3000  fmt='General'
+   Grenzen!D5    300  fmt='General'
+   Grenzen!E5    'Messunsicherheit 0,01 mm'  fmt='General'
+
+====================================================================================================
+3  PDF FILES
+====================================================================================================
+
+##### Customer/Purchasing_conditions_2026_page_2.pdf  sha 83a141522d19ce77
+-- Purchasing_conditions_2026_page_2.pdf: 1 page(s), metadata {'/Author': 'Brabant Leidingen B.V.', '/CreationDate': "D:20260105080000+00'00'", '/Creator': '(unspecified)', '/Keywords': '', '/ModDate': "D:20260105080000+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': '(unspecified)', '/Title': 'Purchasing Conditions 2026', '/Trapped': '/False'}
+   page 1: 595 x 842 pt, images=0, lines=0, rects=0, curves=0, annots=0
+   ---- text
+   | Brabant Leidingen B.V., General Purchasing Conditions 2026, page 2 of 4
+   | 7. Delivery
+   | 7.1 Delivery dates are binding. 7.2 For each calendar day of delay the supplier pays 1 % of the order value, at
+   | most 15 %.
+   | 8. Payment
+   | 8.1 Payment within 90 days after receipt of goods and invoice.
+   | 9. Changes
+   | 9.1 The supplier announces every change of material or process in writing before delivery.
+
+##### Customer/SN-1907_RevB.pdf  sha 1aaeee116c453b55
+-- SN-1907_RevB.pdf: 1 page(s), metadata {'/Author': 'ExtruRhein GmbH', '/CreationDate': "D:20190314090000+00'00'", '/Creator': 'anonymous', '/Keywords': '', '/ModDate': "D:20190314090000+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': 'unspecified', '/Title': 'SN-1907', '/Trapped': '/False'}
+   page 1: 842 x 595 pt, images=0, lines=73, rects=15, curves=0, annots=0
+   ---- text
+   | 2910
+   | 2700 (36 D)
+   | Schnecke Ø 75, -0,10 / -0,14
+   | Werkstoff 1.8519, gasnitriert, Tiefe 0,5 +0,2 mm, mindestens 900 HV
+   | Rundlauf 0,04 über die ganze Länge
+   | Oberfläche der Stege geschliffen, Ra 0,4
+   | Benennung Schnecke 75 x 36D
+   | Zeichnung SN-1907
+   | Maschine M-19044
+   | Revision B / 14.03.2019
+   | Allgemeintoleranz ISO 2768 mK
+   | Firma ExtruRhein GmbH
+
+##### Service/20261112_Servicebericht_M-19044.pdf  sha 2233ee917f29e93a
+-- 20261112_Servicebericht_M-19044.pdf: 1 page(s), metadata {'/Author': 'ExtruRhein GmbH', '/CreationDate': "D:20261112152000+00'00'", '/Creator': '(unspecified)', '/Keywords': '', '/ModDate': "D:20261112152000+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': '(unspecified)', '/Title': 'Servicebericht M-19044', '/Trapped': '/False'}
+   page 1: 595 x 842 pt, images=0, lines=8, rects=0, curves=0, annots=0
+   ---- text
+   | Servicebericht M-19044
+   | Kunde Brabant Leidingen B.V. Datum 12.11.2026
+   | Linie M-19044, Baujahr 2019, Schnecke 75 mm Techniker Service
+   | Befund
+   | Durchsatz 11 % unter Abnahmewert. Schnecke gezogen und gemessen: Durchmesser an den letzten acht
+   | Gängen 74,1 mm, neu 74,9 mm. Verschleiß durch Regranulat mit Sandanteil.
+   | Zylinder gemessen: 75,02 bis 75,04 mm, in Ordnung, kein Tausch nötig.
+   | Empfehlung
+   | Eine neue Schnecke einbauen, eine auf Lager. Bei weiterem Regranulat gepanzerte Schnecke prüfen,
+   | Konstruktion fragen.
+
+====================================================================================================
+4  SAP EXPORTS
+====================================================================================================
+
+##### SAP/Bestand_Rundstahl.csv
+   row 1: ['Material', 'Kurztext', 'Abmessung mm', 'Bestand', 'ME', 'Wiederbeschaffung Arbeitstage']
+   row 2: ['RST-8519-80', 'Rundstahl 1.8519', '80 x 3000', '0,000', 'ST', '20']
+   row 3: ['RST-8550-80', 'Rundstahl 1.8550', '80 x 3000', '4,000', 'ST', '15']
+   row 4: ['RST-8550-95', 'Rundstahl 1.8550', '95 x 3000', '1,000', 'ST', '15']
+
+##### SAP/Fertigungsauftraege_Schnecke_75.csv
+   row 1: ['Auftrag', 'Zeichnung', 'Werkstoff', 'Menge', 'DZ2 h', 'MESSR h', 'Fertig am']
+   row 2: ['000000205208', 'SN-2169', '1.8550', '1,000', '14,5', '1,0', '22.10.2026']
+   row 3: ['000000205279', 'SN-2173', '1.8550', '1,000', '13,8', '1,0', '04.11.2026']
+   row 4: ['000000205306', 'SN-2176', '1.8550', '1,000', '15,1', '1,0', '09.11.2026']

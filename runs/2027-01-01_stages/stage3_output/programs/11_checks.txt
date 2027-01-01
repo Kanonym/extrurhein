@@ -1,0 +1,95 @@
+1) BAZ3 first checks per week from the protocols (WK and DH, first measurement)
+41 protocols [14, 14]  plant list (14, 14, None)  WK [9, 9]  DH [5, 5]
+42 protocols [12, 12]  plant list (12, 12, None)  WK [2, 2]  DH [10, 10]
+43 protocols [12, 12]  plant list (12, 12, None)  WK [5, 5]  DH [7, 7]
+44 protocols [13, 13]  plant list (13, 13, None)  WK [5, 5]  DH [8, 8]
+45 protocols [16, 16]  plant list (16, 16, None)  WK [5, 5]  DH [11, 11]
+46 protocols [13, 7]  plant list (13, 7, 6)  WK [7, 2]  DH [6, 5]
+47 protocols [10, 3]  plant list (10, 3, 7)  WK [5, 0]  DH [5, 3]
+
+2) QM messages since KW 41 by part type, error and machine step
+QM-26-295 05.10.2026 KW 41 AZ-2111 Verzug Rahmen 2 mm | Schweißfolge
+QM-26-298 14.10.2026 KW 42 KF-2139 Gewinde zu flach | Bohrer
+QM-26-299 14.10.2026 KW 42 AZ-2112 Kratzer | Transport
+QM-26-300 20.10.2026 KW 43 ZY-2152 Oberfläche Rz zu hoch | Werkzeug
+QM-26-301 21.10.2026 KW 43 AZ-2116 Gewinde zu flach | Bohrer
+QM-26-304 03.11.2026 KW 45 AZ-2120 Kantwinkel 1,5° daneben | Blechcharge
+QM-26-305 05.11.2026 KW 45 KF-2155 Gewinde zu flach | Bohrer
+QM-26-306 05.11.2026 KW 45 AZ-2120 Gewinde zu flach | Bohrer
+QM-26-309 10.11.2026 KW 46 AZ-2122 Gewinde zu flach | Bohrer
+
+3) SAP measuring-room confirmations for CNC 1 and CNC 2 parts this week
+16.11.2026 ZY-2158 0030 good 1,000 rework 0,000
+17.11.2026 ZY-2123 0030 good 1,000 rework 0,000
+18.11.2026 SN-2135 0030 good 1,000 rework 0,000
+18.11.2026 KF-2163 0030 good 1,000 rework 0,000
+18.11.2026 KF-2205 0030 good 1,000 rework 0,000
+19.11.2026 ZY-2124 0030 good 1,000 rework 0,000
+19.11.2026 KF-2167 0030 good 1,000 rework 0,000
+19.11.2026 GR-2164 0060 good 1,000 rework 0,000
+20.11.2026 GR-2166 0060 good 1,000 rework 0,000
+20.11.2026 ZY-2161 0030 good 1,000 rework 0,000
+20.11.2026 KF-2206 0030 good 1,000 rework 0,000
+
+4) BAZ1 control: fault 4417, all events, minutes inside shift time 06-22 Mon-Fri
+KW 41 Mon 05.10. 14:26:11 -> Mon 05.10. 14:28:01 clock 1.8 min, in shift 1.8 min not on the stop list
+KW 41 Fri 09.10. 08:17:40 -> Fri 09.10. 08:19:52 clock 2.2 min, in shift 2.2 min not on the stop list
+KW 42 Mon 12.10. 10:41:05 -> Mon 12.10. 10:42:39 clock 1.6 min, in shift 1.6 min not on the stop list
+KW 42 Fri 16.10. 11:34:22 -> Fri 16.10. 11:37:04 clock 2.7 min, in shift 2.7 min not on the stop list
+KW 43 Tue 20.10. 21:07:16 -> Wed 21.10. 07:03:48 clock 596.5 min, in shift 116.5 min not on the stop list
+KW 43 Fri 23.10. 09:13:30 -> Fri 23.10. 09:15:37 clock 2.1 min, in shift 2.1 min not on the stop list
+KW 44 Tue 27.10. 08:22:09 -> Tue 27.10. 08:23:36 clock 1.4 min, in shift 1.4 min not on the stop list
+KW 44 Fri 30.10. 08:05:44 -> Fri 30.10. 08:07:38 clock 1.9 min, in shift 1.9 min not on the stop list
+KW 45 Thu 05.11. 14:24:27 -> Thu 05.11. 15:56:13 clock 91.8 min, in shift 91.8 min on the stop list: ('14:25', '15:55', 90)
+KW 46 Tue 10.11. 14:31:02 -> Tue 10.11. 16:06:20 clock 95.3 min, in shift 95.3 min on the stop list: ('14:30', '16:05', 95)
+KW 46 Fri 13.11. 09:44:51 -> Fri 13.11. 11:27:30 clock 102.7 min, in shift 102.7 min on the stop list: ('09:45', '11:30', 105)
+KW 47 Thu 19.11. 08:12:36 -> Thu 19.11. 09:41:08 clock 88.5 min, in shift 88.5 min on the stop list: ('08:15', '09:40', 85)
+open fault at the end of the export: None
+
+5) BAZ3 message 7041 per week and per day this week (machine PC clock minus 67 min)
+per week {45: 30, 46: 35, 47: 31}
+first 2026-11-02 10:31:33
+7042 (machine stop) messages: 0
+
+6) BAZ3 clock: program start in the log minus log-on in FLS, minutes
+until 23 Oct: n=38 median 4 min; from 26 Oct: n=50 median 65 min
+
+7) BAZ3 standstill between programs since 9 Nov: how fast the head cools (degC, minutes)
+09.11. 12:30  16 min  30.4 -> 29.0  tau 105 min
+09.11. 17:10  26 min  29.7 -> 27.7  tau 106 min
+09.11. 22:49  17 min  29.9 -> 28.6  tau 114 min
+10.11. 09:04  15 min  27.3 -> 26.2  tau 85 min
+10.11. 14:32  15 min  29.0 -> 27.9  tau 108 min
+10.11. 21:45  17 min  30.7 -> 29.0  tau 93 min
+11.11. 14:39  16 min  29.4 -> 28.4  tau 134 min
+11.11. 17:15  16 min  30.3 -> 29.0  tau 112 min
+11.11. 21:51  17 min  30.0 -> 28.6  tau 107 min
+12.11. 11:54  14 min  30.7 -> 29.6  tau 123 min
+12.11. 14:17  15 min  31.0 -> 29.7  tau 113 min
+12.11. 18:24  22 min  31.4 -> 29.6  tau 122 min
+12.11. 21:02  25 min  31.2 -> 29.3  tau 128 min
+13.11. 08:48  23 min  27.1 -> 25.7  tau 96 min
+13.11. 10:39  18 min  28.6 -> 27.4  tau 112 min
+13.11. 15:43  16 min  30.9 -> 29.4  tau 103 min
+13.11. 22:10  16 min  30.2 -> 28.8  tau 103 min
+16.11. 17:45  21 min  31.4 -> 29.7  tau 124 min
+17.11. 16:14  19 min  31.8 -> 30.3  tau 133 min
+17.11. 18:58  15 min  31.6 -> 30.4  tau 131 min
+18.11. 11:35  17 min  31.4 -> 30.1  tau 134 min
+18.11. 15:10  40 min  31.5 -> 28.6  tau 131 min
+18.11. 20:39  22 min  32.9 -> 31.0  tau 132 min
+19.11. 10:52  14 min  28.7 -> 27.7  tau 108 min
+19.11. 19:10  19 min  32.0 -> 30.2  tau 112 min
+19.11. 21:38  14 min  31.8 -> 30.4  tau 106 min
+20.11. 11:43  21 min  30.9 -> 29.3  tau 126 min
+median time constant 112 min; from 33 to 28.5 degC: 50 min; from 32 to 28.5: 41 min
+
+8) Longest standstills between programs on BAZ3 this week
+Wed 18.11. 15:10 -> 15:50 41 min (machine PC clock)
+Wed 18.11. 20:39 -> 21:01 23 min (machine PC clock)
+Mon 16.11. 17:45 -> 18:06 22 min (machine PC clock)
+Fri 20.11. 11:43 -> 12:04 22 min (machine PC clock)
+
+9) Tool heads, first operation: minutes of running program
+n 37 median 313 quartiles [278.0, 313.0, 338.0] min (144, 'WK4635_OP20') two longest [(415, 'WK4592_OP20'), (543, 'WK4631_OP20')]
+WK-4639 started 2026-11-20 10:58:00  expected end at the median 2026-11-20 16:11:00  quartiles ['15:36', '16:36']  head now 32.7  flow now 11.0

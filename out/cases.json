@@ -1,0 +1,103 @@
+{
+ "holes": {
+  "files": 146
+ },
+ "morning": {
+  "planned": 105,
+  "done": 93,
+  "early": 53,
+  "late": 40,
+  "done_week": [
+   102,
+   105,
+   103,
+   106,
+   105
+  ],
+  "by_station": {
+   "LASER1": [
+    31,
+    35
+   ],
+   "KANT2": [
+    31,
+    35
+   ],
+   "SCHWEISS1": [
+    31,
+    35
+   ]
+  },
+  "stops": 35,
+  "no_reason": 24,
+  "no_reason_min": 241,
+  "first": "17:33",
+  "last": "21:37",
+  "shortest": 9,
+  "longest": 12,
+  "per_station": {
+   "LASER1": 8,
+   "KANT2": 8,
+   "SCHWEISS1": 8
+  },
+  "vendor": 3,
+  "vendor_min": 229,
+  "other": 8,
+  "other_min": 50,
+  "week_no_reason": 0,
+  "cost_no_reason": 422,
+  "cost_vendor": 395,
+  "scrap": 12,
+  "scrap_eur": 230.16,
+  "scrap_top": [
+   [
+    "FA-209785",
+    "SV-2133",
+    2,
+    17.94
+   ],
+   [
+    "FA-209781",
+    "SV-2180",
+    5,
+    16.53
+   ],
+   [
+    "FA-209802",
+    "SV-2147",
+    4,
+    19.27
+   ]
+  ],
+  "waiting": [
+   "FA-209864",
+   "FA-209868"
+  ],
+  "left": 12,
+  "files": 10
+ },
+ "offers": {
+  "best": "Hasselbrink",
+  "each": 59.5,
+  "total": 238,
+  "need": "11.12.2026",
+  "late_shift_day": 1320,
+  "incumbent": "KW 3 / 2027",
+  "minimum": 10,
+  "files": 10
+ },
+ "inquiry": {
+  "want": 3,
+  "limit": 3000,
+  "too_long": 3450,
+  "nitride_days": 15,
+  "decide": "4 December",
+  "files": 11
+ },
+ "four_lists": {
+  "price": 480,
+  "day": "3.12.",
+  "hours": 4,
+  "files": 10
+ }
+}

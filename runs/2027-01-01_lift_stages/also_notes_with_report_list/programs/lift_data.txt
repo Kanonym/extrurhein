@@ -1,0 +1,151 @@
+  1  chat:3         line 3               2026-11-16 13:46           lift=None                             line=1
+                    Laser läuft, Tafeln für morgen liegen bereit  =  Laser is running, sheets for tomorrow are ready
+  2  chat:4         line 4               2026-11-17 21:51           lift=None                             line=2
+                    kantbank 2 hat neues werkzeug drin, passt  =  Bending press 2 has a new tool in, fits
+  3  chat:5         line 5               2026-11-18 10:14           lift='Lift'                           line=3
+                    Lift rot!! Kassette hängt schief. Instandhaltung kommt  =  Lift on red!! Tray hangs at an angle. Maintenance is coming
+  4  chat:6         line 6               2026-11-18 10:35           lift=None                             line=3
+                    geht wieder  =  Works again
+  5  chat:7         line 7               2026-11-19 13:44           lift=None                             line=4
+                    Lichtschranke am Laser war dreckig, ist geputzt  =  Light barrier at the laser was dirty, has been cleaned
+  6  chat:8         line 8               2026-11-20 13:50           lift=None                             line=5
+                    ab Montag neuer Kollege am Laser, wird noch eingewiesen  =  New colleague at the laser from Monday, still being trained
+  7  chat:9         line 9               2026-11-23 13:48           lift='Lift'                           line=6
+                    heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner  =  The manufacturer of the lift comes this afternoon, new computer
+  8  chat:10        line 10              2026-11-23 15:47           lift='Lift'                           line=6
+                    Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen  =  Lift is closed until about 5 pm, trays stay where they are until then
+  9  chat:11        line 11              2026-11-23 17:22           lift='lift'                           line=6
+                    lift läuft wieder, Techniker ist weg  =  Lift is running again, technician has left
+ 10  chat:12        line 12              2026-11-23 19:42           lift='Lift'                           line=9
+                    Lift ist heut irgendwie träge, kantbank wartet dauernd  =  Lift is somehow slow today, bending press keeps waiting
+ 11  chat:13        line 13              2026-11-23 19:44           lift=None                             line=9
+                    rote Lampe?  =  Red lamp?
+ 12  chat:14        line 14              2026-11-23 19:44           lift=None                             line=9
+                    ne, grün  =  No, green
+ 13  chat:15        line 15              2026-11-23 21:49           lift=None                             line=10
+                    Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte  =  Backlog at the welding place, the laser could not keep up either. Please have a look tomorrow
+ 14  chat:16        line 16              2026-11-24 06:38           lift='Lift'                           line=12
+                    Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??  =  Lift stands still and the tray lies at the laser. Lamp green. After a few minutes it runs after all??
+ 15  chat:17        line 17              2026-11-24 07:10           lift=None                             line=13
+                    hersteller angerufen, keiner da. rufen zurück  =  Called the manufacturer, nobody there. They will call back
+ 16  chat:18        line 18              2026-11-24 07:19           lift='Lift'                           line=14
+                    Lift mal aus und ein gemacht  =  Switched the lift off and on
+ 17  chat:19        line 19              2026-11-24 07:52           lift=None                             line=15
+                    hat nix gebracht, schon wieder  =  Did not help, same again
+ 18  chat:20        line 20              2026-11-24 08:41           lift=None                             line=16
+                    Instandhaltung findet nix. Lichtschranke noch mal geputzt  =  Maintenance finds nothing. Light barrier cleaned again
+ 19  chat:21        line 21              2026-11-24 08:43           lift=None                             line=17
+                    liegt das vielleicht am update von gestern abend?  =  Could it be last night's update?
+ 20  chat:22        line 22              2026-11-24 09:31           lift='Lift'                           line=18
+                    Lift steht wieder, alle warten. IT angerufen, Jens kommt  =  Lift stands still again, everyone is waiting. Called IT, Jens is coming
+ 21  maint:2        row 2                2026-07-14 None            lift='Lift Pufferlager'               line=before
+       Was gemacht  Kette nachgespannt, Führungen geschmiert  =  Chain tightened, guides greased
+       Wer          Ha  =  Ha
+       Std.         1,5  =  1.5
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 22  maint:3        row 3                2026-10-02 None            lift='Lift Pufferlager'               line=before
+       Was gemacht  Schaltschrank: Filtermatte neu  =  Control cabinet: new filter mat
+       Wer          Ha  =  Ha
+       Std.         0,5  =  0.5
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 23  maint:4        row 4                2026-11-18 None            lift='Lift Pufferlager'               line=3
+       Was gemacht  Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet  =  Red lamp, E-117: tray lay at an angle on the fork, straightened
+       Bemerkung    Anschlag am Fach 2-11 gerichtet  =  End stop at compartment 2-11 put right
+       Wer          Kö  =  Kö
+       Std.         0,5  =  0.5
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 24  maint:5        row 5                2026-11-19 None            lift='Lift Pufferlager'               line=4
+       Was gemacht  Lichtschranke am Laser schwach, Reflektor geputzt  =  Light barrier at the laser weak, reflector cleaned
+       Bemerkung    Signal wieder gut  =  Signal good again
+       Wer          Ha  =  Ha
+       Std.         0,5  =  0.5
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 25  maint:6        row 6                2026-11-23 None            lift='Lift Pufferlager'               line=6
+       Was gemacht  Steuerungs-PC getauscht  =  Control computer replaced
+       Bemerkung    Probelauf gut, Bericht liegt bei  =  Test run good, report is enclosed
+       Wer          Fa. Ohlwein  =  Ohlwein company
+       Std.         1,5  =  1.5
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 26  maint:7        row 7                2026-11-24 None            lift='Lift Pufferlager'               line=14
+       Was gemacht  Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet  =  Stands still at times, no fault. Switched off and on again
+       Bemerkung    keine Änderung  =  No change
+       Wer          Kö  =  Kö
+       Std.         0,1  =  0.1
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 27  maint:8        row 8                2026-11-24 None            lift='Lift Pufferlager'               line=16
+       Was gemacht  Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung  =  Motor, chain, limit switches, light barriers looked at: in order
+       Bemerkung    Ursache nicht gefunden  =  Cause not found
+       Wer          Kö  =  Kö
+       Std.         0,5  =  0.5
+       Anlage       Lift Pufferlager  =  Lift Pufferlager
+ 28  report:head    head                 2026-11-23 15:42 bis 17:20 lift='Pufferlager Blech, PLB-21-0447' line=6
+       Kunde        ExtruRhein GmbH  =  ExtruRhein GmbH
+       Gerät        Pufferlager Blech, PLB-21-0447, Baujahr 2021  =  Pufferlager Blech, PLB-21-0447, built 2021
+       Datum        23.11.2026  =  23 November 2026
+       Zeit         15:42 bis 17:20  =  15:42 to 17:20
+ 29  report:reason  reason               2026-11-23 None            lift=None                             line=6
+       Anlass       Vorbeugender Tausch des Steuerungs-PC, Festplatte meldet Lesefehler.  =  Control computer replaced as a precaution, its hard disk reports read errors.
+ 30  report:1       item 1               2026-11-23 None            lift=None                             line=6
+                    Einstellungen und Protokolle gesichert.  =  Settings and logs backed up.
+ 31  report:2       item 2               2026-11-23 None            lift=None                             line=6
+                    PC getauscht, LiftControl 3.2 aufgespielt, Fächer, Fahrwege und Protokolle zurückgeladen.  =  Computer replaced, LiftControl 3.2 installed, compartments, routes and logs loaded back.
+ 32  report:3       item 3               2026-11-23 None            lift=None                             line=7
+                    Datum und Uhrzeit nach Hallenuhr eingestellt.  =  Date and time set by the hall clock.
+ 33  report:4       item 4               2026-11-23 None            lift=None                             line=8
+                    Verbindung zum Auftragsrechner (FLS) geprüft: steht.  =  Connection to the order computer (FLS) checked: it is up.
+ 34  report:5       item 5               2026-11-23 None            lift=None                             line=8
+                    Lichtschranken und Endschalter einzeln geprüft.  =  Light barriers and limit switches checked one by one.
+ 35  report:6       item 6               2026-11-23 None            lift=None                             line=8
+                    Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund.  =  Test run with five runs by hand, nothing found.
+ 36  report:r1      remark, sentence 1   2026-11-23 None            lift=None                             line=8
+                    Anlage läuft, Lampe grün, keine Störung im Protokoll.  =  Lift is running, lamp green, no fault in the log.
+ 37  report:r2      remark, sentence 2   2026-11-23 None            lift=None                             line=7
+                    Netzwerk des Kunden: nur die Verbindung zum FLS ist freigegeben.  =  Customer's network: only the connection to FLS is open.
+ 38  fls:2          row 2                2026-10-06 21:50           lift=None                             line=before
+       Was          FLS 4.18.0, Rückmeldungen Lackierung  =  FLS 4.18.0, confirmations from the paint shop
+       Neustart     ja  =  yes
+ 39  fls:3          row 3                2026-11-12 13:10           lift=None                             line=before
+       Was          Etiketten Wareneingang, neues Format  =  Labels for incoming goods, new format
+       Neustart     nein  =  no
+ 40  fls:4          row 4                2026-11-23 22:15           lift=None                             line=11
+       Was          FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig  =  FLS 4.18.2, transport module: tray number shown with three digits
+       Neustart     ja, 22:31  =  yes, 22:31
+       Bemerkung    vorher getestet  =  tested before
+ 41  pcs:2          row 2                None       None            lift=None                             line=general
+       Platz        Server  =  Server
+       Rechner      srv-fls  =  srv-fls
+       Programm     FLS (Aufträge, Rückmeldungen)  =  FLS (orders, confirmations)
+       Aufgestellt  2023  =  2023
+       Zeit von     Zeitserver  =  time server
+       Zugang       IT/OT  =  IT/OT
+ 42  pcs:3          row 3                None       None            lift=None                             line=general
+       Platz        LASER1  =  LASER1
+       Rechner      PC-LASER-1  =  PC-LASER-1
+       Programm     Laser laden  =  load the laser
+       Aufgestellt  2022  =  2022
+       Zeit von     Zeitserver  =  time server
+       Zugang       IT/OT  =  IT/OT
+ 43  pcs:4          row 4                None       None            lift=None                             line=general
+       Platz        KANT2  =  KANT2
+       Rechner      PC-KANT-2  =  PC-KANT-2
+       Programm     Biegeplan  =  bending plan
+       Aufgestellt  2022  =  2022
+       Zeit von     Zeitserver  =  time server
+       Zugang       IT/OT  =  IT/OT
+ 44  pcs:5          row 5                None       None            lift=None                             line=general
+       Platz        SCHWEISS1  =  SCHWEISS1
+       Rechner      PC-SCHWEISS-1  =  PC-SCHWEISS-1
+       Programm     Schweißplan  =  welding plan
+       Aufgestellt  2024  =  2024
+       Zeit von     Zeitserver  =  time server
+       Zugang       IT/OT  =  IT/OT
+ 45  pcs:6          row 6                None       None            lift='LIFT'                           line=7
+       Platz        LIFT  =  LIFT
+       Rechner      PC des Herstellers  =  the manufacturer's computer
+       Programm     LiftControl  =  LiftControl
+       Aufgestellt  2021  =  2021
+       Zeit von     srv-fls  =  srv-fls
+       Zugang       nur Hersteller  =  manufacturer only
+
+time spans: {'m18': 21, 'swap': 98, 'after_swap': '2 h 22 min', 'before_update': '2 h 33 min', 'update': 16, 'chat_gap': '4 h 09 min', 'pcs_age': 22, 'pcs_before_swap': 21}
+all checks passed: 45 entries, 18 lines

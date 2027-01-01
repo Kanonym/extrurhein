@@ -1,0 +1,55 @@
+yield sheet BAZ3: first checks 90 good 77 not good 13
+    Woche  Erste Prüfung  auf Anhieb gut  nicht gut Erstausbeute
+2   KW 41             14              14        0.0        100 %
+5   KW 42             12              12        0.0        100 %
+8   KW 43             12              12        0.0        100 %
+11  KW 44             13              13        0.0        100 %
+14  KW 45             16              16        0.0        100 %
+17  KW 46             13               7        6.0         54 %
+20  KW 47             10               3        7.0         30 %
+MES, first measurement finished per week: {np.uint32(41): 14, np.uint32(42): 12, np.uint32(43): 12, np.uint32(44): 12, np.uint32(45): 16, np.uint32(46): 13, np.uint32(47): 10}
+SAP first checks of die heads and mandrel holders: 90 not good 13  not in the BAZ3 log: ['FA-205204']
+measured in the sheet window but machined before 5 Oct: ['FA-205204']
+first measurements finished since 9 Nov (MES): 23  not good 13
+
+LOG GAP 5 Nov
+last row before 2026-11-05 09:11:00 head 27.5 flow 13.8  first row after 2026-11-05 11:34:00 head 29.5 flow 14.2
+DH-3361 from first to last row: 281 min incl. gap; other mandrel holders: median 250, range 161 to 328
+messages between 08:00 and 13:00 that day:
+                     t  code                                text
+40 2026-11-05 08:27:49  6002    Werkzeugstandzeit T14 abgelaufen
+41 2026-11-05 08:32:33  7041  Durchfluss Spindelkuehlung niedrig
+42 2026-11-05 11:34:30  7041  Durchfluss Spindelkuehlung niedrig
+BAZ3 bookings that day:
+               Buchung      FA-Nr Art
+1057  05.11.2026 07:56  FA-204725  AN
+1058  05.11.2026 07:56  FA-205409  AB
+1066  05.11.2026 12:50  FA-204725  AB
+1079  05.11.2026 14:59  FA-205411  AN
+1093  05.11.2026 19:49  FA-205414  AN
+1100  05.11.2026 21:49  FA-205411  AB
+runs after the gap and before the first rejected run: [['DH-3496', 'ok'], ['DH-3499', 'ok'], ['DH-3503', 'ok'], ['DH-3504', 'ok'], ['WK-4619', 'ok']]
+
+EQUALLY BUSY DAYS (14 running hours or more)
+before: 5 days, load 32.7 to 35.0, daily peak 27.7 to 28.2 C
+since 9 Nov: 9 days, load 31.5 to 35.3, daily peak 30.6 to 33.2 C
+
+RUNS OVER NIGHT since 6 Nov
+           Z    op                   a                   b  h_last30   res
+67   WK-4623  OP20 2026-11-06 21:50:00 2026-11-09 11:22:00      30.4   bad
+74   DH-3510  OP20 2026-11-10 20:56:00 2026-11-11 08:38:00      27.5    ok
+78   WK-4486  OP20 2026-11-11 21:02:00 2026-11-12 10:46:00      30.9   bad
+82   WK-4628  OP20 2026-11-12 20:21:00 2026-11-13 07:40:00      26.5    ok
+87   WK-4630    NA 2026-11-13 21:20:00 2026-11-16 07:20:00      25.7    ok
+90   DH-3515  OP20 2026-11-16 19:03:00 2026-11-17 07:00:00      24.3    ok
+99   DH-3368  OP20 2026-11-18 19:55:00 2026-11-19 07:50:00      26.6    ok
+104  DH-3370  OP20 2026-11-19 20:46:00 2026-11-20 08:32:00      28.7  open
+
+missing BAZ3 bookings in the MES:
+   FA-204494 log runs 1 AN 0 AB 1
+   FA-205303 log runs 1 AN 1 AB 0
+   FA-205385 log runs 1 AN 1 AB 0
+   FA-205392 log runs 1 AN 1 AB 0
+   FA-205414 log runs 1 AN 1 AB 0
+   FA-205432 log runs 3 AN 2 AB 1
+   FA-205492 log runs 1 AN 1 AB 0

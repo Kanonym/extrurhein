@@ -1,0 +1,21 @@
+LiftControl_20261116.log lines 1516 {'AUFTRAG_EIN': 209, 'FAHRT_START': 207, 'LHM_AUF': 207, 'LHM_AB': 207, 'FERTIG': 207, 'PLATZ_FREI': 207, 'GRUNDSTELLUNG': 167, 'PLATZ_BELEGT': 102}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')
+LiftControl_20261117.log lines 1523 {'PLATZ_BELEGT': 105, 'FAHRT_START': 210, 'LHM_AUF': 210, 'PLATZ_FREI': 210, 'LHM_AB': 210, 'FERTIG': 210, 'GRUNDSTELLUNG': 157, 'AUFTRAG_EIN': 208}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')
+LiftControl_20261118.log lines 1466 {'AUFTRAG_EIN': 208, 'PLATZ_BELEGT': 103, 'FAHRT_START': 206, 'LHM_AUF': 206, 'PLATZ_FREI': 205, 'LHM_AB': 206, 'FERTIG': 206, 'GRUNDSTELLUNG': 119, 'STOERUNG': 1, 'BETRIEBSART': 2, 'QUITTIERT': 1}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')
+LiftControl_20261119.log lines 1548 {'PLATZ_FREI': 213, 'GRUNDSTELLUNG': 168, 'PLATZ_BELEGT': 106, 'FAHRT_START': 212, 'LHM_AUF': 212, 'LHM_AB': 212, 'FERTIG': 212, 'AUFTRAG_EIN': 210}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')
+LiftControl_20261120.log lines 1522 {'AUFTRAG_EIN': 212, 'PLATZ_BELEGT': 105, 'FAHRT_START': 210, 'LHM_AUF': 210, 'PLATZ_FREI': 210, 'LHM_AB': 210, 'FERTIG': 210, 'GRUNDSTELLUNG': 152}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')
+LiftControl_20261123.log lines 1347 {'PLATZ_BELEGT': 91, 'AUFTRAG_EIN': 186, 'FAHRT_START': 186, 'LHM_AUF': 186, 'PLATZ_FREI': 186, 'LHM_AB': 186, 'FERTIG': 186, 'GRUNDSTELLUNG': 127, 'BETRIEBSART': 3, 'PROGRAMMENDE': 1, 'PROGRAMMSTART': 1, 'FAHRT_HAND': 5}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')
+LiftControl_20261124.log lines 622 {'PLATZ_BELEGT': 43, 'AUFTRAG_EIN': 84, 'FAHRT_START': 85, 'LHM_AUF': 84, 'PLATZ_FREI': 83, 'LHM_AB': 84, 'FERTIG': 84, 'GRUNDSTELLUNG': 69, 'PROGRAMMENDE': 1, 'PROGRAMMSTART': 1, 'BETRIEBSART': 1}
+   other: (1, '# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447')
+   other: (2, 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben')

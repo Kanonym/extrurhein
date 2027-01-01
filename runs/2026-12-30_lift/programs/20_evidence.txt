@@ -1,0 +1,73 @@
+
+## Safety
+- Green means automatic mode. | Handbuch_LiftControl_Auszug.pdf, 2.1 | grün: bereit, Automatik
+- The only change of mode in today's log is to automatic, at 07:17 FLS time. | LiftControl_20261124.log, line 125 | 24.11.2026 07:13:03;BETRIEBSART;;;Automatik
+- The light barrier was cleaned again this morning. | Teams-Export_Schichtuebergabe_Blech.txt, 24.11.2026 08:41 | Instandhaltung findet nix. Lichtschranke noch mal geputzt
+- The lift drove close to that time: start 08:38:40 in FLS time. | LiftControl_20261124.log, line 237 | 24.11.2026 08:34:30;FAHRT_START;ID=49541
+- You noted the check of the mechanics with maintenance at 10:05. | Notizen_Jens.md, 10:05 | Motor, Kette, Endschalter, Lichtschranken: alles in Ordnung.
+- The lift drove close to that time too: start 10:05:10 in FLS time. | LiftControl_20261124.log, line 369 | 24.11.2026 10:01:00;FAHRT_START;ID=49572
+- Switching off and on changed nothing. | Wartungsliste_2026_Lift.xlsx, row 7 | Was gemacht: Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet; Bemerkung: keine Änderung
+
+## The answer
+- Every order has a start time. | Handbuch_LiftControl_Auszug.pdf, 3.1 | Der Auftragsrechner sendet Aufträge mit Quelle, Ziel, Ladungsträger und Startzeit.
+- The lift drives only when its own clock has reached the start time. | Handbuch_LiftControl_Auszug.pdf, 3.2 | Ein Auftrag wird ausgeführt, wenn die Systemzeit die Startzeit erreicht hat, die Quelle belegt und das Ziel frei ist.
+- Last order before the swap, on the FLS clock. | Transportauftraege_KW48.csv, line 131 | TA-49355, Angenommen: 23.11.2026 15:37:58
+- The same order on the lift's clock: no gap. | LiftControl_20261123.log, line 935 | 23.11.2026 15:37:58;AUFTRAG_EIN;ID=49355
+- First order after the swap, on the FLS clock. | Transportauftraege_KW48.csv, line 132 | TA-49356, Gesendet: 23.11.2026 17:05:42; Angenommen: 23.11.2026 17:05:42
+- The same order on the lift's clock: 4:10 behind, and before the FLS sent it. | LiftControl_20261123.log, line 973 | 23.11.2026 17:01:32;AUFTRAG_EIN;ID=49356
+- The lift's PC was swapped on Monday. | Servicebericht_20261123.pdf, Arbeiten, 2 | PC getauscht, LiftControl 3.2 aufgespielt
+- The clock was set by hand, by the hall clock. | Servicebericht_20261123.pdf, Arbeiten, 3 | Datum und Uhrzeit nach Hallenuhr eingestellt.
+
+## Tray 117 at 9:20
+- You saw the tray ready at 9:20. The lift came five minutes later. | Notizen_Jens.md, 09:40 | Kassette 117 stand um 9:20 fertig da, der Lift daneben, Lampe grün. Nach fünf Minuten kam er.
+- Tray ready, on the laser's clock. | LASER1_KW48.csv, line 188 | 24.11.2026 09:19:30;LASER1;117;Kassette ausgeschoben
+- The same moment on the lift's clock. | LiftControl_20261124.log, line 294 | 24.11.2026 09:15:20;PLATZ_BELEGT;;LHM=0117;ST01
+- Start time and end of the order in the FLS. | Transportauftraege_KW48.csv, line 226 | TA-49552, Start ab: 24.11.2026 09:20:00; Fertig gemeldet: 24.11.2026 09:25:05
+- By its own clock the lift left exactly on time. | LiftControl_20261124.log, line 298 | 24.11.2026 09:20:00;FAHRT_START;ID=49552
+- Tray gone, on the laser's clock. | LASER1_KW48.csv, line 189 | 24.11.2026 09:24:36;LASER1;117;Platz frei
+- The same moment on the lift's clock. | LiftControl_20261124.log, line 300 | 24.11.2026 09:20:26;PLATZ_FREI;;LHM=0117;ST01
+- End of the order on the lift's clock. | LiftControl_20261124.log, line 302 | 24.11.2026 09:20:55;FERTIG;ID=49552
+
+## Not the FLS update
+- The shift suspected the update. | Teams-Export_Schichtuebergabe_Blech.txt, 24.11.2026 08:43 | liegt das vielleicht am update von gestern abend?
+- You asked about it too. | Notizen_Jens.md, 10:50 | Gestern Abend kam ein Update, 22:15. Kann es das sein?
+- The update came on Monday at 22:15. | Aenderungen_FLS_2026.xlsx, row 4 | Datum: 23.11.26; Uhrzeit: 22:15; Was: FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig; Neustart: ja, 22:31
+- The lift was slow before that, at 19:42. | Teams-Export_Schichtuebergabe_Blech.txt, 23.11.2026 19:42 | Lift ist heut irgendwie träge, kantbank wartet dauernd
+- The first order after the swap was late already. | Transportauftraege_KW48.csv, line 132 | TA-49356, Start ab: 23.11.2026 17:06:30; Fertig gemeldet: 23.11.2026 17:11:30
+- An order after the update, on the FLS clock. | Transportauftraege_KW48.csv, line 271 | TA-49642, Angenommen: 24.11.2026 13:15:53
+- The same order on the lift's clock: still 4:10 behind. | LiftControl_20261124.log, line 607 | 24.11.2026 13:11:43;AUFTRAG_EIN;ID=49642
+
+## Not the mechanics, not the connection, not the new colleague
+- The red lamp on 18 November was a crooked tray. | Wartungsliste_2026_Lift.xlsx, row 4 | Datum: 18.11.26; Was gemacht: Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet
+- The weak light barrier on 19 November was cleaned. | Wartungsliste_2026_Lift.xlsx, row 5 | Datum: 19.11.26; Was gemacht: Lichtschranke am Laser schwach, Reflektor geputzt; Bemerkung: Signal wieder gut
+- Maintenance found the mechanics in order today. | Wartungsliste_2026_Lift.xlsx, row 8 | Was gemacht: Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung; Bemerkung: Ursache nicht gefunden
+- E-131 is the code for a lost connection. The log does not contain it. | Handbuch_LiftControl_Auszug.pdf, 6 | E-131: Keine Verbindung zum Auftragsrechner
+- A new colleague started at the laser on Monday. | Teams-Export_Schichtuebergabe_Blech.txt, 20.11.2026 13:50 | ab Montag neuer Kollege am Laser, wird noch eingewiesen
+
+## Why nobody saw the cause
+- The lamp turns red only for a fault. | Handbuch_LiftControl_Auszug.pdf, 2.1 | rot: Störung, siehe Kapitel 6
+- An order before its start time counts as waiting. | Handbuch_LiftControl_Auszug.pdf, 3.2 | Vorher hat er den Status "wartet".
+- The FLS alarm comes after 10 minutes. | Notizen_Jens.md, 10:50 | der kommt erst, wenn etwas 10 Minuten überfällig ist.
+- The test run was in manual mode. | Servicebericht_20261123.pdf, Arbeiten, 6 | Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund.
+- A manual trip has no order and no start time. | LiftControl_20261123.log, line 966 | 23.11.2026 16:51:47;FAHRT_HAND;;;nach 1-01
+- The manufacturer sees no late order. | Notizen_Jens.md, 13:35 | keine Störung, alle Aufträge pünktlich.
+- Before the swap the lift got its time from srv-fls. | Rechnerliste_Blech.xlsx, row 6 | Platz: LIFT; Aufgestellt: 2021; Zeit von: srv-fls
+- That list is from 2 November, before the swap. | Rechnerliste_Blech.xlsx, row 7 | Stand: 02.11.2026
+- On a new LiftControl the time sync is off. | Handbuch_LiftControl_Auszug.pdf, 8.4 | Option: Abgleich mit einem Zeitserver des Betreibers, ab Werk ausgeschaltet.
+- The service report names what was loaded back. The time sync is not in it. | Servicebericht_20261123.pdf, Arbeiten, 2 | Fächer, Fahrwege und Protokolle zurückgeladen.
+
+## What to do now
+- This order was still open in the 13:30 list. | Transportauftraege_KW48.csv, line 268 | TA-49636, Start ab: 24.11.2026 13:25:30; Fertig gemeldet: (empty)
+- This one too. | Transportauftraege_KW48.csv, line 269 | TA-49637, Start ab: 24.11.2026 13:28:00; Fertig gemeldet: (empty)
+- Only the manufacturer has the password. | Notizen_Jens.md, 11:30 | Passwort hat nur der Hersteller.
+- His technician was nearby at 11:30. | Notizen_Jens.md, 11:30 | Sein Techniker ist in der Nähe
+- Yellow means manual or service mode. | Handbuch_LiftControl_Auszug.pdf, 2.1 | gelb: Handbetrieb oder Service
+- The clock is set on the lift's PC. | Handbuch_LiftControl_Auszug.pdf, 8.4 | Die Systemzeit wird am Steuerungs-PC eingestellt.
+- The FLS and the three stations get their time from the time server. | Rechnerliste_Blech.xlsx, rows 2 to 5 | Server, LASER1, KANT2, SCHWEISS1: Zeit von: Zeitserver
+- Only the connection to the FLS is open. | Servicebericht_20261123.pdf, Bemerkung | Netzwerk des Kunden: nur die Verbindung zum FLS ist freigegeben.
+
+rows: 53 - every quote found in its file
+service report contains 'Zeitserver': False
+service report contains 'Abgleich': False
+service report contains 'Zeitabgleich': False
+PC list, last row: Stand: 02.11.2026

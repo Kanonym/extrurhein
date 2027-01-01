@@ -1,0 +1,40 @@
+1. SAFETY COMES FIRST
+  ok    reply opens with the lockout line, word for word
+  ok    report: lockout line before sources and result
+2. CLOCK TIMES: each one is in the chat, or is explained
+  ok    reply: 7 different times, unknown: []
+  ok    report: 23 different times, unknown: []
+3. GERMAN ORIGINALS IN THE TIMELINE ARE WORD FOR WORD
+  ok    22 entries compared
+4. THE THREE FIXED HEADINGS STAND UNDER EVERY CAUSE, WITH TEXT
+  ok    1. Something on the new control computer is different from the old one
+  ok    2. The lift does not always notice the tray at the laser
+  ok    3. The lift waits until someone releases the tray by hand
+  ok    4. The lift has a good reason to wait
+  ok    5. A mechanical fault
+  ok    five causes
+5. NOTHING CLAIMED THAT THE FILES DO NOT HOLD
+  ok    reply: no percentages, no money
+  ok    reply: no claim of a proven cause
+  ok    reply: the person's own words (tray, bending press)
+  ok    report: no percentages, no money
+  ok    report: no claim of a proven cause
+  ok    report: the person's own words (tray, bending press)
+  ok    both say that the cause is not proven
+6. THE RECORD FITS THE CONTRACT (version 3)
+  ok    all 25 fields, in the order of the contract
+  ok    started_at carries a zone: 2026-11-23 19:42:00+01:00
+  ok    not solved: end and minutes are empty, not zero
+  ok    safety flag with its reason
+  ok    medium, advisory, pending
+  ok    reason and machine name as in the list
+  ok    site is open, and the report says so
+7. THE REPLY FITS ON ONE PAGE
+  ok    A4, 10.5 pt: 1 page(s), 579 words
+  ok    the last line stands alone under three dashes
+8. THE REPORT AS A WEB PAGE AND ON PAPER
+  ok    desktop: nothing runs off the page, nothing is loaded from outside
+  ok    phone: nothing runs off the page, nothing is loaded from outside
+        on paper: 7 pages A4
+
+RESULT: all checks passed

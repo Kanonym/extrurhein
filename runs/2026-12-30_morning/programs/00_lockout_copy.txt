@@ -1,0 +1,23 @@
+downtime_2026-11-20.csv 29 rows
+output_2026-11-20.csv 521 rows
+downtime_2026-11-23.csv 35 rows
+output_2026-11-23.csv 93 rows
+maintenance_2026-11-23.csv 4 rows
+
+Records that could mean something is stuck, hanging or blocked, as written:
+  FLS/Stillstaende_KW47.csv:7  LASER1;16.11.2026 19:37;16.11.2026 19:41;4;Stopp;14;Tafel verklemmt
+  FLS/Stillstaende_KW47.csv:12  LASER1;17.11.2026 14:16;17.11.2026 14:24;8;Stopp;14;Tafel verklemmt
+  FLS/Stillstaende_KW47.csv:16  LASER1;18.11.2026 10:08;18.11.2026 10:36;29;leer;31;Lift Störung E-117
+  FLS/Stillstaende_KW47.csv:17  KANT2;18.11.2026 10:11;18.11.2026 10:38;27;leer;31;Lift Störung E-117
+  FLS/Stillstaende_KW47.csv:18  SCHWEISS1;18.11.2026 10:15;18.11.2026 10:40;25;leer;31;Lift Störung E-117
+  FLS/Stillstaende_KW47.csv:22  LASER1;18.11.2026 20:22;18.11.2026 20:29;7;Stopp;14;Tafel verklemmt
+  FLS/Stillstaende_KW48.csv:8  KANT2;23.11.2026 15:46;23.11.2026 17:15;89;leer;40;Lift gesperrt, Fa. Ohlwein
+  FLS/Stillstaende_KW48.csv:9  SCHWEISS1;23.11.2026 16:03;23.11.2026 17:17;74;leer;40;Lift gesperrt, Fa. Ohlwein
+  FLS/Stillstaende_KW48.csv:10  LASER1;23.11.2026 16:10;23.11.2026 17:16;66;leer;40;Lift gesperrt, Fa. Ohlwein
+  Wartungsliste row 2  17.11.26 | Kantbank 2 | Oberwerkzeug gewechselt | Kö | None
+  Wartungsliste row 3  18.11.26 | Lift Pufferlager | Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Kö | None
+  Wartungsliste row 4  19.11.26 | Lift Pufferlager | Lichtschranke am Laser schwach, Reflektor geputzt | Ha | Signal wieder gut
+  Wartungsliste row 5  23.11.26 | Lift Pufferlager | Steuerungs-PC getauscht | Fa. Ohlwein | Probelauf gut, Lampe grün
+
+Skill's lockout script on the translated copy:
+safety: Follow your plant's lockout procedure before anyone works on a machine. This is not a safety assessment, and a machine this report does not name is not cleared.

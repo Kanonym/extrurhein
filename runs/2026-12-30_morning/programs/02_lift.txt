@@ -1,0 +1,93 @@
+gaps 611 Counter({'plain': 596, 'break': 7, 'fault': 3, 'lock': 3, 'night': 2})
+
+Plain cassette changes, minutes
+last week, all stations            n 510  median  6.0  mean  5.58  min 4  max 8  longer than 8 min: 0
+  16 November                      n 100  median  6.0  mean  5.58  min 4  max 8  longer than 8 min: 0
+  17 November                      n 104  median  6.0  mean  5.61  min 5  max 7  longer than 8 min: 0
+  18 November                      n  97  median  6.0  mean  5.67  min 4  max 7  longer than 8 min: 0
+  19 November                      n 104  median  5.0  mean  5.47  min 4  max 7  longer than 8 min: 0
+  20 November                      n 105  median  6.0  mean  5.60  min 4  max 7  longer than 8 min: 0
+  last week, late shifts only      n 255  median  6.0  mean  5.60  min 4  max 8  longer than 8 min: 0
+  last week, 17:15 to 22:00        n 142  median  6.0  mean  5.56  min 4  max 7  longer than 8 min: 0
+Monday until the lock              n  65  median  6.0  mean  5.63  min 4  max 7  longer than 8 min: 0
+Monday after the lock              n  21  median 10.0  mean 10.05  min 9  max 12  longer than 8 min: 21
+  last week LASER1                 n 166  median  5.0  mean  5.17  min 4  max 6  longer than 8 min: 0
+  Monday until the lock LASER1     n  22  median  5.0  mean  5.14  min 4  max 6  longer than 8 min: 0
+  Monday after the lock LASER1     n   7  median 10.0  mean  9.57  min 9  max 10  longer than 8 min: 7
+  last week KANT2                  n 171  median  6.0  mean  5.82  min 5  max 7  longer than 8 min: 0
+  Monday until the lock KANT2      n  22  median  6.0  mean  5.73  min 5  max 7  longer than 8 min: 0
+  Monday after the lock KANT2      n   7  median 10.0  mean 10.43  min 9  max 12  longer than 8 min: 7
+  last week SCHWEISS1              n 173  median  6.0  mean  5.75  min 5  max 8  longer than 8 min: 0
+  Monday until the lock SCHWEISS1  n  21  median  6.0  mean  6.05  min 5  max 7  longer than 8 min: 0
+  Monday after the lock SCHWEISS1  n   7  median 10.0  mean 10.14  min 9  max 11  longer than 8 min: 7
+shortest after the lock against longest before it (Monday): 9 against 7
+longest plain change last week: (8, 'SCHWEISS1', '2026-11-16 15:54:00')
+
+Every change on Monday from 15:00 on (station, end of step, start of next, minutes)
+  SCHWEISS1  15:09 line 63 -> 15:15 line 66    6 min 
+  LASER1     15:20 line 64 -> 15:24 line 67    4 min 
+  KANT2      15:23 line 65 -> 15:28 line 68    5 min 
+  SCHWEISS1  15:37 line 66 -> 15:43 line 69    6 min 
+  LASER1     15:44 line 67 -> 15:49 line 70    5 min 
+  KANT2      15:46 line 68 -> 17:15 line 71   89 min lock
+  SCHWEISS1  16:03 line 69 -> 17:17 line 72   74 min lock
+  LASER1     16:10 line 70 -> 17:16 line 73   66 min lock
+  KANT2      17:33 line 71 -> 17:43 line 74   10 min 
+  SCHWEISS1  17:33 line 72 -> 17:44 line 75   11 min 
+  LASER1     17:36 line 73 -> 17:45 line 76    9 min 
+  KANT2      18:02 line 74 -> 18:12 line 78   10 min 
+  SCHWEISS1  18:08 line 75 -> 18:18 line 77   10 min 
+  LASER1     18:32 line 76 -> 18:41 line 79    9 min 
+  SCHWEISS1  18:39 line 77 -> 18:49 line 82   10 min 
+  KANT2      19:01 line 78 -> 19:10 line 81    9 min 
+  LASER1     19:02 line 79 -> 19:12 line 80   10 min 
+  LASER1     19:32 line 80 -> 19:42 line 85   10 min 
+  KANT2      19:33 line 81 -> 19:44 line 83   11 min 
+  SCHWEISS1  19:34 line 82 -> 19:44 line 84   10 min 
+  KANT2      20:00 line 83 -> 20:11 line 86   11 min 
+  SCHWEISS1  20:02 line 84 -> 20:11 line 87    9 min 
+  LASER1     20:07 line 85 -> 20:17 line 88   10 min 
+  KANT2      20:32 line 86 -> 20:42 line 90   10 min 
+  SCHWEISS1  20:35 line 87 -> 20:45 line 89   10 min 
+  LASER1     20:36 line 88 -> 20:46 line 91   10 min 
+  LASER1     21:03 line 91 -> 21:12 line 93    9 min 
+  KANT2      21:03 line 90 -> 21:15 line 92   12 min 
+  SCHWEISS1  21:03 line 89 -> 21:14 line 94   11 min 
+  wait without a following booking: KANT2 21:33-21:43, last booked step ended 21:33
+  wait without a following booking: LASER1 21:36-21:46, last booked step ended 21:36
+  wait without a following booking: SCHWEISS1 21:37-21:47, last booked step ended 21:37
+waits with code 99: 24 | start within 1 min of the end of a step and end with the next step: 21
+code 99 before the lock was lifted, both weeks: 0
+
+What the lift cost beyond a normal change (5.5 min each)
+  lock (40)             3 waits, 229 min recorded, 212.5 min beyond normal, 366.32 EUR beyond normal
+  waits after it (99)  24 waits, 241 min recorded, 109.0 min beyond normal, 188.37 EUR beyond normal
+  together 321.5 min beyond normal
+
+Were the machines themselves slower? Minutes per step (Beginn to Ende), without steps that hold the break or a night
+  LASER1     last week     n 159  median 21.0  mean 21.16
+  LASER1     Monday early  n  15  median 20.0  mean 20.27
+  LASER1     Monday late   n  13  median 21.0  mean 20.92
+  KANT2      last week     n 162  median 20.0  mean 19.78
+  KANT2      Monday early  n  16  median 20.0  mean 19.81
+  KANT2      Monday late   n  12  median 19.0  mean 18.92
+  SCHWEISS1  last week     n 166  median 19.0  mean 19.54
+  SCHWEISS1  Monday early  n  17  median 21.0  mean 19.47
+  SCHWEISS1  Monday late   n  12  median 20.5  mean 20.67
+
+What today looks like if every change keeps taking as long as after the lock (estimate)
+  mean change after the lock 10.05 min, last week 5.58 min, plan value 5.5 min
+  LASER1     900 min / (21.0 + 5.5) = 34.0 steps, with slow changes 29.0 steps, 5.0 fewer
+  KANT2      900 min / (19.5 + 5.5) = 36.0 steps, with slow changes 30.5 steps, 5.5 fewer
+  SCHWEISS1  900 min / (19.5 + 5.5) = 36.0 steps, with slow changes 30.5 steps, 5.5 fewer
+  all three: 16 fewer steps in two shifts (89.9 against 106.0)
+  extra waiting per change 4.5 min; per station and day about 136 min
+
+Plan against time available: planned steps x (Richtwert + 5.5 min), 900 min per station
+  LASER1     35 x (21.0 + 5.5) = 928 min
+  KANT2      35 x (19.5 + 5.5) = 875 min
+  SCHWEISS1  35 x (19.5 + 5.5) = 875 min
+
+The two orders needed today, minutes of work left at plan values (work {'LASER1': 21.0, 'KANT2': 19.5, 'SCHWEISS1': 19.5}, change after the lock 10 min)
+  FA-209864: Kantbank 2 19.5 + change + Schweissplatz 1 19.5 = 49 min
+  FA-209868: Laser 1 21.0 + change + Kantbank 2 19.5 + change + Schweissplatz 1 19.5 = 80 min

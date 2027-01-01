@@ -1,0 +1,13 @@
+day         PC       n  min   mean     max   (seconds between arrival and planned start)
+2026-11-16 old PC   33   868  869.03   870
+2026-11-17 old PC   33   868  868.94   870
+2026-11-18 old PC   33   868  869.15   870
+2026-11-19 old PC   34   868  869.12   870
+2026-11-20 old PC   35   868  868.94   870
+2026-11-23 new PC    8  1118 1119.12  1120
+2026-11-23 old PC   21   868  868.90   870
+2026-11-24 new PC   13  1118 1118.62  1120
+
+light barrier lines while the technician worked (16:48 to 17:01 on 23 Nov): ['23.11.2026 17:06:56;PLATZ_FREI;;LHM=0105;ST02']
+fault lines in all logs: ['18.11.2026 10:12:07;STOERUNG;;;E-117 Kassette schief auf Gabel, Lampe rot']
+first line of the logs: {'# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447'}

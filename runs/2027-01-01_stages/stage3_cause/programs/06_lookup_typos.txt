@@ -1,0 +1,76 @@
+WK/DH reports with no program in the BAZ3 log: ['DH-3364', 'DH-3433', 'WK-4682']
+BAZ3 programs (OP20) with no report: ['DH-3346', 'DH-3370', 'WK-4628', 'WK-4639']
+
+== WK-4682
+ reports: [{'pdf': '20261113_WK-4682', 'fa': nan, 'tmeas': Timestamp('2026-11-13 13:49:00'), 'y': 0.0}]
+ orders: []
+
+== WK-4628
+ reports: []
+ orders: [{'FA': 'FA-205451', 'Materialkurztext': 'Werkzeugkopf', 'Zeichnung': 'WK-4628', 'Kundenauftrag': 'E-3444', 'Eckstarttermin': '10.11.2026', 'Eckendtermin': '30.11.2026', 'Systemstatus': 'RÜCK GLFT'}]
+10.11.2026 20:11    WE AN
+10.11.2026 20:46    WE AB
+12.11.2026 20:24  BAZ3 AN
+13.11.2026 08:05  BAZ3 AB
+13.11.2026 12:43 MESSR AN
+13.11.2026 13:49 MESSR AB
+
+== DH-3364
+ reports: [{'pdf': '20261016_DH-3364', 'fa': 'FA-204590', 'tmeas': Timestamp('2026-10-16 18:43:00'), 'y': 0.003}]
+ orders: []
+
+== DH-3346
+ reports: []
+ orders: [{'FA': 'FA-204590', 'Materialkurztext': 'Dornhalter', 'Zeichnung': 'DH-3346', 'Kundenauftrag': '26-107', 'Eckstarttermin': '08.10.2026', 'Eckendtermin': '19.10.2026', 'Systemstatus': 'RÜCK GLFT'}]
+16.10.2026 07:36    WE AN
+16.10.2026 08:10    WE AB
+16.10.2026 08:42  BAZ3 AN
+16.10.2026 13:13  BAZ3 AB
+16.10.2026 17:49 MESSR AN
+16.10.2026 21:54 MESSR AB
+
+== DH-3433
+ reports: [{'pdf': '20261005_DH-3433', 'fa': 'FA-205204', 'tmeas': Timestamp('2026-10-05 08:42:00'), 'y': -0.001}]
+ orders: [{'FA': 'FA-205204', 'Materialkurztext': 'Dornhalter', 'Zeichnung': 'DH-3433', 'Kundenauftrag': 'E-3362', 'Eckstarttermin': '02.10.2026', 'Eckendtermin': '22.10.2026', 'Systemstatus': 'RÜCK GLFT'}]
+05.10.2026 07:35 MESSR AN
+05.10.2026 08:42 MESSR AB
+
+FA-204590 in orders: [{'FA': 'FA-204590', 'Zeichnung': 'DH-3346'}]
+
+reports whose FA number belongs to another drawing:
+             pdf        fa Zeichnung
+20261016_DH-3364 FA-204590   DH-3346
+
+report time against MESSR 'AB' booking of the same order, minutes:
+count    126.0
+mean      40.7
+std      111.0
+min        0.0
+25%        0.0
+50%        0.0
+75%        0.0
+max      462.0
+                pdf        FA               tmeas  ab_minus_report
+   20261006_WK-4572 FA-205212 2026-10-06 14:36:00            435.0
+   20261008_DH-3439 FA-205230 2026-10-08 19:43:00            125.0
+   20261009_DH-3337 FA-204540 2026-10-09 14:00:00            462.0
+   20261013_WK-4586 FA-205261 2026-10-13 20:25:00             86.0
+   20261014_DH-3338 FA-204545 2026-10-14 14:30:00            444.0
+   20261014_WK-4476 FA-204582 2026-10-14 19:30:00            135.0
+   20261016_DH-3364 FA-204590 2026-10-16 18:43:00            191.0
+   20261021_DH-3347 FA-204630 2026-10-21 14:12:00            457.0
+   20261021_DH-3460 FA-205309 2026-10-21 19:37:00            135.0
+   20261023_WK-4478 FA-204629 2026-10-23 16:25:00            328.0
+   20261026_DH-3476 FA-205336 2026-10-26 14:04:00            454.0
+   20261026_KF-2149 FA-204704 2026-10-26 19:10:00            150.0
+   20261028_DH-3354 FA-204680 2026-10-28 17:38:00            248.0
+   20261028_DH-3481 FA-205358 2026-10-28 21:50:00              NaN
+   20261102_DH-3487 FA-205379 2026-11-02 14:38:00            425.0
+   20261102_WK-4611 FA-205385 2026-11-02 20:34:00             69.0
+   20261103_WK-4614 FA-205390 2026-11-03 19:03:00            159.0
+   20261109_WK-4623 FA-205426 2026-11-09 17:18:00            260.0
+   20261111_KF-2158 FA-204834 2026-11-11 21:17:00             22.0
+20261117_WK-4631_NA FA-205463 2026-11-17 15:13:00            395.0
+   20261117_WK-4634 FA-205470 2026-11-17 20:55:00             43.0
+   20261118_DH-3519 FA-205482 2026-11-18 20:12:00             97.0
+   20261119_KF-2206 FA-205496 2026-11-19 19:14:00              NaN

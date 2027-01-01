@@ -1,0 +1,69 @@
+== 1. station signals without an order, and orders without a signal
+   PLATZ_BELEGT count 0 for 49360 23.11.2026 17:01:37;AUFTRAG_EIN;ID=49360;LHM=0124;Q=ST01 Z=2-09 START=23.11.2026 17:07:00 start 2026-11-23 17:07:22
+   PLATZ_BELEGT count 0 for 49366 23.11.2026 17:01:39;AUFTRAG_EIN;ID=49366;LHM=0117;Q=ST03 Z=3-08 START=23.11.2026 17:07:00 start 2026-11-23 17:08:31
+   PLATZ_FREI after put-down count 0 for 49500 24.11.2026 06:47:23;AUFTRAG_EIN;ID=49500;LHM=0116;Q=2-12 Z=ST01 START=24.11.2026 07:08:30
+
+== 2. how long a tray stands at a station place, seconds on the lift's own clock
+   ready at station -> picked up (PLATZ_BELEGT -> LHM_AUF)
+       ('ST01', 'after ') n=  21 min=  291 median=  312.0 p90=  335 max=   359  longest: [(359, '49432'), (347, '49497'), (335, '49457'), (319, '49470')]
+       ('ST01', 'before') n= 192 min=   41 median=   58.0 p90=   74 max=   111  longest: [(111, '48069'), (108, '48736'), (103, '47031'), (102, '48888')]
+       ('ST02', 'after ') n=  24 min=  320 median=  335.0 p90=  349 max=  4829  longest: [(4829, '49356'), (425, '49453'), (408, '49556'), (349, '49437')]
+       ('ST02', 'before') n= 196 min=   68 median=   90.0 p90=  131 max=  1480  longest: [(1480, '47956'), (173, '48042'), (168, '47064'), (164, '47456')]
+       ('ST03', 'after ') n=  22 min=  328 median=  349.0 p90=  376 max=   405  longest: [(405, '49479'), (387, '49466'), (376, '49449'), (376, '49441')]
+       ('ST03', 'before') n= 199 min=   73 median=   92.0 p90=  125 max=  1327  longest: [(1327, '47961'), (179, '48820'), (167, '47976'), (165, '47496')]
+   put down -> taken by the station (LHM_AB -> PLATZ_FREI)
+       ('ST01', 'after ') n=  21 min=    8 median=   19.0 p90=   24 max=  1817  longest: [(1817, '49589'), (24, '49614'), (24, '49611'), (24, '49540')]
+       ('ST01', 'before') n= 193 min=    8 median=   16.0 p90=   24 max=  1748  longest: [(1748, '47969'), (1645, '48148'), (1613, '47559'), (25, '49144')]
+       ('ST02', 'after ') n=  24 min=    9 median=   17.0 p90=   21 max=    25  longest: [(25, '49505'), (22, '49618'), (22, '49455'), (21, '49383')]
+       ('ST02', 'before') n= 197 min=    8 median=   17.0 p90=   24 max= 28817  longest: [(28817, '48248'), (1694, '48400'), (25, '49243'), (25, '49091')]
+       ('ST03', 'after ') n=  23 min=    8 median=   17.0 p90=   23 max=    25  longest: [(25, '49496'), (25, '49367'), (23, '49623'), (23, '49598')]
+       ('ST03', 'before') n= 200 min=    8 median=   17.0 p90=   24 max=  1737  longest: [(1737, '47168'), (1670, '49271'), (25, '49131'), (25, '48674')]
+   ready at station -> planned start
+       ('ST01', 'after ') n=  22 min=  268 median=  284.5 p90=  290 max=   294  longest: [(294, '49470'), (291, '49588'), (290, '49612'), (290, '49403')]
+       ('ST01', 'before') n= 192 min=   17 median=   31.0 p90=   41 max=    44  longest: [(44, '47740'), (43, '48913'), (43, '48629'), (43, '48503')]
+       ('ST02', 'after ') n=  24 min=  298 median=  310.0 p90=  321 max=  4804  longest: [(4804, '49356'), (324, '49437'), (322, '49463'), (321, '49380')]
+       ('ST02', 'before') n= 196 min=   46 median=   63.0 p90=   73 max=    76  longest: [(76, '48638'), (76, '47916'), (75, '49254'), (75, '49103')]
+       ('ST03', 'after ') n=  22 min=  297 median=  312.5 p90=  323 max=   326  longest: [(326, '49415'), (325, '49548'), (324, '49449'), (323, '49560')]
+       ('ST03', 'before') n= 199 min=   47 median=   60.0 p90=   72 max=    76  longest: [(76, '49347'), (76, '49245'), (76, '49171'), (76, '49117')]
+
+== 3. why a trip started later than its planned start
+   229 ('lift busy',)
+   52 ()
+   2 ('lift busy', 'target place not free')
+   longest waits:
+      1405 47956 ['lift busy'] planned 2026-11-18 10:12:00 started 2026-11-18 10:35:25
+      1312 47959 ['lift busy', 'target place not free'] planned 2026-11-18 10:14:30 started 2026-11-18 10:36:22
+      1253 47961 ['lift busy'] planned 2026-11-18 10:16:30 started 2026-11-18 10:37:23
+      1162 47963 ['lift busy', 'target place not free'] planned 2026-11-18 10:19:00 started 2026-11-18 10:38:22
+      113 49367 ['lift busy'] planned 2026-11-23 17:09:30 started 2026-11-23 17:11:23
+      107 49455 ['lift busy'] planned 2026-11-23 21:07:30 started 2026-11-23 21:09:17
+      95 48010 ['lift busy'] planned 2026-11-18 12:49:00 started 2026-11-18 12:50:35
+      91 49366 ['lift busy'] planned 2026-11-23 17:07:00 started 2026-11-23 17:08:31
+      88 48042 ['lift busy'] planned 2026-11-18 14:00:30 started 2026-11-18 14:01:58
+      86 49377 ['lift busy'] planned 2026-11-23 17:37:00 started 2026-11-23 17:38:26
+      85 47280 ['lift busy'] planned 2026-11-16 15:58:30 started 2026-11-16 15:59:55
+      82 49453 ['lift busy'] planned 2026-11-23 21:05:00 started 2026-11-23 21:06:22
+      82 47096 ['lift busy'] planned 2026-11-16 09:05:00 started 2026-11-16 09:06:22
+      80 48029 ['lift busy'] planned 2026-11-18 13:35:30 started 2026-11-18 13:36:50
+      77 47805 ['lift busy'] planned 2026-11-17 20:59:30 started 2026-11-17 21:00:47
+      75 48909 ['lift busy'] planned 2026-11-20 14:24:30 started 2026-11-20 14:25:45
+      74 49556 ['lift busy'] planned 2026-11-24 09:22:30 started 2026-11-24 09:23:44
+      74 47496 ['lift busy'] planned 2026-11-17 08:28:00 started 2026-11-17 08:29:14
+      74 47456 ['lift busy'] planned 2026-11-17 07:07:30 started 2026-11-17 07:08:44
+      71 48820 ['lift busy'] planned 2026-11-20 10:54:00 started 2026-11-20 10:55:11
+      71 47976 ['lift busy'] planned 2026-11-18 11:01:00 started 2026-11-18 11:02:11
+      71 47064 ['lift busy'] planned 2026-11-16 07:46:30 started 2026-11-16 07:47:41
+      71 47025 ['lift busy'] planned 2026-11-16 06:31:00 started 2026-11-16 06:32:11
+      70 48175 ['lift busy'] planned 2026-11-18 19:24:00 started 2026-11-18 19:25:10
+      70 47975 ['lift busy'] planned 2026-11-18 11:00:00 started 2026-11-18 11:01:10
+
+== 4. rule 3.3: was the due order with the earliest start time always taken first?
+   cases: 0
+
+== 5. rule 3.2: target free and source occupied at the start of each trip
+   source does not show the tray: 49360 2026-11-23 17:07:22 ST01 holds None order says 0124
+   source does not show the tray: 49366 2026-11-23 17:08:31 ST03 holds None order says 0117
+   cases: 2
+
+== 6. GRUNDSTELLUNG: seconds after the last FERTIG
+   [(32, 956), (28832, 1), (4342, 1), (211, 1)]

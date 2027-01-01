@@ -1,0 +1,37 @@
+files searched: 146
+by folder: {'(top)': 1, 'Purchasing': 2, 'Measuring room': 128, 'Quality': 2, 'Logistics': 1, 'Planning': 1, 'Maintenance': 1, 'Manufacturing': 1, 'IT': 9}
+
+release for the repair | pattern 'freigab|freigegeben|sonderfreig|abweicherlaubnis|bauabweichung|konzession|concession' | in all files | hits: 0
+
+delivery to a customer | pattern 'lieferschein|versand|spedition|ausgeliefert|warenausgang|;601;|delivery note|shipped' | in all files | hits: 0
+
+drawing file or revision | pattern 'revision|rev\\.|änderungsstand|zeichnungsstand|index [a-z]\\b' | in all files | hits: 0
+
+hardness check at goods-in, 2026 | pattern 'wareneingang|härte|hardness' | in all files | hits: 6
+    ('Purchasing/20261110_0905_007.eml', 'Charge S-2611, bitte Härtewerte')
+    ('Purchasing/20261110_0905_007.eml', 'bitte senden Sie uns die Härtewerte zur Charge S-2611 (Lieferung vom 27.10.2026, 120 Stück).')
+    ('Purchasing/20261116_1033_012.eml', 'AW: Charge S-2611, bitte Härtewerte')
+    ('Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx', 'Harte Stellen im Schmiederohling 1.2311. Härte Charge S-2307 zwischen 281 und 352 HB (Spezifikation 280 bis 325 HB). Werkzeug wurde abgedrän')
+    ('Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx', 'Lieferant prüft Härte je Schmelze und legt die Werte dem Zeugnis 3.1 bei.')
+    ('Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx', 'Wareneingang prüft Härte an 3 Stück je Charge.')
+
+KF program on CNC 3 | pattern ';KF' | in IT/BAZ3_LOG | hits: 0
+
+WK-4682 anywhere outside its report | pattern 'WK-?4682' | in all files | hits: 1
+    ('Measuring room/20261113_WK-4682.pdf', 'Teil / Zeichnung       WK-4682                     Datum       13.11.2026 13:49')
+
+DH-3364 anywhere outside its report | pattern 'DH-?3364' | in all files | hits: 1
+    ('Measuring room/20261016_DH-3364.pdf', 'Teil / Zeichnung       DH-3364                   Datum       16.10.2026 18:43')
+
+reports of WK-4639, DH-3370, WK-4628 | pattern 'WK-4639|DH-3370|WK-4628' | in Measuring room | hits: 0
+
+files in Measuring room named WK-4488: ['Measuring room/20261120_WK-4488.pdf']
+file names with 'zeichnung' or 'drawing': none
+
+seat hole or position in the 2026 quality list | pattern 'Bohrungslage' | in Quality/QM | hits: 13
+    ('Quality/QM-Meldungen_2026.xlsx', 'QM-26-307 | 09.11.2026 | FA-205426 | WK-4623 | Bohrungslage Y außer Tol. | 0,026 | aufbohren, Buchse setzen, neu fertigbohren | Charge S-261')
+    ('Quality/QM-Meldungen_2026.xlsx', 'QM-26-308 | 10.11.2026 | FA-204769 | DH-3367 | Bohrungslage Y außer Tol. | 0,029 | aufbohren, Buchse setzen, neu fertigbohren | Charge S-261')
+    ('Quality/QM-Meldungen_2026.xlsx', 'QM-26-310 | 11.11.2026 | FA-205432 | WK-4625 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,030 | gesperrt, Entscheidung ')
+    ('Quality/QM-Meldungen_2026.xlsx', 'QM-26-311 | 12.11.2026 | FA-204762 | WK-4486 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,030 | gesperrt, Entscheidung ')
+    ('Quality/QM-Meldungen_2026.xlsx', 'QM-26-313 | 13.11.2026 | FA-205447 | WK-4627 | Bohrungslage Y außer Tol. | 0,032 | aufbohren, Buchse setzen, neu fertigbohren | offen | erle')
+    ('Quality/QM-Meldungen_2026.xlsx', 'QM-26-315 | 13.11.2026 | FA-205454 | WK-4630 | Bohrungslage Y außer Tol. | 0,035 | aufbohren, Buchse setzen, neu fertigbohren | offen | erle')

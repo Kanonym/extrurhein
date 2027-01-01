@@ -1,0 +1,128 @@
+
+== CALENDAR
+today: Thu 26 Nov 2026 ISO week 48
+price wanted: Fri 04 Dec 2026, ISO week 49
+delivery wanted: Fri 29 Jan 2027, ISO week 4
+first working day after 4 December: Mon 07 Dec 2026, ISO week 50
+week 48: Mon 23 Nov 2026 to Fri 27 Nov 2026  used 76 h  free  4 h  
+week 49: Mon 30 Nov 2026 to Fri 04 Dec 2026  used 74 h  free  6 h  
+week 50: Mon 07 Dec 2026 to Fri 11 Dec 2026  used 60 h  free 20 h  
+week 51: Mon 14 Dec 2026 to Fri 18 Dec 2026  used 52 h  free 28 h  
+week 52: Mon 21 Dec 2026 to Fri 25 Dec 2026  used  0 h  free  0 h  Betriebsruhe ab 24.12.
+week 53: Mon 28 Dec 2026 to Fri 01 Jan 2027  used  0 h  free  0 h  Betriebsruhe
+week  1: Mon 04 Jan 2027 to Fri 08 Jan 2027  used 16 h  free 24 h  ab 07.01.
+week  2: Mon 11 Jan 2027 to Fri 15 Jan 2027  used 48 h  free 32 h  
+week  3: Mon 18 Jan 2027 to Fri 22 Jan 2027  used 44 h  free 36 h  
+week  4: Mon 25 Jan 2027 to Fri 29 Jan 2027  used 40 h  free 40 h  
+week  5: Mon 01 Feb 2027 to Fri 05 Feb 2027  used 40 h  free 40 h  
+
+== SIZE CHECK (needed against the largest length and diameter)
+Pos 1  DZ2                length 2910 / 3000: ok   diameter 75 / 280: ok
+Pos 1  Härterei (extern)  length 2910 / 3200: ok   diameter 75 / 400: ok
+Pos 1  Messraum           length 2910 / 3000: ok   diameter 75 / 300: ok
+Pos 3  DZ2                length 3450 / 3000: TOO LONG by 450 mm   diameter 90 / 280: ok
+Pos 3  Härterei (extern)  length 3450 / 3200: TOO LONG by 250 mm   diameter 90 / 400: ok
+Pos 3  Messraum           length 3450 / 3000: TOO LONG by 450 mm   diameter 90 / 300: ok
+Pos 1 flighted length / diameter: 36.0 D (drawing: 36 D)
+Pos 1 outer diameter from the drawing: 74.9 to 74.86 mm
+Pos 1 runout tolerance 0.04 mm, measuring uncertainty 0.01 mm: share 25 %
+
+== STEEL
+RST-8519-80  Rundstahl 1.8519  80 x 3000  stock 0 ST  replacement 20 working days
+RST-8550-80  Rundstahl 1.8550  80 x 3000  stock 4 ST  replacement 15 working days
+RST-8550-95  Rundstahl 1.8550  95 x 3000  stock 1 ST  replacement 15 working days
+one bar of 3000 mm gives one screw of 2910 mm (rest 90 mm); Pos 3 needs 3450 mm, bar 95 x 3000 is 450 mm too short
+
+== TURNING HOURS OF FINISHED 75 MM SCREWS (date check only, not for the quote)
+order 000000205208  SN-2169  1.8550  qty 1  DZ2 14,5 h  measuring 1,0 h  finished 22.10.2026
+order 000000205279  SN-2173  1.8550  qty 1  DZ2 13,8 h  measuring 1,0 h  finished 04.11.2026
+order 000000205306  SN-2176  1.8550  qty 1  DZ2 15,1 h  measuring 1,0 h  finished 09.11.2026
+one screw: average 14.47 h, lowest 13.8 h, highest 15.1 h
+1 screw(s): 14.5 h average, 15.1 h at the highest
+2 screw(s): 28.9 h average, 30.2 h at the highest
+3 screw(s): 43.4 h average, 45.3 h at the highest
+4 screw(s): 57.9 h average, 60.4 h at the highest
+
+== A  ONE SCREW BEFORE CHRISTMAS
+last open day of the hardening shop before the closing: Fri 18 Dec 2026
+to be ready that day it must be there on the morning of: Mon 30 Nov 2026 (15 working days)
+free on DZ2 until then: week 48 4 h; needed for one screw: 14.5 h -> NOT POSSIBLE, 10.5 h short
+weeks 48 and 49 together: 10 h, still less than the lowest 13.8 h
+(steel 1.8519: first bar at the earliest Thu 24 Dec 2026 if ordered today)
+
+== B  THREE SCREWS IN 1.8550, ORDER HERE BY MON 7 DECEMBER
+free on DZ2 in weeks 50 and 51: 20 + 28 = 48 h
+  3 screws: 43.4 h average / 45.3 h highest -> left 4.6 / 2.7 h
+  4 screws: 57.9 h average / 60.4 h highest -> left -9.9 / -12.4 h
+turned by Fri 18 Dec 2026; hardening from Thu 07 Jan 2027, 15 working days -> back Wed 27 Jan 2027
+working days left until Fri 29 January: 2
+latest first day at the hardening shop to be back on 29 January itself: Mon 11 Jan 2027
+if the order comes one week later: only week 51 with 28 h before the closing -> 1 screw(s)
+
+== C  FIRST SCREW AHEAD OF THE OTHERS (1.8550)
+week 50: 20 h free, one screw 14.5 h (highest 15.1 h) -> turned by Fri 11 Dec 2026
+at the hardening shop on Mon 14 December -> back Wed 20 Jan 2027 (only if the shop splits a run over its closing)
+
+== D  FOURTH SCREW (1.8550)
+rest after weeks 50 and 51: 9.9 h, week 1 has 24 h (ab 07.01.) -> turned by Fri 08 Jan 2027
+hardening from Mon 11 Jan 2027 -> back Fri 29 Jan 2027 -> cannot be at the customer's plant on 29 January
+
+== E  THREE SCREWS IN 1.8519 (AS ON THE DRAWING)
+steel ordered Thu 26 Nov 2026: 20 working days -> here Thu 24 Dec 2026; we are closed until Wed 06 Jan 2027, so turning starts Thu 07 Jan 2027
+steel ordered Mon 07 Dec 2026: 20 working days -> here Wed 06 Jan 2027; we are closed until Wed 06 Jan 2027, so turning starts Thu 07 Jan 2027
+free on DZ2: week 1 24 h, week 2 32 h, together 56 h; needed 43.4 h -> turned by Fri 15 Jan 2027
+hardening from Mon 18 Jan 2027 -> back Fri 05 Feb 2027 = 7 calendar days after 29 January
+first screw alone: turned by Fri 08 Jan 2027 -> hardening from Mon 11 Jan 2027 -> back Fri 29 Jan 2027 -> not at their plant that day either
+
+== F  THEIR TERMS
+1 % per calendar day, at most 15 %: the cap is reached after 15 days late
+
+== G  WHAT IS NOT IN THE FOLDER
+files searched: 11
+drawing ZY-1907                      pattern 'ZY-?1907': 1 hit(s) [('Spare_parts_list.xlsx', 'ZY-1907')]
+inquiry number                       pattern '\\b(RFQ|inquiry no|request no|reference|our ref|ref\\.)': 0 hit(s) []
+prices or costs                      pattern '(EUR|€|\\bprice\\b|\\bPreis|\\bKosten|\\bcost)': 1 hit(s) [('20261125_3_Question.eml', 'my manager asks for your price until Friday 4 December, then he decides on the budget.')]
+certificates                         pattern '(certificat|Zeugnis|3\\.1\\b)': 0 hit(s) []
+freight, packing or delivery term    pattern '(freight|packag|packing|incoterm|\\bDAP\\b|\\bEXW\\b|\\bFCA\\b|Fracht|Verpackung)': 0 hit(s) []
+our own terms of sale                pattern '(Lieferbedingung|Verkaufsbedingung|terms of sale|\\bAGB\\b)': 0 hit(s) []
+
+== H  FIGURES USED IN THE DOCUMENTS
+free           {48: 4, 49: 6, 50: 20, 51: 28, 52: 0, 53: 0, 1: 24, 2: 32, 3: 36, 4: 40, 5: 40}
+hrs            [14.5, 13.8, 15.1]
+avg            14.466666666666667
+low            13.8
+high           15.1
+h3             43.4
+h3max          45.3
+h4             57.86666666666667
+free5051       48
+free12         56
+left3          4.600000000000001
+rest4          9.866666666666667
+hard_days      15
+closed         (datetime.date(2026, 12, 21), datetime.date(2027, 1, 6))
+reopen         2027-01-07
+back3          2027-01-27
+days_left      2
+first_early    2027-01-20
+first_early_in 2026-12-14
+before_close   5
+fourth         2027-01-29
+fourth_in      2027-01-11
+steel_days     20
+steel_today    2026-12-24
+steel_dec7     2027-01-06
+alt_turned     2027-01-15
+alt_in         2027-01-18
+alt_back       2027-02-05
+alt_late       7
+alt_first      2027-01-29
+last_open      2026-12-18
+xmas_in        2026-11-30
+due            2027-01-29
+due_week       4
+week5          (datetime.date(2027, 2, 1), datetime.date(2027, 2, 5))
+price          2026-12-04
+order          2026-12-07
+over           {'DZ2': 450, 'Härterei (extern)': 250, 'Messraum': 450}
+min_dia        280

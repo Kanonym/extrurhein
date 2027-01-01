@@ -1,0 +1,52 @@
+moved BAZ1 -> BAZ3 (terminal T09):
+ line          Buchung     FA-Nr  Bezeichnung Art Terminal
+ 1241 10.11.2026 15:30 FA-205432 Werkzeugkopf  AN      T09
+ 1259 10.11.2026 21:48 FA-205432 Werkzeugkopf  AB      T09
+
+jobs without sign-off (not the one running now):
+   M        FA         Teil Zeichnung                  AN              nextAN
+BAZ1 FA-204553 Abzugsrahmen   AZ-2111 2026-10-05 13:42:00 2026-10-07 16:01:00
+BAZ1 FA-204794  Kopfflansch   KF-2157 2026-11-04 11:18:00 2026-11-05 08:34:00
+BAZ3 FA-205303 Werkzeugkopf   WK-4592 2026-10-20 14:02:00 2026-10-20 21:15:00
+BAZ3 FA-205385 Werkzeugkopf   WK-4611 2026-11-02 10:17:00 2026-11-02 14:56:00
+BAZ3 FA-205392   Dornhalter   DH-3490 2026-11-03 13:22:00 2026-11-03 17:56:00
+BAZ3 FA-205414   Dornhalter   DH-3499 2026-11-05 19:49:00 2026-11-06 07:24:00
+BAZ3 FA-205432 Werkzeugkopf   WK-4625 2026-11-12 11:03:00 2026-11-12 13:26:00
+ DZ2 FA-205400     Schnecke   SN-2187 2026-11-06 16:11:00 2026-11-09 17:45:00
+
+jobs running now:
+   M        FA         Teil Zeichnung Auftrag                  AN
+BAZ1 FA-204912 Abzugsrahmen   AZ-2128  26-114 2026-11-20 08:30:00
+BAZ3 FA-205492 Werkzeugkopf   WK-4639  E-3458 2026-11-20 11:02:00
+ DZ2 FA-204851     Schnecke   SN-2139  26-113 2026-11-20 07:12:00
+
+late sign-offs (signed off after the next job had signed on): 40 of 185
+      sum  size
+M              
+BAZ1    2    45
+BAZ3   30   107
+DZ2     8    33
+
+my count from FLS (left) against the weekly list (right)
+    W    M  neu  nacharbeit  lauf_h  soll  ist  na   lz   bz  d_neu  d_na  d_lz
+KW 41 BAZ1    3           0    47.5   7.0  3.0 NaN 18.2 80.0    0.0   NaN  29.3
+KW 41  DZ2    4           0    80.0   5.0  4.0 NaN 80.0 80.0    0.0   NaN   0.0
+KW 41 BAZ3   14           0    71.3  14.0 14.0 NaN 71.7 80.0    0.0   NaN  -0.4
+KW 42 BAZ1    9           0    61.0   7.0  9.0 NaN 58.7 80.0    0.0   NaN   2.3
+KW 42  DZ2    5           0    79.8   5.0  5.0 NaN 77.5 80.0    0.0   NaN   2.3
+KW 42 BAZ3   12           0    70.8  14.0 12.0 NaN 57.5 80.0    0.0   NaN  13.3
+KW 43 BAZ1    3           0    27.6   7.0  3.0 NaN 27.6 80.0    0.0   NaN   0.0
+KW 43  DZ2    5           0    79.9   5.0  5.0 NaN 80.0 80.0    0.0   NaN  -0.1
+KW 43 BAZ3   12           0    59.8  14.0 12.0 NaN 56.9 80.0    0.0   NaN   2.9
+KW 44 BAZ1   10           0    48.4   7.0 10.0 NaN 48.9 80.0    0.0   NaN  -0.5
+KW 44  DZ2    4           0    79.8   5.0  4.0 NaN 80.0 80.0    0.0   NaN  -0.2
+KW 44 BAZ3   13           0    62.5  14.0 13.0 NaN 62.8 80.0    0.0   NaN  -0.3
+KW 45 BAZ1    6           0    52.0   7.0  6.0 NaN 37.5 80.0    0.0   NaN  14.5
+KW 45  DZ2    5           0    79.8   5.0  5.0 NaN 80.0 80.0    0.0   NaN  -0.2
+KW 45 BAZ3   16           0    71.7  14.0 16.0 NaN 72.1 80.0    0.0   NaN  -0.4
+KW 46 BAZ1    7           0    44.6   7.0  7.0 NaN 43.1 80.0    0.0   NaN   1.5
+KW 46  DZ2    4           0    79.9   5.0  4.0 NaN 80.0 80.0    0.0   NaN  -0.1
+KW 46 BAZ3   13           7    79.2  14.0 13.0 7.0 80.0 80.0    0.0   0.0  -0.8
+KW 47 BAZ1    6           0    39.9   7.0  6.0 NaN 40.1 72.0    0.0   NaN  -0.2
+KW 47  DZ2    5           0    71.8   5.0  5.0 NaN 72.0 72.0    0.0   NaN  -0.2
+KW 47 BAZ3   10           9    71.3  14.0 10.0 9.0 71.7 72.0    0.0   0.0  -0.4

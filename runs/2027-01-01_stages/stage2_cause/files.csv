@@ -1,0 +1,526 @@
+seconds;what;detail
+26;runs;"SK=PLUGIN; cd && python3 -I $SK/skills/root-cause-capa/../../shared/scripts/plant_setup.py find; ls -la . "
+26;runs;"cd ""IT"" && for f in 20261026_Zeitumstellung.eml ""MES (FLS)/Import/""*.log ""Machine data/Signalliste_BAZ3.csv""; do echo ""##### $f""; cat ""$f""; echo; done"
+26;opens;IT/20261026_Zeitumstellung.eml
+26;opens;IT/MES (FLS)/Import/Import_20261005.log
+26;opens;IT/MES (FLS)/Import/Import_20261008.log
+26;opens;IT/MES (FLS)/Import/Import_20261015.log
+26;opens;IT/MES (FLS)/Import/Import_20261022.log
+26;opens;IT/MES (FLS)/Import/Import_20261028.log
+26;opens;IT/MES (FLS)/Import/Import_20261103.log
+26;opens;IT/MES (FLS)/Import/Import_20261109.log
+26;opens;IT/MES (FLS)/Import/Import_20261116.log
+26;opens;IT/MES (FLS)/Import/Import_20261120.log
+26;opens;IT/Machine data/Signalliste_BAZ3.csv
+26;runs;"cd ""IT/Machine data"" && echo ""##### MELDUNGEN_BAZ3""; cat MELDUNGEN_BAZ3_EXPORT.txt; echo; echo ""##### MELDUNGEN_BAZ1""; cat MELDUNGEN_BAZ1_EXPORT.txt"
+26;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+26;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+26;opens;Factory management/20261120_Linien_26-111_und_26-112.eml
+26;runs;"cd ""Factory management"" && echo ""##### eml""; cat 20261120_Linien_26-111_und_26-112.eml; echo; python3 - <<'E' ..."
+27;opens;Factory management/Shopfloor_KW47.pdf
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+37;runs;"cd ""IT/Machine data"" && for f in BAZ3_LOG_2026_KW4*.csv; do echo ""### $f""; file ""$f""; wc -l ""$f""; head -12 ""$f"" | iconv -f latin1 -t utf8; echo ...; tail -4 ""$f"" | iconv -f latin1 -t utf8; done"
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+37;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+37;runs;"cd ""IT"" && python3 - <<'E' ..."
+37;opens;IT/Stationen_und_Anlagen_2026.xlsx
+37;runs;"cd ""Factory management"" && python3 - <<'E' ..."
+37;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+37;opens;Factory management/Feinplan_KW47.xlsx
+37;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+38;runs;"cd ""Factory management"" && python3 - <<'E' ..."
+38;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+44;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+44;runs;"cd ""IT/MES (FLS)"" && for f in FLS_Arbeitspakete.csv FLS_Buchungen_20261005_20261120_ohne_Personal.csv; do echo ""### $f""; file ""$f""; wc -l ""$f""; head -40 ""$f"" | iconv -f latin1 -t utf8; echo ...; tail -15 ""$f""| iconv -f latin1 -t utf8; done"
+44;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+44;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+44;runs;"cd ""Factory management/SAP"" && for f in COOIS_FAUF_EXPORT.csv CO_Rueckmeldungen.csv; do echo ""### $f""; file ""$f""; wc -l ""$f""; head -40 ""$f"" | iconv -f latin1 -t utf8; echo ...; tail -15 ""$f""| iconv -f latin1 -t utf8; done"
+44;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+44;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+44;runs;"cd && cat > render_pdf.py <<'E' ... ; python3 render_pdf.py"
+44;opens;programs/render_pdf.py
+45;opens;Factory management/Shopfloor_KW47.pdf
+51;opens;programs/explore_1.py
+51;opens;programs/explore_1.txt
+44;saves;programs/render_pdf.py
+51;saves;programs/explore_1.py
+51;saves;programs/explore_1.txt
+51;runs;"cd && cat > explore_1.py <<'E' ... ; python3 explore_1.py | tee explore_1.txt"
+51;opens;programs/explore_1.py
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+51;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+52;saves;programs/explore_1.txt
+111;opens;programs/common.py
+111;opens;programs/clock_check.py
+111;opens;programs/clock_check.txt
+111;saves;programs/common.py
+111;saves;programs/clock_check.py
+111;saves;programs/clock_check.txt
+111;runs;"cd && cat > common.py <<'E' ... ; cat > clock_check.py <<'E' ..."
+111;opens;programs/clock_check.py
+111;opens;programs/common.py
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+111;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+111;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+111;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+111;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+126;opens;programs/explore_2.py
+112;saves;programs/clock_check.txt
+126;saves;programs/explore_2.py
+126;runs;"cd && cat > explore_2.py <<'E' ... ; python3 explore_2.py | tee explore_2.txt"
+126;opens;programs/explore_2.txt
+126;opens;programs/explore_2.py
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+126;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+126;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+137;opens;programs/explore_3.py
+137;opens;programs/explore_3.txt
+126;saves;programs/explore_2.txt
+137;saves;programs/explore_3.py
+137;saves;programs/explore_3.txt
+137;runs;"cd && cat > explore_3.py <<'E' ... ; python3 explore_3.py | tee explore_3.txt"
+137;opens;programs/explore_3.py
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+137;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+153;opens;Factory management/20261120_Linien_26-111_und_26-112.eml
+153;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+153;opens;Factory management/Feinplan_KW47.xlsx
+153;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+153;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+153;opens;Factory management/Shopfloor_KW47.pdf
+153;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+153;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+153;opens;IT/20261026_Zeitumstellung.eml
+153;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+153;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+153;opens;IT/MES (FLS)/Import/Import_20261005.log
+153;opens;IT/MES (FLS)/Import/Import_20261008.log
+153;opens;IT/MES (FLS)/Import/Import_20261015.log
+153;opens;IT/MES (FLS)/Import/Import_20261022.log
+153;opens;IT/MES (FLS)/Import/Import_20261028.log
+153;opens;IT/MES (FLS)/Import/Import_20261103.log
+153;opens;IT/MES (FLS)/Import/Import_20261109.log
+153;opens;IT/MES (FLS)/Import/Import_20261116.log
+153;opens;IT/MES (FLS)/Import/Import_20261120.log
+153;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+153;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+153;opens;IT/Machine data/Signalliste_BAZ3.csv
+153;opens;IT/Stationen_und_Anlagen_2026.xlsx
+167;opens;programs/results_check.py
+167;opens;programs/results_check.txt
+138;saves;programs/explore_3.txt
+167;saves;programs/results_check.py
+167;saves;programs/results_check.txt
+167;runs;"cd && cat > results_check.py <<'E' ... ; python3 results_check.py | tee results_check.txt"
+167;opens;programs/results_check.py
+167;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+167;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+167;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+167;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+167;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+167;saves;programs/results_check.txt
+168;runs;"cd && cat > explore_4.py <<'E' ... ; python3 explore_4.py | tee explore_4.txt"
+168;opens;programs/explore_4.py
+168;opens;programs/explore_4.txt
+168;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+168;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+191;opens;programs/parts.py
+191;opens;programs/parts.txt
+168;saves;programs/explore_4.py
+168;saves;programs/explore_4.txt
+191;saves;programs/parts.py
+191;saves;programs/parts.txt
+191;runs;"cd && cat > parts.py <<'E' ... ; python3 parts.py | tee parts.txt ; cat > steps_stats.py <<'E' ..."
+191;opens;programs/parts.py
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+192;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+192;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+192;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+192;opens;programs/steps_stats.py
+192;opens;programs/steps_stats.txt
+211;opens;programs/separate.py
+211;opens;programs/separate.txt
+192;saves;programs/parts.txt
+192;saves;programs/steps_stats.py
+192;saves;programs/steps_stats.txt
+211;saves;programs/separate.py
+211;saves;programs/separate.txt
+211;runs;"cd && cat > separate.py <<'E' ... ; python3 separate.py | tee separate.txt"
+211;opens;programs/separate.py
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+211;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+211;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+211;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+213;saves;programs/separate.txt
+323;opens;programs/hot_runs.py
+323;saves;programs/hot_runs.py
+323;runs;"cd && cat > hot_runs.py <<'E' ... ; python3 hot_runs.py | tee hot_runs.txt"
+323;opens;programs/hot_runs.txt
+323;opens;programs/hot_runs.py
+348;opens;programs/thermal.py
+348;opens;programs/thermal.txt
+323;saves;programs/hot_runs.py
+323;saves;programs/hot_runs.txt
+348;saves;programs/thermal.py
+348;saves;programs/thermal.txt
+348;runs;"cd && cat > thermal.py <<'E' ... ; python3 thermal.py | tee thermal.txt"
+348;opens;programs/thermal.py
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+349;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+350;saves;programs/thermal.txt
+435;opens;programs/pattern_checks.py
+435;saves;programs/pattern_checks.py
+435;runs;cd && cat > pattern_checks.py <<'E' ...
+435;opens;programs/pattern_checks.txt
+435;opens;programs/pattern_checks.py
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+436;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+436;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+436;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+436;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+436;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+438;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+435;saves;programs/pattern_checks.py
+435;saves;programs/pattern_checks.txt
+498;opens;programs/plan_numbers.py
+498;opens;programs/plan_numbers.txt
+498;saves;programs/plan_numbers.py
+498;saves;programs/plan_numbers.txt
+498;runs;cd && cat > plan_numbers.py <<'E' ...
+498;opens;programs/plan_numbers.py
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+498;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+498;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+498;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+499;saves;programs/plan_numbers.txt
+605;opens;programs/verify.py
+605;saves;programs/verify.py
+605;runs;"cd && cat > verify.py <<'E' ... ; python3 verify.py | tee verify.txt ; cat > reconcile.py <<'E' ..."
+605;opens;programs/verify.txt
+605;opens;programs/verify.py
+605;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+605;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+606;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+606;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+606;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+606;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+606;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+606;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+606;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+606;opens;programs/reconcile.py
+606;opens;programs/reconcile.txt
+606;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+606;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+606;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+605;saves;programs/verify.py
+605;saves;programs/verify.txt
+606;saves;programs/reconcile.py
+606;saves;programs/reconcile.txt
+738;opens;programs/figures.py
+738;opens;programs/figures.txt
+738;saves;programs/figures.py
+738;saves;programs/figures.txt
+738;runs;cd && cat > figures.py <<'E' ...
+738;opens;programs/figures.py
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+739;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+739;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+739;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+739;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+739;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+739;opens;programs/figures.json
+739;saves;programs/figures.json
+739;saves;programs/figures.txt
+762;runs;"cd && fc-list | grep -iE ""liberation ?sans|arial|carlito|calibri"" | head -5; cat > make_chart.py <<'E' ... ; python3 make_chart.py | tee make_chart.txt"
+762;opens;programs/make_chart.py
+762;opens;programs/make_chart.txt
+763;opens;programs/figures.json
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+763;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+762;saves;programs/make_chart.py
+762;saves;programs/make_chart.txt
+766;runs;"cd && sed -i ""s/\['Liberation Sans','Arial','DejaVu Sans'\]/['Liberation Sans','DejaVu Sans']/"" make_chart.py && python3 make_chart.py 2>&1 | tee make_chart.txt"
+766;opens;programs/make_chart.py
+766;opens;programs/make_chart.txt
+766;opens;programs/figures.json
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+766;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+766;saves;programs/make_chart.py
+767;saves;programs/make_chart.txt
+775;runs;"cd && python3 - <<'E' ... ; python3 make_chart.py | tee make_chart.txt"
+775;opens;programs/make_chart.py
+775;opens;programs/make_chart.txt
+775;opens;programs/figures.json
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+775;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+775;saves;programs/make_chart.py
+776;saves;programs/make_chart.txt
+906;runs;cd && cat > make_report.py <<'E' ...
+906;opens;programs/make_report.py
+906;opens;programs/make_report.txt
+906;opens;programs/figures.json
+906;opens;results/BAZ3_seat_hole_root_cause_report.docx
+906;saves;programs/make_report.py
+906;saves;programs/make_report.txt
+906;saves;results/BAZ3_seat_hole_root_cause_report.docx
+912;runs;cd render && rm -f p-*.png && pdftoppm -r 75 -png BAZ3_seat_hole_root_cause_report.pdf p && python3 - <<'E' ...
+989;runs;cd && python3 - <<'E' ...
+989;opens;programs/figures.py
+989;opens;programs/make_report.py
+989;opens;programs/figures.txt
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+989;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+989;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+989;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+989;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+989;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+990;opens;programs/figures.json
+990;opens;programs/make_report.txt
+990;opens;results/BAZ3_seat_hole_root_cause_report.docx
+989;saves;programs/figures.py
+989;saves;programs/make_report.py
+990;saves;programs/figures.json
+990;saves;programs/figures.txt
+990;saves;results/BAZ3_seat_hole_root_cause_report.docx
+990;saves;programs/make_report.txt
+998;runs;"cd && python3 - <<'E' ... ; grep -n ""rmse"" thermal.py figures.py make_report.py | cut -c1-160 ; cat > run_all.sh <<'E' ... ; sh run_all.sh && rm -rf render && mkdir -p render && soffice --headless --convert-to pdf --outdir render results/BAZ3_seat_hole_root_cause_report.docx >/dev/null 2>&1; cd render && pdftoppm -r 85 -png BAZ3_seat_hole_root_cause_report.pdf p && ls"
+998;opens;programs/thermal.py
+998;opens;programs/figures.py
+998;opens;programs/make_report.py
+998;opens;programs/clock_check.txt
+998;opens;programs/clock_check.py
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+998;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+998;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+998;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+998;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+999;opens;programs/parts.txt
+999;opens;programs/parts.py
+999;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+999;opens;programs/steps_stats.txt
+999;opens;programs/steps_stats.py
+1001;opens;programs/separate.txt
+1001;opens;programs/separate.py
+1003;opens;programs/thermal.txt
+1005;opens;programs/hot_runs.txt
+1005;opens;programs/hot_runs.py
+1005;opens;programs/pattern_checks.txt
+1005;opens;programs/pattern_checks.py
+1008;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1008;opens;programs/plan_numbers.txt
+1008;opens;programs/plan_numbers.py
+1009;opens;programs/verify.txt
+1009;opens;programs/verify.py
+1009;opens;programs/reconcile.txt
+1009;opens;programs/reconcile.py
+1010;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1010;opens;programs/figures.txt
+1011;opens;programs/figures.json
+1011;opens;programs/make_chart.txt
+1011;opens;programs/make_chart.py
+1012;opens;programs/make_report.txt
+1012;opens;results/BAZ3_seat_hole_root_cause_report.docx
+998;saves;programs/thermal.py
+998;saves;programs/figures.py
+998;saves;programs/make_report.py
+999;saves;programs/clock_check.txt
+999;saves;programs/parts.txt
+1001;saves;programs/steps_stats.txt
+1003;saves;programs/separate.txt
+1005;saves;programs/thermal.txt
+1005;saves;programs/hot_runs.txt
+1008;saves;programs/pattern_checks.txt
+1009;saves;programs/plan_numbers.txt
+1009;saves;programs/verify.txt
+1010;saves;programs/reconcile.txt
+1011;saves;programs/figures.json
+1011;saves;programs/figures.txt
+1012;saves;programs/make_chart.txt
+1012;saves;results/BAZ3_seat_hole_root_cause_report.docx
+1012;saves;programs/make_report.txt
+1060;runs;"cd && python3 - <<'E' ... ; sh run_all.sh && rm -rf render && mkdir -p render && soffice --headless --convert-to pdf --outdir render results/BAZ3_seat_hole_root_cause_report.docx >/dev/null 2>&1; cd render && pdftoppm -r 85 -png BAZ3_seat_hole_root_cause_report.pdf p && ls | wc -l && pdfto"
+1060;opens;programs/figures.py
+1060;opens;programs/make_report.py
+1060;opens;programs/clock_check.txt
+1060;opens;programs/clock_check.py
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1060;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1060;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1060;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1060;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1060;opens;programs/parts.txt
+1060;opens;programs/parts.py
+1061;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1061;opens;programs/steps_stats.txt
+1061;opens;programs/steps_stats.py
+1063;opens;programs/separate.txt
+1063;opens;programs/separate.py
+1065;opens;programs/thermal.txt
+1065;opens;programs/thermal.py
+1066;opens;programs/hot_runs.txt
+1066;opens;programs/hot_runs.py
+1067;opens;programs/pattern_checks.txt
+1067;opens;programs/pattern_checks.py
+1069;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+1070;opens;programs/plan_numbers.txt
+1070;opens;programs/plan_numbers.py
+1070;opens;programs/verify.txt
+1070;opens;programs/verify.py
+1070;opens;programs/reconcile.txt
+1070;opens;programs/reconcile.py
+1071;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1071;opens;programs/figures.txt
+1072;opens;programs/figures.json
+1072;opens;programs/make_chart.txt
+1072;opens;programs/make_chart.py
+1073;opens;programs/make_report.txt
+1073;opens;results/BAZ3_seat_hole_root_cause_report.docx
+1060;saves;programs/figures.py
+1060;saves;programs/make_report.py
+1060;saves;programs/clock_check.txt
+1061;saves;programs/parts.txt
+1063;saves;programs/steps_stats.txt
+1065;saves;programs/separate.txt
+1066;saves;programs/thermal.txt
+1067;saves;programs/hot_runs.txt
+1070;saves;programs/pattern_checks.txt
+1070;saves;programs/plan_numbers.txt
+1070;saves;programs/verify.txt
+1071;saves;programs/reconcile.txt
+1072;saves;programs/figures.json
+1072;saves;programs/figures.txt
+1073;saves;programs/make_chart.txt
+1073;saves;results/BAZ3_seat_hole_root_cause_report.docx
+1074;saves;programs/make_report.txt
+1082;runs;"cd && sed -i 's/Since 9 November {X\[/Since 9 November, {X[/' make_report.py && python3 -W ignore make_report.py | tee make_report.txt && rm -rf render && mkdir -p render && soffice --headless --convert-to pdf --outdir render results/BAZ3_seat_hole_root_cause_report.docx >/dev/null 2>&1; cd render && pdftoppm -r 75 -png BAZ3_seat_hole_root_cause_report.pdf p && python3 - <<'E' ... ; grep -n ""Since 9 November"" ../make_report.py | head -3 | cut -c1-120"
+1082;opens;programs/make_report.py
+1082;opens;programs/make_report.txt
+1083;opens;programs/figures.json
+1083;opens;results/BAZ3_seat_hole_root_cause_report.docx
+1082;saves;programs/make_report.py
+1083;saves;results/BAZ3_seat_hole_root_cause_report.docx
+1083;saves;programs/make_report.txt
+1098;runs;"cd && python3 - <<'E' ... ; python3 -W ignore make_report.py | tee make_report.txt && rm -rf render && mkdir -p render && soffice --headless --convert-to pdf --outdir render results/BAZ3_seat_hole_root_cause_report.docx >/dev/null 2>&1; cd render && pdftotext -layout BAZ3_seat_hole_root_cause_report.pdf t.txt; grep -n -A14 ""8. Where the parts are"" t.txt; pdftoppm -r 75 -f 4 -l 6 -png BAZ3_seat_hole_root_cause_report.pdf p && python3 - <<'E' ..."
+1098;opens;programs/make_report.py
+1098;opens;programs/make_report.txt
+1098;opens;programs/figures.json
+1098;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1098;opens;results/BAZ3_seat_hole_root_cause_report.docx
+1098;saves;programs/make_report.py
+1098;saves;results/BAZ3_seat_hole_root_cause_report.docx
+1099;saves;programs/make_report.txt
+1138;runs;"cd && cat > check_reply.py <<'E' ... ; python3 check_reply.py | tee check_reply.txt; pandoc reply_1.md -o onepage.docx && python3 - <<'E' ... ; soffice --headless --convert-to pdf --outdir render onepage.docx >/dev/null 2>&1; pdfinfo render/onepage.pdf | grep Pages; pdftoppm -r 70 -png render/onepage.pdf render/one; ls render | grep one"
+1138;opens;programs/check_reply.py
+1138;opens;programs/check_reply.txt
+1138;opens;programs/figures.json
+1138;saves;programs/check_reply.py
+1138;saves;programs/check_reply.txt
+1159;runs;"cd && python3 - <<'E' ... ; python3 render_pdf.py | tee render_pdf.txt; sh run_all.sh | tr ' ; ' ' '; echo; python3 check_reply.py | tee check_reply.txt | grep -vc '^ok' ; grep -E ""FAIL|MISSING|words|exists"" check_reply.txt ; python3 - <<'E' ... ; rm -rf render onepage.docx __pycache__ ; echo ""--- files in Factory_files newer than the originals:""; find -type f -newer ""IT/20261026_Zeitumstellung.eml"" -printf '%p %TH:%TM ; '; echo ""--- scratch:""; ls | tr ' ; ' ' '; echo; echo ""--- reply:""; cat reply_1.md"
+1159;opens;programs/render_pdf.txt
+1159;opens;programs/render_pdf.py
+1159;opens;Factory management/Shopfloor_KW47.pdf
+1159;opens;programs/clock_check.txt
+1159;opens;programs/clock_check.py
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1159;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1159;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1159;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1159;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1159;opens;programs/parts.txt
+1159;opens;programs/parts.py
+1160;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1160;opens;programs/steps_stats.txt
+1160;opens;programs/steps_stats.py
+1159;saves;programs/render_pdf.txt
+1159;saves;programs/clock_check.txt
+1160;saves;programs/parts.txt

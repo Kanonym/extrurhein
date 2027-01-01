@@ -1,0 +1,51 @@
+shift estimated from orders that found the lift free, weighted over the six routes: 250.5 s = 4:11
+                  n_before  median_before_s  n_after  median_after_s  shift_s
+route                                                                        
+KANT2>PUFFER           154             52.0       20           300.5    248.5
+LASER1>PUFFER          167             56.0       17           309.0    253.0
+PUFFER>KANT2           152             58.0       16           309.0    251.0
+PUFFER>LASER1          169             62.0       15           311.0    249.0
+PUFFER>SCHWEISS1       166             60.0       16           309.0    249.0
+SCHWEISS1>PUFFER       165             61.0       15           314.0    253.0
+
+free orders, done - start_ab: before n=973 min 43 median 58 p95 71 max 84 | after n=99 min 294 median 308 p95 320 max 327
+95% interval of the shift (bootstrap): 248 to 252 s
+new PC, technician still there                 n=  1  shift median 4:08 (248 s)  min 4:08 max 4:08
+17:20 to 20:00                                 n= 15  shift median 4:11 (251 s)  min 4:02 max 4:19
+20:00 to FLS update                            n= 11  shift median 4:08 (248 s)  min 4:00 max 4:19
+after FLS update, to power cycle 07:19         n=  9  shift median 4:13 (253 s)  min 4:04 max 4:16
+power cycle to 08:41 (light barrier cleaned)   n= 15  shift median 4:12 (252 s)  min 3:58 max 4:20
+08:41 to 11:00                                 n= 25  shift median 4:09 (249 s)  min 3:54 max 4:27
+11:00 to end of file                           n= 23  shift median 4:11 (251 s)  min 3:56 max 4:22
+drift of the shift: -0.01 s per hour, +/- 0.19 (95%), over 20.2 h
+
+shift by lead time (start_ab - sent), free orders after the swap
+                  count  median    min    max
+leadbin                                      
+under 1:30           35   252.0  242.0  259.0
+3:00 to 4:00         32   250.5  238.0  267.0
+14:30                16   252.5  246.0  257.0
+16:59                15   249.0  234.0  261.0
+over night (8 h)      1   253.0  253.0  253.0
+
+shift by place and direction
+                   count  median    min    max
+dir     station                               
+collect KANT2         20   248.5  242.0  257.0
+        LASER1        17   253.0  246.0  257.0
+        SCHWEISS1     15   253.0  246.0  259.0
+deliver KANT2         16   251.0  238.0  262.0
+        LASER1        15   249.0  234.0  261.0
+        SCHWEISS1     16   249.0  242.0  267.0
+
+pure trip time when the next order was already due (done to done), seconds
+       count  median   min   max
+after                           
+False    149    60.0  47.0  73.0
+True      25    61.0  50.0  74.0
+               count  median   min   max
+dir     after                           
+collect False     78    61.0  47.0  73.0
+        True       9    60.0  50.0  65.0
+deliver False     71    59.0  47.0  73.0
+        True      16    63.0  51.0  74.0

@@ -1,0 +1,6 @@
+LASER1     before  n=190 (left out, tray stood longer: 3)  min 5  median 14.0  max 24 seconds
+LASER1     after   n= 21 (left out, tray stood longer: 1)  min 5  median 15.0  max 22 seconds
+KANT2      before  n=195 (left out, tray stood longer: 2)  min 5  median 15.0  max 24 seconds
+KANT2      after   n= 24 (left out, tray stood longer: 0)  min 7  median 15.0  max 22 seconds
+SCHWEISS1  before  n=198 (left out, tray stood longer: 2)  min 5  median 15.0  max 24 seconds
+SCHWEISS1  after   n= 23 (left out, tray stood longer: 0)  min 7  median 15.0  max 24 seconds

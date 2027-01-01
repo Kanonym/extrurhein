@@ -1,0 +1,1 @@
+pages 1 {'Title': 'Shopfloor KW 47', 'Author': 'ExtruRhein GmbH', 'Subject': '(unspecified)', 'Keywords': '', 'Creator': '(unspecified)', 'Producer': 'ReportLab PDF Library - (opensource)', 'CreationDate': "D:20261120123000+00'00'", 'ModDate': "D:20261120123000+00'00'"}

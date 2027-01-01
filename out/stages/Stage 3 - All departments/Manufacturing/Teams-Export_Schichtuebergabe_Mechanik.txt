@@ -1,0 +1,71 @@
+Teams > Fertigung Mechanik > Schichtübergabe (Export)
+
+[05.10.2026 13:41] Schichtltg. Früh: Endmontage braucht morgen den großen Kran
+[05.10.2026 21:43] Schichtltg. Spät: Schweißrauchabsaugung geprüft, ok
+[06.10.2026 13:48] Schichtltg. Früh: T14 an BAZ3 gewechselt. Rohlinge für BAZ3 stehen am Platz
+[06.10.2026 21:51] Schichtltg. Spät: Putzkübel Halle 2 leeren!
+[07.10.2026 13:47] Schichtltg. Früh: Zylinder auf DZ2 fertig, geht morgen zum Messen
+[07.10.2026 21:53] Schichtltg. Spät: Späne BAZ1 abgeholt
+[08.10.2026 13:51] Schichtltg. Früh: Handschuhe Größe 10 sind bald aus
+[08.10.2026 21:54] Schichtltg. Spät: Tank dichtgeprüft, ok
+[09.10.2026 13:45] Schichtltg. Früh: Kunde war zur Abnahme an der Testlinie
+[09.10.2026 21:47] Schichtltg. Spät: T14 an BAZ3 gewechselt
+[12.10.2026 13:47] Schichtltg. Früh: Stapler 2 lädt nicht richtig, Instandhaltung weiß Bescheid
+[12.10.2026 21:50] Schichtltg. Spät: Etikettendrucker WE hängt
+[13.10.2026 13:46] Schichtltg. Früh: Laser läuft, Tafeln für morgen liegen bereit
+[13.10.2026 21:49] Schichtltg. Spät: Halle 1 ist kalt, Heizung läuft an
+[14.10.2026 13:50] Schichtltg. Früh: Messraum hat Rückstau, bitte nur Eiliges bringen
+[14.10.2026 21:47] Schichtltg. Spät: Laserfilter zeigt gelb, noch ok
+[15.10.2026 13:50] Schichtltg. Früh: T14 an BAZ3 gewechselt. Strom Halle 1 kurz weg, alles wieder hochgefahren
+[15.10.2026 21:46] Schichtltg. Spät: Lackierung: RAL 7035 ist nachbestellt
+[16.10.2026 13:51] Schichtltg. Früh: Lehrling ist diese Woche beim Messen
+[16.10.2026 21:41] Schichtltg. Spät: BAZ1: großer Rahmen gespannt, läuft morgen weiter
+[19.10.2026 13:54] Schichtltg. Früh: Endmontage: Kabelschlepp fehlt noch
+[19.10.2026 21:45] Schichtltg. Spät: Robi-Zelle: Spritzer am Tank, wird verputzt
+[20.10.2026 13:50] Schichtltg. Früh: Vormontage fragt nach Schrauben M12x60
+[20.10.2026 21:51] Schichtltg. Spät: Gabel vom Stapler 1 verbogen, ausgetauscht
+[21.10.2026 13:52] Schichtltg. Früh: DZ2: Schnecke bleibt über Nacht gespannt
+[21.10.2026 21:43] Schichtltg. Spät: Kantbank 1 verliert etwas Öl
+[22.10.2026 13:52] Schichtltg. Früh: T14 an BAZ3 gewechselt
+[22.10.2026 21:49] Schichtltg. Spät: Versand holt morgen um 7 ab
+[23.10.2026 13:50] Schichtltg. Früh: Palettenwagen 4 quietscht
+[23.10.2026 21:50] Schichtltg. Spät: Pausenraum: Kaffeemaschine defekt
+[26.10.2026 13:42] Schichtltg. Früh: Sicherheitsrundgang war, zwei Feuerlöscher zugestellt
+[26.10.2026 21:52] Schichtltg. Spät: nichts Besonderes
+[27.10.2026 13:51] Schichtltg. Früh: Kantbank 2 wieder ok
+[27.10.2026 21:44] Schichtltg. Spät: Druckluft war heute schwach, Kompressor beobachtet
+[28.10.2026 13:51] Schichtltg. Früh: T14 an BAZ3 gewechselt
+[28.10.2026 21:50] Schichtltg. Spät: Robi-Zelle: Rahmen fertig, Tank angefangen
+[29.10.2026 13:45] Schichtltg. Früh: BAZ3 war bis Mittag bei der Wartung, läuft wieder. Bitte Laufkarten nicht mit nach Hause nehmen
+[29.10.2026 21:42] Schichtltg. Spät: Testlinie läuft, bitte Gehörschutz tragen
+[30.10.2026 13:48] Schichtltg. Früh: Ab Montag ist ein neuer Kollege an BAZ3 dabei, eine Woche Einweisung, danach allein
+[30.10.2026 21:48] Schichtltg. Spät: KANT: Oberwerkzeug 88° ist stumpf
+[02.11.2026 13:42] Schichtltg. Früh: Ruhige Schicht
+[02.11.2026 21:46] Schichtltg. Spät: Schutzverkleidungen warten auf Lack
+[03.11.2026 13:47] Schichtltg. Früh: Inventurliste Werkzeuge liegt beim Meister
+[03.11.2026 21:41] Schichtltg. Spät: 7041 an BAZ3 3x in der Schicht
+[04.11.2026 13:41] Schichtltg. Früh: Bitte Terminals abmelden
+[04.11.2026 21:50] Schichtltg. Spät: zwei Mann krank, Lackierung nur halb besetzt
+[05.11.2026 13:41] Schichtltg. Früh: Log-PC BAZ3 hing, Hersteller hat aus der Ferne neu gestartet. T14 an BAZ3 gewechselt
+[05.11.2026 21:50] Schichtltg. Spät: BAZ1 stand anderthalb Stunden, Spannung nicht bestätigt. Kö hat den Schalter gewechselt, half nichts. Kurz vor vier lief sie dann, keiner weiß warum. 7041 an BAZ3 3x in der Schicht
+[06.11.2026 13:41] Schichtltg. Früh: BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch. Besuch in der Halle um 10, Wege frei halten
+[06.11.2026 21:49] Schichtltg. Spät: BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+[09.11.2026 13:45] Schichtltg. Früh: Im Werkstattwagen 2 fehlt der 24er Schlüssel
+[09.11.2026 21:50] Schichtltg. Spät: Messraum: WK-4623 n.i.O., Bohrung Y 0,026. BAZ3: Hinweis 7041 kommt immer wieder (4x). Maschine läuft. Laser: Schrottkiste voll, getauscht
+[10.11.2026 13:54] Schichtltg. Früh: Messraum: DH-3367 n.i.O., Bohrung Y 0,029. WK-4623 nach Nacharbeit i.O. 7041 an BAZ3 3x in der Schicht
+[10.11.2026 21:54] Schichtltg. Spät: BAZ1 wieder die Spannung, anderthalb Stunden. Am Ende kam einer von der IT vorbei, danach ging es. DH-3367 nach Nacharbeit i.O. 7041 an BAZ3 3x in der Schicht
+[11.11.2026 13:47] Schichtltg. Früh: Messraum: WK-4625 n.i.O., Bohrung Y 0,030
+[11.11.2026 21:49] Schichtltg. Spät: BAZ3: Hinweis 7041 kommt immer wieder (3x). Maschine läuft. FLS war 10 min nicht erreichbar, IT hat neu gestartet
+[12.11.2026 13:51] Schichtltg. Früh: Messraum: WK-4625 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. Kran Halle 1 ist wieder frei
+[12.11.2026 21:45] Schichtltg. Spät: Messraum: WK-4486 n.i.O., Bohrung Y 0,030. Messraum: WK-4625 nach Nacharbeit wieder n.i.O., Bohrung Y 0,027. 7041 an BAZ3 5x in der Schicht. T14 an BAZ3 gewechselt
+[13.11.2026 13:49] Schichtltg. Früh: BAZ1 stand schon wieder. Instandhaltung, Planung, Konstruktion, Hersteller, alle gefragt, keiner weiß es. Messraum: WK-4627 n.i.O., Bohrung Y 0,032. Messraum: WK-4486 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. 7041 an BAZ3 5x in der Schicht
+[13.11.2026 21:46] Schichtltg. Spät: WK-4627 nach Nacharbeit i.O. Messraum: WK-4630 n.i.O., Bohrung Y 0,035. BAZ3: Hinweis 7041 kommt immer wieder (4x). Maschine läuft
+[16.11.2026 13:43] Schichtltg. Früh: Messraum: WK-4486 nach Nacharbeit wieder n.i.O., Bohrung Y 0,034. Messraum: DH-3514 n.i.O., Bohrung Y 0,026. WK-4630 nach Nacharbeit i.O. BAZ3: Hinweis 7041 kommt immer wieder (3x). Maschine läuft. Abzugsrahmen steht noch auf dem Wagen vor Halle 2
+[16.11.2026 21:46] Schichtltg. Spät: Wareneingang war voll, ist jetzt abgearbeitet
+[17.11.2026 13:46] Schichtltg. Früh: Messraum: WK-4631 n.i.O., Bohrung Y 0,040. DH-3514 nach Nacharbeit i.O. Alle Laufkarten für morgen gedruckt
+[17.11.2026 21:48] Schichtltg. Spät: WK-4631 nach Nacharbeit i.O. Messraum: WK-4634 n.i.O., Bohrung Y 0,036. BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+[18.11.2026 13:41] Schichtltg. Früh: Messraum: WK-4635 n.i.O., Bohrung Y 0,034. Tor 3 in Halle 2 schließt nicht ganz
+[18.11.2026 21:48] Schichtltg. Spät: WK-4634 nach Nacharbeit i.O. WK-4635 nach Nacharbeit i.O. Messraum: DH-3519 n.i.O., Bohrung Y 0,028. BAZ3: Hinweis 7041 kommt immer wieder (4x). Maschine läuft
+[19.11.2026 13:46] Schichtltg. Früh: BAZ1 wieder anderthalb Stunden gestanden, Spannung. Dann war Jens da, zwei Minuten, läuft. Messraum: WK-4638 n.i.O., Bohrung Y 0,043. 7041 an BAZ3 4x in der Schicht
+[19.11.2026 21:45] Schichtltg. Spät: DH-3519 nach Nacharbeit i.O. Messraum: WK-4638 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. 7041 an BAZ3 4x in der Schicht
+[20.11.2026 13:54] Schichtltg. Früh: Messraum: WK-4488 n.i.O., Bohrung Y 0,029. Messraum: WK-4638 nach Nacharbeit wieder n.i.O., Bohrung Y 0,031. T14 an BAZ3 gewechselt

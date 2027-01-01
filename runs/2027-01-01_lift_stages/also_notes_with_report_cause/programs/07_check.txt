@@ -1,0 +1,15 @@
+OK   input files unchanged | 5 files
+OK   reply: times, dates, durations all have a source
+OK   report: times, dates, durations all have a source
+OK   report: example is labelled
+OK   report: three headings for every cause
+OK   report: nothing loaded from outside
+OK   reply opens with the lockout line
+OK   reply ends with one line under three dashes
+OK   no long dashes, no emoji
+OK   files named in the reply exist | ['/srv/desk/m/Factory_files/results/Lift_PLB-21-0447_diagnosis_2026-11-24.html']
+OK   record: open, not zero; advisory
+reply: 542 words, 1 page(s) of plain A4 at 11 pt
+OK   reply fits on one page
+
+ALL OK

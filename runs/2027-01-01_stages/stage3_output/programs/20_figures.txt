@@ -1,0 +1,301 @@
+fate of the new parts of this week {'WK-4631': 'good after rework', 'DH-3515': 'good first time', 'WK-4634': 'good after rework', 'WK-4635': 'good after rework', 'DH-3516': 'good first time', 'DH-3519': 'good after rework', 'WK-4638': 'blocked', 'DH-3368': 'good first time', 'WK-4488': 'reworked, to be measured this afternoon', 'DH-3370': 'first measurement running'}
+CNC 1 empty [('Mon 06:00', 'Tue 18:06', 28.1), ('Wed 06:38', 'Wed 07:00', 0.4), ('Wed 10:55', 'Wed 14:31', 3.6), ('Thu 17:59', 'Thu 18:00', 0.0), ('Fri 08:27', 'Fri 08:30', 0.1)]
+lines [('26-105', 18, 22), ('26-106', 16, 20), ('26-107', 17, 21), ('26-108', 19, None)]
+488 figures
+hours_elapsed          Shift hours of the week so far                                                 72 h [week 47 to Fri 14:00] 16 h a day, Mon-Thu 4 x 16 + Fri 06:00-14:00
+hours_week             Shift hours of a full week                                                     80 h [full week] 5 days x 16 h
+share                  Share of the week done                                                         90.0 % [week 47 to Fri 14:00] 72 / 80
+shifts_done            Shifts done                                                                    9 of 10 [week 47 to Fri 14:00] two shifts a day, Friday late shift still to come
+cnc1_plan_week         CNC 1 plan, full week                                                          7 new parts [full week] Soll Neuteile je Woche, Grobplan
+cnc1_plan_todate       CNC 1 plan to Friday 14:00                                                     6.3 new parts [week 47 to Fri 14:00] weekly plan x 72 / 80
+cnc1_new               CNC 1 new parts finished                                                       6 parts [week 47 to Fri 14:00] finished = program ended, part unclamped; not yet known to be good
+cnc1_diff              CNC 1 new parts against plan to date                                           -0.3 parts [week 47 to Fri 14:00] 
+cnc1_avg_full          CNC 1 new parts, average full week                                             6.3333 parts [weeks 41-46] [3, 9, 3, 10, 6, 7]
+cnc1_range             range CNC 1                                                                    3 to 10 parts [weeks 41-46] 
+cnc1_same_window       CNC 1 new parts by Friday 14:00, average                                       5.5 parts [weeks 41-46] parts finished Mon 06:00 to Fri 14:00 in each week: [3, 7, 3, 10, 5, 5]
+cnc1_new_w46           CNC 1 new parts finished                                                       7 parts [week 46] 
+cnc1_new_w47           CNC 1 new parts finished                                                       6 parts [week 47] 
+cnc1_run_w46           CNC 1 hours with a job logged on                                               43.1 h [week 46] Laufzeit: set-up and faults are inside, maintenance is not
+cnc1_run_w47           CNC 1 hours with a job logged on                                               40.1 h [week 47] Laufzeit: set-up and faults are inside, maintenance is not
+cnc2_plan_week         CNC 2 plan, full week                                                          5 new parts [full week] Soll Neuteile je Woche, Grobplan
+cnc2_plan_todate       CNC 2 plan to Friday 14:00                                                     4.5 new parts [week 47 to Fri 14:00] weekly plan x 72 / 80
+cnc2_new               CNC 2 new parts finished                                                       5 parts [week 47 to Fri 14:00] finished = program ended, part unclamped; not yet known to be good
+cnc2_diff              CNC 2 new parts against plan to date                                           0.5 parts [week 47 to Fri 14:00] 
+cnc2_avg_full          CNC 2 new parts, average full week                                             4.5 parts [weeks 41-46] [4, 5, 5, 4, 5, 4]
+cnc2_range             range CNC 2                                                                    4 to 5 parts [weeks 41-46] 
+cnc2_same_window       CNC 2 new parts by Friday 14:00, average                                       4.1667 parts [weeks 41-46] parts finished Mon 06:00 to Fri 14:00 in each week: [4, 4, 5, 4, 4, 4]
+cnc2_new_w46           CNC 2 new parts finished                                                       4 parts [week 46] 
+cnc2_new_w47           CNC 2 new parts finished                                                       5 parts [week 47] 
+cnc2_run_w46           CNC 2 hours with a job logged on                                               80.0 h [week 46] Laufzeit: set-up and faults are inside, maintenance is not
+cnc2_run_w47           CNC 2 hours with a job logged on                                               72.0 h [week 47] Laufzeit: set-up and faults are inside, maintenance is not
+cnc3_plan_week         CNC 3 plan, full week                                                          14 new parts [full week] Soll Neuteile je Woche, Grobplan
+cnc3_plan_todate       CNC 3 plan to Friday 14:00                                                     12.6 new parts [week 47 to Fri 14:00] weekly plan x 72 / 80
+cnc3_new               CNC 3 new parts finished                                                       10 parts [week 47 to Fri 14:00] finished = program ended, part unclamped; not yet known to be good
+cnc3_diff              CNC 3 new parts against plan to date                                           -2.6 parts [week 47 to Fri 14:00] 
+cnc3_avg_full          CNC 3 new parts, average full week                                             13.3333 parts [weeks 41-46] [14, 12, 12, 13, 16, 13]
+cnc3_range             range CNC 3                                                                    12 to 16 parts [weeks 41-46] 
+cnc3_same_window       CNC 3 new parts by Friday 14:00, average                                       12 parts [weeks 41-46] parts finished Mon 06:00 to Fri 14:00 in each week: [13, 11, 11, 12, 14, 11]
+cnc3_new_w46           CNC 3 new parts finished                                                       13 parts [week 46] 
+cnc3_new_w47           CNC 3 new parts finished                                                       10 parts [week 47] 
+cnc3_run_w46           CNC 3 hours with a job logged on                                               80.0 h [week 46] Laufzeit: set-up and faults are inside, maintenance is not
+cnc3_run_w47           CNC 3 hours with a job logged on                                               71.7 h [week 47] Laufzeit: set-up and faults are inside, maintenance is not
+cnc3_rework_w46        CNC 3 reworks finished                                                         7 reworks [week 46] 
+cnc3_rework_w47        CNC 3 reworks finished                                                         9 reworks [week 47] 
+rework_total           CNC 3 reworks finished since 9 Nov                                             16 reworks [weeks 46-47] 
+rework_before          CNC 3 reworks, weeks 41-45                                                     0 reworks [weeks 41-45] 
+cnc1_first_w46         CNC 1 first checks                                                             7 parts [week 46] 
+cnc1_good_w46          CNC 1 right first time                                                         6 parts [week 46] 
+cnc1_fpy_w46           CNC 1 first-pass yield                                                         85.7143 % [week 46] right first time / first checks
+cnc1_first_w47         CNC 1 first checks                                                             6 parts [week 47] 
+cnc1_good_w47          CNC 1 right first time                                                         6 parts [week 47] 
+cnc1_fpy_w47           CNC 1 first-pass yield                                                         100.0 % [week 47] right first time / first checks
+cnc1_first_41_45       CNC 1 first checks                                                             31 parts [weeks 41-45] 
+cnc1_good_41_45        CNC 1 right first time                                                         27 parts [weeks 41-45] 
+cnc1_fpy_41_45         CNC 1 first-pass yield                                                         87.0968 % [weeks 41-45] 
+cnc2_first_w46         CNC 2 first checks                                                             4 parts [week 46] 
+cnc2_good_w46          CNC 2 right first time                                                         4 parts [week 46] 
+cnc2_fpy_w46           CNC 2 first-pass yield                                                         100.0 % [week 46] right first time / first checks
+cnc2_first_w47         CNC 2 first checks                                                             5 parts [week 47] 
+cnc2_good_w47          CNC 2 right first time                                                         5 parts [week 47] 
+cnc2_fpy_w47           CNC 2 first-pass yield                                                         100.0 % [week 47] right first time / first checks
+cnc2_first_41_45       CNC 2 first checks                                                             23 parts [weeks 41-45] 
+cnc2_good_41_45        CNC 2 right first time                                                         22 parts [weeks 41-45] 
+cnc2_fpy_41_45         CNC 2 first-pass yield                                                         95.6522 % [weeks 41-45] 
+cnc3_first_w46         CNC 3 first checks                                                             13 parts [week 46] 
+cnc3_good_w46          CNC 3 right first time                                                         7 parts [week 46] 
+cnc3_fpy_w46           CNC 3 first-pass yield                                                         53.8462 % [week 46] right first time / first checks
+cnc3_first_w47         CNC 3 first checks                                                             10 parts [week 47] 
+cnc3_good_w47          CNC 3 right first time                                                         3 parts [week 47] 
+cnc3_fpy_w47           CNC 3 first-pass yield                                                         30.0 % [week 47] right first time / first checks
+cnc3_first_41_45       CNC 3 first checks                                                             67 parts [weeks 41-45] 
+cnc3_good_41_45        CNC 3 right first time                                                         67 parts [weeks 41-45] 
+cnc3_fpy_41_45         CNC 3 first-pass yield                                                         100.0 % [weeks 41-45] 
+fpy_target             Target first-pass yield                                                        97 % [2026] 
+cnc3_WK_first_w46      CNC 3 first checks, tool heads                                                 7 parts [week 46] 
+cnc3_WK_good_w46       CNC 3 right first time, tool heads                                             2 parts [week 46] WK-4619 ok, WK-4623 not ok, WK-4625 not ok, WK-4486 not ok, WK-4627 not ok, WK-4630 not ok, WK-4628 ok
+cnc3_WK_first_w47      CNC 3 first checks, tool heads                                                 5 parts [week 47] 
+cnc3_WK_good_w47       CNC 3 right first time, tool heads                                             0 parts [week 47] WK-4631 not ok, WK-4634 not ok, WK-4635 not ok, WK-4638 not ok, WK-4488 not ok
+cnc3_DH_first_w46      CNC 3 first checks, mandrel holders                                            6 parts [week 46] 
+cnc3_DH_good_w46       CNC 3 right first time, mandrel holders                                        5 parts [week 46] DH-3365 ok, DH-3367 not ok, DH-3508 ok, DH-3510 ok, DH-3511 ok, DH-3512 ok
+cnc3_DH_first_w47      CNC 3 first checks, mandrel holders                                            5 parts [week 47] 
+cnc3_DH_good_w47       CNC 3 right first time, mandrel holders                                        3 parts [week 47] DH-3514 not ok, DH-3515 ok, DH-3516 ok, DH-3519 not ok, DH-3368 ok
+fails_all              Failed measurements since 9 Nov (first checks and reworks)                     19 measurements [weeks 46-47] 
+fails_y_only           of these, only the bore position in Y was out                                  19 measurements [weeks 46-47] 
+fails_y_positive       of these, always to the plus side                                              19 measurements [weeks 46-47] 
+kf_w47                 CNC 1 flanges with the same bore tolerance, measured on the same machine       4 parts [week 47 to Fri 14:00] KF, week 47
+kf_ok_w47              of these in tolerance                                                          4 parts [week 47 to Fri 14:00] 
+kf_maxy_w47            largest Y deviation of these                                                   0.005 mm [week 47 to Fri 14:00] 
+tol                    Bore position tolerance, X and Y                                               0.025 mm [drawing] 
+fate_first             CNC 3, new parts of this week: good first time                                 3 parts [week 47 to Fri 14:00] DH-3515, DH-3516, DH-3368
+fate_rework            CNC 3, new parts of this week: good after rework                               4 parts [week 47 to Fri 14:00] WK-4631, WK-4634, WK-4635, DH-3519
+fate_blocked           CNC 3, new parts of this week: blocked                                         1 parts [week 47 to Fri 14:00] WK-4638
+fate_re                CNC 3, new parts of this week: reworked, to be measured this afternoon         1 parts [week 47 to Fri 14:00] WK-4488
+fate_open              CNC 3, new parts of this week: first measurement running                       1 parts [week 47 to Fri 14:00] DH-3370
+fate_good_now          CNC 3, new parts of this week that are good by now                             7 parts [week 47 to Fri 14:00] 
+fate_wait              CNC 3, new parts of this week still to be measured                             2 parts [week 47 to Fri 14:00] 
+cnc1_stops_w46         CNC 1 unplanned stops                                                          2 stops [week 46] Grund = Störung
+cnc1_stopmin_w46       CNC 1 unplanned stop minutes                                                   200 min [week 46] Grund = Störung
+cnc1_stops_w47         CNC 1 unplanned stops                                                          1 stops [week 47] Grund = Störung
+cnc1_stopmin_w47       CNC 1 unplanned stop minutes                                                   85 min [week 47] Grund = Störung
+cnc2_stops_w46         CNC 2 unplanned stops                                                          0 stops [week 46] Grund = Störung
+cnc2_stopmin_w46       CNC 2 unplanned stop minutes                                                   0 min [week 46] Grund = Störung
+cnc2_stops_w47         CNC 2 unplanned stops                                                          0 stops [week 47] Grund = Störung
+cnc2_stopmin_w47       CNC 2 unplanned stop minutes                                                   0 min [week 47] Grund = Störung
+cnc3_stops_w46         CNC 3 unplanned stops                                                          0 stops [week 46] Grund = Störung
+cnc3_stopmin_w46       CNC 3 unplanned stop minutes                                                   0 min [week 46] Grund = Störung
+cnc3_stops_w47         CNC 3 unplanned stops                                                          0 stops [week 47] Grund = Störung
+cnc3_stopmin_w47       CNC 3 unplanned stop minutes                                                   0 min [week 47] Grund = Störung
+planned_stops          Planned maintenance stops since 5 Oct                                          3 stops [weeks 41-47] CNC 2 14.10. 150 min, CNC 1 19.10. 125 min, CNC 3 29.10. 130 min
+cnc1_fault_n           CNC 1 clamping stops since 5 Nov                                               4 stops [5-20 Nov] 
+cnc1_fault_min         CNC 1 clamping stop minutes since 5 Nov                                        375 min [5-20 Nov] 
+f4417_oct              CNC 1 fault 4417 in October                                                    8 events [5-30 Oct] 
+f4417_oct_short        of these gone in under three minutes                                           7 events [5-30 Oct] longest 2.7 min
+f4417_oct_short_avg    average length of the short ones                                               1.9667 min [5-30 Oct] 
+f4417_night            CNC 1 fault over the night of 20/21 Oct, minutes inside the shifts             116.5333 min [20-21 Oct] 20.10. 21:07 to 21.10. 07:03; not on the stop list
+f4417_nov              CNC 1 fault 4417 in November                                                   4 events [5-19 Nov] 
+f4417_nov_avg          average length in November                                                     94.5625 min [5-19 Nov] 89 to 103 min
+f4417_w47              CNC 1 fault this week by the control                                           88.5333 min [week 47 to Fri 14:00] 19.11. 08:12 to 09:41; the stop list says 85 min
+cnc3_longest_gap       CNC 3 longest standstill between two programs this week                        41 min [week 47 to Fri 14:00] state 1; Wed 18 Nov, change of part and shift
+cnc3_prog_h            CNC 3 hours with a program running this week                                   66.2 h [week 47 to Fri 14:00] state 2
+cnc1_empty_h           CNC 1 hours without a job this week                                            32.1333 h [week 47 to Fri 14:00] shift time without a logged-on job
+cnc1_empty_first_h     CNC 1 empty from Monday 06:00 to Tuesday 18:06                                 28.1 h [week 47 to Fri 14:00] no part was ready from the step before
+rate_BAZ1              Hourly rate CNC 1                                                              142.0 EUR/h [2026] 
+rate_DZ2               Hourly rate CNC 2                                                              128.0 EUR/h [2026] 
+rate_BAZ3              Hourly rate CNC 3                                                              165.0 EUR/h [2026] 
+rate_MESSR             Hourly rate measuring room                                                     74.0 EUR/h [2026] 
+bush                   Bush for a rework                                                              38.0 EUR [2026] 
+std_head               Standard cost of a tool head                                                   1780.0 EUR [2026] 
+std_rework_min         Standard time of a bore rework on CNC 3, with set-up                           140 min [2026] 
+rework_each            Cost of one rework, machine and bush                                           423.0 EUR [2026] 140 min x 165 EUR/h + 38 EUR
+cost_rework_w46        rework on CNC 3, machine time                                                  2695.0 EUR [week 46] rates and standard times of Finance and the plant rules
+cost_bush_w46          bushes                                                                         266.0 EUR [week 46] rates and standard times of Finance and the plant rules
+cost_remeasure_w46     measuring again                                                                379.8667 EUR [week 46] rates and standard times of Finance and the plant rules
+cost_stop_w46          unplanned stops on CNC 1                                                       473.3333 EUR [week 46] rates and standard times of Finance and the plant rules
+cost_total_w46         direct cost of rework and stops                                                3814.2 EUR [week 46] rates and standard times of Finance and the plant rules
+cost_rework_w47        rework on CNC 3, machine time                                                  3465.0 EUR [week 47] rates and standard times of Finance and the plant rules
+cost_bush_w47          bushes                                                                         342.0 EUR [week 47] rates and standard times of Finance and the plant rules
+cost_remeasure_w47     measuring again                                                                556.2333 EUR [week 47] rates and standard times of Finance and the plant rules
+cost_stop_w47          unplanned stops on CNC 1                                                       201.1667 EUR [week 47] rates and standard times of Finance and the plant rules
+cost_total_w47         direct cost of rework and stops                                                4564.4 EUR [week 47] rates and standard times of Finance and the plant rules
+cost_cnc3_w47          direct cost of rework on CNC 3                                                 4363.2333 EUR [week 47 to Fri 14:00] 
+cost_cnc3_w46          direct cost of rework on CNC 3                                                 3340.8667 EUR [week 46] 
+remeasure_n_w47        Measurements repeated after rework                                             9 measurements [week 47 to Fri 14:00] 
+remeasure_h_w47        Hours for these                                                                7.5167 h [week 47 to Fri 14:00] 
+rework_h_w47           CNC 3 hours for rework this week, standard time                                21.0 h [week 47 to Fri 14:00] 9 x 140 min
+rework_share_w47       Share of CNC 3 shift hours used for rework                                     29.1667 % [week 47 to Fri 14:00] 
+rework_h_total         CNC 3 hours for rework since 9 Nov, standard time                              37.3333 h [weeks 46-47] 
+rework_h_log_w47       CNC 3 hours with a rework program running this week                            17.7 h [week 47 to Fri 14:00] without set-up
+blocked_n              Blocked tool heads today                                                       3 parts [Fri 20 Nov 14:00] WK-4625, WK-4486, WK-4638
+blocked_eur            Blocked tool heads at standard cost                                            5340.0 EUR [Fri 20 Nov 14:00] exposure if they are scrapped, not a booked loss
+exposure_total         Direct cost this week plus blocked heads                                       9904.4 EUR [week 47 to Fri 14:00] 
+cost_two_weeks         Direct cost of rework and stops, weeks 46 and 47                               8378.6 EUR [weeks 46-47] 
+flow_before            CNC 3 cooling flow, mean 5 to 28 Oct                                           20.8332 l/min [5-28 Oct] 
+flow_before_day        CNC 3 cooling flow on 29 Oct before the service                                20.9872 l/min [29 Oct] 
+flow_after_day         CNC 3 cooling flow on 29 Oct after the service                                 18.089 l/min [29 Oct] 
+flow_now               CNC 3 cooling flow today                                                       11.1844 l/min [Fri 20 Nov] 
+flow_9nov              CNC 3 cooling flow on 9 Nov                                                    12.5701 l/min [9 Nov] 
+flow_full              Flow for full compensation accuracy                                            20 to 24 l/min [manual] 
+flow_min               Smallest flow for the compensation                                             16 l/min [manual] message 7041 below it
+flow_stop              Flow at which the machine stops                                                8 l/min [manual] message 7042
+filter_should          Filter element in the manual                                                   25 µm [manual] 
+filter_drawn           Filter element drawn from stock on the day of the service                      10 µm [29 Oct] FLT-4711-10, document 4900318598, cost centre 4410
+m7041_w47              CNC 3 message "cooling flow low" (7041)                                        31 messages [week 47 to Fri 14:00] 
+m7041_all              the same since 2 Nov                                                           96 messages [2-20 Nov] 
+m7041_before           the same before 2 Nov                                                          0 messages [5 Oct-1 Nov] 
+join_after             Measurements after the service that could be matched to the log                56 measurements [29 Oct-20 Nov] 
+join_before            Measurements before the service matched to the log                             46 measurements [5-28 Oct] 
+cool_n_29              finished with the spindle head below 29 degC                                   23 measurements [29 Oct-20 Nov] mean of the last 10 min of the program
+cool_ok_29             of these in tolerance                                                          23 measurements [29 Oct-20 Nov] 
+hot_n_29               finished at 29 degC or more                                                    33 measurements [29 Oct-20 Nov] 
+hot_bad_29             of these out of tolerance                                                      19 measurements [29 Oct-20 Nov] 
+cool_n_30              finished with the spindle head below 30 degC                                   31 measurements [29 Oct-20 Nov] mean of the last 10 min of the program
+cool_ok_30             of these in tolerance                                                          31 measurements [29 Oct-20 Nov] 
+hot_n_30               finished at 30 degC or more                                                    25 measurements [29 Oct-20 Nov] 
+hot_bad_30             of these out of tolerance                                                      19 measurements [29 Oct-20 Nov] 
+cool_n_29_nov9         the same since 9 Nov, below 29 degC                                            9 measurements [9-20 Nov] 
+cool_ok_29_nov9        of these in tolerance                                                          9 measurements [9-20 Nov] 
+head_max_before        Warmest spindle head at the end of a program before the service                28.12 degC [5-28 Oct] 
+corr_y                 Correlation head temperature / Y deviation after the service                   0.8829  [29 Oct-20 Nov] 
+corr_x                 Correlation head temperature / X deviation after the service                   -0.1214  [29 Oct-20 Nov] 
+corr_y_before          Correlation head temperature / Y deviation before the service                  0.0849  [5-28 Oct] 
+y_before               Mean Y deviation before the service                                            0.0009 mm [5-28 Oct] 
+y_per_deg              Y deviation per degree of head temperature                                     0.0049 mm/degC [29 Oct-20 Nov] 
+y_sd                   scatter around that line                                                       0.0055 mm [29 Oct-20 Nov] 
+wk4488_head            Spindle head at the end of WK4488_NA                                           31.07 degC [Fri 20 Nov] 10:35
+wk4488_pred            Y deviation to expect from that                                                0.0273 mm [Fri 20 Nov] 
+wk4488_p               Chance to pass by that line                                                    36.8527 % [Fri 20 Nov] 
+dh3370_head            Spindle head at the end of DH3370_OP20                                         28.91 degC [Fri 20 Nov] 08:32
+dh3370_pred            Y deviation to expect from that                                                0.0167 mm [Fri 20 Nov] 
+dh3370_p               Chance to pass by that line                                                    94.5459 % [Fri 20 Nov] 
+head_now               CNC 3 spindle head now                                                         32.7 degC [Fri 20 Nov 14:00] 
+run_start              WK-4639 started                                                                10:58  [Fri 20 Nov] 
+head_min_median        Tool head, first operation, minutes of running program                         313 min [weeks 41-47] middle half 278 to 338 min, n = 37
+run_end                WK-4639 should end about                                                       16:11  [Fri 20 Nov] start + median run time
+run_end_early          WK-4639 earliest likely end                                                    15:36  [Fri 20 Nov] start + lower quartile
+wk4631_h               WK-4631 on Monday, hours of running program                                    9.05 h [Mon 16 Nov] 
+cool_min               Standstill needed to cool the head from 33 to 28.5 degC                        50.1741 min [9-20 Nov] from the pauses between programs
+held_out               Protocols with swapped digits, held out of the temperature comparison          2 protocols [5 Oct-20 Nov] DH-3364 for DH-3346, WK-4682 for WK-4628
+hot_n_29_nov9          finished at 29 degC or more since 9 Nov                                        27 measurements [9-20 Nov] 
+hot_bad_29_nov9        of these out of tolerance                                                      19 measurements [9-20 Nov] 
+hot_n_early            since 9 Nov at 29 degC or more, finished in the early shift                    8 measurements [9-20 Nov] 
+hot_bad_early          of these out of tolerance, early shift                                         4 measurements [9-20 Nov] 
+hot_n_late             since 9 Nov at 29 degC or more, finished in the late shift                     19 measurements [9-20 Nov] 
+hot_bad_late           of these out of tolerance, late shift                                          15 measurements [9-20 Nov] 
+flow_below16           Flow fell below 16 l/min for good                                              Mon 02 Nov 16:04  [Nov] first hour with a mean below 16 l/min
+h_to_16                Shift hours from the service to that point                                     35.7333 h [29 Oct-2 Nov] 
+first_bad              First part out of tolerance                                                    Mon 09 Nov 17:18  [Nov] WK-4623, Y 0.026
+cost_night_oct         The stop of 20/21 Oct that is missing on the list, priced                      275.7956 EUR [20-21 Oct] 
+std_h_113              Standard hours for WK-4492, DH-3372, DH-3373 (line 26-113)                     14.1667 h [line 26-113] 330 + 260 + 260 min
+late_shift_left        Late shift left on CNC 3 after WK-4639                                         5.8167 h [Fri 20 Nov] 
+near_limit             Passed measurements since 9 Nov at 0.022 mm or more                            6 measurements [9-20 Nov] WK-4619 0.024, DH-3365 0.025, DH-3508 0.022, DH-3512 0.024, WK-4631 0.025, DH-3516 0.024
+ok_since9              Passed measurements since 9 Nov on CNC 3 parts                                 19 measurements [9-20 Nov] 
+l111_late              Working days since the planned start of pre-assembly of 26-111 (12 Nov)        6 working days [line 26-111] 
+sap_blocked            SAP: blocked heads still open                                                  FA-205432 due 27 Nov, FA-204762 due 12 Nov, FA-205489 due 8 Dec  [] 
+night_n                CNC 3 parts left in the machine overnight and finished within three hours next morning 10 parts [30 Oct-20 Nov] WK4607_OP20 175 min 0.008, DH3487_OP20 131 min 0.010, DH3489_OP20 115 min 0.006, WK4484_OP20 42 min 0.002, DH3
+night_ok               of these in tolerance                                                          10 parts [30 Oct-20 Nov] 
+night_maxy             largest Y deviation of these                                                   0.01 mm [30 Oct-20 Nov] 
+night_long_n           parts that still ran for more than three hours next morning                    2 parts [30 Oct-20 Nov] WK4623_OP20 323 min 0.026, WK4486_OP20 287 min 0.030
+night_long_bad         of these out of tolerance                                                      2 parts [30 Oct-20 Nov] 
+wk4630_y               WK-4630 after its rework, finished Mon 16 Nov 07:20                            0.0 mm [Mon 16 Nov] 
+cnc1_same_w46          CNC 1 new parts by Friday 14:00, week 46                                       5 parts [week 46 to Fri 14:00] 
+cnc2_same_w46          CNC 2 new parts by Friday 14:00, week 46                                       4 parts [week 46 to Fri 14:00] 
+cnc3_same_w46          CNC 3 new parts by Friday 14:00, week 46                                       11 parts [week 46 to Fri 14:00] 
+stops_service_n        Planned stops: Jahreswartung Kühlaggregat                                      2 stops [5 Oct-20 Nov] 
+stops_service_min      Planned stop minutes: Jahreswartung Kühlaggregat                               255 min [5 Oct-20 Nov] 
+stops_seals_n          Planned stops: Dichtsatz Spannzylinder                                         1 stops [5 Oct-20 Nov] 
+stops_seals_min        Planned stop minutes: Dichtsatz Spannzylinder                                  150 min [5 Oct-20 Nov] 
+rework_as_parts        New parts CNC 3 could have made in the rework hours                            4.2712 parts [week 47 to Fri 14:00] 21.0 h / mean standard hours of this week's new parts
+cnc3_tonight           CNC 3 new parts by tonight at best                                             11 parts [week 47, full] WK-4639 on the machine
+log_gap                Gap in the CNC 3 machine log                                                   143 min [5 Nov] 09:11 to 11:34; the machine PC hung, DH-3361 was running
+hardness               Hardness of batch S-2611, supplier                                             296 to 309 HB [16 Nov] 12 pieces; allowed 280 to 325
+hardness_spec          Hardness allowed                                                               280 to 325 HB [] 
+cool_to                Spindle temperature used for the cooling time                                  33 to 28.5 degC [] 
+near_limit_from        Passed but close: from                                                         0.022 mm [] 
+failed_first           CNC 3 parts that failed the first check                                        7 parts [week 47 to Fri 14:00] 
+last_pass              Last pass of WK-4639 should begin about                                        15:45  [Fri 20 Nov] start 10:58 + median of 36 tool heads, 288 min; rounded to 5 min
+last_pass_early        the same, early case                                                           15:15  [Fri 20 Nov] start + lower quartile 258 min; rounded to 5 min
+run_end_r              WK-4639 should end about, rounded                                              16:10  [Fri 20 Nov] start + median run time
+s2588_n                First checks since 9 Nov, batch S-2588                                         9 parts [9-20 Nov] 
+s2588_bad              of these out of tolerance                                                      5 parts [9-20 Nov] 
+s2611_n                First checks since 9 Nov, batch S-2611                                         14 parts [9-20 Nov] 
+s2611_bad              of these out of tolerance                                                      8 parts [9-20 Nov] 
+line_trial_min         Working days from pre-assembly start to trial run, shortest                    16 working days [last 4 lines] [('26-105', 18, 22), ('26-106', 16, 20), ('26-107', 17, 21), ('26-108', 19, None)]
+line_trial_max         the same, longest                                                              19 working days [last 4 lines] 
+line_ship_min          Working days from pre-assembly start to shipped, shortest                      20 working days [last 3 lines] 
+line_ship_max          the same, longest                                                              22 working days [last 3 lines] 
+line_n                 Lines this rests on                                                            4 lines [Oct-Nov] 
+l111_days              Working days from Mon 23 Nov to the trial run planned for 3 Dec                8 working days [line 26-111] 
+l111_days_ship         Working days from Mon 23 Nov to the promised shipping on 10 Dec                13 working days [line 26-111] 
+l111_trial_first       Earliest trial run on past pace with a start on Mon 23 Nov                     2026-12-15  [line 26-111] 
+l111_trial_last        Latest on past pace                                                            2026-12-18  [line 26-111] 
+l111_ship_first        Earliest shipping on past pace                                                 2026-12-21  [line 26-111] 
+l112_days              Working days from Mon 23 Nov to the trial run planned for 9 Dec                12 working days [line 26-112] 
+preassembly_days       Pre-assembly of one line                                                       2 to 3 working days [last 6 lines] 
+preassembly_empty      Pre-assembly has had no line since                                             10 Nov 19:42  [Nov] 
+cnc1_a_w46             CNC 1 availability                                                             49.7083 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_p_w46             CNC 1 performance                                                              95.9765 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_q_w46             CNC 1 quality (first pass)                                                     85.7143 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_oee_w46           CNC 1 OEE                                                                      40.8929 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_a_w47             CNC 1 availability                                                             53.7269 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_p_w47             CNC 1 performance                                                              88.7548 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_q_w47             CNC 1 quality (first pass)                                                     100.0 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_oee_w47           CNC 1 OEE                                                                      47.6852 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_a_w41_45          CNC 1 availability                                                             47.35 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_p_w41_45          CNC 1 performance                                                              96.0049 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_q_w41_45          CNC 1 quality (first pass)                                                     87.0968 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc1_oee_w41_45        CNC 1 OEE                                                                      39.5927 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_a_w46             CNC 2 availability                                                             100.0 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_p_w46             CNC 2 performance                                                              92.2917 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_q_w46             CNC 2 quality (first pass)                                                     100.0 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_oee_w46           CNC 2 OEE                                                                      92.2917 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_a_w47             CNC 2 availability                                                             100.0 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_p_w47             CNC 2 performance                                                              117.3611 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_q_w47             CNC 2 quality (first pass)                                                     100.0 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_oee_w47           CNC 2 OEE                                                                      117.3611 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_a_w41_45          CNC 2 availability                                                             99.375 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_p_w41_45          CNC 2 performance                                                              103.7736 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_q_w41_45          CNC 2 quality (first pass)                                                     95.6522 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc2_oee_w41_45        CNC 2 OEE                                                                      98.6413 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_a_w46             CNC 3 availability                                                             100.0 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_p_w46             CNC 3 performance                                                              79.1667 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_q_w46             CNC 3 quality (first pass)                                                     53.8462 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_oee_w46           CNC 3 OEE                                                                      42.6282 % [week 46] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_a_w47             CNC 3 availability                                                             99.5833 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_p_w47             CNC 3 performance                                                              68.5728 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_q_w47             CNC 3 quality (first pass)                                                     30.0 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_oee_w47           CNC 3 OEE                                                                      20.4861 % [week 47] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_a_w41_45          CNC 3 availability                                                             80.25 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_p_w41_45          CNC 3 performance                                                              100.2596 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_q_w41_45          CNC 3 quality (first pass)                                                     100.0 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+cnc3_oee_w41_45        CNC 3 OEE                                                                      80.4583 % [weeks 41-45] A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = righ
+oee_target             Target OEE                                                                     65 % [2026] 
+fls_no_logoff          Jobs on the three machines without a log-off in FLS                            8 jobs [5 Oct-19 Nov] BAZ1 FA-204553, BAZ3 FA-205303, BAZ3 FA-205385, BAZ3 FA-205392, BAZ1 FA-204794, BAZ3 FA-205414, DZ2 FA-205400,
+fls_bulk               Log-offs between 21:38 and 21:59 on the three machines                         48 bookings [5 Oct-19 Nov] many are booked at the end of the shift, not when the job ended
+fls_logoffs            Log-offs on the three machines                                                 174 bookings [5 Oct-20 Nov] 
+prot_n                 Measuring protocols read                                                       128 protocols [5 Oct-20 Nov] 
+prot_no_fa             of these without an order number                                               32 protocols [5 Oct-20 Nov] 
+sap_new_w47_BAZ1       SAP confirmations of new parts CNC 1                                           7 parts [posted in week 47] 
+sap_new_w47_DZ2        SAP confirmations of new parts CNC 2                                           5 parts [posted in week 47] 
+sap_new_w47_BAZ3       SAP confirmations of new parts CNC 3                                           11 parts [posted in week 47] 
+sap_na_w47             SAP confirmations of reworks CNC 3                                             10 reworks [posted in week 47] 
+clock                  CNC 3 machine PC runs ahead since the change to winter time                    67 min [since 26 Oct] 7 min before the change

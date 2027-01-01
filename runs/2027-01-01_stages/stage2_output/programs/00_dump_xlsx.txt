@@ -1,0 +1,420 @@
+==============================================================================================================
+/srv/desk/e/Factory_files/Factory management/Ausbeute_Mechanik_2026.xlsx
+props: ExtruRhein | None | 2026-11-20 12:40:00 | 2026-11-20 12:40:00
+----------------------------------------------------------------------------------------------------
+SHEET 'Wochen' A1:G22 state= visible merged= []
+1 Woche | Maschine | Erste Prüfung | auf Anhieb gut | nicht gut | Erstausbeute | Bemerkung
+2 KW 41 | BAZ1 | 3 | 3 |  | 100 % | 
+3 KW 41 | DZ2 | 4 | 4 |  | 100 % | 
+4 KW 41 | BAZ3 | 14 | 14 |  | 100 % | 
+5 KW 42 | BAZ1 | 9 | 8 | 1 | 89 % | 
+6 KW 42 | DZ2 | 5 | 5 |  | 100 % | 
+7 KW 42 | BAZ3 | 12 | 12 |  | 100 % | 
+8 KW 43 | BAZ1 | 3 | 2 | 1 | 67 % | 
+9 KW 43 | DZ2 | 5 | 4 | 1 | 80 % | 
+10 KW 43 | BAZ3 | 12 | 12 |  | 100 % | 
+11 KW 44 | BAZ1 | 10 | 10 |  | 100 % | 
+12 KW 44 | DZ2 | 4 | 4 |  | 100 % | 
+13 KW 44 | BAZ3 | 13 | 13 |  | 100 % | 
+14 KW 45 | BAZ1 | 6 | 4 | 2 | 67 % | 
+15 KW 45 | DZ2 | 5 | 5 |  | 100 % | 
+16 KW 45 | BAZ3 | 16 | 16 |  | 100 % | 
+17 KW 46 | BAZ1 | 7 | 6 | 1 | 86 % | 
+18 KW 46 | DZ2 | 4 | 4 |  | 100 % | 
+19 KW 46 | BAZ3 | 13 | 7 | 6 | 54 % | 
+20 KW 47 | BAZ1 | 6 | 6 |  | 100 % | bis Freitag 14 Uhr
+21 KW 47 | DZ2 | 5 | 5 |  | 100 % | bis Freitag 14 Uhr
+22 KW 47 | BAZ3 | 10 | 3 | 7 | 30 % | bis Freitag 14 Uhr
+----------------------------------------------------------------------------------------------------
+SHEET 'Nacharbeit und Sperre BAZ3' A1:H14 state= visible merged= []
+1 Nicht gut am | FA-Nr | Zeichnung | Teil | Auftrag | Grund | Nacharbeiten | Stand 20.11., 14 Uhr
+2 09.11.2026 | FA-205426 | WK-4623 | Werkzeugkopf | E-3436 | Bohrungslage | 1 | i.O. nach Nacharbeit am 10.11.2026
+3 10.11.2026 | FA-204769 | DH-3367 | Dornhalter | 26-111 | Bohrungslage | 1 | i.O. nach Nacharbeit am 10.11.2026
+4 11.11.2026 | FA-205432 | WK-4625 | Werkzeugkopf | E-3438 | Bohrungslage | 2 | gesperrt, zweimal nachgearbeitet
+5 12.11.2026 | FA-204762 | WK-4486 | Werkzeugkopf | 26-111 | Bohrungslage | 2 | gesperrt, zweimal nachgearbeitet
+6 13.11.2026 | FA-205447 | WK-4627 | Werkzeugkopf | E-3443 | Bohrungslage | 1 | i.O. nach Nacharbeit am 13.11.2026
+7 13.11.2026 | FA-205454 | WK-4630 | Werkzeugkopf | E-3445 | Bohrungslage | 1 | i.O. nach Nacharbeit am 16.11.2026
+8 16.11.2026 | FA-205457 | DH-3514 | Dornhalter | E-3446 | Bohrungslage | 1 | i.O. nach Nacharbeit am 17.11.2026
+9 17.11.2026 | FA-205463 | WK-4631 | Werkzeugkopf | E-3448 | Bohrungslage | 1 | i.O. nach Nacharbeit am 17.11.2026
+10 17.11.2026 | FA-205470 | WK-4634 | Werkzeugkopf | E-3451 | Bohrungslage | 1 | i.O. nach Nacharbeit am 18.11.2026
+11 18.11.2026 | FA-205475 | WK-4635 | Werkzeugkopf | E-3452 | Bohrungslage | 1 | i.O. nach Nacharbeit am 18.11.2026
+12 18.11.2026 | FA-205482 | DH-3519 | Dornhalter | E-3455 | Bohrungslage | 1 | i.O. nach Nacharbeit am 19.11.2026
+13 19.11.2026 | FA-205489 | WK-4638 | Werkzeugkopf | E-3457 | Bohrungslage | 2 | gesperrt, zweimal nachgearbeitet
+14 20.11.2026 | FA-204808 | WK-4488 | Werkzeugkopf | 26-112 | Bohrungslage | 1 | nachgearbeitet, Messung heute Nachmittag
+----------------------------------------------------------------------------------------------------
+SHEET 'Regeln' A1:B4 state= visible merged= []
+1 Punkt | Wert
+2 Erstausbeute | Teile, die bei der ersten Prüfung gut sind, geteilt durch alle zum ersten Mal geprüften Teile
+3 Woche | BAZ3: Tag der Messung im Messraum, das Teil liegt vorher mindestens vier Stunden. BAZ1 und DZ2: Prüfung am Platz
+4 Ziel | 97 %
+==============================================================================================================
+/srv/desk/e/Factory_files/Factory management/Feinplan_KW47.xlsx
+props: ExtruRhein | None | 2026-11-20 11:30:00 | 2026-11-20 11:30:00
+----------------------------------------------------------------------------------------------------
+SHEET 'KW 47' A1:F15 state= visible merged= []
+1 Platz | Mo 16.11. | Di 17.11. | Mi 18.11. | Do 19.11. | Fr 20.11.
+2 WE | FA-204890 (26-114)
+FA-205470 (E-3451) | FA-205475 (E-3452)
+FA-205476 (E-3453)
+FA-205480 (E-3454)
+FA-205482 (E-3455)
+FA-204879 (26-113) | FA-204932 (26-115)
+FA-205487 (E-3456)
+FA-205489 (E-3457)
+FA-205492 (E-3458)
+FA-204882 (26-113)
+FA-205496 (E-3459)
+FA-204812 (26-112)
+FA-205498 (E-3460)
+FA-204912 (26-114)
+FA-205502 (E-3461)
+FA-204951 (26-115) | FA-204954 (26-115)
+FA-204808 (26-112)
+FA-205504 (E-3462)
+FA-204814 (26-112)
+FA-205507 (E-3463) | FA-204935 (26-115)
+FA-205511 (E-3464)
+FA-204894 (26-114)
+3 LASER | FA-204886 (26-114)
+FA-204873 (26-113)
+FA-204890 (26-114) |  | FA-204872 (26-113)
+FA-204932 (26-115)
+FA-204912 (26-114) | FA-204951 (26-115)
+FA-204954 (26-115)
+FA-204877 (26-113) | FA-204918 (26-114)
+FA-204935 (26-115)
+4 KANT | FA-204907 (26-114)
+FA-204832 (26-112)
+FA-204886 (26-114)
+FA-204873 (26-113) | FA-204890 (26-114) | FA-204872 (26-113)
+FA-204932 (26-115) | FA-204912 (26-114)
+FA-204951 (26-115)
+FA-204954 (26-115) | FA-204877 (26-113)
+FA-204918 (26-114)
+5 ROBSW | FA-204907 (26-114) | FA-204886 (26-114) | FA-204890 (26-114) | FA-204912 (26-114)
+FA-204932 (26-115) | FA-204951 (26-115)
+6 BAZ1 |  | FA-205480 (E-3454) | FA-204879 (26-113)
+FA-204886 (26-114) | FA-204882 (26-113)
+FA-205496 (E-3459)
+FA-204890 (26-114) | FA-204912 (26-114)
+7 DZ2 | FA-204803 (26-112) | FA-204806 (26-112)
+FA-204848 (26-113) |  | FA-205487 (E-3456) | FA-204851 (26-113)
+8 BAZ3 | FA-205463 (E-3448)
+FA-205457 (E-3446)
+FA-205465 (E-3449) | FA-205463 (E-3448)
+FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205476 (E-3453) | FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-204812 (26-112) | FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-204808 (26-112)
+FA-205489 (E-3457)
+FA-204814 (26-112) | FA-204808 (26-112)
+FA-205492 (E-3458)
+9 MESSR | FA-204762 (26-111)
+FA-205459 (E-3447)
+FA-205457 (E-3446)
+FA-205454 (E-3445)
+FA-204910 (26-114)
+FA-205463 (E-3448) | FA-205457 (E-3446)
+FA-204803 (26-112)
+FA-205465 (E-3449)
+FA-205463 (E-3448)
+FA-204907 (26-114)
+FA-205470 (E-3451)
+FA-204806 (26-112) | FA-205475 (E-3452)
+FA-205480 (E-3454)
+FA-205476 (E-3453)
+FA-204879 (26-113)
+FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205482 (E-3455) | FA-204848 (26-113)
+FA-204886 (26-114)
+FA-205489 (E-3457)
+FA-204812 (26-112)
+FA-204882 (26-113)
+FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-205496 (E-3459) | FA-204808 (26-112)
+FA-205487 (E-3456)
+FA-204890 (26-114)
+FA-205489 (E-3457)
+FA-204814 (26-112)
+10 LACK | FA-204832 (26-112)
+FA-204910 (26-114) | FA-204873 (26-113)
+FA-204907 (26-114) | FA-204872 (26-113) | FA-204886 (26-114) | FA-204890 (26-114)
+11 VORM |  |  |  |  | 
+12 ENDM |  |  |  |  | 
+13 PROBE |  |  |  | FA-208908 (26-108) | 
+14 VERS | FA-208907 (26-107) |  |  |  | 
+15 VORM offen | 26-111 wartet auf WK-4486 |  |  |  | 
+==============================================================================================================
+/srv/desk/e/Factory_files/Factory management/Stillstaende_Mechanik_2026.xlsx
+props: ExtruRhein | None | 2026-11-20 12:40:00 | 2026-11-20 12:40:00
+----------------------------------------------------------------------------------------------------
+SHEET 'ab Oktober' A1:G8 state= visible merged= []
+1 Datum | Maschine | Von | Bis | Minuten | Grund | Text
+2 14.10.2026 | DZ2 | 09:30 | 12:00 | 150 | Wartung | Dichtsatz Spannzylinder
+3 19.10.2026 | BAZ1 | 08:35 | 10:40 | 125 | Wartung | Jahreswartung Kühlaggregat
+4 29.10.2026 | BAZ3 | 10:10 | 12:20 | 130 | Wartung | Jahreswartung Kühlaggregat
+5 05.11.2026 | BAZ1 | 14:25 | 15:55 | 90 | Störung | Werkstückspannung nicht bestätigt
+6 10.11.2026 | BAZ1 | 14:30 | 16:05 | 95 | Störung | Werkstückspannung nicht bestätigt
+7 13.11.2026 | BAZ1 | 09:45 | 11:30 | 105 | Störung | Werkstückspannung nicht bestätigt
+8 19.11.2026 | BAZ1 | 08:15 | 09:40 | 85 | Störung | Werkstückspannung nicht bestätigt
+==============================================================================================================
+/srv/desk/e/Factory_files/Factory management/Tagesbericht_Mechanik_2026.xlsx
+props: ExtruRhein | None | 2026-11-20 12:40:00 | 2026-11-20 12:40:00
+----------------------------------------------------------------------------------------------------
+SHEET 'Tage' A1:H106 state= visible merged= []
+1 Datum | Woche | Maschine | Neuteile fertig | Nacharbeiten fertig | Laufzeit h | Stillstand h | Bemerkung
+2 05.10.2026 | KW 41 | BAZ1 | 1 |  | 4,9 |  | 
+3 05.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+4 05.10.2026 | KW 41 | BAZ3 | 2 |  | 12,3 |  | 
+5 06.10.2026 | KW 41 | BAZ1 | 0 |  | 0,0 |  | 
+6 06.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+7 06.10.2026 | KW 41 | BAZ3 | 3 |  | 15,4 |  | 
+8 07.10.2026 | KW 41 | BAZ1 | 1 |  | 4,4 |  | 
+9 07.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+10 07.10.2026 | KW 41 | BAZ3 | 3 |  | 16,0 |  | 
+11 08.10.2026 | KW 41 | BAZ1 | 0 |  | 4,1 |  | 
+12 08.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+13 08.10.2026 | KW 41 | BAZ3 | 3 |  | 16,0 |  | 
+14 09.10.2026 | KW 41 | BAZ1 | 1 |  | 4,8 |  | 
+15 09.10.2026 | KW 41 | DZ2 | 0 |  | 16,0 |  | 
+16 09.10.2026 | KW 41 | BAZ3 | 3 |  | 12,0 |  | 
+17 12.10.2026 | KW 42 | BAZ1 | 1 |  | 14,3 |  | 
+18 12.10.2026 | KW 42 | DZ2 | 2 |  | 16,0 |  | 
+19 12.10.2026 | KW 42 | BAZ3 | 2 |  | 11,1 |  | 
+20 13.10.2026 | KW 42 | BAZ1 | 3 |  | 16,0 |  | 
+21 13.10.2026 | KW 42 | DZ2 | 1 |  | 16,0 |  | 
+22 13.10.2026 | KW 42 | BAZ3 | 2 |  | 12,2 |  | 
+23 14.10.2026 | KW 42 | BAZ1 | 2 |  | 10,5 |  | 
+24 14.10.2026 | KW 42 | DZ2 | 0 |  | 13,5 | 2,5 | Wartung: Dichtsatz Spannzylinder
+25 14.10.2026 | KW 42 | BAZ3 | 3 |  | 12,4 |  | 
+26 15.10.2026 | KW 42 | BAZ1 | 0 |  | 4,7 |  | 
+27 15.10.2026 | KW 42 | DZ2 | 1 |  | 16,0 |  | 
+28 15.10.2026 | KW 42 | BAZ3 | 2 |  | 9,6 |  | 
+29 16.10.2026 | KW 42 | BAZ1 | 3 |  | 13,2 |  | 
+30 16.10.2026 | KW 42 | DZ2 | 1 |  | 16,0 |  | 
+31 16.10.2026 | KW 42 | BAZ3 | 3 |  | 12,2 |  | 
+32 19.10.2026 | KW 43 | BAZ1 | 0 |  | 0,0 | 2,1 | Wartung: Jahreswartung Kühlaggregat
+33 19.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+34 19.10.2026 | KW 43 | BAZ3 | 0 |  | 0,1 |  | 
+35 20.10.2026 | KW 43 | BAZ1 | 1 |  | 6,9 |  | 
+36 20.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+37 20.10.2026 | KW 43 | BAZ3 | 2 |  | 11,9 |  | 
+38 21.10.2026 | KW 43 | BAZ1 | 1 |  | 6,2 |  | 
+39 21.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+40 21.10.2026 | KW 43 | BAZ3 | 3 |  | 16,0 |  | 
+41 22.10.2026 | KW 43 | BAZ1 | 0 |  | 2,4 |  | 
+42 22.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+43 22.10.2026 | KW 43 | BAZ3 | 4 |  | 15,2 |  | 
+44 23.10.2026 | KW 43 | BAZ1 | 1 |  | 12,1 |  | 
+45 23.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+46 23.10.2026 | KW 43 | BAZ3 | 3 |  | 13,7 |  | 
+47 26.10.2026 | KW 44 | BAZ1 | 4 |  | 15,3 |  | 
+48 26.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+49 26.10.2026 | KW 44 | BAZ3 | 3 |  | 16,0 |  | 
+50 27.10.2026 | KW 44 | BAZ1 | 1 |  | 3,7 |  | 
+51 27.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+52 27.10.2026 | KW 44 | BAZ3 | 2 |  | 10,0 |  | 
+53 28.10.2026 | KW 44 | BAZ1 | 1 |  | 8,6 |  | 
+54 28.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+55 28.10.2026 | KW 44 | BAZ3 | 4 |  | 15,1 |  | 
+56 29.10.2026 | KW 44 | BAZ1 | 3 |  | 15,1 |  | 
+57 29.10.2026 | KW 44 | DZ2 | 0 |  | 16,0 |  | 
+58 29.10.2026 | KW 44 | BAZ3 | 1 |  | 5,8 | 2,2 | Wartung: Jahreswartung Kühlaggregat
+59 30.10.2026 | KW 44 | BAZ1 | 1 |  | 6,2 |  | 
+60 30.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+61 30.10.2026 | KW 44 | BAZ3 | 3 |  | 15,9 |  | 
+62 02.11.2026 | KW 45 | BAZ1 | 0 |  | 0,0 |  | 
+63 02.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+64 02.11.2026 | KW 45 | BAZ3 | 3 |  | 14,2 |  | 
+65 03.11.2026 | KW 45 | BAZ1 | 1 |  | 8,5 |  | 
+66 03.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+67 03.11.2026 | KW 45 | BAZ3 | 3 |  | 16,0 |  | 
+68 04.11.2026 | KW 45 | BAZ1 | 2 |  | 9,4 |  | 
+69 04.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+70 04.11.2026 | KW 45 | BAZ3 | 3 |  | 12,0 |  | 
+71 05.11.2026 | KW 45 | BAZ1 | 2 |  | 12,0 | 1,5 | Störung: Werkstückspannung nicht bestätigt
+72 05.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+73 05.11.2026 | KW 45 | BAZ3 | 3 |  | 13,9 |  | 
+74 06.11.2026 | KW 45 | BAZ1 | 1 |  | 7,6 |  | 
+75 06.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+76 06.11.2026 | KW 45 | BAZ3 | 4 |  | 16,0 |  | 
+77 09.11.2026 | KW 46 | BAZ1 | 0 |  | 5,1 |  | 
+78 09.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+79 09.11.2026 | KW 46 | BAZ3 | 2 |  | 16,0 |  | 
+80 10.11.2026 | KW 46 | BAZ1 | 3 |  | 13,5 | 1,6 | Störung: Werkstückspannung nicht bestätigt
+81 10.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+82 10.11.2026 | KW 46 | BAZ3 | 3 | 2 | 16,0 |  | Nacharbeit WK-4623, DH-3367
+83 11.11.2026 | KW 46 | BAZ1 | 2 |  | 12,3 |  | 
+84 11.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+85 11.11.2026 | KW 46 | BAZ3 | 3 | 1 | 16,0 |  | Nacharbeit WK-4625
+86 12.11.2026 | KW 46 | BAZ1 | 0 |  | 0,0 |  | 
+87 12.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+88 12.11.2026 | KW 46 | BAZ3 | 2 | 2 | 16,0 |  | Nacharbeit WK-4625, WK-4486
+89 13.11.2026 | KW 46 | BAZ1 | 2 |  | 12,2 | 1,8 | Störung: Werkstückspannung nicht bestätigt
+90 13.11.2026 | KW 46 | DZ2 | 0 |  | 16,0 |  | 
+91 13.11.2026 | KW 46 | BAZ3 | 3 | 2 | 16,0 |  | Nacharbeit WK-4627, WK-4486
+92 16.11.2026 | KW 47 | BAZ1 | 0 |  | 0,0 |  | 
+93 16.11.2026 | KW 47 | DZ2 | 1 |  | 16,0 |  | 
+94 16.11.2026 | KW 47 | BAZ3 | 1 | 2 | 16,0 |  | Nacharbeit WK-4630, DH-3514
+95 17.11.2026 | KW 47 | BAZ1 | 0 |  | 3,9 |  | 
+96 17.11.2026 | KW 47 | DZ2 | 2 |  | 16,0 |  | 
+97 17.11.2026 | KW 47 | BAZ3 | 3 | 1 | 16,0 |  | Nacharbeit WK-4631
+98 18.11.2026 | KW 47 | BAZ1 | 2 |  | 12,2 |  | 
+99 18.11.2026 | KW 47 | DZ2 | 0 |  | 16,0 |  | 
+100 18.11.2026 | KW 47 | BAZ3 | 3 | 2 | 15,7 |  | Nacharbeit WK-4634, WK-4635
+101 19.11.2026 | KW 47 | BAZ1 | 3 |  | 16,0 | 1,4 | Störung: Werkstückspannung nicht bestätigt
+102 19.11.2026 | KW 47 | DZ2 | 1 |  | 16,0 |  | 
+103 19.11.2026 | KW 47 | BAZ3 | 2 | 3 | 16,0 |  | Nacharbeit DH-3519, WK-4638, WK-4638
+104 20.11.2026 | KW 47 | BAZ1 | 1 |  | 8,0 |  | Stand 14 Uhr
+105 20.11.2026 | KW 47 | DZ2 | 1 |  | 8,0 |  | Stand 14 Uhr
+106 20.11.2026 | KW 47 | BAZ3 | 1 | 1 | 8,0 |  | Nacharbeit WK-4488; Stand 14 Uhr
+----------------------------------------------------------------------------------------------------
+SHEET 'Wochen' A1:H22 state= visible merged= []
+1 Woche | Maschine | Soll Neuteile | Ist Neuteile | Nacharbeiten | Laufzeit h | Belegungszeit h | Bemerkung
+2 KW 41 | BAZ1 | 7 | 3 |  | 18,2 | 80,0 | 
+3 KW 41 | DZ2 | 5 | 4 |  | 80,0 | 80,0 | 
+4 KW 41 | BAZ3 | 14 | 14 |  | 71,7 | 80,0 | 
+5 KW 42 | BAZ1 | 7 | 9 |  | 58,7 | 80,0 | 
+6 KW 42 | DZ2 | 5 | 5 |  | 77,5 | 80,0 | 
+7 KW 42 | BAZ3 | 14 | 12 |  | 57,5 | 80,0 | 
+8 KW 43 | BAZ1 | 7 | 3 |  | 27,6 | 80,0 | 
+9 KW 43 | DZ2 | 5 | 5 |  | 80,0 | 80,0 | 
+10 KW 43 | BAZ3 | 14 | 12 |  | 56,9 | 80,0 | 
+11 KW 44 | BAZ1 | 7 | 10 |  | 48,9 | 80,0 | 
+12 KW 44 | DZ2 | 5 | 4 |  | 80,0 | 80,0 | 
+13 KW 44 | BAZ3 | 14 | 13 |  | 62,8 | 80,0 | 
+14 KW 45 | BAZ1 | 7 | 6 |  | 37,5 | 80,0 | 
+15 KW 45 | DZ2 | 5 | 5 |  | 80,0 | 80,0 | 
+16 KW 45 | BAZ3 | 14 | 16 |  | 72,1 | 80,0 | 
+17 KW 46 | BAZ1 | 7 | 7 |  | 43,1 | 80,0 | 
+18 KW 46 | DZ2 | 5 | 4 |  | 80,0 | 80,0 | 
+19 KW 46 | BAZ3 | 14 | 13 | 7 | 80,0 | 80,0 | 
+20 KW 47 | BAZ1 | 7 | 6 |  | 40,1 | 72,0 | bis Freitag 14 Uhr
+21 KW 47 | DZ2 | 5 | 5 |  | 72,0 | 72,0 | bis Freitag 14 Uhr
+22 KW 47 | BAZ3 | 14 | 10 | 9 | 71,7 | 72,0 | bis Freitag 14 Uhr
+----------------------------------------------------------------------------------------------------
+SHEET 'Regeln' A1:B18 state= visible merged= []
+1 Punkt | Wert
+2 Schichten | Früh 06:00 bis 14:00, Spät 14:00 bis 22:00, Montag bis Freitag
+3 Pausen | Die Maschinen laufen durch
+4 Belegungszeit | 16 Stunden am Tag
+5 Laufzeit | Zeit mit einem Auftrag auf der Maschine laut FLS. Rüsten und Störungen sind darin, Wartung nicht
+6 Soll Neuteile je Woche | BAZ1 7, DZ2 5, BAZ3 14 (Grobplan)
+7 Fertig | Programm beendet und Teil abgespannt. Ob es gut ist, sagt erst die Messung
+8 Stillstand | ab 15 Minuten, von der Schichtleitung gemeldet
+9 Ziel Erstausbeute | 97 %
+10 Ziel OEE | 65 %
+11 Richtzeit Grundrahmen an BAZ1 | 430 min mit Rüsten
+12 Richtzeit Abzugsrahmen an BAZ1 | 330 min mit Rüsten
+13 Richtzeit Kopfflansch an BAZ1 | 300 min mit Rüsten
+14 Richtzeit Zylinder an DZ2 | 980 min mit Rüsten
+15 Richtzeit Schnecke an DZ2 | 1150 min mit Rüsten
+16 Richtzeit Werkzeugkopf an BAZ3 | 330 min mit Rüsten
+17 Richtzeit Dornhalter an BAZ3 | 260 min mit Rüsten
+18 Richtzeit Nacharbeit Bohrung an BAZ3 | 140 min mit Rüsten
+==============================================================================================================
+/srv/desk/e/Factory_files/IT/Stationen_und_Anlagen_2026.xlsx
+props: ExtruRhein | None | 2026-11-02 08:00:00 | 2026-11-02 08:00:00
+----------------------------------------------------------------------------------------------------
+SHEET 'Stationen' A1:H35 state= visible merged= []
+1 Nr | Platz | PC | Station-App | Holt sich | Aus | Uhr | Wer kommt ran
+2 1 | WE | PC-WE-1 | Wareneingang | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+3 2 | WE | PC-WE-2 | Wareneingang | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+4 3 | LASER | PC-LASER-1 | Laser laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+5 4 | LASER | PC-LASER-2 | Laser laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+6 5 | KANT | PC-KANT-1 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+7 6 | KANT | PC-KANT-2 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+8 7 | KANT | PC-KANT-3 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+9 8 | ROBSW | PC-ROBSW-1 | Schweißzelle | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+10 9 | SCHWEISS | PC-SCHWEISS-1 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+11 10 | SCHWEISS | PC-SCHWEISS-2 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+12 11 | SCHWEISS | PC-SCHWEISS-3 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+13 12 | SCHWEISS | PC-SCHWEISS-4 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+14 13 | BAZ1 | PC-BAZ1-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+15 14 | DZ2 | PC-DZ2-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+16 15 | DZ2 | PC-DZ2-2 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+17 16 | DZ2 | PC-DZ2-3 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+18 17 | BAZ3 | PC-BAZ3-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+19 18 | BAZ3 | PC-BAZ3-2 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+20 19 | MESSR | PC-MESSR-1 | Messplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+21 20 | MESSR | PC-MESSR-2 | Messplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+22 21 | LACK | PC-LACK-1 | Lackierplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+23 22 | LACK | PC-LACK-2 | Lackierplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+24 23 | SUMA | PC-SUMA-1 | Stellplatz | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+25 24 | SUMA | PC-SUMA-2 | Stellplatz | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+26 25 | VORM | PC-VORM-1 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+27 26 | VORM | PC-VORM-2 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+28 27 | VORM | PC-VORM-3 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+29 28 | ENDM | PC-ENDM-1 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+30 29 | ENDM | PC-ENDM-2 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+31 30 | ENDM | PC-ENDM-3 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+32 31 | ENDM | PC-ENDM-4 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+33 32 | PROBE | PC-PROBE-1 | Probelauf | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+34 33 | VERS | PC-VERS-1 | Packliste | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+35 34 | VERS | PC-VERS-2 | Packliste | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+----------------------------------------------------------------------------------------------------
+SHEET 'Anlagen' A1:D57 state= visible merged= []
+1 Nr | Anlage | Baujahr | Daten
+2 1 | Flachbettlaser 1 | 2019 | nur am Gerät
+3 2 | Flachbettlaser 2 | 2020 | nur am Gerät
+4 3 | Kantbank 1 | 2008 | keine
+5 4 | Kantbank 2 | 2009 | keine
+6 5 | Kantbank 3 | 2010 | keine
+7 6 | Tafelschere | 1998 | keine
+8 7 | Schweißplatz 1 | 2011 | keine
+9 8 | Schweißplatz 2 | 2012 | keine
+10 9 | Schweißplatz 3 | 2013 | keine
+11 10 | Schweißplatz 4 | 2014 | keine
+12 11 | Schweißplatz 5 | 2015 | keine
+13 12 | Schweißplatz 6 | 2016 | keine
+14 13 | Schweißplatz 7 | 2017 | keine
+15 14 | Schweißplatz 8 | 2018 | keine
+16 15 | Robi-Zelle | 2018 | nur am Gerät
+17 16 | Strahlkabine | 2006 | keine
+18 17 | Grundierkabine | 2006 | keine
+19 18 | Portalfräse BAZ1 | 2012 | nur am Gerät
+20 19 | Drehmaschine 1 | 2004 | keine
+21 20 | Drehmaschine 2 | 2005 | keine
+22 21 | Drehmaschine 3 | 2006 | keine
+23 22 | Drehmaschine 4 | 2007 | keine
+24 23 | Drehmaschine 5 | 2008 | keine
+25 24 | Bearbeitungszentrum 1 | 2014 | Protokoll auf fs01
+26 25 | Bearbeitungszentrum 2 | 2015 | Protokoll auf fs01
+27 26 | Bearbeitungszentrum 3 | 2016 | Protokoll auf fs01
+28 27 | Bearbeitungszentrum 4 | 2017 | Protokoll auf fs01
+29 28 | Tieflochbohrmaschine | 2001 | keine
+30 29 | Rundschleifmaschine 1 | 1999 | keine
+31 30 | Rundschleifmaschine 2 | 2000 | keine
+32 31 | Säge 1 | 2009 | keine
+33 32 | Säge 2 | 2010 | keine
+34 33 | Säge 3 | 2011 | keine
+35 34 | Lackierkabine 1 | 2016 | nur am Gerät
+36 35 | Lackierkabine 2 | 2017 | nur am Gerät
+37 36 | Trockner | 2016 | nur am Gerät
+38 37 | Messmaschine KMG | 2017 | Protokoll auf fs01
+39 38 | Lift mit Pufferlager Blech, Steuerung vom Hersteller | 2021 | nur am Gerät
+40 39 | Kran 1 | 2003 | keine
+41 40 | Kran 2 | 2004 | keine
+42 41 | Kran 3 | 2005 | keine
+43 42 | Kran 4 | 2006 | keine
+44 43 | Kran 5 | 2007 | keine
+45 44 | Kran 6 | 2008 | keine
+46 45 | Kran 7 | 2009 | keine
+47 46 | Kran 8 | 2010 | keine
+48 47 | Montageplatz mit Hubtisch 1 | 2013 | nur am Gerät
+49 48 | Montageplatz mit Hubtisch 2 | 2014 | nur am Gerät
+50 49 | Montageplatz mit Hubtisch 3 | 2015 | nur am Gerät
+51 50 | Montageplatz mit Hubtisch 4 | 2016 | nur am Gerät
+52 51 | Teststand | 2015 | nur am Gerät
+53 52 | Kompressor 1 | 2010 | keine
+54 53 | Kompressor 2 | 2011 | keine
+55 54 | Stapler 1 | 2020 | nur am Gerät
+56 55 | Stapler 2 | 2021 | nur am Gerät
+57 56 | Stapler 3 | 2022 | nur am Gerät

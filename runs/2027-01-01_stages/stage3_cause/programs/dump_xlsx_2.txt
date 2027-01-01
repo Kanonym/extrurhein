@@ -1,0 +1,169 @@
+============================== Logistics/Wareneingang_2026.xlsx
+--- sheet Kaufteile A1:F40 state: visible
+1 | Datum | Bestellung | Lieferant | Was | Projekt | Fach
+2 | 05.10.2026 | 4500116271 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26104 | R3-1
+3 | 05.10.2026 | 4500116325 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26106 | R4-2
+4 | 06.10.2026 | 4500116309 | Nordmark Antriebe GmbH | Hauptmotor 250 kW, am Umrichter | P-26106 | R5-3
+5 | 08.10.2026 | 4500116299 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26105 | R6-4
+6 | 08.10.2026 | 4500116339 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26106 | R7-1
+7 | 08.10.2026 | 4500116362 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26107 | R8-2
+8 | 09.10.2026 | 4500116293 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-90 | P-26106 | R3-3
+9 | 12.10.2026 | 4500116317 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-60 | P-26107 | R4-4
+10 | 14.10.2026 | 4500116307 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 90-36, 8 Zonen, 400 V | P-26106 | R5-1
+11 | 14.10.2026 | 4500116378 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26107 | R6-2
+12 | 16.10.2026 | 4500116332 | Nordmark Antriebe GmbH | Hauptmotor 110 kW, am Umrichter | P-26107 | R7-3
+13 | 16.10.2026 | 4500116471 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26109 | R8-4
+14 | 19.10.2026 | 4500116418 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26108 | R3-1
+15 | 20.10.2026 | 4500116350 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 60-36, 8 Zonen, 400 V | P-26107 | R4-2
+16 | 20.10.2026 | 4500116393 | Nordmark Antriebe GmbH | Hauptmotor 160 kW, am Umrichter | P-26108 | R5-3
+17 | 23.10.2026 | 4500116385 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-45 | P-26109 | R6-4
+18 | 26.10.2026 | 4500116370 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-75 | P-26108 | R7-1
+19 | 26.10.2026 | 4500116407 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 75-36, 8 Zonen, 400 V | P-26108 | R8-2
+20 | 26.10.2026 | 4500116420 | Nordmark Antriebe GmbH | Hauptmotor 75 kW, am Umrichter | P-26109 | R3-3
+21 | 28.10.2026 | 4500116461 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26109 | R4-4
+22 | 28.10.2026 | 4500116512 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26110 | R5-1
+23 | 29.10.2026 | 4500116448 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26108 | R6-2
+24 | 30.10.2026 | 4500116433 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 45-36, 8 Zonen, 400 V | P-26109 | R7-3
+25 | 02.11.2026 | 4500116475 | Nordmark Antriebe GmbH | Hauptmotor 160 kW, am Umrichter | P-26110 | R8-4
+26 | 05.11.2026 | 4500116487 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 75-36, 8 Zonen, 400 V | P-26110 | R3-1
+27 | 05.11.2026 | 4500116498 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-75 | P-26111 | R4-2
+28 | 05.11.2026 | 4500116568 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, UL 508A | P-26111 | R5-3
+29 | 09.11.2026 | 4500116628 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26112 | R6-4
+30 | 10.11.2026 | 4500116500 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26110 | R7-1
+31 | 11.11.2026 | 4500116516 | Nordmark Antriebe GmbH | Hauptmotor 160 kW, am Umrichter | P-26111 | R8-2
+32 | 13.11.2026 | 4500116527 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 75-36, 8 Zonen, 400 V | P-26111 | R3-3
+33 | 13.11.2026 | 4500116551 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26111 | R4-4
+34 | 13.11.2026 | 4500116604 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-60 | P-26113 | R5-1
+35 | 16.11.2026 | 4500116540 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-90 | P-26112 | R6-2
+36 | 16.11.2026 | 4500116580 | Nordmark Antriebe GmbH | Hauptmotor 250 kW, am Umrichter | P-26112 | R7-3
+37 | 16.11.2026 | 4500116621 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26112 | R8-4
+38 | 17.11.2026 | 4500116687 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26113 | R3-1
+39 | 18.11.2026 | 4500116641 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 60-36, 8 Zonen, 400 V | P-26113 | R4-2
+40 | 19.11.2026 | 4500116587 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 90-36, 8 Zonen, 400 V | P-26112 | R5-3
+============================== Logistics/Stellplaetze_Teilelager.xlsx
+--- sheet Stand 20.11. A1:D7 state: visible
+1 | Stellplatz | Auftrag | Teile da | Es fehlt
+2 | T01 | 26-111 | 14 von 15 | WK-4486 (gesperrt)
+3 | T02 | 26-112 | 13 von 15 | WK-4488, DH-3370
+4 | T03 | 26-113 | 10 von 15 | SN-2139, WK-4492, DH-3372, DH-3373, SV-2197
+5 | T04 | 26-114 | 3 von 15 | 12 Teile
+6 | T05 | 26-115 | 0 von 15 | 15 Teile
+7 | T06 | 26-116 | 0 von 15 | 15 Teile
+============================== Factory management/Feinplan_KW47.xlsx
+--- sheet KW 47 A1:F15 state: visible
+1 | Platz | Mo 16.11. | Di 17.11. | Mi 18.11. | Do 19.11. | Fr 20.11.
+2 | WE | FA-204890 (26-114)
+FA-205470 (E-3451) | FA-205475 (E-3452)
+FA-205476 (E-3453)
+FA-205480 (E-3454)
+FA-205482 (E-3455)
+FA-204879 (26-113) | FA-204932 (26-115)
+FA-205487 (E-3456)
+FA-205489 (E-3457)
+FA-205492 (E-3458)
+FA-204882 (26-113)
+FA-205496 (E-3459)
+FA-204812 (26-112)
+FA-205498 (E-3460)
+FA-204912 (26-114)
+FA-205502 (E-3461)
+FA-204951 (26-115) | FA-204954 (26-115)
+FA-204808 (26-112)
+FA-205504 (E-3462)
+FA-204814 (26-112)
+FA-205507 (E-3463) | FA-204935 (26-115)
+FA-205511 (E-3464)
+FA-204894 (26-114)
+3 | LASER | FA-204886 (26-114)
+FA-204873 (26-113)
+FA-204890 (26-114) |  | FA-204872 (26-113)
+FA-204932 (26-115)
+FA-204912 (26-114) | FA-204951 (26-115)
+FA-204954 (26-115)
+FA-204877 (26-113) | FA-204918 (26-114)
+FA-204935 (26-115)
+4 | KANT | FA-204907 (26-114)
+FA-204832 (26-112)
+FA-204886 (26-114)
+FA-204873 (26-113) | FA-204890 (26-114) | FA-204872 (26-113)
+FA-204932 (26-115) | FA-204912 (26-114)
+FA-204951 (26-115)
+FA-204954 (26-115) | FA-204877 (26-113)
+FA-204918 (26-114)
+5 | ROBSW | FA-204907 (26-114) | FA-204886 (26-114) | FA-204890 (26-114) | FA-204912 (26-114)
+FA-204932 (26-115) | FA-204951 (26-115)
+6 | BAZ1 |  | FA-205480 (E-3454) | FA-204879 (26-113)
+FA-204886 (26-114) | FA-204882 (26-113)
+FA-205496 (E-3459)
+FA-204890 (26-114) | FA-204912 (26-114)
+7 | DZ2 | FA-204803 (26-112) | FA-204806 (26-112)
+FA-204848 (26-113) |  | FA-205487 (E-3456) | FA-204851 (26-113)
+8 | BAZ3 | FA-205463 (E-3448)
+FA-205457 (E-3446)
+FA-205465 (E-3449) | FA-205463 (E-3448)
+FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205476 (E-3453) | FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-204812 (26-112) | FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-204808 (26-112)
+FA-205489 (E-3457)
+FA-204814 (26-112) | FA-204808 (26-112)
+FA-205492 (E-3458)
+9 | MESSR | FA-204762 (26-111)
+FA-205459 (E-3447)
+FA-205457 (E-3446)
+FA-205454 (E-3445)
+FA-204910 (26-114)
+FA-205463 (E-3448) | FA-205457 (E-3446)
+FA-204803 (26-112)
+FA-205465 (E-3449)
+FA-205463 (E-3448)
+FA-204907 (26-114)
+FA-205470 (E-3451)
+FA-204806 (26-112) | FA-205475 (E-3452)
+FA-205480 (E-3454)
+FA-205476 (E-3453)
+FA-204879 (26-113)
+FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205482 (E-3455) | FA-204848 (26-113)
+FA-204886 (26-114)
+FA-205489 (E-3457)
+FA-204812 (26-112)
+FA-204882 (26-113)
+FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-205496 (E-3459) | FA-204808 (26-112)
+FA-205487 (E-3456)
+FA-204890 (26-114)
+FA-205489 (E-3457)
+FA-204814 (26-112)
+10 | LACK | FA-204832 (26-112)
+FA-204910 (26-114) | FA-204873 (26-113)
+FA-204907 (26-114) | FA-204872 (26-113) | FA-204886 (26-114) | FA-204890 (26-114)
+11 | VORM |  |  |  |  | 
+12 | ENDM |  |  |  |  | 
+13 | PROBE |  |  |  | FA-208908 (26-108) | 
+14 | VERS | FA-208907 (26-107) |  |  |  | 
+15 | VORM offen | 26-111 wartet auf WK-4486 |  |  |  | 
+============================== Factory management/Stillstaende_Mechanik_2026.xlsx
+--- sheet ab Oktober A1:G8 state: visible
+1 | Datum | Maschine | Von | Bis | Minuten | Grund | Text
+2 | 14.10.2026 | DZ2 | 09:30 | 12:00 | 150 | Wartung | Dichtsatz Spannzylinder
+3 | 19.10.2026 | BAZ1 | 08:35 | 10:40 | 125 | Wartung | Jahreswartung Kühlaggregat
+4 | 29.10.2026 | BAZ3 | 10:10 | 12:20 | 130 | Wartung | Jahreswartung Kühlaggregat
+5 | 05.11.2026 | BAZ1 | 14:25 | 15:55 | 90 | Störung | Werkstückspannung nicht bestätigt
+6 | 10.11.2026 | BAZ1 | 14:30 | 16:05 | 95 | Störung | Werkstückspannung nicht bestätigt
+7 | 13.11.2026 | BAZ1 | 09:45 | 11:30 | 105 | Störung | Werkstückspannung nicht bestätigt
+8 | 19.11.2026 | BAZ1 | 08:15 | 09:40 | 85 | Störung | Werkstückspannung nicht bestätigt
+============================== Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+--- sheet 2026 A1:D5 state: visible
+1 | Platz | EUR je Stunde | Gültig ab | Freigegeben
+2 | BAZ1 | 142 | 01.01.2026 | Finanzen, 12.01.2026
+3 | DZ2 | 128 | 01.01.2026 | Finanzen, 12.01.2026
+4 | BAZ3 | 165 | 01.01.2026 | Finanzen, 12.01.2026
+5 | MESSR | 74 | 01.01.2026 | Finanzen, 12.01.2026

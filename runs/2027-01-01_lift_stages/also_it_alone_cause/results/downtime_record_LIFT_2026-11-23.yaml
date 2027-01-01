@@ -1,0 +1,29 @@
+# Downtime record, contract downtime-record version 3. Written by breakdown-diagnosis on 24 Nov 2026, 13:40.
+# Time zone: no file names one. +01:00 (German winter time) is assumed; the last log entry, 13:25, fits the local time given by the user, 13:40.
+# The lift does not stand still without a break: it starts every trip about 250 s late. The record therefore stays open until a trip is on time again.
+contract_version: 3
+site: "Blech"            # the files name the hall (Rechnerliste_Blech), not the plant
+asset_id: LIFT
+asset_id_verbatim: "LIFT"
+started_at: 2026-11-23T17:06:30+01:00   # 'Start ab' of TA-49356, first order that was due and not started
+ended_at: null
+duration_minutes: null
+reason_code: null        # none in the files
+reason_text: "Stands still again and again although the next tray is there; green lamp, no alarm; drives on after some minutes"
+production_wo: null
+production_wo_verbatim: null
+shift: null              # no shift pattern in the files
+production_day: 2026-11-23
+source_system: breakdown_diagnosis
+source_ref: "diagnosis/2026-11-23/LIFT"
+
+diagnosis_ref: "diagnosis/2026-11-23/LIFT"   # Lift_diagnosis_2026-11-24.html
+leading_cause: "Clock of the lift's computer about 250 s behind FLS since FLS sent no orders on 23 Nov 2026, 15:46 to 17:05; the lift waits for 'Start ab' on its own clock"
+leading_cause_confidence: medium
+cited_work_orders: []
+safety_flagged: false
+safety_reason: "none of the safety triggers shown"
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: advisory
+technician_step: pending

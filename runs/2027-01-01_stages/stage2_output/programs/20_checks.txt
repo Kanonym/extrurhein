@@ -1,0 +1,58 @@
+runs measured since 9 Nov: 38 {'ok': 19, 'not ok': 19}
+last 10 min        ok median 28.9  not ok median 31.1  coolest not-ok 30.0; good below that: 14, good above: 5, not ok: 19
+last 20 min        ok median 28.9  not ok median 31.1  coolest not-ok 30.1; good below that: 14, good above: 5, not ok: 19
+last 60 min        ok median 28.7  not ok median 31.1  coolest not-ok 30.1; good below that: 14, good above: 5, not ok: 19
+maximum            ok median 30.1  not ok median 31.4  coolest not-ok 30.4; good below that: 11, good above: 8, not ok: 19
+mean of whole run  ok median 28.4  not ok median 30.5  coolest not-ok 28.0; good below that: 8, good above: 11, not ok: 19
+result              not ok  ok
+Teil         hot              
+Dornhalter   False       0   8
+             True        3   3
+Werkzeugkopf False       0   6
+             True       16   2
+result       not ok  ok
+shift hot              
+early False       0  12
+      True        4   1
+late  False       0   2
+      True       15   4
+inlet temperature while running, before/after 29 Oct: 20.0 20.0
+head temperature while running, median before service / this week: 26.7 30.65
+
+daily report against FLS: days with a difference in new parts: 4 in reworks: 0 of 105
+     Datum    M  neu_l  neu_f  na_l  na_f                                        bem
+05.10.2026 BAZ1      1    0.0   0.0   0.0                                        NaN
+07.10.2026 BAZ1      1    2.0   0.0   0.0                                        NaN
+04.11.2026 BAZ1      2    1.0   0.0   0.0                                        NaN
+05.11.2026 BAZ1      2    3.0   0.0   0.0 Störung: Werkstückspannung nicht bestätigt
+
+fine plan equals the sign-ons of the day: 15 of 15
+
+first measuring without sign-off:        FA Zeichnung                m_an
+FA-205358   DH-3481 2026-10-28 20:46:00
+FA-204814   DH-3370 2026-11-20 13:03:00
+no measuring at all in FLS:        FA Zeichnung                  AN  open
+FA-205492   WK-4639 2026-11-20 11:02:00  True
+
+open CNC 3 orders not started, goods receipt done?
+       FA Zeichnung Kundenauftrag Eckendtermin                  AN                  AB
+FA-204853   WK-4492        26-113   24.11.2026                 NaT                 NaT
+FA-204856   DH-3372        26-113   24.11.2026                 NaT                 NaT
+FA-204860   DH-3373        26-113   24.11.2026                 NaT                 NaT
+FA-204898   WK-4495        26-114   30.11.2026                 NaT                 NaT
+FA-204901   DH-3374        26-114   30.11.2026                 NaT                 NaT
+FA-204903   DH-3376        26-114   30.11.2026                 NaT                 NaT
+FA-204942   WK-4499        26-115   07.12.2026                 NaT                 NaT
+FA-204947   DH-3378        26-115   07.12.2026                 NaT                 NaT
+FA-204949   DH-3381        26-115   07.12.2026                 NaT                 NaT
+FA-204988   WK-4501        26-116   11.12.2026                 NaT                 NaT
+FA-204990   DH-3384        26-116   11.12.2026                 NaT                 NaT
+FA-204994   DH-3386        26-116   11.12.2026                 NaT                 NaT
+FA-205504   DH-3520        E-3462   09.12.2026 2026-11-19 09:48:00 2026-11-19 10:27:00
+FA-205507   DH-3524        E-3463   09.12.2026 2026-11-19 13:23:00 2026-11-19 14:07:00
+FA-205511   WK-4643        E-3464   10.12.2026 2026-11-20 13:15:00 2026-11-20 13:45:00
+messages 7041 since 2 Nov, all weeks: 96
+Tagesbericht_Mechanik_2026 ['2026-11-20T12:40:00Z']
+Ausbeute_Mechanik_2026 ['2026-11-20T12:40:00Z']
+Stillstaende_Mechanik_2026 ['2026-11-20T12:40:00Z']
+Feinplan_KW47 ['2026-11-20T11:30:00Z']

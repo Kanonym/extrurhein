@@ -1,0 +1,22 @@
+a) how well the head temperature separates sent back from not (1.0 = perfect, 0.5 = no better than chance), parts from 9 Nov
+   last slow tool (about 1,040 rpm, load below 20 %)              0.95  (13 back, 9 ok)
+   last 5 minutes of the program                                  0.95  (13 back, 9 ok)
+   light finishing at 6,400 rpm and faster (load below 16 %)      0.95  (13 back, 9 ok)
+   semi-finishing 2,500 to 6,800 rpm (load 17 % and more)         0.92  (13 back, 9 ok)
+   roughing (below 1,800 rpm, load above 35 %)                    0.58  (13 back, 9 ok)
+   highest value in the program                                   0.81  (13 back, 9 ok)
+b) by shift, parts from 9 Nov, head at last tool >=30.0 vs below
+   finished 06-14 h  hot: 2 back of 2 | cooler: 0 back of 6
+   finished 14-22 h  hot: 11 back of 13 | cooler: 0 back of 1
+c) rework runs 16 minutes 1966 = hours 32.8 | parts 13
+    hot >=30.0 runs 10 Counter({'no return booked': 6, 'sent back': 3, 'not measured yet': 1}) [('WK4625_NA', 1, 30.5, 'sent back'), ('WK4625_NA', 2, 31.0, 'no return booked'), ('WK4486_NA', 1, 31.3, 'sent back'), ('WK4486_NA', 2, 31.0, 'no return booked'), ('DH3514_NA', 1, 30.4, 'no return booked'), ('WK4631_NA', 1, 30.0, 'no return booked'), ('WK4635_NA', 1, 31.5, 'no return booked'), ('WK4638_NA', 1, 31.1, 'sent back'), ('WK4638_NA', 2, 31.7, 'no return booked'), ('WK4488_NA', 1, 31.1, 'not measured yet')]
+    below 30.0 runs 6 Counter({'no return booked': 6}) [('WK4623_NA', 1, 27.1, 'no return booked'), ('DH3367_NA', 1, 28.9, 'no return booked'), ('WK4627_NA', 1, 28.7, 'no return booked'), ('WK4630_NA', 1, 26.3, 'no return booked'), ('WK4634_NA', 1, 28.5, 'no return booked'), ('DH3519_NA', 1, 28.7, 'no return booked')]
+    share of BAZ3 running minutes since 10 Nov that were rework: 26%
+d) now: program WK4639_OP20 since 2026-11-20 10:58:00 last row 2026-11-20 13:59:00 head 32.7 flow 11.0
+   heads in one day, n 28 : minutes from first fast tool to the last slow tool: min 64  quartiles 110 121 134  max 230
+   WK4639 first fast tool at 2026-11-20 12:58:00 -> last slow tool expected between 2026-11-20 14:02:00 and 2026-11-20 16:48:00 median 2026-11-20 14:59:00
+   has a light finishing tool (>6,200 rpm, load<16) started yet? False [('13:55', 5190.0, 31.9), ('13:56', 5190.0, 31.5), ('13:57', 5180.0, 28.8), ('13:58', 5210.0, 34.3), ('13:59', 5210.0, 28.5)]
+   minutes from first fast tool to first light finishing tool: min 19 median 91 max 172 -> 2026-11-20 13:17:00 to 2026-11-20 15:50:00
+e) idle cooling, November (spindle stands, state 1): start, minutes, from -> to
+    2026-11-18 14:03:00  40 min  31.5 -> 28.6
+   model: time constant at 11.2 l/min 117 min; from 32.7 to 28.5 C: 53 min

@@ -1,0 +1,1192 @@
+{
+ "output": [
+  {
+   "machine": "CNC 1",
+   "part": "all",
+   "to14": [
+    3,
+    7,
+    3,
+    10,
+    5,
+    5,
+    6
+   ],
+   "full": [
+    3,
+    9,
+    3,
+    10,
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "machine": "CNC 1",
+   "part": "Haul-off frame (Abzugsrahmen)",
+   "to14": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "full": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "machine": "CNC 1",
+   "part": "Base frame (Grundrahmen)",
+   "to14": [
+    1,
+    2,
+    1,
+    3,
+    2,
+    1,
+    2
+   ],
+   "full": [
+    1,
+    3,
+    1,
+    3,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "machine": "CNC 1",
+   "part": "Head flange (Kopfflansch)",
+   "to14": [
+    1,
+    4,
+    1,
+    6,
+    2,
+    3,
+    4
+   ],
+   "full": [
+    1,
+    4,
+    1,
+    6,
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "machine": "CNC 2",
+   "part": "all",
+   "to14": [
+    4,
+    4,
+    5,
+    4,
+    4,
+    4,
+    5
+   ],
+   "full": [
+    4,
+    5,
+    5,
+    4,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "machine": "CNC 2",
+   "part": "Screw (Schnecke)",
+   "to14": [
+    2,
+    1,
+    3,
+    3,
+    2,
+    3,
+    1
+   ],
+   "full": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1
+   ]
+  },
+  {
+   "machine": "CNC 2",
+   "part": "Barrel (Zylinder)",
+   "to14": [
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    4
+   ],
+   "full": [
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    4
+   ]
+  },
+  {
+   "machine": "CNC 3",
+   "part": "all",
+   "to14": [
+    13,
+    11,
+    11,
+    12,
+    14,
+    11,
+    10
+   ],
+   "full": [
+    14,
+    12,
+    12,
+    13,
+    16,
+    13,
+    10
+   ]
+  },
+  {
+   "machine": "CNC 3",
+   "part": "Mandrel holder (Dornhalter)",
+   "to14": [
+    4,
+    9,
+    7,
+    7,
+    10,
+    6,
+    5
+   ],
+   "full": [
+    5,
+    9,
+    8,
+    7,
+    11,
+    7,
+    5
+   ]
+  },
+  {
+   "machine": "CNC 3",
+   "part": "Tool head (Werkzeugkopf)",
+   "to14": [
+    9,
+    2,
+    4,
+    5,
+    4,
+    5,
+    5
+   ],
+   "full": [
+    9,
+    3,
+    4,
+    6,
+    5,
+    6,
+    5
+   ]
+  }
+ ],
+ "rft": [
+  {
+   "week": 41,
+   "first": 14,
+   "open": 0,
+   "back": 0,
+   "ok": 14
+  },
+  {
+   "week": 42,
+   "first": 12,
+   "open": 0,
+   "back": 0,
+   "ok": 12
+  },
+  {
+   "week": 43,
+   "first": 12,
+   "open": 0,
+   "back": 0,
+   "ok": 12
+  },
+  {
+   "week": 44,
+   "first": 13,
+   "open": 0,
+   "back": 0,
+   "ok": 13
+  },
+  {
+   "week": 45,
+   "first": 16,
+   "open": 0,
+   "back": 0,
+   "ok": 16
+  },
+  {
+   "week": 46,
+   "first": 13,
+   "open": 0,
+   "back": 7,
+   "ok": 6
+  },
+  {
+   "week": 47,
+   "first": 10,
+   "open": 1,
+   "back": 6,
+   "ok": 3
+  }
+ ],
+ "returned": [
+  {
+   "part": "WK-4623",
+   "bez": "Tool head",
+   "fa": "FA-205426",
+   "order": "none in the files",
+   "ended": "Mon 9 Nov 11:23",
+   "head": 30.7,
+   "flow": 12.7,
+   "returns": 1,
+   "rework_min": 112,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "DH-3367",
+   "bez": "Mandrel holder",
+   "fa": "FA-204769",
+   "order": "26-111",
+   "ended": "Mon 9 Nov 21:42",
+   "head": 30.4,
+   "flow": 12.4,
+   "returns": 1,
+   "rework_min": 97,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4625",
+   "bez": "Tool head",
+   "fa": "FA-205432",
+   "order": "none in the files",
+   "ended": "Tue 10 Nov 20:38",
+   "head": 31.2,
+   "flow": 12.5,
+   "returns": 2,
+   "rework_min": 267,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4486",
+   "bez": "Tool head",
+   "fa": "FA-204762",
+   "order": "26-111",
+   "ended": "Thu 12 Nov 10:47",
+   "head": 31.0,
+   "flow": 11.9,
+   "returns": 2,
+   "rework_min": 301,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4627",
+   "bez": "Tool head",
+   "fa": "FA-205447",
+   "order": "none in the files",
+   "ended": "Thu 12 Nov 17:17",
+   "head": 31.9,
+   "flow": 11.8,
+   "returns": 1,
+   "rework_min": 87,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4630",
+   "bez": "Tool head",
+   "fa": "FA-205454",
+   "order": "none in the files",
+   "ended": "Fri 13 Nov 14:36",
+   "head": 31.4,
+   "flow": 11.7,
+   "returns": 1,
+   "rework_min": 121,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "DH-3514",
+   "bez": "Mandrel holder",
+   "fa": "FA-205457",
+   "order": "none in the files",
+   "ended": "Fri 13 Nov 21:03",
+   "head": 30.6,
+   "flow": 11.6,
+   "returns": 1,
+   "rework_min": 112,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4631",
+   "bez": "Tool head",
+   "fa": "FA-205463",
+   "order": "none in the files",
+   "ended": "Mon 16 Nov 16:38",
+   "head": 32.4,
+   "flow": 11.5,
+   "returns": 1,
+   "rework_min": 141,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4634",
+   "bez": "Tool head",
+   "fa": "FA-205470",
+   "order": "none in the files",
+   "ended": "Tue 17 Nov 15:07",
+   "head": 32.4,
+   "flow": 11.3,
+   "returns": 1,
+   "rework_min": 111,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4635",
+   "bez": "Tool head",
+   "fa": "FA-205475",
+   "order": "none in the files",
+   "ended": "Tue 17 Nov 17:51",
+   "head": 31.9,
+   "flow": 11.3,
+   "returns": 1,
+   "rework_min": 127,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "DH-3519",
+   "bez": "Mandrel holder",
+   "fa": "FA-205482",
+   "order": "none in the files",
+   "ended": "Wed 18 Nov 14:03",
+   "head": 31.7,
+   "flow": 10.7,
+   "returns": 1,
+   "rework_min": 95,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4638",
+   "bez": "Tool head",
+   "fa": "FA-205489",
+   "order": "none in the files",
+   "ended": "Wed 18 Nov 19:32",
+   "head": 33.3,
+   "flow": 10.6,
+   "returns": 2,
+   "rework_min": 286,
+   "last": "measured again, has not come back"
+  },
+  {
+   "part": "WK-4488",
+   "bez": "Tool head",
+   "fa": "FA-204808",
+   "order": "26-112",
+   "ended": "Thu 19 Nov 18:03",
+   "head": 32.6,
+   "flow": 11.2,
+   "returns": 1,
+   "rework_min": 109,
+   "last": "rework ended Fri 20 Nov 10:36, not measured since"
+  }
+ ],
+ "returned_orders": {
+  "none in the files": 10,
+  "26-111": 2,
+  "26-112": 1
+ },
+ "states": [
+  {
+   "week": 41,
+   "first": 3820,
+   "rework": 0,
+   "ready": 500,
+   "service": 0,
+   "missing": 0,
+   "blocks": 13,
+   "longest": 243,
+   "share": 88.4
+  },
+  {
+   "week": 42,
+   "first": 2955,
+   "rework": 0,
+   "ready": 1365,
+   "service": 0,
+   "missing": 0,
+   "blocks": 13,
+   "longest": 315,
+   "share": 68.4
+  },
+  {
+   "week": 43,
+   "first": 2869,
+   "rework": 0,
+   "ready": 1451,
+   "service": 0,
+   "missing": 0,
+   "blocks": 12,
+   "longest": 953,
+   "share": 66.4
+  },
+  {
+   "week": 44,
+   "first": 3073,
+   "rework": 0,
+   "ready": 1117,
+   "service": 130,
+   "missing": 0,
+   "blocks": 14,
+   "longest": 381,
+   "share": 71.1
+  },
+  {
+   "week": 45,
+   "first": 3436,
+   "rework": 0,
+   "ready": 742,
+   "service": 0,
+   "missing": 142,
+   "blocks": 14,
+   "longest": 164,
+   "share": 82.2
+  },
+  {
+   "week": 46,
+   "first": 3304,
+   "rework": 698,
+   "ready": 318,
+   "service": 0,
+   "missing": 0,
+   "blocks": 18,
+   "longest": 27,
+   "share": 92.6
+  },
+  {
+   "week": 47,
+   "first": 2910,
+   "rework": 1062,
+   "ready": 348,
+   "service": 0,
+   "missing": 0,
+   "blocks": 20,
+   "longest": 41,
+   "share": 91.9
+  }
+ ],
+ "days": [
+  {
+   "day": "Mon 5 Oct",
+   "iso": "2026-10-05",
+   "flow": 21.1,
+   "head": 28.0,
+   "first": 2,
+   "back": 0,
+   "run": 703
+  },
+  {
+   "day": "Tue 6 Oct",
+   "iso": "2026-10-06",
+   "flow": 21.5,
+   "head": 27.9,
+   "first": 3,
+   "back": 0,
+   "run": 885
+  },
+  {
+   "day": "Wed 7 Oct",
+   "iso": "2026-10-07",
+   "flow": 21.2,
+   "head": 27.9,
+   "first": 3,
+   "back": 0,
+   "run": 901
+  },
+  {
+   "day": "Thu 8 Oct",
+   "iso": "2026-10-08",
+   "flow": 20.8,
+   "head": 28.3,
+   "first": 3,
+   "back": 0,
+   "run": 888
+  },
+  {
+   "day": "Fri 9 Oct",
+   "iso": "2026-10-09",
+   "flow": 21.5,
+   "head": 28.4,
+   "first": 3,
+   "back": 0,
+   "run": 668
+  },
+  {
+   "day": "Mon 12 Oct",
+   "iso": "2026-10-12",
+   "flow": 20.8,
+   "head": 27.0,
+   "first": 2,
+   "back": 0,
+   "run": 626
+  },
+  {
+   "day": "Tue 13 Oct",
+   "iso": "2026-10-13",
+   "flow": 20.7,
+   "head": 28.2,
+   "first": 2,
+   "back": 0,
+   "run": 698
+  },
+  {
+   "day": "Wed 14 Oct",
+   "iso": "2026-10-14",
+   "flow": 20.9,
+   "head": 27.7,
+   "first": 3,
+   "back": 0,
+   "run": 691
+  },
+  {
+   "day": "Thu 15 Oct",
+   "iso": "2026-10-15",
+   "flow": 21.4,
+   "head": 27.1,
+   "first": 2,
+   "back": 0,
+   "run": 542
+  },
+  {
+   "day": "Fri 16 Oct",
+   "iso": "2026-10-16",
+   "flow": 20.9,
+   "head": 28.5,
+   "first": 3,
+   "back": 0,
+   "run": 685
+  },
+  {
+   "day": "Mon 19 Oct",
+   "iso": "2026-10-19",
+   "flow": 20.1,
+   "head": 21.8,
+   "first": 0,
+   "back": 0,
+   "run": 7
+  },
+  {
+   "day": "Tue 20 Oct",
+   "iso": "2026-10-20",
+   "flow": 20.5,
+   "head": 28.1,
+   "first": 2,
+   "back": 0,
+   "run": 672
+  },
+  {
+   "day": "Wed 21 Oct",
+   "iso": "2026-10-21",
+   "flow": 20.4,
+   "head": 27.8,
+   "first": 3,
+   "back": 0,
+   "run": 904
+  },
+  {
+   "day": "Thu 22 Oct",
+   "iso": "2026-10-22",
+   "flow": 20.4,
+   "head": 28.2,
+   "first": 4,
+   "back": 0,
+   "run": 833
+  },
+  {
+   "day": "Fri 23 Oct",
+   "iso": "2026-10-23",
+   "flow": 20.7,
+   "head": 27.8,
+   "first": 3,
+   "back": 0,
+   "run": 770
+  },
+  {
+   "day": "Mon 26 Oct",
+   "iso": "2026-10-26",
+   "flow": 20.7,
+   "head": 28.3,
+   "first": 3,
+   "back": 0,
+   "run": 909
+  },
+  {
+   "day": "Tue 27 Oct",
+   "iso": "2026-10-27",
+   "flow": 20.8,
+   "head": 28.0,
+   "first": 2,
+   "back": 0,
+   "run": 560
+  },
+  {
+   "day": "Wed 28 Oct",
+   "iso": "2026-10-28",
+   "flow": 20.6,
+   "head": 28.6,
+   "first": 4,
+   "back": 0,
+   "run": 818
+  },
+  {
+   "day": "Thu 29 Oct",
+   "iso": "2026-10-29",
+   "flow": 18.8,
+   "head": 28.6,
+   "first": 1,
+   "back": 0,
+   "run": 335
+  },
+  {
+   "day": "Fri 30 Oct",
+   "iso": "2026-10-30",
+   "flow": 17.3,
+   "head": 29.4,
+   "first": 3,
+   "back": 0,
+   "run": 913
+  },
+  {
+   "day": "Mon 2 Nov",
+   "iso": "2026-11-02",
+   "flow": 16.1,
+   "head": 28.7,
+   "first": 3,
+   "back": 0,
+   "run": 803
+  },
+  {
+   "day": "Tue 3 Nov",
+   "iso": "2026-11-03",
+   "flow": 15.0,
+   "head": 30.4,
+   "first": 3,
+   "back": 0,
+   "run": 894
+  },
+  {
+   "day": "Wed 4 Nov",
+   "iso": "2026-11-04",
+   "flow": 14.5,
+   "head": 29.7,
+   "first": 3,
+   "back": 0,
+   "run": 662
+  },
+  {
+   "day": "Thu 5 Nov",
+   "iso": "2026-11-05",
+   "flow": 13.9,
+   "head": 29.8,
+   "first": 3,
+   "back": 0,
+   "run": 634
+  },
+  {
+   "day": "Fri 6 Nov",
+   "iso": "2026-11-06",
+   "flow": 13.1,
+   "head": 31.1,
+   "first": 4,
+   "back": 0,
+   "run": 888
+  },
+  {
+   "day": "Mon 9 Nov",
+   "iso": "2026-11-09",
+   "flow": 12.6,
+   "head": 30.7,
+   "first": 3,
+   "back": 2,
+   "run": 898
+  },
+  {
+   "day": "Tue 10 Nov",
+   "iso": "2026-11-10",
+   "flow": 12.6,
+   "head": 31.2,
+   "first": 2,
+   "back": 1,
+   "run": 893
+  },
+  {
+   "day": "Wed 11 Nov",
+   "iso": "2026-11-11",
+   "flow": 12.2,
+   "head": 30.6,
+   "first": 3,
+   "back": 0,
+   "run": 894
+  },
+  {
+   "day": "Thu 12 Nov",
+   "iso": "2026-11-12",
+   "flow": 11.8,
+   "head": 31.9,
+   "first": 2,
+   "back": 2,
+   "run": 880
+  },
+  {
+   "day": "Fri 13 Nov",
+   "iso": "2026-11-13",
+   "flow": 11.7,
+   "head": 31.4,
+   "first": 3,
+   "back": 2,
+   "run": 872
+  },
+  {
+   "day": "Mon 16 Nov",
+   "iso": "2026-11-16",
+   "flow": 11.5,
+   "head": 32.4,
+   "first": 1,
+   "back": 1,
+   "run": 913
+  },
+  {
+   "day": "Tue 17 Nov",
+   "iso": "2026-11-17",
+   "flow": 11.3,
+   "head": 32.4,
+   "first": 4,
+   "back": 2,
+   "run": 887
+  },
+  {
+   "day": "Wed 18 Nov",
+   "iso": "2026-11-18",
+   "flow": 10.7,
+   "head": 33.3,
+   "first": 2,
+   "back": 2,
+   "run": 848
+  },
+  {
+   "day": "Thu 19 Nov",
+   "iso": "2026-11-19",
+   "flow": 11.3,
+   "head": 32.6,
+   "first": 2,
+   "back": 1,
+   "run": 880
+  },
+  {
+   "day": "Fri 20 Nov",
+   "iso": "2026-11-20",
+   "flow": 11.2,
+   "head": 32.7,
+   "first": 1,
+   "back": 0,
+   "run": 444
+  }
+ ],
+ "clamp": [
+  {
+   "start": "Mon 5 Oct 14:26",
+   "end": "Mon 5 Oct 14:28",
+   "clock": 1.8,
+   "shift": 1.8,
+   "week": 41,
+   "job": "FA-204553  Haul-off frame (Abzugsrahmen)"
+  },
+  {
+   "start": "Fri 9 Oct 08:17",
+   "end": "Fri 9 Oct 08:19",
+   "clock": 2.2,
+   "shift": 2.2,
+   "week": 41,
+   "job": "FA-204617 GR-2131 Base frame (Grundrahmen)"
+  },
+  {
+   "start": "Mon 12 Oct 10:41",
+   "end": "Mon 12 Oct 10:42",
+   "clock": 1.6,
+   "shift": 1.6,
+   "week": 42,
+   "job": "FA-204664 GR-2142 Base frame (Grundrahmen)"
+  },
+  {
+   "start": "Fri 16 Oct 11:34",
+   "end": "Fri 16 Oct 11:37",
+   "clock": 2.7,
+   "shift": 2.7,
+   "week": 42,
+   "job": "FA-204660 GR-2138 Base frame (Grundrahmen)"
+  },
+  {
+   "start": "Tue 20 Oct 21:07",
+   "end": "Wed 21 Oct 07:03",
+   "clock": 596.5,
+   "shift": 116.5,
+   "week": 43,
+   "job": "FA-204688 AZ-2116 Haul-off frame (Abzugsrahmen)"
+  },
+  {
+   "start": "Fri 23 Oct 09:13",
+   "end": "Fri 23 Oct 09:15",
+   "clock": 2.1,
+   "shift": 2.1,
+   "week": 43,
+   "job": "FA-204705 GR-2146 Base frame (Grundrahmen)"
+  },
+  {
+   "start": "Tue 27 Oct 08:22",
+   "end": "Tue 27 Oct 08:23",
+   "clock": 1.4,
+   "shift": 1.4,
+   "week": 44,
+   "job": "FA-205350  Head flange (Kopfflansch)"
+  },
+  {
+   "start": "Fri 30 Oct 08:05",
+   "end": "Fri 30 Oct 08:07",
+   "clock": 1.9,
+   "shift": 1.9,
+   "week": 44,
+   "job": "FA-204753 GR-2154 Base frame (Grundrahmen)"
+  },
+  {
+   "start": "Thu 5 Nov 14:24",
+   "end": "Thu 5 Nov 15:56",
+   "clock": 91.8,
+   "shift": 91.8,
+   "week": 45,
+   "job": "FA-204779 AZ-2120 Haul-off frame (Abzugsrahmen)"
+  },
+  {
+   "start": "Tue 10 Nov 14:31",
+   "end": "Tue 10 Nov 16:06",
+   "clock": 95.3,
+   "shift": 95.3,
+   "week": 46,
+   "job": "FA-204823 AZ-2122 Haul-off frame (Abzugsrahmen)"
+  },
+  {
+   "start": "Fri 13 Nov 09:44",
+   "end": "Fri 13 Nov 11:27",
+   "clock": 102.7,
+   "shift": 102.7,
+   "week": 46,
+   "job": "FA-205467  Head flange (Kopfflansch)"
+  },
+  {
+   "start": "Thu 19 Nov 08:12",
+   "end": "Thu 19 Nov 09:41",
+   "clock": 88.5,
+   "shift": 88.5,
+   "week": 47,
+   "job": "FA-204882 KF-2167 Head flange (Kopfflansch)"
+  }
+ ],
+ "nojob": [
+  {
+   "machine": "CNC 1",
+   "hours": [
+    51.5,
+    22.1,
+    51.4,
+    23.6,
+    36.6,
+    35.3,
+    32.1
+   ],
+   "gaps": [
+    {
+     "start": "Fri 13 Nov 20:37",
+     "end": "Tue 17 Nov 18:06",
+     "hours": 29.5
+    },
+    {
+     "start": "Wed 18 Nov 10:55",
+     "end": "Wed 18 Nov 14:31",
+     "hours": 3.6
+    }
+   ]
+  },
+  {
+   "machine": "CNC 2",
+   "hours": [
+    0.0,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.2
+   ],
+   "gaps": []
+  }
+ ],
+ "queue": {
+  "CNC 1": [
+   {
+    "fa": "FA-204932",
+    "part": "GR-2170",
+    "bez": "Base frame (Grundrahmen)",
+    "order": "26-115",
+    "since": "Fri 20 Nov 12:56"
+   }
+  ],
+  "CNC 2": [
+   {
+    "fa": "FA-204893",
+    "part": "ZY-2125",
+    "bez": "Barrel (Zylinder)",
+    "order": "26-114",
+    "since": "Fri 13 Nov 08:15"
+   },
+   {
+    "fa": "FA-205498",
+    "part": "no drawing in the files",
+    "bez": "Barrel (Zylinder)",
+    "order": "none in the files",
+    "since": "Wed 18 Nov 19:02"
+   },
+   {
+    "fa": "FA-205502",
+    "part": "no drawing in the files",
+    "bez": "Barrel (Zylinder)",
+    "order": "none in the files",
+    "since": "Wed 18 Nov 20:59"
+   }
+  ],
+  "CNC 3": [
+   {
+    "fa": "FA-205504",
+    "part": "no drawing in the files",
+    "bez": "Mandrel holder (Dornhalter)",
+    "order": "none in the files",
+    "since": "Thu 19 Nov 10:27"
+   },
+   {
+    "fa": "FA-205507",
+    "part": "no drawing in the files",
+    "bez": "Mandrel holder (Dornhalter)",
+    "order": "none in the files",
+    "since": "Thu 19 Nov 14:07"
+   },
+   {
+    "fa": "FA-205511",
+    "part": "no drawing in the files",
+    "bez": "Tool head (Werkzeugkopf)",
+    "order": "none in the files",
+    "since": "Fri 20 Nov 13:45"
+   }
+  ]
+ },
+ "hold": [
+  [
+   "FA-205358",
+   "Mandrel holder (Dornhalter)",
+   "",
+   "Wed 28 Oct 20:46"
+  ],
+  [
+   "FA-205401",
+   "Screw (Schnecke)",
+   "",
+   "Tue 10 Nov 18:52"
+  ],
+  [
+   "FA-204803",
+   "Barrel (Zylinder)",
+   "ZY-2123",
+   "Tue 17 Nov 10:08"
+  ],
+  [
+   "FA-205496",
+   "Head flange (Kopfflansch)",
+   "",
+   "Thu 19 Nov 18:28"
+  ]
+ ],
+ "progress": [
+  {
+   "order": "26-107",
+   "CNC 1": "4 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "3 of 3"
+  },
+  {
+   "order": "26-108",
+   "CNC 1": "5 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "3 of 3"
+  },
+  {
+   "order": "26-109",
+   "CNC 1": "5 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "3 of 3"
+  },
+  {
+   "order": "26-110",
+   "CNC 1": "5 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "3 of 3"
+  },
+  {
+   "order": "26-111",
+   "CNC 1": "5 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "3 of 3"
+  },
+  {
+   "order": "26-112",
+   "CNC 1": "5 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "3 of 3"
+  },
+  {
+   "order": "26-113",
+   "CNC 1": "5 of 5",
+   "CNC 2": "2 of 2",
+   "CNC 3": "0 of 3"
+  },
+  {
+   "order": "26-114",
+   "CNC 1": "3 of 5",
+   "CNC 2": "0 of 2",
+   "CNC 3": "0 of 3"
+  },
+  {
+   "order": "26-115",
+   "CNC 1": "0 of 5",
+   "CNC 2": "0 of 2",
+   "CNC 3": "0 of 3"
+  },
+  {
+   "order": "26-116",
+   "CNC 1": "0 of 5",
+   "CNC 2": "0 of 2",
+   "CNC 3": "0 of 3"
+  }
+ ],
+ "open113": [
+  [
+   "FA-204853",
+   "WK-4492"
+  ],
+  [
+   "FA-204856",
+   "DH-3372"
+  ],
+  [
+   "FA-204860",
+   "DH-3373"
+  ]
+ ],
+ "movers": [
+  [
+   "CNC 1: work orders finished",
+   5.6,
+   5,
+   6
+  ],
+  [
+   "CNC 2: work orders finished",
+   4.2,
+   4,
+   5
+  ],
+  [
+   "CNC 3: work orders finished",
+   12.2,
+   11,
+   10
+  ],
+  [
+   "CNC 3: right first time",
+   "100 % (67 of 67)",
+   "46 % (6 of 13)",
+   "33 % (3 of 9)"
+  ],
+  [
+   "CNC 3: rework programs, hours",
+   0.0,
+   11.6,
+   17.7
+  ],
+  [
+   "CNC 3: ready without a program, hours",
+   17.2,
+   5.3,
+   5.8
+  ],
+  [
+   "CNC 3: spindle cooling flow, l/min",
+   19.4,
+   12.2,
+   11.2
+  ],
+  [
+   "CNC 3: highest spindle head temperature, °C",
+   28.9,
+   31.9,
+   33.3
+  ],
+  [
+   "CNC 1: clamping fault, hours",
+   0.8,
+   3.3,
+   1.5
+  ],
+  [
+   "CNC 1: without a booked job, hours",
+   37.0,
+   35.3,
+   32.1
+  ]
+ ]
+}

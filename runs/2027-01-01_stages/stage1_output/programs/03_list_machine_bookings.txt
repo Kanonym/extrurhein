@@ -1,0 +1,189 @@
+==================== BAZ1
+Mon 05.10. 13:42 -----------------      ? min FA-204553 -        -        Abzugsrahmen      T07 still open | MESSR 
+Wed 07.10. 16:01 Wed 07.10. 20:23    262 min FA-204569 -        -        Kopfflansch       T07  | MESSR AN07.10.20:56 AB07.10.21:53
+Thu 08.10. 17:58 Fri 09.10. 10:48   1010 min FA-204617 26-108   GR-2131  Grundrahmen       T07  | MESSR AN09.10.11:10 AB09.10.12:28
+Mon 12.10. 07:42 Mon 12.10. 21:46    844 min FA-204664 26-109   GR-2142  Grundrahmen       T07  | MESSR AN12.10.17:52 AB12.10.18:50
+Mon 12.10. 17:29 Tue 13.10. 07:27    838 min FA-205257 -        -        Kopfflansch       T07  | MESSR AN13.10.07:42 AB13.10.08:27
+Tue 13.10. 07:30 Tue 13.10. 13:29    359 min FA-204598 26-107   AZ-2112  Abzugsrahmen      T07  | MESSR 
+Tue 13.10. 13:29 Tue 13.10. 20:11    402 min FA-204611 26-107   KF-2135  Kopfflansch       T07  | MESSR AN13.10.20:25 AB13.10.21:08
+Tue 13.10. 20:16 Wed 14.10. 09:11    775 min FA-204614 26-107   KF-2139  Kopfflansch       T07  | MESSR AN14.10.09:56 AB14.10.10:34
+Wed 14.10. 09:19 Wed 14.10. 16:33    434 min FA-204619 26-108   GR-2134  Grundrahmen       T07  | MESSR AN14.10.16:45 AB14.10.17:41
+Thu 15.10. 17:22 Fri 16.10. 07:18    836 min FA-204657 26-108   KF-2145  Kopfflansch       T07  | MESSR AN16.10.07:48 AB16.10.08:25
+Fri 16.10. 07:21 Fri 16.10. 14:21    420 min FA-204660 26-109   GR-2138  Grundrahmen       T07  | MESSR AN16.10.14:41 AB16.10.16:03
+Fri 16.10. 14:23 Fri 16.10. 21:50    447 min FA-204644 26-108   AZ-2113  Abzugsrahmen      T07  | MESSR 
+Tue 20.10. 15:05 Tue 20.10. 20:50    345 min FA-204656 26-108   KF-2141  Kopfflansch       T07  | MESSR AN20.10.21:24 AB20.10.21:58
+Tue 20.10. 20:56 Wed 21.10. 12:14    918 min FA-204688 26-109   AZ-2116  Abzugsrahmen      T07  | MESSR 
+Thu 22.10. 19:34 Fri 23.10. 11:05    931 min FA-204705 26-110   GR-2146  Grundrahmen       T07  | MESSR AN23.10.12:15 AB23.10.13:34
+Fri 23.10. 14:58 Mon 26.10. 06:48   3830 min FA-204710 26-110   GR-2149  Grundrahmen       T07  | MESSR AN26.10.08:36 AB26.10.09:33
+Mon 26.10. 06:52 Mon 26.10. 11:38    286 min FA-204700 26-109   KF-2148  Kopfflansch       T07  | MESSR AN26.10.12:07 AB26.10.12:49
+Mon 26.10. 11:39 Mon 26.10. 17:20    341 min FA-204704 26-109   KF-2149  Kopfflansch       T07  | MESSR AN26.10.18:31 AB26.10.21:40
+Mon 26.10. 17:24 Mon 26.10. 21:21    237 min FA-205344 -        -        Kopfflansch       T07  | MESSR AN26.10.21:53 AB27.10.06:27
+Tue 27.10. 06:57 Tue 27.10. 10:34    217 min FA-205350 -        -        Kopfflansch       T07  | MESSR AN27.10.11:14 AB27.10.11:52
+Wed 28.10. 13:31 Wed 28.10. 19:02    331 min FA-204750 26-111   GR-2152  Grundrahmen       T07  | MESSR AN28.10.19:49 AB28.10.21:42
+Wed 28.10. 19:02 Thu 29.10. 08:40    818 min FA-204746 26-110   KF-2152  Kopfflansch       T07  | MESSR AN29.10.09:11 AB29.10.09:54
+Thu 29.10. 08:46 Thu 29.10. 14:15    329 min FA-204732 26-110   AZ-2117  Abzugsrahmen      T07  | MESSR 
+Thu 29.10. 14:18 Thu 29.10. 19:42    324 min FA-204749 26-110   KF-2154  Kopfflansch       T07  | MESSR AN29.10.20:09 AB29.10.20:53
+Thu 29.10. 20:41 Fri 30.10. 12:15    934 min FA-204753 26-111   GR-2154  Grundrahmen       T07  | MESSR AN30.10.12:43 AB30.10.21:40
+Tue 03.11. 10:42 Tue 03.11. 18:41    479 min FA-204795 26-112   GR-2156  Grundrahmen       T07  | MESSR AN03.11.19:18 AB03.11.20:12
+Tue 03.11. 21:37 Wed 04.11. 11:14    817 min FA-204800 26-112   GR-2158  Grundrahmen       T07  | MESSR AN04.11.13:38 AB04.11.14:44
+Wed 04.11. 11:18 -----------------      ? min FA-204794 26-111   KF-2157  Kopfflansch       T07 still open | MESSR AN04.11.15:48 AB04.11.16:26
+Thu 05.11. 08:34 Thu 05.11. 13:30    296 min FA-204789 26-111   KF-2155  Kopfflansch       T07  | MESSR AN05.11.14:17 AB05.11.15:03
+Thu 05.11. 14:17 Thu 05.11. 21:42    445 min FA-204779 26-111   AZ-2120  Abzugsrahmen      T07  | MESSR 
+Fri 06.11. 08:53 Fri 06.11. 21:39    766 min FA-204844 26-113   GR-2163  Grundrahmen       T07  | MESSR AN06.11.18:03 AB06.11.21:52
+Mon 09.11. 16:57 Tue 10.11. 06:44    827 min FA-204838 26-112   KF-2160  Kopfflansch       T07  | MESSR AN10.11.07:03 AB10.11.07:48
+Tue 10.11. 06:47 Tue 10.11. 12:22    335 min FA-205434 -        -        Kopfflansch       T07  | MESSR AN10.11.13:34 AB10.11.14:09
+Tue 10.11. 12:24 Tue 10.11. 19:28    424 min FA-204823 26-112   AZ-2122  Abzugsrahmen      T07  | MESSR 
+Tue 10.11. 15:30 Tue 10.11. 21:48    378 min FA-205432 -        -        Werkzeugkopf      T09  | MESSR AN11.11.09:28 AB11.11.10:44 AN11.11.21:17 AB11.11.21:58 AN12.11.18:12 AB12.11.18:51
+Wed 11.11. 07:43 Wed 11.11. 14:39    416 min FA-204841 26-113   GR-2160  Grundrahmen       T07  | MESSR AN11.11.15:10 AB11.11.16:25
+Wed 11.11. 14:40 Wed 11.11. 20:04    324 min FA-204834 26-112   KF-2158  Kopfflansch       T07  | MESSR AN11.11.20:29 AB11.11.21:39
+Fri 13.11. 08:05 Fri 13.11. 21:56    831 min FA-205467 -        -        Kopfflansch       T07  | MESSR AN13.11.15:10 AB13.11.15:56
+Fri 13.11. 14:45 Fri 13.11. 21:43    418 min FA-204868 26-113   AZ-2125  Abzugsrahmen      T07  | MESSR 
+Tue 17.11. 18:06 Wed 18.11. 06:38    752 min FA-205480 -        -        Kopfflansch       T07  | MESSR AN18.11.08:11 AB18.11.08:37
+Wed 18.11. 07:00 Wed 18.11. 10:55    235 min FA-204879 26-113   KF-2163  Kopfflansch       T07  | MESSR AN18.11.12:01 AB18.11.12:54
+Wed 18.11. 14:31 Thu 19.11. 06:38    967 min FA-204886 26-114   GR-2164  Grundrahmen       T07  | MESSR AN19.11.07:13 AB19.11.08:22
+Thu 19.11. 06:38 Thu 19.11. 13:11    393 min FA-204882 26-113   KF-2167  Kopfflansch       T07  | MESSR AN19.11.13:40 AB19.11.14:35
+Thu 19.11. 13:11 Thu 19.11. 17:59    288 min FA-205496 -        -        Kopfflansch       T07  | MESSR AN19.11.18:28
+Thu 19.11. 18:00 Fri 20.11. 08:27    867 min FA-204890 26-114   GR-2166  Grundrahmen       T07  | MESSR AN20.11.08:52 AB20.11.09:49
+Fri 20.11. 08:30 -----------------      ? min FA-204912 26-114   AZ-2128  Abzugsrahmen      T07 still open | MESSR 
+==================== DZ2
+Mon 05.10. 18:05 Tue 06.10. 21:40   1655 min FA-205202 -        -        Zylinder          T08  | MESSR AN06.10.15:56 AB06.10.17:09
+                  Mon 05.10. 21:43      ? min FA-204491 -        -        Schnecke          T08 AB without AN | MESSR AN05.10.18:11 AB05.10.18:55
+Tue 06.10. 15:23 Wed 07.10. 20:37   1754 min FA-205208 -        -        Schnecke          T08  | MESSR AN07.10.21:56 AB08.10.06:44
+Wed 07.10. 20:38 Thu 08.10. 21:45   1507 min FA-204533 -        -        Zylinder          T08  | MESSR AN09.10.06:03 AB09.10.07:07
+Thu 08.10. 21:45 Mon 12.10. 07:18   4893 min FA-204534 -        -        Schnecke          T08  | MESSR AN12.10.07:51 AB12.10.08:55
+Mon 12.10. 07:21 Mon 12.10. 20:20    779 min FA-205240 -        -        Zylinder          T08  | MESSR AN12.10.20:50 AB12.10.21:47
+Mon 12.10. 20:20 Tue 13.10. 21:53   1533 min FA-205244 -        -        Zylinder          T08  | MESSR AN14.10.06:10 AB14.10.07:08
+Tue 13.10. 21:39 Thu 15.10. 10:51   2232 min FA-204576 26-107   ZY-2112  Zylinder          T08  | MESSR AN15.10.11:16 AB15.10.12:17
+Thu 15.10. 10:54 Fri 16.10. 14:40   1666 min FA-204579 26-107   SN-2121  Schnecke          T08  | MESSR AN16.10.16:06 AB16.10.16:52
+Fri 16.10. 14:46 Mon 19.10. 21:55   4749 min FA-205279 -        -        Schnecke          T08  | MESSR AN19.10.15:08 AB19.10.16:09
+Mon 19.10. 15:00 Tue 20.10. 14:59   1439 min FA-205288 -        -        Zylinder          T08  | MESSR AN20.10.15:45 AB20.10.21:45
+Tue 20.10. 14:59 Wed 21.10. 16:06   1507 min FA-205290 -        -        Schnecke          T08  | MESSR AN21.10.16:31 AB21.10.17:23
+Wed 21.10. 16:08 Thu 22.10. 21:55   1787 min FA-204622 26-108   ZY-2116  Zylinder          T08  | MESSR AN22.10.15:49 AB22.10.16:50
+Thu 22.10. 15:18 Fri 23.10. 11:15   1197 min FA-204624 26-108   SN-2125  Schnecke          T08  | MESSR AN23.10.11:25 AB23.10.12:14
+Fri 23.10. 11:21 Mon 26.10. 12:44   4403 min FA-205299 -        -        Schnecke          T08  | MESSR AN26.10.14:09 AB26.10.21:45
+Mon 26.10. 12:49 Tue 27.10. 21:56   1987 min FA-205306 -        -        Schnecke          T08  | MESSR AN27.10.16:54 AB27.10.17:56
+Tue 27.10. 16:41 Wed 28.10. 18:16   1535 min FA-205324 -        -        Schnecke          T08  | MESSR AN28.10.18:52 AB28.10.21:38
+Wed 28.10. 18:20 Fri 30.10. 07:29   2229 min FA-204668 26-109   ZY-2117  Zylinder          T08  | MESSR AN30.10.07:50 AB30.10.08:27
+Fri 30.10. 07:30 Mon 02.11. 12:01   4591 min FA-204670 26-109   SN-2129  Schnecke          T08  | MESSR AN02.11.12:16 AB02.11.13:11
+Mon 02.11. 12:03 Tue 03.11. 12:29   1466 min FA-205360 -        -        Zylinder          T08  | MESSR AN03.11.13:31 AB03.11.14:06
+Tue 03.11. 12:34 Wed 04.11. 12:00   1406 min FA-204712 26-110   ZY-2118  Zylinder          T08  | MESSR AN04.11.12:26 AB04.11.13:36
+Wed 04.11. 12:03 Thu 05.11. 12:05   1442 min FA-204714 26-110   SN-2132  Schnecke          T08  | MESSR AN05.11.12:26 AB05.11.13:07
+Thu 05.11. 12:10 Fri 06.11. 21:55   2025 min FA-205380 -        -        Schnecke          T08  | MESSR AN06.11.17:20 AB06.11.17:58
+Fri 06.11. 16:11 -----------------      ? min FA-205400 -        -        Schnecke          T08 still open | MESSR AN09.11.18:07 AB09.11.19:02
+Mon 09.11. 17:45 Tue 10.11. 18:04   1459 min FA-205401 -        -        Schnecke          T08  | MESSR AN10.11.18:52
+Tue 10.11. 18:04 Wed 11.11. 15:24   1280 min FA-204758 26-111   ZY-2120  Zylinder          T08  | MESSR AN11.11.16:25 AB11.11.17:21
+Wed 11.11. 15:26 Thu 12.11. 16:37   1511 min FA-204760 26-111   SN-2134  Schnecke          T08  | MESSR AN12.11.16:55 AB12.11.18:10
+Thu 12.11. 16:42 Mon 16.11. 07:23   5201 min FA-205459 -        -        Zylinder          T08  | MESSR AN16.11.08:00 AB16.11.08:43
+Mon 16.11. 07:27 Tue 17.11. 09:49   1582 min FA-204803 26-112   ZY-2123  Zylinder          T08  | MESSR AN17.11.10:08
+Tue 17.11. 09:50 Tue 17.11. 21:46    716 min FA-204806 26-112   SN-2135  Schnecke          T08  | MESSR AN17.11.21:57 AB18.11.06:57
+Tue 17.11. 21:40 Thu 19.11. 06:05   1945 min FA-204848 26-113   ZY-2124  Zylinder          T08  | MESSR AN19.11.06:15 AB19.11.07:05
+Thu 19.11. 06:11 Fri 20.11. 07:12   1501 min FA-205487 -        -        Zylinder          T08  | MESSR AN20.11.07:57 AB20.11.08:47
+Fri 20.11. 07:12 -----------------      ? min FA-204851 26-113   SN-2139  Schnecke          T08 still open | MESSR 
+==================== BAZ3
+                  Mon 05.10. 08:46      ? min FA-204494 -        -        Werkzeugkopf      T09 AB without AN | MESSR AN05.10.13:18 AB05.10.14:24
+Mon 05.10. 08:46 Mon 05.10. 15:36    410 min FA-205211 -        -        Werkzeugkopf      T09  | MESSR AN05.10.19:58 AB05.10.21:12
+Mon 05.10. 19:21 Tue 06.10. 08:43    802 min FA-205212 -        -        Werkzeugkopf      T09  | MESSR AN06.10.13:13 AB06.10.21:51
+Tue 06.10. 09:22 Tue 06.10. 21:45    743 min FA-205215 -        -        Werkzeugkopf      T09  | MESSR AN06.10.19:47 AB06.10.20:54
+Tue 06.10. 15:23 Tue 06.10. 21:44    381 min FA-205218 -        -        Werkzeugkopf      T09  | MESSR AN07.10.09:01 AB07.10.09:55
+Tue 06.10. 20:42 Wed 07.10. 09:09    747 min FA-204499 -        -        Dornhalter        T09  | MESSR AN07.10.13:35 AB07.10.14:20
+Wed 07.10. 09:14 Wed 07.10. 21:44    750 min FA-205222 -        -        Dornhalter        T09  | MESSR AN07.10.18:46 AB07.10.20:00
+Wed 07.10. 14:14 Wed 07.10. 21:42    448 min FA-205224 -        -        Werkzeugkopf      T09  | MESSR AN08.10.08:28 AB08.10.09:40
+Wed 07.10. 19:58 Thu 08.10. 09:33    815 min FA-205228 -        -        Werkzeugkopf      T09  | MESSR AN08.10.14:12 AB08.10.14:57
+Thu 08.10. 09:36 Thu 08.10. 13:53    257 min FA-205230 -        -        Dornhalter        T09  | MESSR AN08.10.18:21 AB08.10.21:48
+Thu 08.10. 13:56 Thu 08.10. 21:51    475 min FA-204537 -        -        Werkzeugkopf      T09  | MESSR AN09.10.07:08 AB09.10.08:13
+Thu 08.10. 19:01 Fri 09.10. 07:38    757 min FA-204540 -        -        Dornhalter        T09  | MESSR AN09.10.12:32 AB09.10.21:42
+Fri 09.10. 07:39 Fri 09.10. 13:13    334 min FA-205235 -        -        Werkzeugkopf      T09  | MESSR AN09.10.17:49 AB09.10.19:02
+Fri 09.10. 13:13 Fri 09.10. 17:36    263 min FA-205237 -        -        Dornhalter        T09  | MESSR AN12.10.06:06 AB12.10.07:12
+Fri 09.10. 21:41 Mon 12.10. 11:17   3696 min FA-205248 -        -        Dornhalter        T09  | MESSR AN12.10.15:41 AB12.10.16:40
+Mon 12.10. 11:21 Mon 12.10. 21:45    624 min FA-205252 -        -        Dornhalter        T09  | MESSR AN12.10.21:47 AB13.10.06:42
+Tue 13.10. 08:37 Tue 13.10. 21:42    785 min FA-205261 -        -        Werkzeugkopf      T09  | MESSR AN13.10.18:54 AB13.10.21:51
+Tue 13.10. 15:39 Tue 13.10. 20:09    270 min FA-204585 26-107   DH-3342  Dornhalter        T09  | MESSR AN14.10.08:24 AB14.10.09:52
+Tue 13.10. 20:14 Wed 14.10. 08:52    758 min FA-204545 -        -        Dornhalter        T09  | MESSR AN14.10.13:24 AB14.10.21:54
+Wed 14.10. 08:54 Wed 14.10. 13:29    275 min FA-204582 26-107   WK-4476  Werkzeugkopf      T09  | MESSR AN14.10.18:00 AB14.10.21:45
+Wed 14.10. 13:34 Wed 14.10. 21:45    491 min FA-205265 -        -        Dornhalter        T09  | MESSR AN15.10.06:54 AB15.10.08:01
+Thu 15.10. 10:57 Thu 15.10. 21:41    644 min FA-205272 -        -        Dornhalter        T09  | MESSR AN15.10.18:56 AB15.10.20:11
+Thu 15.10. 14:51 Thu 15.10. 21:48    417 min FA-205275 -        -        Dornhalter        T09  | MESSR AN16.10.06:47 AB16.10.07:42
+Thu 15.10. 20:03 Fri 16.10. 07:57    714 min FA-205282 -        -        Dornhalter        T09  | MESSR AN16.10.12:13 AB16.10.12:59
+Fri 16.10. 08:42 Fri 16.10. 13:13    271 min FA-204590 26-107   DH-3346  Dornhalter        T09  | MESSR AN16.10.17:49 AB16.10.21:54
+Fri 16.10. 13:17 Fri 16.10. 21:50    513 min FA-205284 -        -        Werkzeugkopf      T09  | MESSR AN19.10.07:13 AB19.10.08:02
+Mon 19.10. 21:55 Tue 20.10. 09:55    720 min FA-205297 -        -        Dornhalter        T09  | MESSR AN20.10.14:30 AB20.10.15:45
+Tue 20.10. 14:02 -----------------      ? min FA-205303 -        -        Werkzeugkopf      T09 still open | MESSR AN21.10.09:32 AB21.10.10:34
+Tue 20.10. 21:15 Wed 21.10. 08:47    692 min FA-204630 26-108   DH-3347  Dornhalter        T09  | MESSR AN21.10.13:17 AB21.10.21:49
+Wed 21.10. 08:50 Wed 21.10. 13:40    290 min FA-205309 -        -        Dornhalter        T09  | MESSR AN21.10.18:15 AB21.10.21:52
+Wed 21.10. 13:44 Wed 21.10. 21:42    478 min FA-204633 26-108   DH-3350  Dornhalter        T09  | MESSR AN21.10.20:58 AB22.10.06:02
+Wed 21.10. 16:45 Thu 22.10. 07:02    857 min FA-205312 -        -        Werkzeugkopf      T09  | MESSR AN22.10.11:37 AB22.10.13:01
+Thu 22.10. 07:05 Thu 22.10. 11:19    254 min FA-205318 -        -        Dornhalter        T09  | MESSR AN22.10.16:52 AB22.10.18:02
+Thu 22.10. 11:19 Thu 22.10. 21:51    632 min FA-205320 -        -        Dornhalter        T09  | MESSR AN22.10.20:43 AB22.10.21:49
+Thu 22.10. 17:08 Thu 22.10. 21:39    271 min FA-205327 -        -        Werkzeugkopf      T09  | MESSR AN23.10.08:50 AB23.10.10:23
+Thu 22.10. 20:36 Fri 23.10. 11:03    867 min FA-204629 26-108   WK-4478  Werkzeugkopf      T09  | MESSR AN23.10.15:14 AB23.10.21:53
+Fri 23.10. 11:04 Fri 23.10. 14:10    186 min FA-205329 -        -        Dornhalter        T09  | MESSR AN23.10.18:30 AB23.10.19:18
+Fri 23.10. 14:11 Fri 23.10. 21:44    453 min FA-205333 -        -        Dornhalter        T09  | MESSR AN26.10.07:11 AB26.10.08:32
+Fri 23.10. 20:54 Mon 26.10. 08:19   3565 min FA-205336 -        -        Dornhalter        T09  | MESSR AN26.10.12:51 AB26.10.21:38
+Mon 26.10. 08:24 Mon 26.10. 13:12    288 min FA-204676 26-109   DH-3353  Dornhalter        T09  | MESSR AN26.10.17:31 AB26.10.18:28
+Mon 26.10. 13:12 Mon 26.10. 21:47    515 min FA-205338 -        -        Werkzeugkopf      T09  | MESSR AN27.10.07:26 AB27.10.08:47
+Mon 26.10. 18:58 Tue 27.10. 06:52    714 min FA-205341 -        -        Dornhalter        T09  | MESSR AN27.10.11:55 AB27.10.12:56
+Tue 27.10. 06:55 Tue 27.10. 12:55    360 min FA-205347 -        -        Werkzeugkopf      T09  | MESSR AN27.10.17:58 AB27.10.18:57
+Tue 27.10. 18:56 Wed 28.10. 07:44    768 min FA-205353 -        -        Dornhalter        T09  | MESSR AN28.10.12:04 AB28.10.13:07
+Wed 28.10. 07:44 Wed 28.10. 12:09    265 min FA-204680 26-109   DH-3354  Dornhalter        T09  | MESSR AN28.10.16:30 AB28.10.21:46
+Wed 28.10. 12:11 Wed 28.10. 16:09    238 min FA-205358 -        -        Dornhalter        T09  | MESSR AN28.10.20:46
+Wed 28.10. 16:15 Wed 28.10. 21:08    293 min FA-204672 26-109   WK-4481  Werkzeugkopf      T09  | MESSR AN29.10.09:57 AB29.10.11:05
+Thu 29.10. 16:12 Thu 29.10. 21:53    341 min FA-205362 -        -        Dornhalter        T09  | MESSR AN30.10.08:27 AB30.10.09:34
+Thu 29.10. 20:07 Fri 30.10. 09:06    779 min FA-205366 -        -        Werkzeugkopf      T09  | MESSR AN30.10.14:01 AB30.10.15:15
+Fri 30.10. 09:12 Fri 30.10. 21:38    746 min FA-205372 -        -        Werkzeugkopf      T09  | MESSR AN30.10.19:04 AB30.10.20:34
+Fri 30.10. 14:00 Fri 30.10. 21:43    463 min FA-205376 -        -        Werkzeugkopf      T09  | MESSR AN02.11.08:45 AB02.11.10:01
+Fri 30.10. 20:23 Mon 02.11. 08:28   3605 min FA-205379 -        -        Dornhalter        T09  | MESSR AN02.11.13:16 AB02.11.21:43
+Mon 02.11. 10:17 -----------------      ? min FA-205385 -        -        Werkzeugkopf      T09 still open | MESSR AN02.11.19:02 AB02.11.21:43
+Mon 02.11. 14:56 Mon 02.11. 21:54    418 min FA-204720 26-110   DH-3358  Dornhalter        T09  | MESSR AN03.11.07:55 AB03.11.09:09
+Mon 02.11. 19:49 Tue 03.11. 08:14    745 min FA-205386 -        -        Dornhalter        T09  | MESSR AN03.11.12:29 AB03.11.13:26
+Tue 03.11. 08:17 Tue 03.11. 13:20    303 min FA-205390 -        -        Werkzeugkopf      T09  | MESSR AN03.11.17:42 AB03.11.21:42
+Tue 03.11. 13:22 -----------------      ? min FA-205392 -        -        Dornhalter        T09 still open | MESSR AN04.11.06:23 AB04.11.07:33
+Tue 03.11. 17:56 Wed 04.11. 07:01    785 min FA-204719 26-110   WK-4484  Werkzeugkopf      T09  | MESSR AN04.11.11:16 AB04.11.12:21
+Wed 04.11. 07:02 Wed 04.11. 11:47    285 min FA-205395 -        -        Werkzeugkopf      T09  | MESSR AN04.11.16:28 AB04.11.17:35
+Wed 04.11. 13:28 Wed 04.11. 17:40    252 min FA-205406 -        -        Dornhalter        T09  | MESSR AN05.11.06:26 AB05.11.07:40
+Wed 04.11. 20:03 Thu 05.11. 07:56    713 min FA-205409 -        -        Dornhalter        T09  | MESSR AN05.11.13:10 AB05.11.14:14
+Thu 05.11. 07:56 Thu 05.11. 12:50    294 min FA-204725 26-110   DH-3361  Dornhalter        T09  | MESSR AN05.11.17:26 AB05.11.18:24
+Thu 05.11. 14:59 Thu 05.11. 21:49    410 min FA-205411 -        -        Dornhalter        T09  | MESSR AN06.11.08:07 AB06.11.09:17
+Thu 05.11. 19:49 -----------------      ? min FA-205414 -        -        Dornhalter        T09 still open | MESSR AN06.11.11:46 AB06.11.12:41
+Fri 06.11. 07:24 Fri 06.11. 11:50    266 min FA-205417 -        -        Dornhalter        T09  | MESSR AN06.11.16:06 AB06.11.17:15
+Fri 06.11. 11:56 Fri 06.11. 16:14    258 min FA-205421 -        -        Dornhalter        T09  | MESSR AN06.11.20:44 AB06.11.21:53
+Fri 06.11. 16:18 Fri 06.11. 21:55    337 min FA-205424 -        -        Werkzeugkopf      T09  | MESSR AN09.11.10:32 AB09.11.11:22
+Fri 06.11. 21:52 Mon 09.11. 11:40   3708 min FA-205426 -        -        Werkzeugkopf      T09  | MESSR AN09.11.16:00 AB09.11.21:38 AN10.11.12:43 AB10.11.13:33
+Mon 09.11. 11:46 Mon 09.11. 16:30    284 min FA-204765 26-111   DH-3365  Dornhalter        T09  | MESSR AN09.11.21:05 AB10.11.06:09
+Mon 09.11. 16:34 Tue 10.11. 06:05    811 min FA-204769 26-111   DH-3367  Dornhalter        T09  | MESSR AN10.11.10:20 AB10.11.11:39 AN10.11.20:25 AB10.11.21:25
+Tue 10.11. 06:10 Tue 10.11. 08:13    123 min FA-205426 -        -        Werkzeugkopf      T09  | MESSR AN09.11.16:00 AB09.11.21:38 AN10.11.12:43 AB10.11.13:33
+Tue 10.11. 08:14 Tue 10.11. 13:41    327 min FA-205428 -        -        Dornhalter        T09  | MESSR AN10.11.18:10 AB10.11.18:49
+Tue 10.11. 13:44 Tue 10.11. 21:49    485 min FA-204769 26-111   DH-3367  Dornhalter        T09  | MESSR AN10.11.10:20 AB10.11.11:39 AN10.11.20:25 AB10.11.21:25
+Tue 10.11. 20:57 Wed 11.11. 08:53    716 min FA-205439 -        -        Dornhalter        T09  | MESSR AN11.11.13:17 AB11.11.14:19
+Wed 11.11. 08:57 Wed 11.11. 13:49    292 min FA-205441 -        -        Dornhalter        T09  | MESSR AN11.11.18:20 AB11.11.19:22
+Wed 11.11. 13:55 Wed 11.11. 16:25    150 min FA-205432 -        -        Werkzeugkopf      T09  | MESSR AN11.11.09:28 AB11.11.10:44 AN11.11.21:17 AB11.11.21:58 AN12.11.18:12 AB12.11.18:51
+Wed 11.11. 16:27 Wed 11.11. 21:02    275 min FA-205443 -        -        Dornhalter        T09  | MESSR AN12.11.09:17 AB12.11.10:21
+Wed 11.11. 21:07 Thu 12.11. 11:02    835 min FA-204762 26-111   WK-4486  Werkzeugkopf      T09  | MESSR AN12.11.15:17 AB12.11.16:05 AN13.11.08:54 AB13.11.09:53 AN16.11.06:14 AB16.11.06:51
+Thu 12.11. 11:03 -----------------      ? min FA-205432 -        -        Werkzeugkopf      T09 still open | MESSR AN11.11.09:28 AB11.11.10:44 AN11.11.21:17 AB11.11.21:58 AN12.11.18:12 AB12.11.18:51
+Thu 12.11. 13:26 Thu 12.11. 21:49    503 min FA-205447 -        -        Werkzeugkopf      T09  | MESSR AN13.11.06:05 AB13.11.07:34 AN13.11.14:06 AB13.11.15:05
+Thu 12.11. 17:41 Thu 12.11. 21:42    241 min FA-204762 26-111   WK-4486  Werkzeugkopf      T09  | MESSR AN12.11.15:17 AB12.11.16:05 AN13.11.08:54 AB13.11.09:53 AN16.11.06:14 AB16.11.06:51
+Thu 12.11. 20:24 Fri 13.11. 08:05    701 min FA-205451 -        -        Werkzeugkopf      T09  | MESSR AN13.11.12:43 AB13.11.13:49
+Fri 13.11. 08:08 Fri 13.11. 09:51    103 min FA-205447 -        -        Werkzeugkopf      T09  | MESSR AN13.11.06:05 AB13.11.07:34 AN13.11.14:06 AB13.11.15:05
+Fri 13.11. 09:56 -----------------      ? min FA-205454 -        -        Werkzeugkopf      T09 AN without AB, then AN again | MESSR AN13.11.19:24 AB13.11.20:53 AN16.11.11:58 AB16.11.12:47
+Fri 13.11. 14:54 Fri 13.11. 17:50    176 min FA-204762 26-111   WK-4486  Werkzeugkopf      T09  | MESSR AN12.11.15:17 AB12.11.16:05 AN13.11.08:54 AB13.11.09:53 AN16.11.06:14 AB16.11.06:51
+Fri 13.11. 17:51 Fri 13.11. 21:46    235 min FA-205457 -        -        Dornhalter        T09  | MESSR AN16.11.09:38 AB16.11.10:30 AN17.11.07:36 AB17.11.08:31
+Fri 13.11. 21:23 Fri 13.11. 21:56     33 min FA-205454 -        -        Werkzeugkopf      T09  | MESSR AN13.11.19:24 AB13.11.20:53 AN16.11.11:58 AB16.11.12:47
+                  Mon 16.11. 07:35      ? min FA-205454 -        -        Werkzeugkopf      T09 AB without AN | MESSR AN13.11.19:24 AB13.11.20:53 AN16.11.11:58 AB16.11.12:47
+Mon 16.11. 07:35 Mon 16.11. 21:54    859 min FA-205463 -        -        Werkzeugkopf      T09  | MESSR AN16.11.21:16 AB17.11.06:23 AN17.11.14:14 AB17.11.21:48
+Mon 16.11. 17:04 Mon 16.11. 19:03    119 min FA-205457 -        -        Dornhalter        T09  | MESSR AN16.11.09:38 AB16.11.10:30 AN17.11.07:36 AB17.11.08:31
+Mon 16.11. 19:04 Tue 17.11. 07:17    733 min FA-205465 -        -        Dornhalter        T09  | MESSR AN17.11.11:46 AB17.11.12:41
+Tue 17.11. 07:19 Tue 17.11. 09:51    152 min FA-205463 -        -        Werkzeugkopf      T09  | MESSR AN16.11.21:16 AB17.11.06:23 AN17.11.14:14 AB17.11.21:48
+Tue 17.11. 09:52 Tue 17.11. 15:27    335 min FA-205470 -        -        Werkzeugkopf      T09  | MESSR AN17.11.19:36 AB17.11.21:38 AN18.11.13:00 AB18.11.13:57
+Tue 17.11. 15:27 Tue 17.11. 21:53    386 min FA-205475 -        -        Werkzeugkopf      T09  | MESSR AN18.11.06:58 AB18.11.08:06 AN18.11.14:56 AB18.11.15:40
+Tue 17.11. 18:12 Wed 18.11. 06:19    727 min FA-205476 -        -        Dornhalter        T09  | MESSR AN18.11.10:39 AB18.11.11:55
+Wed 18.11. 06:23 Wed 18.11. 08:21    118 min FA-205470 -        -        Werkzeugkopf      T09  | MESSR AN17.11.19:36 AB17.11.21:38 AN18.11.13:00 AB18.11.13:57
+Wed 18.11. 08:22 Wed 18.11. 10:46    144 min FA-205475 -        -        Werkzeugkopf      T09  | MESSR AN18.11.06:58 AB18.11.08:06 AN18.11.14:56 AB18.11.15:40
+Wed 18.11. 10:48 Wed 18.11. 14:27    219 min FA-205482 -        -        Dornhalter        T09  | MESSR AN18.11.19:04 AB18.11.21:49 AN19.11.14:41 AB19.11.15:32
+Wed 18.11. 14:48 Wed 18.11. 21:55    427 min FA-205489 -        -        Werkzeugkopf      T09  | MESSR AN19.11.08:27 AB19.11.09:21 AN19.11.17:04 AB19.11.18:04 AN20.11.09:52 AB20.11.10:31
+Wed 18.11. 19:57 Thu 19.11. 08:10    733 min FA-204812 26-112   DH-3368  Dornhalter        T09  | MESSR AN19.11.12:21 AB19.11.13:28
+Thu 19.11. 08:10 Thu 19.11. 10:00    110 min FA-205482 -        -        Dornhalter        T09  | MESSR AN18.11.19:04 AB18.11.21:49 AN19.11.14:41 AB19.11.15:32
+Thu 19.11. 10:00 Thu 19.11. 12:49    169 min FA-205489 -        -        Werkzeugkopf      T09  | MESSR AN19.11.08:27 AB19.11.09:21 AN19.11.17:04 AB19.11.18:04 AN20.11.09:52 AB20.11.10:31
+Thu 19.11. 12:55 Thu 19.11. 21:44    529 min FA-204808 26-112   WK-4488  Werkzeugkopf      T09  | MESSR AN20.11.06:39 AB20.11.07:53
+Thu 19.11. 18:27 Thu 19.11. 21:46    199 min FA-205489 -        -        Werkzeugkopf      T09  | MESSR AN19.11.08:27 AB19.11.09:21 AN19.11.17:04 AB19.11.18:04 AN20.11.09:52 AB20.11.10:31
+Thu 19.11. 20:46 Fri 20.11. 08:47    721 min FA-204814 26-112   DH-3370  Dornhalter        T09  | MESSR AN20.11.13:03
+Fri 20.11. 08:47 Fri 20.11. 10:58    131 min FA-204808 26-112   WK-4488  Werkzeugkopf      T09  | MESSR AN20.11.06:39 AB20.11.07:53
+Fri 20.11. 11:02 -----------------      ? min FA-205492 -        -        Werkzeugkopf      T09 still open | MESSR 

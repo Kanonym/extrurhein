@@ -1,0 +1,290 @@
+32978 rows 2026-10-05 06:07:00 2026-11-20 15:06:00
+states Counter({'2': 26298, '1': 6550, '9': 130})
+empty values 0
+programs 105 examples ['WK4470_OP20', '', 'WK4569_OP20', 'WK4572_OP20', 'WK4574_OP20', 'WK4575_OP20', 'DH3336_OP20', 'DH3435_OP20', 'WK4577_OP20', 'WK4581_OP20', 'DH3439_OP20', 'WK4472_OP20']
+Mon 05.10. first 06:07 last 22:06 rows 960 ST1 257 ST2 703 ST9 0 other 0 gaps []
+Tue 06.10. first 06:07 last 22:06 rows 960 ST1 75 ST2 885 ST9 0 other 0 gaps []
+Wed 07.10. first 06:07 last 22:06 rows 960 ST1 59 ST2 901 ST9 0 other 0 gaps []
+Thu 08.10. first 06:07 last 22:06 rows 960 ST1 72 ST2 888 ST9 0 other 0 gaps []
+Fri 09.10. first 06:07 last 22:06 rows 960 ST1 292 ST2 668 ST9 0 other 0 gaps []
+Mon 12.10. first 06:07 last 22:06 rows 960 ST1 334 ST2 626 ST9 0 other 0 gaps []
+Tue 13.10. first 06:07 last 22:06 rows 960 ST1 262 ST2 698 ST9 0 other 0 gaps []
+Wed 14.10. first 06:07 last 22:06 rows 960 ST1 269 ST2 691 ST9 0 other 0 gaps []
+Thu 15.10. first 06:07 last 22:06 rows 960 ST1 418 ST2 542 ST9 0 other 0 gaps []
+Fri 16.10. first 06:07 last 22:06 rows 960 ST1 275 ST2 685 ST9 0 other 0 gaps []
+Mon 19.10. first 06:07 last 22:06 rows 960 ST1 953 ST2 7 ST9 0 other 0 gaps []
+Tue 20.10. first 06:07 last 22:06 rows 960 ST1 288 ST2 672 ST9 0 other 0 gaps []
+Wed 21.10. first 06:07 last 22:06 rows 960 ST1 56 ST2 904 ST9 0 other 0 gaps []
+Thu 22.10. first 06:07 last 22:06 rows 960 ST1 127 ST2 833 ST9 0 other 0 gaps []
+Fri 23.10. first 06:07 last 22:06 rows 960 ST1 190 ST2 770 ST9 0 other 0 gaps []
+Mon 26.10. first 07:07 last 23:06 rows 960 ST1 51 ST2 909 ST9 0 other 0 gaps []
+Tue 27.10. first 07:07 last 23:06 rows 960 ST1 400 ST2 560 ST9 0 other 0 gaps []
+Wed 28.10. first 07:07 last 23:06 rows 960 ST1 142 ST2 818 ST9 0 other 0 gaps []
+Thu 29.10. first 07:07 last 23:06 rows 960 ST1 495 ST2 335 ST9 130 other 0 gaps []
+Fri 30.10. first 07:07 last 23:06 rows 960 ST1 47 ST2 913 ST9 0 other 0 gaps []
+Mon 02.11. first 07:07 last 23:06 rows 960 ST1 157 ST2 803 ST9 0 other 0 gaps []
+Tue 03.11. first 07:07 last 23:06 rows 960 ST1 66 ST2 894 ST9 0 other 0 gaps []
+Wed 04.11. first 07:07 last 23:06 rows 960 ST1 298 ST2 662 ST9 0 other 0 gaps []
+Thu 05.11. first 07:07 last 23:06 rows 818 ST1 184 ST2 634 ST9 0 other 0 gaps [('10:18', '12:41', 143)]
+Fri 06.11. first 07:07 last 23:06 rows 960 ST1 72 ST2 888 ST9 0 other 0 gaps []
+Mon 09.11. first 07:07 last 23:06 rows 960 ST1 62 ST2 898 ST9 0 other 0 gaps []
+Tue 10.11. first 07:07 last 23:06 rows 960 ST1 67 ST2 893 ST9 0 other 0 gaps []
+Wed 11.11. first 07:07 last 23:06 rows 960 ST1 66 ST2 894 ST9 0 other 0 gaps []
+Thu 12.11. first 07:07 last 23:06 rows 960 ST1 80 ST2 880 ST9 0 other 0 gaps []
+Fri 13.11. first 07:07 last 23:06 rows 960 ST1 88 ST2 872 ST9 0 other 0 gaps []
+Mon 16.11. first 07:07 last 23:06 rows 960 ST1 47 ST2 913 ST9 0 other 0 gaps []
+Tue 17.11. first 07:07 last 23:06 rows 960 ST1 73 ST2 887 ST9 0 other 0 gaps []
+Wed 18.11. first 07:07 last 23:06 rows 960 ST1 112 ST2 848 ST9 0 other 0 gaps []
+Thu 19.11. first 07:07 last 23:06 rows 960 ST1 80 ST2 880 ST9 0 other 0 gaps []
+Fri 20.11. first 07:07 last 15:06 rows 480 ST1 36 ST2 444 ST9 0 other 0 gaps []
+
+runs
+WK4470_OP20    ST2 Mon 05.10. 06:07 -> 08:38  152 min  flow 21.1  head 20.7..26.6
+               ST1 Mon 05.10. 08:39 -> 08:52   14 min  flow 21.1  head 25.5..26.4
+WK4569_OP20    ST2 Mon 05.10. 08:53 -> 15:21  389 min  flow 21.1  head 25.2..28.0
+               ST1 Mon 05.10. 15:22 -> 19:24  243 min  flow 21.1  head 21.3..27.2
+WK4572_OP20    ST2 Mon 05.10. 19:25 -> 22:06  162 min  flow 21.1  head 21.5..27.6
+WK4572_OP20    ST2 Tue 06.10. 06:07 -> 08:37  151 min  flow 21.5  head 20.8..26.4
+               ST1 Tue 06.10. 08:38 -> 09:23   46 min  flow 21.5  head 23.4..26.3
+WK4574_OP20    ST2 Tue 06.10. 09:24 -> 15:16  353 min  flow 21.5  head 23.4..27.7
+               ST1 Tue 06.10. 15:17 -> 15:27   11 min  flow 21.7  head 26.1..27.0
+WK4575_OP20    ST2 Tue 06.10. 15:28 -> 20:27  300 min  flow 21.5  head 25.6..27.9
+               ST1 Tue 06.10. 20:28 -> 20:45   18 min  flow 21.5  head 25.8..27.2
+DH3336_OP20    ST2 Tue 06.10. 20:46 -> 22:06   81 min  flow 21.6  head 25.4..26.5
+DH3336_OP20    ST2 Wed 07.10. 06:07 -> 08:52  166 min  flow 21.2  head 20.8..26.0
+               ST1 Wed 07.10. 08:53 -> 09:15   23 min  flow 21.2  head 24.4..25.8
+DH3435_OP20    ST2 Wed 07.10. 09:16 -> 14:02  287 min  flow 21.2  head 24.2..26.9
+               ST1 Wed 07.10. 14:03 -> 14:19   17 min  flow 21.2  head 25.2..26.5
+WK4577_OP20    ST2 Wed 07.10. 14:20 -> 19:40  321 min  flow 21.2  head 25.0..27.9
+               ST1 Wed 07.10. 19:41 -> 19:59   19 min  flow 21.2  head 25.8..27.3
+WK4581_OP20    ST2 Wed 07.10. 20:00 -> 22:06  127 min  flow 21.2  head 25.5..27.5
+WK4581_OP20    ST2 Thu 08.10. 06:07 -> 09:12  186 min  flow 20.8  head 21.1..27.3
+               ST1 Thu 08.10. 09:13 -> 09:39   27 min  flow 20.7  head 25.1..27.1
+DH3439_OP20    ST2 Thu 08.10. 09:40 -> 13:39  240 min  flow 20.8  head 25.0..27.3
+               ST1 Thu 08.10. 13:40 -> 13:59   20 min  flow 20.8  head 25.4..26.8
+WK4472_OP20    ST2 Thu 08.10. 14:00 -> 18:38  279 min  flow 20.8  head 25.2..28.3
+               ST1 Thu 08.10. 18:39 -> 19:03   25 min  flow 20.8  head 25.8..27.7
+DH3337_OP20    ST2 Thu 08.10. 19:04 -> 22:06  183 min  flow 20.8  head 25.5..27.5
+DH3337_OP20    ST2 Fri 09.10. 06:07 -> 07:18   72 min  flow 21.5  head 21.7..25.2
+               ST1 Fri 09.10. 07:19 -> 07:44   26 min  flow 21.5  head 23.9..25.3
+WK4583_OP20    ST2 Fri 09.10. 07:45 -> 13:08  324 min  flow 21.5  head 23.9..28.4
+               ST1 Fri 09.10. 13:09 -> 13:19   11 min  flow 21.5  head 27.0..27.8
+DH3441_OP20    ST2 Fri 09.10. 13:20 -> 17:29  250 min  flow 21.5  head 26.4..27.8
+               ST1 Fri 09.10. 17:30 -> 21:44  255 min  flow 21.5  head 22.0..27.3
+DH3445_OP20    ST2 Fri 09.10. 21:45 -> 22:06   22 min  flow 21.6  head 22.1..23.1
+DH3445_OP20    ST2 Mon 12.10. 06:07 -> 11:04  298 min  flow 20.8  head 20.5..26.7
+               ST1 Mon 12.10. 11:05 -> 11:23   19 min  flow 20.8  head 24.8..26.2
+DH3449_OP20    ST2 Mon 12.10. 11:24 -> 16:51  328 min  flow 20.8  head 24.5..27.0
+               ST1 Mon 12.10. 16:52 -> 22:06  315 min  flow 20.8  head 20.9..26.4
+               ST1 Tue 13.10. 06:07 -> 08:37  151 min  flow 20.7  head 20.9..21.2
+WK4586_OP20    ST2 Tue 13.10. 08:38 -> 14:12  335 min  flow 20.7  head 21.2..28.2
+               ST1 Tue 13.10. 14:13 -> 15:44   92 min  flow 20.6  head 22.9..27.6
+DH3342_OP20    ST2 Tue 13.10. 15:45 -> 19:56  252 min  flow 20.7  head 22.9..27.4
+               ST1 Tue 13.10. 19:57 -> 20:15   19 min  flow 20.6  head 25.7..27.0
+DH3338_OP20    ST2 Tue 13.10. 20:16 -> 22:06  111 min  flow 20.7  head 25.4..27.3
+DH3338_OP20    ST2 Wed 14.10. 06:07 -> 08:42  156 min  flow 20.9  head 20.8..25.9
+               ST1 Wed 14.10. 08:43 -> 08:58   16 min  flow 20.8  head 24.7..25.7
+WK4476_OP20    ST2 Wed 14.10. 08:59 -> 13:15  257 min  flow 20.9  head 24.6..27.7
+               ST1 Wed 14.10. 13:16 -> 13:35   20 min  flow 20.8  head 25.6..27.2
+DH3450_OP20    ST2 Wed 14.10. 13:36 -> 18:13  278 min  flow 20.9  head 25.2..27.2
+               ST1 Wed 14.10. 18:14 -> 22:06  233 min  flow 20.9  head 21.3..26.6
+               ST1 Thu 15.10. 06:07 -> 11:03  297 min  flow 21.4  head 20.7..21.2
+DH3453_OP20    ST2 Thu 15.10. 11:04 -> 14:36  213 min  flow 21.4  head 21.0..26.7
+               ST1 Thu 15.10. 14:37 -> 14:51   15 min  flow 21.4  head 25.4..26.5
+DH3454_OP20    ST2 Thu 15.10. 14:52 -> 18:22  211 min  flow 21.5  head 25.1..27.1
+               ST1 Thu 15.10. 18:23 -> 20:08  106 min  flow 21.4  head 22.4..26.7
+DH3455_OP20    ST2 Thu 15.10. 20:09 -> 22:06  118 min  flow 21.4  head 22.4..26.5
+DH3455_OP20    ST2 Fri 16.10. 06:07 -> 07:51  105 min  flow 20.9  head 21.4..25.9
+               ST1 Fri 16.10. 07:52 -> 08:48   57 min  flow 20.9  head 23.2..25.8
+DH3346_OP20    ST2 Fri 16.10. 08:49 -> 12:54  246 min  flow 20.9  head 23.2..27.4
+               ST1 Fri 16.10. 12:55 -> 13:19   25 min  flow 20.8  head 25.3..27.0
+WK4589_OP20    ST2 Fri 16.10. 13:20 -> 18:53  334 min  flow 20.9  head 25.2..28.5
+               ST1 Fri 16.10. 18:54 -> 22:06  193 min  flow 20.9  head 22.1..27.8
+               ST1 Mon 19.10. 06:07 -> 21:59  953 min  flow 20.1  head 20.6..21.6
+DH3458_OP20    ST2 Mon 19.10. 22:00 -> 22:06    7 min  flow 20.1  head 21.6..21.8
+DH3458_OP20    ST2 Tue 20.10. 06:07 -> 09:38  212 min  flow 20.5  head 20.7..26.5
+               ST1 Tue 20.10. 09:39 -> 14:08  270 min  flow 20.5  head 20.9..26.2
+WK4592_OP20    ST2 Tue 20.10. 14:09 -> 21:03  415 min  flow 20.5  head 21.1..28.1
+               ST1 Tue 20.10. 21:04 -> 21:21   18 min  flow 20.6  head 26.0..27.4
+DH3347_OP20    ST2 Tue 20.10. 21:22 -> 22:06   45 min  flow 20.6  head 25.7..26.4
+DH3347_OP20    ST2 Wed 21.10. 06:07 -> 08:36  150 min  flow 20.4  head 20.3..25.7
+               ST1 Wed 21.10. 08:37 -> 08:53   17 min  flow 20.5  head 24.3..25.4
+DH3460_OP20    ST2 Wed 21.10. 08:54 -> 13:30  277 min  flow 20.4  head 24.1..26.5
+               ST1 Wed 21.10. 13:31 -> 13:46   16 min  flow 20.4  head 24.9..26.0
+DH3350_OP20    ST2 Wed 21.10. 13:47 -> 16:27  161 min  flow 20.5  head 24.7..26.4
+               ST1 Wed 21.10. 16:28 -> 16:50   23 min  flow 20.5  head 24.5..26.0
+WK4595_OP20    ST2 Wed 21.10. 16:51 -> 22:06  316 min  flow 20.5  head 24.3..27.8
+WK4595_OP20    ST2 Thu 22.10. 06:07 -> 06:41   35 min  flow 20.4  head 21.4..23.8
+               ST1 Thu 22.10. 06:42 -> 07:08   27 min  flow 20.4  head 23.0..23.8
+DH3463_OP20    ST2 Thu 22.10. 07:09 -> 11:12  244 min  flow 20.4  head 22.9..27.3
+               ST1 Thu 22.10. 11:13 -> 11:25   13 min  flow 20.4  head 26.0..26.9
+DH3465_OP20    ST2 Thu 22.10. 11:26 -> 15:53  268 min  flow 20.4  head 25.7..27.6
+               ST1 Thu 22.10. 15:54 -> 17:08   75 min  flow 20.5  head 23.4..27.1
+WK4599_OP20    ST2 Thu 22.10. 17:09 -> 20:30  202 min  flow 20.5  head 23.3..28.2
+               ST1 Thu 22.10. 20:31 -> 20:42   12 min  flow 20.4  head 26.9..27.8
+WK4478_OP20    ST2 Thu 22.10. 20:43 -> 22:06   84 min  flow 20.4  head 26.5..27.9
+WK4478_OP20    ST2 Fri 23.10. 06:07 -> 10:53  287 min  flow 20.7  head 21.0..27.8
+               ST1 Fri 23.10. 10:54 -> 11:09   16 min  flow 20.7  head 25.9..27.2
+DH3468_OP20    ST2 Fri 23.10. 11:10 -> 13:55  166 min  flow 20.7  head 25.7..27.1
+               ST1 Fri 23.10. 13:56 -> 14:16   21 min  flow 20.6  head 25.2..26.6
+DH3472_OP20    ST2 Fri 23.10. 14:17 -> 18:23  247 min  flow 20.6  head 25.0..27.3
+               ST1 Fri 23.10. 18:24 -> 20:56  153 min  flow 20.6  head 21.8..26.9
+DH3476_OP20    ST2 Fri 23.10. 20:57 -> 22:06   70 min  flow 20.7  head 22.0..25.4
+DH3476_OP20    ST2 Mon 26.10. 07:07 -> 09:08  122 min  flow 20.7  head 21.0..25.9
+               ST1 Mon 26.10. 09:09 -> 09:25   17 min  flow 20.6  head 24.8..25.8
+DH3353_OP20    ST2 Mon 26.10. 09:26 -> 13:58  273 min  flow 20.7  head 24.6..27.3
+               ST1 Mon 26.10. 13:59 -> 14:18   20 min  flow 20.7  head 25.3..26.8
+WK4602_OP20    ST2 Mon 26.10. 14:19 -> 19:46  328 min  flow 20.7  head 25.1..28.3
+               ST1 Mon 26.10. 19:47 -> 20:00   14 min  flow 20.8  head 26.5..27.6
+DH3477_OP20    ST2 Mon 26.10. 20:01 -> 23:06  186 min  flow 20.7  head 26.1..27.5
+DH3477_OP20    ST2 Tue 27.10. 07:07 -> 07:39   33 min  flow 20.7  head 21.0..23.1
+               ST1 Tue 27.10. 07:40 -> 07:58   19 min  flow 20.8  head 22.6..23.2
+WK4606_OP20    ST2 Tue 27.10. 07:59 -> 13:39  341 min  flow 20.8  head 22.6..28.0
+               ST1 Tue 27.10. 13:40 -> 20:00  381 min  flow 20.8  head 21.3..27.6
+DH3478_OP20    ST2 Tue 27.10. 20:01 -> 23:06  186 min  flow 20.8  head 21.5..27.2
+DH3478_OP20    ST2 Wed 28.10. 07:07 -> 08:27   81 min  flow 20.6  head 21.3..25.2
+               ST1 Wed 28.10. 08:28 -> 08:50   23 min  flow 20.5  head 24.1..25.1
+DH3354_OP20    ST2 Wed 28.10. 08:51 -> 12:57  247 min  flow 20.6  head 24.0..27.4
+               ST1 Wed 28.10. 12:58 -> 13:15   18 min  flow 20.6  head 25.6..27.1
+DH3481_OP20    ST2 Wed 28.10. 13:16 -> 16:48  213 min  flow 20.6  head 25.5..27.6
+               ST1 Wed 28.10. 16:49 -> 17:15   27 min  flow 20.6  head 25.3..27.1
+WK4481_OP20    ST2 Wed 28.10. 17:16 -> 21:52  277 min  flow 20.6  head 25.2..28.6
+               ST1 Wed 28.10. 21:53 -> 23:06   74 min  flow 20.6  head 23.8..28.0
+               ST1 Thu 29.10. 07:07 -> 11:16  250 min  flow 21.0  head 20.7..21.1
+               ST9 Thu 29.10. 11:17 -> 13:26  130 min  flow 0.0  head 20.9..21.2
+               ST1 Thu 29.10. 13:27 -> 17:17  231 min  flow 18.1  head 21.0..21.3
+DH3485_OP20    ST2 Thu 29.10. 17:18 -> 20:59  222 min  flow 17.8  head 21.2..27.7
+               ST1 Thu 29.10. 21:00 -> 21:13   14 min  flow 17.6  head 26.5..27.5
+WK4607_OP20    ST2 Thu 29.10. 21:14 -> 23:06  113 min  flow 17.6  head 26.2..28.6
+WK4607_OP20    ST2 Fri 30.10. 07:07 -> 10:01  175 min  flow 17.7  head 21.0..27.7
+               ST1 Fri 30.10. 10:02 -> 10:16   15 min  flow 17.6  head 26.4..27.5
+WK4608_OP20    ST2 Fri 30.10. 10:17 -> 14:52  276 min  flow 17.5  head 26.2..29.1
+               ST1 Fri 30.10. 14:53 -> 15:06   14 min  flow 17.2  head 27.3..28.4
+WK4609_OP20    ST2 Fri 30.10. 15:07 -> 21:08  362 min  flow 17.1  head 26.8..29.4
+               ST1 Fri 30.10. 21:09 -> 21:26   18 min  flow 17.0  head 27.4..28.8
+DH3487_OP20    ST2 Fri 30.10. 21:27 -> 23:06  100 min  flow 16.9  head 26.8..28.3
+DH3487_OP20    ST2 Mon 02.11. 07:07 -> 09:17  131 min  flow 16.5  head 20.2..26.1
+               ST1 Mon 02.11. 09:18 -> 11:19  122 min  flow 16.3  head 21.7..26.0
+WK4611_OP20    ST2 Mon 02.11. 11:20 -> 15:45  266 min  flow 16.2  head 21.8..28.7
+               ST1 Mon 02.11. 15:46 -> 15:59   14 min  flow 16.1  head 27.1..28.5
+DH3358_OP20    ST2 Mon 02.11. 16:00 -> 20:29  270 min  flow 15.9  head 26.7..28.4
+               ST1 Mon 02.11. 20:30 -> 20:50   21 min  flow 15.8  head 26.4..27.8
+DH3489_OP20    ST2 Mon 02.11. 20:51 -> 23:06  136 min  flow 15.7  head 26.0..28.1
+DH3489_OP20    ST2 Tue 03.11. 07:07 -> 09:01  115 min  flow 15.4  head 21.0..26.5
+               ST1 Tue 03.11. 09:02 -> 09:20   19 min  flow 15.3  head 25.3..26.3
+WK4614_OP20    ST2 Tue 03.11. 09:21 -> 14:05  285 min  flow 15.2  head 25.2..29.8
+               ST1 Tue 03.11. 14:06 -> 14:26   21 min  flow 15.0  head 27.6..29.3
+DH3490_OP20    ST2 Tue 03.11. 14:27 -> 18:32  246 min  flow 15.0  head 27.1..29.2
+               ST1 Tue 03.11. 18:33 -> 18:58   26 min  flow 14.9  head 26.9..28.6
+WK4484_OP20    ST2 Tue 03.11. 18:59 -> 23:06  248 min  flow 14.7  head 26.6..30.4
+WK4484_OP20    ST2 Wed 04.11. 07:07 -> 07:48   42 min  flow 14.8  head 21.0..24.0
+               ST1 Wed 04.11. 07:49 -> 08:07   19 min  flow 14.8  head 23.4..23.9
+WK4616_OP20    ST2 Wed 04.11. 08:08 -> 12:37  270 min  flow 14.7  head 23.3..29.7
+               ST1 Wed 04.11. 12:38 -> 14:32  115 min  flow 14.6  head 23.3..29.3
+DH3491_OP20    ST2 Wed 04.11. 14:33 -> 18:23  231 min  flow 14.4  head 23.4..28.7
+               ST1 Wed 04.11. 18:24 -> 21:07  164 min  flow 14.3  head 22.4..28.4
+DH3494_OP20    ST2 Wed 04.11. 21:08 -> 23:06  119 min  flow 14.2  head 22.4..27.6
+DH3494_OP20    ST2 Thu 05.11. 07:07 -> 08:38   92 min  flow 14.2  head 21.3..26.4
+               ST1 Thu 05.11. 08:39 -> 09:02   24 min  flow 14.2  head 25.1..26.3
+DH3361_OP20    ST2 Thu 05.11. 09:03 -> 13:43  139 min  flow 14.1  head 25.1..29.6
+               ST1 Thu 05.11. 13:44 -> 16:02  139 min  flow 14.0  head 23.2..29.2
+DH3496_OP20    ST2 Thu 05.11. 16:03 -> 20:28  266 min  flow 13.8  head 23.3..29.6
+               ST1 Thu 05.11. 20:29 -> 20:49   21 min  flow 13.7  head 27.8..29.2
+DH3499_OP20    ST2 Thu 05.11. 20:50 -> 23:06  137 min  flow 13.8  head 27.6..29.8
+DH3499_OP20    ST2 Fri 06.11. 07:07 -> 08:03   57 min  flow 13.3  head 20.6..24.2
+               ST1 Fri 06.11. 08:04 -> 08:28   25 min  flow 13.2  head 23.3..24.3
+DH3503_OP20    ST2 Fri 06.11. 08:29 -> 12:44  256 min  flow 13.2  head 23.4..28.9
+               ST1 Fri 06.11. 12:45 -> 12:56   12 min  flow 13.1  head 27.7..28.5
+DH3504_OP20    ST2 Fri 06.11. 12:57 -> 17:09  253 min  flow 13.1  head 27.3..29.5
+               ST1 Fri 06.11. 17:10 -> 17:20   11 min  flow 13.0  head 28.3..29.1
+WK4619_OP20    ST2 Fri 06.11. 17:21 -> 22:32  312 min  flow 12.9  head 27.9..31.1
+               ST1 Fri 06.11. 22:33 -> 22:56   24 min  flow 12.8  head 28.4..30.4
+WK4623_OP20    ST2 Fri 06.11. 22:57 -> 23:06   10 min  flow 12.9  head 28.3..28.6
+WK4623_OP20    ST2 Mon 09.11. 07:07 -> 12:29  323 min  flow 12.7  head 20.6..30.7
+               ST1 Mon 09.11. 12:30 -> 12:46   17 min  flow 12.6  head 28.9..30.4
+DH3365_OP20    ST2 Mon 09.11. 12:47 -> 17:09  263 min  flow 12.6  head 28.4..30.2
+               ST1 Mon 09.11. 17:10 -> 17:36   27 min  flow 12.5  head 27.7..29.7
+DH3367_OP20    ST2 Mon 09.11. 17:37 -> 22:48  312 min  flow 12.4  head 27.5..30.4
+               ST1 Mon 09.11. 22:49 -> 23:06   18 min  flow 12.5  head 28.6..29.9
+               ST1 Tue 10.11. 07:07 -> 07:11    5 min  flow 12.9  head 20.4..20.5
+WK4623_NA      ST2 Tue 10.11. 07:12 -> 09:03  112 min  flow 12.7  head 20.4..27.2
+               ST1 Tue 10.11. 09:04 -> 09:19   16 min  flow 12.6  head 26.2..27.3
+DH3508_OP20    ST2 Tue 10.11. 09:20 -> 14:31  312 min  flow 12.7  head 26.0..29.6
+               ST1 Tue 10.11. 14:32 -> 14:47   16 min  flow 12.6  head 27.9..29.0
+DH3367_NA      ST2 Tue 10.11. 14:48 -> 16:24   97 min  flow 12.6  head 27.7..29.0
+               ST1 Tue 10.11. 16:25 -> 16:36   12 min  flow 12.6  head 28.0..28.8
+WK4625_OP20    ST2 Tue 10.11. 16:37 -> 21:44  308 min  flow 12.5  head 27.7..31.2
+               ST1 Tue 10.11. 21:45 -> 22:02   18 min  flow 12.5  head 29.0..30.7
+DH3510_OP20    ST2 Tue 10.11. 22:03 -> 23:06   64 min  flow 12.5  head 28.6..29.4
+DH3510_OP20    ST2 Wed 11.11. 07:07 -> 09:45  159 min  flow 12.3  head 20.7..27.7
+               ST1 Wed 11.11. 09:46 -> 09:59   14 min  flow 12.2  head 26.8..27.6
+DH3511_OP20    ST2 Wed 11.11. 10:00 -> 14:38  279 min  flow 12.2  head 26.6..29.9
+               ST1 Wed 11.11. 14:39 -> 14:55   17 min  flow 12.1  head 28.4..29.5
+WK4625_NA      ST2 Wed 11.11. 14:56 -> 17:14  139 min  flow 12.2  head 28.1..30.6
+               ST1 Wed 11.11. 17:15 -> 17:31   17 min  flow 12.2  head 29.0..30.3
+DH3512_OP20    ST2 Wed 11.11. 17:32 -> 21:50  259 min  flow 12.1  head 28.6..30.4
+               ST1 Wed 11.11. 21:51 -> 22:08   18 min  flow 12.1  head 28.6..30.0
+WK4486_OP20    ST2 Wed 11.11. 22:09 -> 23:06   58 min  flow 12.1  head 28.3..29.4
+WK4486_OP20    ST2 Thu 12.11. 07:07 -> 11:53  287 min  flow 11.9  head 21.2..31.0
+               ST1 Thu 12.11. 11:54 -> 12:08   15 min  flow 11.9  head 29.6..30.7
+WK4625_NA      ST2 Thu 12.11. 12:09 -> 14:16  128 min  flow 11.9  head 29.3..31.2
+               ST1 Thu 12.11. 14:17 -> 14:32   16 min  flow 11.8  head 29.7..31.0
+WK4627_OP20    ST2 Thu 12.11. 14:33 -> 18:23  231 min  flow 11.8  head 29.2..31.9
+               ST1 Thu 12.11. 18:24 -> 18:46   23 min  flow 11.8  head 29.6..31.5
+WK4486_NA      ST2 Thu 12.11. 18:47 -> 21:01  135 min  flow 11.8  head 29.3..31.5
+               ST1 Thu 12.11. 21:02 -> 21:27   26 min  flow 11.7  head 29.3..31.2
+WK4628_OP20    ST2 Thu 12.11. 21:28 -> 23:06   99 min  flow 11.8  head 28.9..31.1
+WK4628_OP20    ST2 Fri 13.11. 07:07 -> 08:47  101 min  flow 11.8  head 20.6..27.0
+               ST1 Fri 13.11. 08:48 -> 09:11   24 min  flow 11.7  head 25.6..27.1
+WK4627_NA      ST2 Fri 13.11. 09:12 -> 10:38   87 min  flow 11.7  head 25.6..28.8
+               ST1 Fri 13.11. 10:39 -> 10:57   19 min  flow 11.6  head 27.4..28.7
+WK4630_OP20    ST2 Fri 13.11. 10:58 -> 15:42  285 min  flow 11.7  head 27.1..31.4
+               ST1 Fri 13.11. 15:43 -> 15:59   17 min  flow 11.6  head 29.4..30.9
+WK4486_NA      ST2 Fri 13.11. 16:00 -> 18:45  166 min  flow 11.7  head 29.2..31.2
+               ST1 Fri 13.11. 18:46 -> 18:56   11 min  flow 11.6  head 30.0..31.1
+DH3514_OP20    ST2 Fri 13.11. 18:57 -> 22:09  193 min  flow 11.6  head 29.6..30.6
+               ST1 Fri 13.11. 22:10 -> 22:26   17 min  flow 11.7  head 28.8..30.2
+WK4630_NA      ST2 Fri 13.11. 22:27 -> 23:06   40 min  flow 11.6  head 28.7..29.8
+WK4630_NA      ST2 Mon 16.11. 07:07 -> 08:27   81 min  flow 11.6  head 20.4..26.4
+               ST1 Mon 16.11. 08:28 -> 08:41   14 min  flow 11.5  head 25.7..26.4
+WK4631_OP20    ST2 Mon 16.11. 08:42 -> 17:44  543 min  flow 11.5  head 25.6..32.4
+               ST1 Mon 16.11. 17:45 -> 18:06   22 min  flow 11.4  head 29.6..31.4
+DH3514_NA      ST2 Mon 16.11. 18:07 -> 19:58  112 min  flow 11.5  head 29.4..30.4
+               ST1 Mon 16.11. 19:59 -> 20:09   11 min  flow 11.5  head 29.4..30.3
+DH3515_OP20    ST2 Mon 16.11. 20:10 -> 23:06  177 min  flow 11.4  head 29.0..30.9
+DH3515_OP20    ST2 Tue 17.11. 07:07 -> 08:07   61 min  flow 11.4  head 21.2..25.0
+               ST1 Tue 17.11. 08:08 -> 08:23   16 min  flow 11.4  head 24.5..25.0
+WK4631_NA      ST2 Tue 17.11. 08:24 -> 10:44  141 min  flow 11.4  head 24.5..30.1
+               ST1 Tue 17.11. 10:45 -> 10:57   13 min  flow 11.3  head 29.0..29.9
+WK4634_OP20    ST2 Tue 17.11. 10:58 -> 16:13  316 min  flow 11.3  head 28.7..32.4
+               ST1 Tue 17.11. 16:14 -> 16:33   20 min  flow 11.3  head 30.3..31.8
+WK4635_OP20    ST2 Tue 17.11. 16:34 -> 18:57  144 min  flow 11.3  head 29.9..31.9
+               ST1 Tue 17.11. 18:58 -> 19:13   16 min  flow 11.4  head 30.3..31.6
+DH3516_OP20    ST2 Tue 17.11. 19:14 -> 22:58  225 min  flow 11.3  head 29.9..31.4
+               ST1 Tue 17.11. 22:59 -> 23:06    8 min  flow 11.2  head 30.4..31.0
+               ST1 Wed 18.11. 07:07 -> 07:25   19 min  flow 10.8  head 21.4..21.6
+WK4634_NA      ST2 Wed 18.11. 07:26 -> 09:16  111 min  flow 10.7  head 21.5..28.7
+               ST1 Wed 18.11. 09:17 -> 09:27   11 min  flow 10.8  head 28.0..28.6
+WK4635_NA      ST2 Wed 18.11. 09:28 -> 11:34  127 min  flow 10.7  head 27.9..31.6
+               ST1 Wed 18.11. 11:35 -> 11:52   18 min  flow 10.7  head 30.1..31.4
+DH3519_OP20    ST2 Wed 18.11. 11:53 -> 15:09  197 min  flow 10.7  head 29.8..31.7
+               ST1 Wed 18.11. 15:10 -> 15:50   41 min  flow 10.7  head 28.6..31.5
+WK4638_OP20    ST2 Wed 18.11. 15:51 -> 20:38  288 min  flow 10.6  head 28.4..33.3
+               ST1 Wed 18.11. 20:39 -> 21:01   23 min  flow 10.6  head 31.0..32.9
+DH3368_OP20    ST2 Wed 18.11. 21:02 -> 23:06  125 min  flow 10.6  head 30.6..32.0
+DH3368_OP20    ST2 Thu 19.11. 07:07 -> 08:57  111 min  flow 11.3  head 21.2..27.0
+               ST1 Thu 19.11. 08:58 -> 09:16   19 min  flow 11.3  head 26.2..27.0
+DH3519_NA      ST2 Thu 19.11. 09:17 -> 10:51   95 min  flow 11.3  head 26.0..28.8
+               ST1 Thu 19.11. 10:52 -> 11:06   15 min  flow 11.3  head 27.7..28.7
+WK4638_NA      ST2 Thu 19.11. 11:07 -> 13:44  158 min  flow 11.3  head 27.7..31.2
+               ST1 Thu 19.11. 13:45 -> 13:55   11 min  flow 11.2  head 30.2..31.0
+WK4488_OP20    ST2 Thu 19.11. 13:56 -> 19:09  314 min  flow 11.2  head 29.7..32.6
+               ST1 Thu 19.11. 19:10 -> 19:29   20 min  flow 11.3  head 30.2..32.0
+WK4638_NA      ST2 Thu 19.11. 19:30 -> 21:37  128 min  flow 11.2  head 30.1..31.9
+               ST1 Thu 19.11. 21:38 -> 21:52   15 min  flow 11.2  head 30.4..31.8
+DH3370_OP20    ST2 Thu 19.11. 21:53 -> 23:06   74 min  flow 11.2  head 29.9..30.8
+DH3370_OP20    ST2 Fri 20.11. 07:07 -> 09:39  153 min  flow 11.2  head 21.7..29.1
+               ST1 Fri 20.11. 09:40 -> 09:53   14 min  flow 11.2  head 28.2..29.0
+WK4488_NA      ST2 Fri 20.11. 09:54 -> 11:42  109 min  flow 11.2  head 28.1..31.2
+               ST1 Fri 20.11. 11:43 -> 12:04   22 min  flow 11.2  head 29.3..31.0
+WK4639_OP20    ST2 Fri 20.11. 12:05 -> 15:06  182 min  flow 11.2  head 29.2..32.7

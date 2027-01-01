@@ -1,0 +1,6414 @@
+{
+ "figures": {
+  "hours_elapsed": {
+   "figure": "Shift hours of the week so far",
+   "value": 72,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "16 h a day, Mon-Thu 4 x 16 + Fri 06:00-14:00"
+  },
+  "hours_week": {
+   "figure": "Shift hours of a full week",
+   "value": 80,
+   "unit": "h",
+   "period": "full week",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "5 days x 16 h"
+  },
+  "share": {
+   "figure": "Share of the week done",
+   "value": 90.0,
+   "unit": "%",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": "72 / 80"
+  },
+  "shifts_done": {
+   "figure": "Shifts done",
+   "value": 9,
+   "unit": "of 10",
+   "period": "week 47 to Fri 14:00",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "two shifts a day, Friday late shift still to come"
+  },
+  "cnc1_plan_week": {
+   "figure": "CNC 1 plan, full week",
+   "value": 7,
+   "unit": "new parts",
+   "period": "full week",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "Soll Neuteile je Woche, Grobplan"
+  },
+  "cnc1_plan_todate": {
+   "figure": "CNC 1 plan to Friday 14:00",
+   "value": 6.3,
+   "unit": "new parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": "weekly plan x 72 / 80"
+  },
+  "cnc1_new": {
+   "figure": "CNC 1 new parts finished",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen, Tage]; FLS",
+   "filter": "finished = program ended, part unclamped; not yet known to be good"
+  },
+  "cnc1_diff": {
+   "figure": "CNC 1 new parts against plan to date",
+   "value": -0.3,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "cnc1_avg_full": {
+   "figure": "CNC 1 new parts, average full week",
+   "value": 6.3333,
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "[3, 9, 3, 10, 6, 7]"
+  },
+  "cnc1_range": {
+   "figure": "range CNC 1",
+   "value": "3 to 10",
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_same_window": {
+   "figure": "CNC 1 new parts by Friday 14:00, average",
+   "value": 5.5,
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "FLS",
+   "filter": "parts finished Mon 06:00 to Fri 14:00 in each week: [3, 7, 3, 10, 5, 5]"
+  },
+  "cnc1_new_w41": {
+   "figure": "CNC 1 new parts finished",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_new_w42": {
+   "figure": "CNC 1 new parts finished",
+   "value": 9,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_new_w43": {
+   "figure": "CNC 1 new parts finished",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_new_w44": {
+   "figure": "CNC 1 new parts finished",
+   "value": 10,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_new_w45": {
+   "figure": "CNC 1 new parts finished",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_new_w46": {
+   "figure": "CNC 1 new parts finished",
+   "value": 7,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_new_w47": {
+   "figure": "CNC 1 new parts finished",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_run_w41": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 18.2,
+   "unit": "h",
+   "period": "week 41",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc1_run_w42": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 58.7,
+   "unit": "h",
+   "period": "week 42",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc1_run_w43": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 27.6,
+   "unit": "h",
+   "period": "week 43",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc1_run_w44": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 48.9,
+   "unit": "h",
+   "period": "week 44",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc1_run_w45": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 37.5,
+   "unit": "h",
+   "period": "week 45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc1_run_w46": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 43.1,
+   "unit": "h",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc1_run_w47": {
+   "figure": "CNC 1 hours with a job logged on",
+   "value": 40.1,
+   "unit": "h",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_plan_week": {
+   "figure": "CNC 2 plan, full week",
+   "value": 5,
+   "unit": "new parts",
+   "period": "full week",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "Soll Neuteile je Woche, Grobplan"
+  },
+  "cnc2_plan_todate": {
+   "figure": "CNC 2 plan to Friday 14:00",
+   "value": 4.5,
+   "unit": "new parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": "weekly plan x 72 / 80"
+  },
+  "cnc2_new": {
+   "figure": "CNC 2 new parts finished",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen, Tage]; FLS",
+   "filter": "finished = program ended, part unclamped; not yet known to be good"
+  },
+  "cnc2_diff": {
+   "figure": "CNC 2 new parts against plan to date",
+   "value": 0.5,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "cnc2_avg_full": {
+   "figure": "CNC 2 new parts, average full week",
+   "value": 4.5,
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "[4, 5, 5, 4, 5, 4]"
+  },
+  "cnc2_range": {
+   "figure": "range CNC 2",
+   "value": "4 to 5",
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_same_window": {
+   "figure": "CNC 2 new parts by Friday 14:00, average",
+   "value": 4.1667,
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "FLS",
+   "filter": "parts finished Mon 06:00 to Fri 14:00 in each week: [4, 4, 5, 4, 4, 4]"
+  },
+  "cnc2_new_w41": {
+   "figure": "CNC 2 new parts finished",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_new_w42": {
+   "figure": "CNC 2 new parts finished",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_new_w43": {
+   "figure": "CNC 2 new parts finished",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_new_w44": {
+   "figure": "CNC 2 new parts finished",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_new_w45": {
+   "figure": "CNC 2 new parts finished",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_new_w46": {
+   "figure": "CNC 2 new parts finished",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_new_w47": {
+   "figure": "CNC 2 new parts finished",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_run_w41": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 80.0,
+   "unit": "h",
+   "period": "week 41",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_run_w42": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 77.5,
+   "unit": "h",
+   "period": "week 42",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_run_w43": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 80.0,
+   "unit": "h",
+   "period": "week 43",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_run_w44": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 80.0,
+   "unit": "h",
+   "period": "week 44",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_run_w45": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 80.0,
+   "unit": "h",
+   "period": "week 45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_run_w46": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 80.0,
+   "unit": "h",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc2_run_w47": {
+   "figure": "CNC 2 hours with a job logged on",
+   "value": 72.0,
+   "unit": "h",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_plan_week": {
+   "figure": "CNC 3 plan, full week",
+   "value": 14,
+   "unit": "new parts",
+   "period": "full week",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "Soll Neuteile je Woche, Grobplan"
+  },
+  "cnc3_plan_todate": {
+   "figure": "CNC 3 plan to Friday 14:00",
+   "value": 12.6,
+   "unit": "new parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": "weekly plan x 72 / 80"
+  },
+  "cnc3_new": {
+   "figure": "CNC 3 new parts finished",
+   "value": 10,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen, Tage]; CNC 3 log",
+   "filter": "finished = program ended, part unclamped; not yet known to be good"
+  },
+  "cnc3_diff": {
+   "figure": "CNC 3 new parts against plan to date",
+   "value": -2.6,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "cnc3_avg_full": {
+   "figure": "CNC 3 new parts, average full week",
+   "value": 13.3333,
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "[14, 12, 12, 13, 16, 13]"
+  },
+  "cnc3_range": {
+   "figure": "range CNC 3",
+   "value": "12 to 16",
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_same_window": {
+   "figure": "CNC 3 new parts by Friday 14:00, average",
+   "value": 12,
+   "unit": "parts",
+   "period": "weeks 41-46",
+   "source": "CNC 3 log",
+   "filter": "parts finished Mon 06:00 to Fri 14:00 in each week: [13, 11, 11, 12, 14, 11]"
+  },
+  "cnc3_new_w41": {
+   "figure": "CNC 3 new parts finished",
+   "value": 14,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_new_w42": {
+   "figure": "CNC 3 new parts finished",
+   "value": 12,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_new_w43": {
+   "figure": "CNC 3 new parts finished",
+   "value": 12,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_new_w44": {
+   "figure": "CNC 3 new parts finished",
+   "value": 13,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_new_w45": {
+   "figure": "CNC 3 new parts finished",
+   "value": 16,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_new_w46": {
+   "figure": "CNC 3 new parts finished",
+   "value": 13,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_new_w47": {
+   "figure": "CNC 3 new parts finished",
+   "value": 10,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_run_w41": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 71.7,
+   "unit": "h",
+   "period": "week 41",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_run_w42": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 57.5,
+   "unit": "h",
+   "period": "week 42",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_run_w43": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 56.9,
+   "unit": "h",
+   "period": "week 43",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_run_w44": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 62.8,
+   "unit": "h",
+   "period": "week 44",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_run_w45": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 72.1,
+   "unit": "h",
+   "period": "week 45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_run_w46": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 80.0,
+   "unit": "h",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_run_w47": {
+   "figure": "CNC 3 hours with a job logged on",
+   "value": 71.7,
+   "unit": "h",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": "Laufzeit: set-up and faults are inside, maintenance is not"
+  },
+  "cnc3_rework_w46": {
+   "figure": "CNC 3 reworks finished",
+   "value": 7,
+   "unit": "reworks",
+   "period": "week 46",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]; CNC 3 log",
+   "filter": ""
+  },
+  "cnc3_rework_w47": {
+   "figure": "CNC 3 reworks finished",
+   "value": 9,
+   "unit": "reworks",
+   "period": "week 47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]; CNC 3 log",
+   "filter": ""
+  },
+  "rework_total": {
+   "figure": "CNC 3 reworks finished since 9 Nov",
+   "value": 16,
+   "unit": "reworks",
+   "period": "weeks 46-47",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "rework_before": {
+   "figure": "CNC 3 reworks, weeks 41-45",
+   "value": 0,
+   "unit": "reworks",
+   "period": "weeks 41-45",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_first_w41": {
+   "figure": "CNC 1 first checks",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w41": {
+   "figure": "CNC 1 right first time",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w41": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_w42": {
+   "figure": "CNC 1 first checks",
+   "value": 9,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w42": {
+   "figure": "CNC 1 right first time",
+   "value": 8,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w42": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 88.8889,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_w43": {
+   "figure": "CNC 1 first checks",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w43": {
+   "figure": "CNC 1 right first time",
+   "value": 2,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w43": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 66.6667,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_w44": {
+   "figure": "CNC 1 first checks",
+   "value": 10,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w44": {
+   "figure": "CNC 1 right first time",
+   "value": 10,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w44": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_w45": {
+   "figure": "CNC 1 first checks",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w45": {
+   "figure": "CNC 1 right first time",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w45": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 66.6667,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_w46": {
+   "figure": "CNC 1 first checks",
+   "value": 7,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w46": {
+   "figure": "CNC 1 right first time",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w46": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 85.7143,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_w47": {
+   "figure": "CNC 1 first checks",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_good_w47": {
+   "figure": "CNC 1 right first time",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc1_fpy_w47": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc1_first_41_45": {
+   "figure": "CNC 1 first checks",
+   "value": 31,
+   "unit": "parts",
+   "period": "weeks 41-45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc1_good_41_45": {
+   "figure": "CNC 1 right first time",
+   "value": 27,
+   "unit": "parts",
+   "period": "weeks 41-45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc1_fpy_41_45": {
+   "figure": "CNC 1 first-pass yield",
+   "value": 87.0968,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": ""
+  },
+  "cnc2_first_w41": {
+   "figure": "CNC 2 first checks",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w41": {
+   "figure": "CNC 2 right first time",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w41": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_w42": {
+   "figure": "CNC 2 first checks",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w42": {
+   "figure": "CNC 2 right first time",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w42": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_w43": {
+   "figure": "CNC 2 first checks",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w43": {
+   "figure": "CNC 2 right first time",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w43": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 80.0,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_w44": {
+   "figure": "CNC 2 first checks",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w44": {
+   "figure": "CNC 2 right first time",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w44": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_w45": {
+   "figure": "CNC 2 first checks",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w45": {
+   "figure": "CNC 2 right first time",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w45": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_w46": {
+   "figure": "CNC 2 first checks",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w46": {
+   "figure": "CNC 2 right first time",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w46": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_w47": {
+   "figure": "CNC 2 first checks",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_good_w47": {
+   "figure": "CNC 2 right first time",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc2_fpy_w47": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc2_first_41_45": {
+   "figure": "CNC 2 first checks",
+   "value": 23,
+   "unit": "parts",
+   "period": "weeks 41-45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc2_good_41_45": {
+   "figure": "CNC 2 right first time",
+   "value": 22,
+   "unit": "parts",
+   "period": "weeks 41-45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc2_fpy_41_45": {
+   "figure": "CNC 2 first-pass yield",
+   "value": 95.6522,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": ""
+  },
+  "cnc3_first_w41": {
+   "figure": "CNC 3 first checks",
+   "value": 14,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w41": {
+   "figure": "CNC 3 right first time",
+   "value": 14,
+   "unit": "parts",
+   "period": "week 41",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w41": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_w42": {
+   "figure": "CNC 3 first checks",
+   "value": 12,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w42": {
+   "figure": "CNC 3 right first time",
+   "value": 12,
+   "unit": "parts",
+   "period": "week 42",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w42": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_w43": {
+   "figure": "CNC 3 first checks",
+   "value": 12,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w43": {
+   "figure": "CNC 3 right first time",
+   "value": 12,
+   "unit": "parts",
+   "period": "week 43",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w43": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_w44": {
+   "figure": "CNC 3 first checks",
+   "value": 13,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w44": {
+   "figure": "CNC 3 right first time",
+   "value": 13,
+   "unit": "parts",
+   "period": "week 44",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w44": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_w45": {
+   "figure": "CNC 3 first checks",
+   "value": 16,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w45": {
+   "figure": "CNC 3 right first time",
+   "value": 16,
+   "unit": "parts",
+   "period": "week 45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w45": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_w46": {
+   "figure": "CNC 3 first checks",
+   "value": 13,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w46": {
+   "figure": "CNC 3 right first time",
+   "value": 7,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w46": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 53.8462,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_w47": {
+   "figure": "CNC 3 first checks",
+   "value": 10,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_good_w47": {
+   "figure": "CNC 3 right first time",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "cnc3_fpy_w47": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 30.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "right first time / first checks"
+  },
+  "cnc3_first_41_45": {
+   "figure": "CNC 3 first checks",
+   "value": 67,
+   "unit": "parts",
+   "period": "weeks 41-45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc3_good_41_45": {
+   "figure": "CNC 3 right first time",
+   "value": 67,
+   "unit": "parts",
+   "period": "weeks 41-45",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc3_fpy_41_45": {
+   "figure": "CNC 3 first-pass yield",
+   "value": 100.0,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": ""
+  },
+  "fpy_target": {
+   "figure": "Target first-pass yield",
+   "value": 97,
+   "unit": "%",
+   "period": "2026",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Regeln]",
+   "filter": ""
+  },
+  "cnc3_WK_first_w46": {
+   "figure": "CNC 3 first checks, tool heads",
+   "value": 7,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "cnc3_WK_good_w46": {
+   "figure": "CNC 3 right first time, tool heads",
+   "value": 2,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Measuring room protocols",
+   "filter": "WK-4619 ok, WK-4623 not ok, WK-4625 not ok, WK-4486 not ok, WK-4627 not ok, WK-4630 not ok, WK-4628 ok"
+  },
+  "cnc3_WK_first_w47": {
+   "figure": "CNC 3 first checks, tool heads",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "cnc3_WK_good_w47": {
+   "figure": "CNC 3 right first time, tool heads",
+   "value": 0,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Measuring room protocols",
+   "filter": "WK-4631 not ok, WK-4634 not ok, WK-4635 not ok, WK-4638 not ok, WK-4488 not ok"
+  },
+  "cnc3_DH_first_w46": {
+   "figure": "CNC 3 first checks, mandrel holders",
+   "value": 6,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "cnc3_DH_good_w46": {
+   "figure": "CNC 3 right first time, mandrel holders",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 46",
+   "source": "Measuring room protocols",
+   "filter": "DH-3365 ok, DH-3367 not ok, DH-3508 ok, DH-3510 ok, DH-3511 ok, DH-3512 ok"
+  },
+  "cnc3_DH_first_w47": {
+   "figure": "CNC 3 first checks, mandrel holders",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "cnc3_DH_good_w47": {
+   "figure": "CNC 3 right first time, mandrel holders",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 47",
+   "source": "Measuring room protocols",
+   "filter": "DH-3514 not ok, DH-3515 ok, DH-3516 ok, DH-3519 not ok, DH-3368 ok"
+  },
+  "fails_all": {
+   "figure": "Failed measurements since 9 Nov (first checks and reworks)",
+   "value": 19,
+   "unit": "measurements",
+   "period": "weeks 46-47",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "fails_y_only": {
+   "figure": "of these, only the bore position in Y was out",
+   "value": 19,
+   "unit": "measurements",
+   "period": "weeks 46-47",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "fails_y_positive": {
+   "figure": "of these, always to the plus side",
+   "value": 19,
+   "unit": "measurements",
+   "period": "weeks 46-47",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "kf_w47": {
+   "figure": "CNC 1 flanges with the same bore tolerance, measured on the same machine",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols",
+   "filter": "KF, week 47"
+  },
+  "kf_ok_w47": {
+   "figure": "of these in tolerance",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "kf_maxy_w47": {
+   "figure": "largest Y deviation of these",
+   "value": 0.005,
+   "unit": "mm",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "tol": {
+   "figure": "Bore position tolerance, X and Y",
+   "value": 0.025,
+   "unit": "mm",
+   "period": "drawing",
+   "source": "Engineering/Messplan_*.pdf",
+   "filter": ""
+  },
+  "fate_first": {
+   "figure": "CNC 3, new parts of this week: good first time",
+   "value": 3,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols; CNC 3 log",
+   "filter": "DH-3515, DH-3516, DH-3368"
+  },
+  "fate_rework": {
+   "figure": "CNC 3, new parts of this week: good after rework",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols; CNC 3 log",
+   "filter": "WK-4631, WK-4634, WK-4635, DH-3519"
+  },
+  "fate_blocked": {
+   "figure": "CNC 3, new parts of this week: blocked",
+   "value": 1,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols; CNC 3 log",
+   "filter": "WK-4638"
+  },
+  "fate_re": {
+   "figure": "CNC 3, new parts of this week: reworked, to be measured this afternoon",
+   "value": 1,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols; CNC 3 log",
+   "filter": "WK-4488"
+  },
+  "fate_open": {
+   "figure": "CNC 3, new parts of this week: first measurement running",
+   "value": 1,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols; CNC 3 log",
+   "filter": "DH-3370"
+  },
+  "fate_good_now": {
+   "figure": "CNC 3, new parts of this week that are good by now",
+   "value": 7,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "fate_wait": {
+   "figure": "CNC 3, new parts of this week still to be measured",
+   "value": 2,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "cnc1_stops_w41": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 41",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w41": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 41",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stops_w42": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 42",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w42": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 42",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stops_w43": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 43",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w43": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 43",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stops_w44": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 44",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w44": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 44",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stops_w45": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 1,
+   "unit": "stops",
+   "period": "week 45",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w45": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 90,
+   "unit": "min",
+   "period": "week 45",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stops_w46": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 2,
+   "unit": "stops",
+   "period": "week 46",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w46": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 200,
+   "unit": "min",
+   "period": "week 46",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stops_w47": {
+   "figure": "CNC 1 unplanned stops",
+   "value": 1,
+   "unit": "stops",
+   "period": "week 47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc1_stopmin_w47": {
+   "figure": "CNC 1 unplanned stop minutes",
+   "value": 85,
+   "unit": "min",
+   "period": "week 47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w41": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 41",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w41": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 41",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w42": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 42",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w42": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 42",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w43": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 43",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w43": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 43",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w44": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 44",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w44": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 44",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w45": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 45",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w45": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 45",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w46": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 46",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w46": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 46",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stops_w47": {
+   "figure": "CNC 2 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc2_stopmin_w47": {
+   "figure": "CNC 2 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w41": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 41",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w41": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 41",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w42": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 42",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w42": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 42",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w43": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 43",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w43": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 43",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w44": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 44",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w44": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 44",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w45": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 45",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w45": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 45",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w46": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 46",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w46": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 46",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stops_w47": {
+   "figure": "CNC 3 unplanned stops",
+   "value": 0,
+   "unit": "stops",
+   "period": "week 47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "cnc3_stopmin_w47": {
+   "figure": "CNC 3 unplanned stop minutes",
+   "value": 0,
+   "unit": "min",
+   "period": "week 47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "Grund = Störung"
+  },
+  "planned_stops": {
+   "figure": "Planned maintenance stops since 5 Oct",
+   "value": 3,
+   "unit": "stops",
+   "period": "weeks 41-47",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": "CNC 2 14.10. 150 min, CNC 1 19.10. 125 min, CNC 3 29.10. 130 min"
+  },
+  "cnc1_fault_n": {
+   "figure": "CNC 1 clamping stops since 5 Nov",
+   "value": 4,
+   "unit": "stops",
+   "period": "5-20 Nov",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "cnc1_fault_min": {
+   "figure": "CNC 1 clamping stop minutes since 5 Nov",
+   "value": 375,
+   "unit": "min",
+   "period": "5-20 Nov",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "f4417_oct": {
+   "figure": "CNC 1 fault 4417 in October",
+   "value": 8,
+   "unit": "events",
+   "period": "5-30 Oct",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": ""
+  },
+  "f4417_oct_short": {
+   "figure": "of these gone in under three minutes",
+   "value": 7,
+   "unit": "events",
+   "period": "5-30 Oct",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": "longest 2.7 min"
+  },
+  "f4417_oct_short_avg": {
+   "figure": "average length of the short ones",
+   "value": 1.9667,
+   "unit": "min",
+   "period": "5-30 Oct",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": ""
+  },
+  "f4417_night": {
+   "figure": "CNC 1 fault over the night of 20/21 Oct, minutes inside the shifts",
+   "value": 116.5333,
+   "unit": "min",
+   "period": "20-21 Oct",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": "20.10. 21:07 to 21.10. 07:03; not on the stop list"
+  },
+  "f4417_nov": {
+   "figure": "CNC 1 fault 4417 in November",
+   "value": 4,
+   "unit": "events",
+   "period": "5-19 Nov",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": ""
+  },
+  "f4417_nov_avg": {
+   "figure": "average length in November",
+   "value": 94.5625,
+   "unit": "min",
+   "period": "5-19 Nov",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": "89 to 103 min"
+  },
+  "f4417_w47": {
+   "figure": "CNC 1 fault this week by the control",
+   "value": 88.5333,
+   "unit": "min",
+   "period": "week 47 to Fri 14:00",
+   "source": "IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "filter": "19.11. 08:12 to 09:41; the stop list says 85 min"
+  },
+  "cnc3_longest_gap": {
+   "figure": "CNC 3 longest standstill between two programs this week",
+   "value": 41,
+   "unit": "min",
+   "period": "week 47 to Fri 14:00",
+   "source": "CNC 3 log",
+   "filter": "state 1; Wed 18 Nov, change of part and shift"
+  },
+  "cnc3_prog_h": {
+   "figure": "CNC 3 hours with a program running this week",
+   "value": 66.2,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "CNC 3 log",
+   "filter": "state 2"
+  },
+  "cnc1_empty_h": {
+   "figure": "CNC 1 hours without a job this week",
+   "value": 32.1333,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "FLS bookings BAZ1",
+   "filter": "shift time without a logged-on job"
+  },
+  "cnc1_empty_first_h": {
+   "figure": "CNC 1 empty from Monday 06:00 to Tuesday 18:06",
+   "value": 28.1,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "FLS bookings BAZ1",
+   "filter": "no part was ready from the step before"
+  },
+  "rate_BAZ1": {
+   "figure": "Hourly rate CNC 1",
+   "value": 142.0,
+   "unit": "EUR/h",
+   "period": "2026",
+   "source": "Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026)",
+   "filter": ""
+  },
+  "rate_DZ2": {
+   "figure": "Hourly rate CNC 2",
+   "value": 128.0,
+   "unit": "EUR/h",
+   "period": "2026",
+   "source": "Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026)",
+   "filter": ""
+  },
+  "rate_BAZ3": {
+   "figure": "Hourly rate CNC 3",
+   "value": 165.0,
+   "unit": "EUR/h",
+   "period": "2026",
+   "source": "Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026)",
+   "filter": ""
+  },
+  "rate_MESSR": {
+   "figure": "Hourly rate measuring room",
+   "value": 74.0,
+   "unit": "EUR/h",
+   "period": "2026",
+   "source": "Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026)",
+   "filter": ""
+  },
+  "bush": {
+   "figure": "Bush for a rework",
+   "value": 38.0,
+   "unit": "EUR",
+   "period": "2026",
+   "source": "Finance/Standardkosten_Mechanik_2026.csv",
+   "filter": ""
+  },
+  "std_head": {
+   "figure": "Standard cost of a tool head",
+   "value": 1780.0,
+   "unit": "EUR",
+   "period": "2026",
+   "source": "Finance/Standardkosten_Mechanik_2026.csv",
+   "filter": ""
+  },
+  "std_rework_min": {
+   "figure": "Standard time of a bore rework on CNC 3, with set-up",
+   "value": 140,
+   "unit": "min",
+   "period": "2026",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": ""
+  },
+  "rework_each": {
+   "figure": "Cost of one rework, machine and bush",
+   "value": 423.0,
+   "unit": "EUR",
+   "period": "2026",
+   "source": "computed",
+   "filter": "140 min x 165 EUR/h + 38 EUR"
+  },
+  "cost_rework_w41": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w41": {
+   "figure": "bushes",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w41": {
+   "figure": "measuring again",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w41": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 0,
+   "unit": "EUR",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w41": {
+   "figure": "direct cost of rework and stops",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_rework_w42": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w42": {
+   "figure": "bushes",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w42": {
+   "figure": "measuring again",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w42": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 0,
+   "unit": "EUR",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w42": {
+   "figure": "direct cost of rework and stops",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_rework_w43": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w43": {
+   "figure": "bushes",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w43": {
+   "figure": "measuring again",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w43": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 0,
+   "unit": "EUR",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w43": {
+   "figure": "direct cost of rework and stops",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_rework_w44": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w44": {
+   "figure": "bushes",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w44": {
+   "figure": "measuring again",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w44": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 0,
+   "unit": "EUR",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w44": {
+   "figure": "direct cost of rework and stops",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_rework_w45": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w45": {
+   "figure": "bushes",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w45": {
+   "figure": "measuring again",
+   "value": 0.0,
+   "unit": "EUR",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w45": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 213.0,
+   "unit": "EUR",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w45": {
+   "figure": "direct cost of rework and stops",
+   "value": 213.0,
+   "unit": "EUR",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_rework_w46": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 2695.0,
+   "unit": "EUR",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w46": {
+   "figure": "bushes",
+   "value": 266.0,
+   "unit": "EUR",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w46": {
+   "figure": "measuring again",
+   "value": 379.8667,
+   "unit": "EUR",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w46": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 473.3333,
+   "unit": "EUR",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w46": {
+   "figure": "direct cost of rework and stops",
+   "value": 3814.2,
+   "unit": "EUR",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_rework_w47": {
+   "figure": "rework on CNC 3, machine time",
+   "value": 3465.0,
+   "unit": "EUR",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_bush_w47": {
+   "figure": "bushes",
+   "value": 342.0,
+   "unit": "EUR",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_remeasure_w47": {
+   "figure": "measuring again",
+   "value": 556.2333,
+   "unit": "EUR",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_stop_w47": {
+   "figure": "unplanned stops on CNC 1",
+   "value": 201.1667,
+   "unit": "EUR",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_total_w47": {
+   "figure": "direct cost of rework and stops",
+   "value": 4564.4,
+   "unit": "EUR",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "rates and standard times of Finance and the plant rules"
+  },
+  "cost_cnc3_w47": {
+   "figure": "direct cost of rework on CNC 3",
+   "value": 4363.2333,
+   "unit": "EUR",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "cost_cnc3_w46": {
+   "figure": "direct cost of rework on CNC 3",
+   "value": 3340.8667,
+   "unit": "EUR",
+   "period": "week 46",
+   "source": "computed",
+   "filter": ""
+  },
+  "remeasure_n_w47": {
+   "figure": "Measurements repeated after rework",
+   "value": 9,
+   "unit": "measurements",
+   "period": "week 47 to Fri 14:00",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "remeasure_h_w47": {
+   "figure": "Hours for these",
+   "value": 7.5167,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "FLS log-on to protocol time",
+   "filter": ""
+  },
+  "rework_h_w47": {
+   "figure": "CNC 3 hours for rework this week, standard time",
+   "value": 21.0,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": "9 x 140 min"
+  },
+  "rework_share_w47": {
+   "figure": "Share of CNC 3 shift hours used for rework",
+   "value": 29.1667,
+   "unit": "%",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "rework_h_total": {
+   "figure": "CNC 3 hours for rework since 9 Nov, standard time",
+   "value": 37.3333,
+   "unit": "h",
+   "period": "weeks 46-47",
+   "source": "computed",
+   "filter": ""
+  },
+  "rework_h_log_w47": {
+   "figure": "CNC 3 hours with a rework program running this week",
+   "value": 17.7,
+   "unit": "h",
+   "period": "week 47 to Fri 14:00",
+   "source": "CNC 3 log",
+   "filter": "without set-up"
+  },
+  "blocked_n": {
+   "figure": "Blocked tool heads today",
+   "value": 3,
+   "unit": "parts",
+   "period": "Fri 20 Nov 14:00",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Nacharbeit und Sperre BAZ3]",
+   "filter": "WK-4625, WK-4486, WK-4638"
+  },
+  "blocked_eur": {
+   "figure": "Blocked tool heads at standard cost",
+   "value": 5340.0,
+   "unit": "EUR",
+   "period": "Fri 20 Nov 14:00",
+   "source": "computed",
+   "filter": "exposure if they are scrapped, not a booked loss"
+  },
+  "exposure_total": {
+   "figure": "Direct cost this week plus blocked heads",
+   "value": 9904.4,
+   "unit": "EUR",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": ""
+  },
+  "cost_two_weeks": {
+   "figure": "Direct cost of rework and stops, weeks 46 and 47",
+   "value": 8378.6,
+   "unit": "EUR",
+   "period": "weeks 46-47",
+   "source": "computed",
+   "filter": ""
+  },
+  "flow_before": {
+   "figure": "CNC 3 cooling flow, mean 5 to 28 Oct",
+   "value": 20.8332,
+   "unit": "l/min",
+   "period": "5-28 Oct",
+   "source": "CNC 3 log, AI_022",
+   "filter": ""
+  },
+  "flow_before_day": {
+   "figure": "CNC 3 cooling flow on 29 Oct before the service",
+   "value": 20.9872,
+   "unit": "l/min",
+   "period": "29 Oct",
+   "source": "CNC 3 log, AI_022",
+   "filter": ""
+  },
+  "flow_after_day": {
+   "figure": "CNC 3 cooling flow on 29 Oct after the service",
+   "value": 18.089,
+   "unit": "l/min",
+   "period": "29 Oct",
+   "source": "CNC 3 log, AI_022",
+   "filter": ""
+  },
+  "flow_now": {
+   "figure": "CNC 3 cooling flow today",
+   "value": 11.1844,
+   "unit": "l/min",
+   "period": "Fri 20 Nov",
+   "source": "CNC 3 log, AI_022",
+   "filter": ""
+  },
+  "flow_9nov": {
+   "figure": "CNC 3 cooling flow on 9 Nov",
+   "value": 12.5701,
+   "unit": "l/min",
+   "period": "9 Nov",
+   "source": "CNC 3 log, AI_022",
+   "filter": ""
+  },
+  "flow_full": {
+   "figure": "Flow for full compensation accuracy",
+   "value": "20 to 24",
+   "unit": "l/min",
+   "period": "manual",
+   "source": "Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7",
+   "filter": ""
+  },
+  "flow_min": {
+   "figure": "Smallest flow for the compensation",
+   "value": 16,
+   "unit": "l/min",
+   "period": "manual",
+   "source": "Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7",
+   "filter": "message 7041 below it"
+  },
+  "flow_stop": {
+   "figure": "Flow at which the machine stops",
+   "value": 8,
+   "unit": "l/min",
+   "period": "manual",
+   "source": "Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7",
+   "filter": "message 7042"
+  },
+  "filter_should": {
+   "figure": "Filter element in the manual",
+   "value": 25,
+   "unit": "µm",
+   "period": "manual",
+   "source": "Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7",
+   "filter": ""
+  },
+  "filter_drawn": {
+   "figure": "Filter element drawn from stock on the day of the service",
+   "value": 10,
+   "unit": "µm",
+   "period": "29 Oct",
+   "source": "Logistics/MB51_Materialbelege.csv",
+   "filter": "FLT-4711-10, document 4900318598, cost centre 4410"
+  },
+  "m7041_w47": {
+   "figure": "CNC 3 message \"cooling flow low\" (7041)",
+   "value": 31,
+   "unit": "messages",
+   "period": "week 47 to Fri 14:00",
+   "source": "MELDUNGEN_BAZ3_EXPORT.txt",
+   "filter": ""
+  },
+  "m7041_all": {
+   "figure": "the same since 2 Nov",
+   "value": 96,
+   "unit": "messages",
+   "period": "2-20 Nov",
+   "source": "MELDUNGEN_BAZ3_EXPORT.txt",
+   "filter": ""
+  },
+  "m7041_before": {
+   "figure": "the same before 2 Nov",
+   "value": 0,
+   "unit": "messages",
+   "period": "5 Oct-1 Nov",
+   "source": "MELDUNGEN_BAZ3_EXPORT.txt",
+   "filter": ""
+  },
+  "join_after": {
+   "figure": "Measurements after the service that could be matched to the log",
+   "value": 56,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "join_before": {
+   "figure": "Measurements before the service matched to the log",
+   "value": 46,
+   "unit": "measurements",
+   "period": "5-28 Oct",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "cool_n_29": {
+   "figure": "finished with the spindle head below 29 degC",
+   "value": 23,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": "mean of the last 10 min of the program"
+  },
+  "cool_ok_29": {
+   "figure": "of these in tolerance",
+   "value": 23,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_n_29": {
+   "figure": "finished at 29 degC or more",
+   "value": 33,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_bad_29": {
+   "figure": "of these out of tolerance",
+   "value": 19,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "cool_n_30": {
+   "figure": "finished with the spindle head below 30 degC",
+   "value": 31,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": "mean of the last 10 min of the program"
+  },
+  "cool_ok_30": {
+   "figure": "of these in tolerance",
+   "value": 31,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_n_30": {
+   "figure": "finished at 30 degC or more",
+   "value": 25,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_bad_30": {
+   "figure": "of these out of tolerance",
+   "value": 19,
+   "unit": "measurements",
+   "period": "29 Oct-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "cool_n_29_nov9": {
+   "figure": "the same since 9 Nov, below 29 degC",
+   "value": 9,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "cool_ok_29_nov9": {
+   "figure": "of these in tolerance",
+   "value": 9,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "head_max_before": {
+   "figure": "Warmest spindle head at the end of a program before the service",
+   "value": 28.12,
+   "unit": "degC",
+   "period": "5-28 Oct",
+   "source": "CNC 3 log, AI_018",
+   "filter": ""
+  },
+  "corr_y": {
+   "figure": "Correlation head temperature / Y deviation after the service",
+   "value": 0.8829,
+   "unit": "",
+   "period": "29 Oct-20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "corr_x": {
+   "figure": "Correlation head temperature / X deviation after the service",
+   "value": -0.1214,
+   "unit": "",
+   "period": "29 Oct-20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "corr_y_before": {
+   "figure": "Correlation head temperature / Y deviation before the service",
+   "value": 0.0849,
+   "unit": "",
+   "period": "5-28 Oct",
+   "source": "computed",
+   "filter": ""
+  },
+  "y_before": {
+   "figure": "Mean Y deviation before the service",
+   "value": 0.0009,
+   "unit": "mm",
+   "period": "5-28 Oct",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "y_w45": {
+   "figure": "Mean Y deviation in week 45, when all parts still passed",
+   "value": 0.0112,
+   "unit": "mm",
+   "period": "week 45",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "y_per_deg": {
+   "figure": "Y deviation per degree of head temperature",
+   "value": 0.0049,
+   "unit": "mm/degC",
+   "period": "29 Oct-20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "y_sd": {
+   "figure": "scatter around that line",
+   "value": 0.0055,
+   "unit": "mm",
+   "period": "29 Oct-20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "wk4488_head": {
+   "figure": "Spindle head at the end of WK4488_NA",
+   "value": 31.07,
+   "unit": "degC",
+   "period": "Fri 20 Nov",
+   "source": "CNC 3 log",
+   "filter": "10:35"
+  },
+  "wk4488_pred": {
+   "figure": "Y deviation to expect from that",
+   "value": 0.0273,
+   "unit": "mm",
+   "period": "Fri 20 Nov",
+   "source": "computed from the line above",
+   "filter": ""
+  },
+  "wk4488_p": {
+   "figure": "Chance to pass by that line",
+   "value": 36.8527,
+   "unit": "%",
+   "period": "Fri 20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "dh3370_head": {
+   "figure": "Spindle head at the end of DH3370_OP20",
+   "value": 28.91,
+   "unit": "degC",
+   "period": "Fri 20 Nov",
+   "source": "CNC 3 log",
+   "filter": "08:32"
+  },
+  "dh3370_pred": {
+   "figure": "Y deviation to expect from that",
+   "value": 0.0167,
+   "unit": "mm",
+   "period": "Fri 20 Nov",
+   "source": "computed from the line above",
+   "filter": ""
+  },
+  "dh3370_p": {
+   "figure": "Chance to pass by that line",
+   "value": 94.5459,
+   "unit": "%",
+   "period": "Fri 20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "head_now": {
+   "figure": "CNC 3 spindle head now",
+   "value": 32.7,
+   "unit": "degC",
+   "period": "Fri 20 Nov 14:00",
+   "source": "CNC 3 log, last row",
+   "filter": ""
+  },
+  "run_start": {
+   "figure": "WK-4639 started",
+   "value": "10:58",
+   "unit": "",
+   "period": "Fri 20 Nov",
+   "source": "CNC 3 log, clock corrected",
+   "filter": ""
+  },
+  "head_min_median": {
+   "figure": "Tool head, first operation, minutes of running program",
+   "value": 313,
+   "unit": "min",
+   "period": "weeks 41-47",
+   "source": "CNC 3 log",
+   "filter": "middle half 278 to 338 min, n = 37"
+  },
+  "run_end": {
+   "figure": "WK-4639 should end about",
+   "value": "16:11",
+   "unit": "",
+   "period": "Fri 20 Nov",
+   "source": "computed",
+   "filter": "start + median run time"
+  },
+  "run_end_early": {
+   "figure": "WK-4639 earliest likely end",
+   "value": "15:36",
+   "unit": "",
+   "period": "Fri 20 Nov",
+   "source": "computed",
+   "filter": "start + lower quartile"
+  },
+  "wk4631_h": {
+   "figure": "WK-4631 on Monday, hours of running program",
+   "value": 9.05,
+   "unit": "h",
+   "period": "Mon 16 Nov",
+   "source": "CNC 3 log",
+   "filter": ""
+  },
+  "cool_min": {
+   "figure": "Standstill needed to cool the head from 33 to 28.5 degC",
+   "value": 50.1741,
+   "unit": "min",
+   "period": "9-20 Nov",
+   "source": "computed from CNC 3 log",
+   "filter": "from the pauses between programs"
+  },
+  "held_out": {
+   "figure": "Protocols with swapped digits, held out of the temperature comparison",
+   "value": 2,
+   "unit": "protocols",
+   "period": "5 Oct-20 Nov",
+   "source": "Measuring room",
+   "filter": "DH-3364 for DH-3346, WK-4682 for WK-4628"
+  },
+  "hot_n_29_nov9": {
+   "figure": "finished at 29 degC or more since 9 Nov",
+   "value": 27,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_bad_29_nov9": {
+   "figure": "of these out of tolerance",
+   "value": 19,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_n_early": {
+   "figure": "since 9 Nov at 29 degC or more, finished in the early shift",
+   "value": 8,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_bad_early": {
+   "figure": "of these out of tolerance, early shift",
+   "value": 4,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_n_late": {
+   "figure": "since 9 Nov at 29 degC or more, finished in the late shift",
+   "value": 19,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "hot_bad_late": {
+   "figure": "of these out of tolerance, late shift",
+   "value": 15,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "protocols joined with CNC 3 log",
+   "filter": ""
+  },
+  "flow_below16": {
+   "figure": "Flow fell below 16 l/min for good",
+   "value": "Mon 02 Nov 16:04",
+   "unit": "",
+   "period": "Nov",
+   "source": "CNC 3 log",
+   "filter": "first hour with a mean below 16 l/min"
+  },
+  "h_to_16": {
+   "figure": "Shift hours from the service to that point",
+   "value": 35.7333,
+   "unit": "h",
+   "period": "29 Oct-2 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "first_bad": {
+   "figure": "First part out of tolerance",
+   "value": "Mon 09 Nov 17:18",
+   "unit": "",
+   "period": "Nov",
+   "source": "Measuring room protocols",
+   "filter": "WK-4623, Y 0.026"
+  },
+  "cost_night_oct": {
+   "figure": "The stop of 20/21 Oct that is missing on the list, priced",
+   "value": 275.7956,
+   "unit": "EUR",
+   "period": "20-21 Oct",
+   "source": "computed",
+   "filter": ""
+  },
+  "std_h_113": {
+   "figure": "Standard hours for WK-4492, DH-3372, DH-3373 (line 26-113)",
+   "value": 14.1667,
+   "unit": "h",
+   "period": "line 26-113",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": "330 + 260 + 260 min"
+  },
+  "late_shift_left": {
+   "figure": "Late shift left on CNC 3 after WK-4639",
+   "value": 5.8167,
+   "unit": "h",
+   "period": "Fri 20 Nov",
+   "source": "computed",
+   "filter": ""
+  },
+  "near_limit": {
+   "figure": "Passed measurements since 9 Nov at 0.022 mm or more",
+   "value": 6,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "Measuring room protocols",
+   "filter": "WK-4619 0.024, DH-3365 0.025, DH-3508 0.022, DH-3512 0.024, WK-4631 0.025, DH-3516 0.024"
+  },
+  "ok_since9": {
+   "figure": "Passed measurements since 9 Nov on CNC 3 parts",
+   "value": 19,
+   "unit": "measurements",
+   "period": "9-20 Nov",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "l111_late": {
+   "figure": "Working days since the planned start of pre-assembly of 26-111 (12 Nov)",
+   "value": 6,
+   "unit": "working days",
+   "period": "line 26-111",
+   "source": "computed",
+   "filter": ""
+  },
+  "sap_blocked": {
+   "figure": "SAP: blocked heads still open",
+   "value": "FA-205432 due 27 Nov, FA-204762 due 12 Nov, FA-205489 due 8 Dec",
+   "unit": "",
+   "period": "",
+   "source": "SAP COOIS, Eckendtermin",
+   "filter": ""
+  },
+  "night_n": {
+   "figure": "CNC 3 parts left in the machine overnight and finished within three hours next morning",
+   "value": 10,
+   "unit": "parts",
+   "period": "30 Oct-20 Nov",
+   "source": "CNC 3 log, protocols",
+   "filter": "WK4607_OP20 175 min 0.008, DH3487_OP20 131 min 0.010, DH3489_OP20 115 min 0.006, WK4484_OP20 42 min 0.002, DH3494_OP20 92 min 0.002, DH3499_OP20 57 min 0.000, DH3510_OP20 159 min 0.003, WK4630_NA 81 min 0.000, DH3515_OP20 61 min 0.005, DH3368_OP20 111 min 0.007"
+  },
+  "night_ok": {
+   "figure": "of these in tolerance",
+   "value": 10,
+   "unit": "parts",
+   "period": "30 Oct-20 Nov",
+   "source": "CNC 3 log, protocols",
+   "filter": ""
+  },
+  "night_maxy": {
+   "figure": "largest Y deviation of these",
+   "value": 0.01,
+   "unit": "mm",
+   "period": "30 Oct-20 Nov",
+   "source": "Measuring room protocols",
+   "filter": ""
+  },
+  "night_long_n": {
+   "figure": "parts that still ran for more than three hours next morning",
+   "value": 2,
+   "unit": "parts",
+   "period": "30 Oct-20 Nov",
+   "source": "CNC 3 log, protocols",
+   "filter": "WK4623_OP20 323 min 0.026, WK4486_OP20 287 min 0.030"
+  },
+  "night_long_bad": {
+   "figure": "of these out of tolerance",
+   "value": 2,
+   "unit": "parts",
+   "period": "30 Oct-20 Nov",
+   "source": "CNC 3 log, protocols",
+   "filter": ""
+  },
+  "wk4630_y": {
+   "figure": "WK-4630 after its rework, finished Mon 16 Nov 07:20",
+   "value": 0.0,
+   "unit": "mm",
+   "period": "Mon 16 Nov",
+   "source": "20261116_WK-4630_NA.pdf",
+   "filter": ""
+  },
+  "cnc1_same_w46": {
+   "figure": "CNC 1 new parts by Friday 14:00, week 46",
+   "value": 5,
+   "unit": "parts",
+   "period": "week 46 to Fri 14:00",
+   "source": "FLS",
+   "filter": ""
+  },
+  "cnc2_same_w46": {
+   "figure": "CNC 2 new parts by Friday 14:00, week 46",
+   "value": 4,
+   "unit": "parts",
+   "period": "week 46 to Fri 14:00",
+   "source": "FLS",
+   "filter": ""
+  },
+  "cnc3_same_w46": {
+   "figure": "CNC 3 new parts by Friday 14:00, week 46",
+   "value": 11,
+   "unit": "parts",
+   "period": "week 46 to Fri 14:00",
+   "source": "CNC 3 log",
+   "filter": ""
+  },
+  "stops_service_n": {
+   "figure": "Planned stops: Jahreswartung Kühlaggregat",
+   "value": 2,
+   "unit": "stops",
+   "period": "5 Oct-20 Nov",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "stops_service_min": {
+   "figure": "Planned stop minutes: Jahreswartung Kühlaggregat",
+   "value": 255,
+   "unit": "min",
+   "period": "5 Oct-20 Nov",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "stops_seals_n": {
+   "figure": "Planned stops: Dichtsatz Spannzylinder",
+   "value": 1,
+   "unit": "stops",
+   "period": "5 Oct-20 Nov",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "stops_seals_min": {
+   "figure": "Planned stop minutes: Dichtsatz Spannzylinder",
+   "value": 150,
+   "unit": "min",
+   "period": "5 Oct-20 Nov",
+   "source": "Factory management/Stillstaende_Mechanik_2026.xlsx",
+   "filter": ""
+  },
+  "rework_as_parts": {
+   "figure": "New parts CNC 3 could have made in the rework hours",
+   "value": 4.2712,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "computed",
+   "filter": "21.0 h / mean standard hours of this week's new parts"
+  },
+  "cnc3_tonight": {
+   "figure": "CNC 3 new parts by tonight at best",
+   "value": 11,
+   "unit": "parts",
+   "period": "week 47, full",
+   "source": "computed",
+   "filter": "WK-4639 on the machine"
+  },
+  "log_gap": {
+   "figure": "Gap in the CNC 3 machine log",
+   "value": 143,
+   "unit": "min",
+   "period": "5 Nov",
+   "source": "CNC 3 log",
+   "filter": "09:11 to 11:34; the machine PC hung, DH-3361 was running"
+  },
+  "hardness": {
+   "figure": "Hardness of batch S-2611, supplier",
+   "value": "296 to 309",
+   "unit": "HB",
+   "period": "16 Nov",
+   "source": "Purchasing/20261116_AW_Charge_S-2611.eml",
+   "filter": "12 pieces; allowed 280 to 325"
+  },
+  "hardness_spec": {
+   "figure": "Hardness allowed",
+   "value": "280 to 325",
+   "unit": "HB",
+   "period": "",
+   "source": "the same mail",
+   "filter": ""
+  },
+  "cool_to": {
+   "figure": "Spindle temperature used for the cooling time",
+   "value": "33 to 28.5",
+   "unit": "degC",
+   "period": "",
+   "source": "assumption",
+   "filter": ""
+  },
+  "near_limit_from": {
+   "figure": "Passed but close: from",
+   "value": "0.022",
+   "unit": "mm",
+   "period": "",
+   "source": "assumption",
+   "filter": ""
+  },
+  "failed_first": {
+   "figure": "CNC 3 parts that failed the first check",
+   "value": 7,
+   "unit": "parts",
+   "period": "week 47 to Fri 14:00",
+   "source": "Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen]",
+   "filter": ""
+  },
+  "last_pass": {
+   "figure": "Last pass of WK-4639 should begin about",
+   "value": "15:45",
+   "unit": "",
+   "period": "Fri 20 Nov",
+   "source": "computed from CNC 3 log",
+   "filter": "start 10:58 + median of 36 tool heads, 288 min; rounded to 5 min"
+  },
+  "last_pass_early": {
+   "figure": "the same, early case",
+   "value": "15:15",
+   "unit": "",
+   "period": "Fri 20 Nov",
+   "source": "computed from CNC 3 log",
+   "filter": "start + lower quartile 258 min; rounded to 5 min"
+  },
+  "run_end_r": {
+   "figure": "WK-4639 should end about, rounded",
+   "value": "16:10",
+   "unit": "",
+   "period": "Fri 20 Nov",
+   "source": "computed",
+   "filter": "start + median run time"
+  },
+  "s2588_n": {
+   "figure": "First checks since 9 Nov, batch S-2588",
+   "value": 9,
+   "unit": "parts",
+   "period": "9-20 Nov",
+   "source": "protocols, MB51",
+   "filter": ""
+  },
+  "s2588_bad": {
+   "figure": "of these out of tolerance",
+   "value": 5,
+   "unit": "parts",
+   "period": "9-20 Nov",
+   "source": "protocols, MB51",
+   "filter": ""
+  },
+  "s2611_n": {
+   "figure": "First checks since 9 Nov, batch S-2611",
+   "value": 14,
+   "unit": "parts",
+   "period": "9-20 Nov",
+   "source": "protocols, MB51",
+   "filter": ""
+  },
+  "s2611_bad": {
+   "figure": "of these out of tolerance",
+   "value": 8,
+   "unit": "parts",
+   "period": "9-20 Nov",
+   "source": "protocols, MB51",
+   "filter": ""
+  },
+  "line_trial_min": {
+   "figure": "Working days from pre-assembly start to trial run, shortest",
+   "value": 16,
+   "unit": "working days",
+   "period": "last 4 lines",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": "[('26-105', 18, 22), ('26-106', 16, 20), ('26-107', 17, 21), ('26-108', 19, None)]"
+  },
+  "line_trial_max": {
+   "figure": "the same, longest",
+   "value": 19,
+   "unit": "working days",
+   "period": "last 4 lines",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": ""
+  },
+  "line_ship_min": {
+   "figure": "Working days from pre-assembly start to shipped, shortest",
+   "value": 20,
+   "unit": "working days",
+   "period": "last 3 lines",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": ""
+  },
+  "line_ship_max": {
+   "figure": "the same, longest",
+   "value": 22,
+   "unit": "working days",
+   "period": "last 3 lines",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": ""
+  },
+  "line_n": {
+   "figure": "Lines this rests on",
+   "value": 4,
+   "unit": "lines",
+   "period": "Oct-Nov",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": ""
+  },
+  "l111_days": {
+   "figure": "Working days from Mon 23 Nov to the trial run planned for 3 Dec",
+   "value": 8,
+   "unit": "working days",
+   "period": "line 26-111",
+   "source": "computed",
+   "filter": ""
+  },
+  "l111_days_ship": {
+   "figure": "Working days from Mon 23 Nov to the promised shipping on 10 Dec",
+   "value": 13,
+   "unit": "working days",
+   "period": "line 26-111",
+   "source": "computed",
+   "filter": ""
+  },
+  "l111_trial_first": {
+   "figure": "Earliest trial run on past pace with a start on Mon 23 Nov",
+   "value": "2026-12-15",
+   "unit": "",
+   "period": "line 26-111",
+   "source": "computed",
+   "filter": ""
+  },
+  "l111_trial_last": {
+   "figure": "Latest on past pace",
+   "value": "2026-12-18",
+   "unit": "",
+   "period": "line 26-111",
+   "source": "computed",
+   "filter": ""
+  },
+  "l111_ship_first": {
+   "figure": "Earliest shipping on past pace",
+   "value": "2026-12-21",
+   "unit": "",
+   "period": "line 26-111",
+   "source": "computed",
+   "filter": ""
+  },
+  "l112_days": {
+   "figure": "Working days from Mon 23 Nov to the trial run planned for 9 Dec",
+   "value": 12,
+   "unit": "working days",
+   "period": "line 26-112",
+   "source": "computed",
+   "filter": ""
+  },
+  "preassembly_days": {
+   "figure": "Pre-assembly of one line",
+   "value": "2 to 3",
+   "unit": "working days",
+   "period": "last 6 lines",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": ""
+  },
+  "preassembly_empty": {
+   "figure": "Pre-assembly has had no line since",
+   "value": "10 Nov 19:42",
+   "unit": "",
+   "period": "Nov",
+   "source": "FLS bookings VORM, PROBE, VERS",
+   "filter": ""
+  },
+  "cnc1_a_w41": {
+   "figure": "CNC 1 availability",
+   "value": 22.75,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w41": {
+   "figure": "CNC 1 performance",
+   "value": 97.0696,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w41": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w41": {
+   "figure": "CNC 1 OEE",
+   "value": 22.0833,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w42": {
+   "figure": "CNC 1 availability",
+   "value": 73.375,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w42": {
+   "figure": "CNC 1 performance",
+   "value": 89.4378,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w42": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 88.8889,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w42": {
+   "figure": "CNC 1 OEE",
+   "value": 58.3333,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w43": {
+   "figure": "CNC 1 availability",
+   "value": 34.5,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w43": {
+   "figure": "CNC 1 performance",
+   "value": 64.0097,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w43": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 66.6667,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w43": {
+   "figure": "CNC 1 OEE",
+   "value": 14.7222,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w44": {
+   "figure": "CNC 1 availability",
+   "value": 61.125,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w44": {
+   "figure": "CNC 1 performance",
+   "value": 116.5644,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w44": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w44": {
+   "figure": "CNC 1 OEE",
+   "value": 71.25,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w45": {
+   "figure": "CNC 1 availability",
+   "value": 45.0,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w45": {
+   "figure": "CNC 1 performance",
+   "value": 102.7778,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w45": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 66.6667,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w45": {
+   "figure": "CNC 1 OEE",
+   "value": 30.8333,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w46": {
+   "figure": "CNC 1 availability",
+   "value": 49.7083,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w46": {
+   "figure": "CNC 1 performance",
+   "value": 95.9765,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w46": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 85.7143,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w46": {
+   "figure": "CNC 1 OEE",
+   "value": 40.8929,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w47": {
+   "figure": "CNC 1 availability",
+   "value": 53.7269,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w47": {
+   "figure": "CNC 1 performance",
+   "value": 88.7548,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w47": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w47": {
+   "figure": "CNC 1 OEE",
+   "value": 47.6852,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_a_w41_45": {
+   "figure": "CNC 1 availability",
+   "value": 47.35,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_p_w41_45": {
+   "figure": "CNC 1 performance",
+   "value": 96.0049,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_q_w41_45": {
+   "figure": "CNC 1 quality (first pass)",
+   "value": 87.0968,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc1_oee_w41_45": {
+   "figure": "CNC 1 OEE",
+   "value": 39.5927,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w41": {
+   "figure": "CNC 2 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w41": {
+   "figure": "CNC 2 performance",
+   "value": 88.75,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w41": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w41": {
+   "figure": "CNC 2 OEE",
+   "value": 88.75,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w42": {
+   "figure": "CNC 2 availability",
+   "value": 96.875,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w42": {
+   "figure": "CNC 2 performance",
+   "value": 112.6882,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w42": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w42": {
+   "figure": "CNC 2 OEE",
+   "value": 109.1667,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w43": {
+   "figure": "CNC 2 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w43": {
+   "figure": "CNC 2 performance",
+   "value": 112.7083,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w43": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 80.0,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w43": {
+   "figure": "CNC 2 OEE",
+   "value": 90.1667,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w44": {
+   "figure": "CNC 2 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w44": {
+   "figure": "CNC 2 performance",
+   "value": 92.2917,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w44": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w44": {
+   "figure": "CNC 2 OEE",
+   "value": 92.2917,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w45": {
+   "figure": "CNC 2 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w45": {
+   "figure": "CNC 2 performance",
+   "value": 112.7083,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w45": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w45": {
+   "figure": "CNC 2 OEE",
+   "value": 112.7083,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w46": {
+   "figure": "CNC 2 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w46": {
+   "figure": "CNC 2 performance",
+   "value": 92.2917,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w46": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w46": {
+   "figure": "CNC 2 OEE",
+   "value": 92.2917,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w47": {
+   "figure": "CNC 2 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w47": {
+   "figure": "CNC 2 performance",
+   "value": 117.3611,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w47": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w47": {
+   "figure": "CNC 2 OEE",
+   "value": 117.3611,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_a_w41_45": {
+   "figure": "CNC 2 availability",
+   "value": 99.375,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_p_w41_45": {
+   "figure": "CNC 2 performance",
+   "value": 103.7736,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_q_w41_45": {
+   "figure": "CNC 2 quality (first pass)",
+   "value": 95.6522,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc2_oee_w41_45": {
+   "figure": "CNC 2 OEE",
+   "value": 98.6413,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w41": {
+   "figure": "CNC 3 availability",
+   "value": 89.625,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w41": {
+   "figure": "CNC 3 performance",
+   "value": 99.2562,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w41": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w41": {
+   "figure": "CNC 3 OEE",
+   "value": 88.9583,
+   "unit": "%",
+   "period": "week 41",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w42": {
+   "figure": "CNC 3 availability",
+   "value": 71.875,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w42": {
+   "figure": "CNC 3 performance",
+   "value": 96.5217,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w42": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w42": {
+   "figure": "CNC 3 OEE",
+   "value": 69.375,
+   "unit": "%",
+   "period": "week 42",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w43": {
+   "figure": "CNC 3 availability",
+   "value": 71.125,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w43": {
+   "figure": "CNC 3 performance",
+   "value": 99.5899,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w43": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w43": {
+   "figure": "CNC 3 OEE",
+   "value": 70.8333,
+   "unit": "%",
+   "period": "week 43",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w44": {
+   "figure": "CNC 3 availability",
+   "value": 78.5,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w44": {
+   "figure": "CNC 3 performance",
+   "value": 100.8493,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w44": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w44": {
+   "figure": "CNC 3 OEE",
+   "value": 79.1667,
+   "unit": "%",
+   "period": "week 44",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w45": {
+   "figure": "CNC 3 availability",
+   "value": 90.125,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w45": {
+   "figure": "CNC 3 performance",
+   "value": 104.2534,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w45": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w45": {
+   "figure": "CNC 3 OEE",
+   "value": 93.9583,
+   "unit": "%",
+   "period": "week 45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w46": {
+   "figure": "CNC 3 availability",
+   "value": 100.0,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w46": {
+   "figure": "CNC 3 performance",
+   "value": 79.1667,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w46": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 53.8462,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w46": {
+   "figure": "CNC 3 OEE",
+   "value": 42.6282,
+   "unit": "%",
+   "period": "week 46",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w47": {
+   "figure": "CNC 3 availability",
+   "value": 99.5833,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w47": {
+   "figure": "CNC 3 performance",
+   "value": 68.5728,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w47": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 30.0,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w47": {
+   "figure": "CNC 3 OEE",
+   "value": 20.4861,
+   "unit": "%",
+   "period": "week 47",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_a_w41_45": {
+   "figure": "CNC 3 availability",
+   "value": 80.25,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_p_w41_45": {
+   "figure": "CNC 3 performance",
+   "value": 100.2596,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_q_w41_45": {
+   "figure": "CNC 3 quality (first pass)",
+   "value": 100.0,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "cnc3_oee_w41_45": {
+   "figure": "CNC 3 OEE",
+   "value": 80.4583,
+   "unit": "%",
+   "period": "weeks 41-45",
+   "source": "computed",
+   "filter": "A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks"
+  },
+  "oee_target": {
+   "figure": "Target OEE",
+   "value": 65,
+   "unit": "%",
+   "period": "2026",
+   "source": "Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln]",
+   "filter": ""
+  },
+  "fls_no_logoff": {
+   "figure": "Jobs on the three machines without a log-off in FLS",
+   "value": 8,
+   "unit": "jobs",
+   "period": "5 Oct-19 Nov",
+   "source": "FLS bookings",
+   "filter": "BAZ1 FA-204553, BAZ3 FA-205303, BAZ3 FA-205385, BAZ3 FA-205392, BAZ1 FA-204794, BAZ3 FA-205414, DZ2 FA-205400, BAZ3 FA-205432"
+  },
+  "fls_bulk": {
+   "figure": "Log-offs between 21:38 and 21:59 on the three machines",
+   "value": 48,
+   "unit": "bookings",
+   "period": "5 Oct-19 Nov",
+   "source": "FLS bookings",
+   "filter": "many are booked at the end of the shift, not when the job ended"
+  },
+  "fls_logoffs": {
+   "figure": "Log-offs on the three machines",
+   "value": 174,
+   "unit": "bookings",
+   "period": "5 Oct-20 Nov",
+   "source": "FLS bookings",
+   "filter": ""
+  },
+  "prot_n": {
+   "figure": "Measuring protocols read",
+   "value": 128,
+   "unit": "protocols",
+   "period": "5 Oct-20 Nov",
+   "source": "Measuring room",
+   "filter": ""
+  },
+  "prot_no_fa": {
+   "figure": "of these without an order number",
+   "value": 32,
+   "unit": "protocols",
+   "period": "5 Oct-20 Nov",
+   "source": "Measuring room",
+   "filter": ""
+  },
+  "sap_new_w47_BAZ1": {
+   "figure": "SAP confirmations of new parts CNC 1",
+   "value": 7,
+   "unit": "parts",
+   "period": "posted in week 47",
+   "source": "SAP CO_Rueckmeldungen",
+   "filter": ""
+  },
+  "sap_new_w47_DZ2": {
+   "figure": "SAP confirmations of new parts CNC 2",
+   "value": 5,
+   "unit": "parts",
+   "period": "posted in week 47",
+   "source": "SAP CO_Rueckmeldungen",
+   "filter": ""
+  },
+  "sap_new_w47_BAZ3": {
+   "figure": "SAP confirmations of new parts CNC 3",
+   "value": 11,
+   "unit": "parts",
+   "period": "posted in week 47",
+   "source": "SAP CO_Rueckmeldungen",
+   "filter": ""
+  },
+  "sap_na_w47": {
+   "figure": "SAP confirmations of reworks CNC 3",
+   "value": 10,
+   "unit": "reworks",
+   "period": "posted in week 47",
+   "source": "SAP CO_Rueckmeldungen",
+   "filter": ""
+  },
+  "clock": {
+   "figure": "CNC 3 machine PC runs ahead since the change to winter time",
+   "value": 67,
+   "unit": "min",
+   "period": "since 26 Oct",
+   "source": "CNC 3 log against FLS and the stop list",
+   "filter": "7 min before the change"
+  }
+ },
+ "daily": [
+  {
+   "d": "2026-10-05",
+   "w": 41,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 4.9,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-05",
+   "w": 41,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-05",
+   "w": 41,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 12.3,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-06",
+   "w": 41,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 0.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-06",
+   "w": 41,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-06",
+   "w": 41,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 15.4,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-07",
+   "w": 41,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 4.4,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-07",
+   "w": 41,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-07",
+   "w": 41,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-08",
+   "w": 41,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 4.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-08",
+   "w": 41,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-08",
+   "w": 41,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-09",
+   "w": 41,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 4.8,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-09",
+   "w": 41,
+   "m": "DZ2",
+   "new": 0,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-09",
+   "w": 41,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 12.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-12",
+   "w": 42,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 14.3,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-12",
+   "w": 42,
+   "m": "DZ2",
+   "new": 2,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-12",
+   "w": 42,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 11.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-13",
+   "w": 42,
+   "m": "BAZ1",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-13",
+   "w": 42,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-13",
+   "w": 42,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 12.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-14",
+   "w": 42,
+   "m": "BAZ1",
+   "new": 2,
+   "na": 0,
+   "run": 10.5,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-14",
+   "w": 42,
+   "m": "DZ2",
+   "new": 0,
+   "na": 0,
+   "run": 13.5,
+   "stop": 2.5,
+   "note": "Wartung: Dichtsatz Spannzylinder"
+  },
+  {
+   "d": "2026-10-14",
+   "w": 42,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 12.4,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-15",
+   "w": 42,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 4.7,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-15",
+   "w": 42,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-15",
+   "w": 42,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 9.6,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-16",
+   "w": 42,
+   "m": "BAZ1",
+   "new": 3,
+   "na": 0,
+   "run": 13.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-16",
+   "w": 42,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-16",
+   "w": 42,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 12.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-19",
+   "w": 43,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 0.0,
+   "stop": 2.1,
+   "note": "Wartung: Jahreswartung Kühlaggregat"
+  },
+  {
+   "d": "2026-10-19",
+   "w": 43,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-19",
+   "w": 43,
+   "m": "BAZ3",
+   "new": 0,
+   "na": 0,
+   "run": 0.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-20",
+   "w": 43,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 6.9,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-20",
+   "w": 43,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-20",
+   "w": 43,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 11.9,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-21",
+   "w": 43,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 6.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-21",
+   "w": 43,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-21",
+   "w": 43,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-22",
+   "w": 43,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 2.4,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-22",
+   "w": 43,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-22",
+   "w": 43,
+   "m": "BAZ3",
+   "new": 4,
+   "na": 0,
+   "run": 15.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-23",
+   "w": 43,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 12.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-23",
+   "w": 43,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-23",
+   "w": 43,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 13.7,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-26",
+   "w": 44,
+   "m": "BAZ1",
+   "new": 4,
+   "na": 0,
+   "run": 15.3,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-26",
+   "w": 44,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-26",
+   "w": 44,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-27",
+   "w": 44,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 3.7,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-27",
+   "w": 44,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-27",
+   "w": 44,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 10.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-28",
+   "w": 44,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 8.6,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-28",
+   "w": 44,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-28",
+   "w": 44,
+   "m": "BAZ3",
+   "new": 4,
+   "na": 0,
+   "run": 15.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-29",
+   "w": 44,
+   "m": "BAZ1",
+   "new": 3,
+   "na": 0,
+   "run": 15.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-29",
+   "w": 44,
+   "m": "DZ2",
+   "new": 0,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-29",
+   "w": 44,
+   "m": "BAZ3",
+   "new": 1,
+   "na": 0,
+   "run": 5.8,
+   "stop": 2.2,
+   "note": "Wartung: Jahreswartung Kühlaggregat"
+  },
+  {
+   "d": "2026-10-30",
+   "w": 44,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 6.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-30",
+   "w": 44,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-10-30",
+   "w": 44,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 15.9,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-02",
+   "w": 45,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 0.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-02",
+   "w": 45,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-02",
+   "w": 45,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 14.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-03",
+   "w": 45,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 8.5,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-03",
+   "w": 45,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-03",
+   "w": 45,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-04",
+   "w": 45,
+   "m": "BAZ1",
+   "new": 2,
+   "na": 0,
+   "run": 9.4,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-04",
+   "w": 45,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-04",
+   "w": 45,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 12.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-05",
+   "w": 45,
+   "m": "BAZ1",
+   "new": 2,
+   "na": 0,
+   "run": 12.0,
+   "stop": 1.5,
+   "note": "Störung: Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "2026-11-05",
+   "w": 45,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-05",
+   "w": 45,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 0,
+   "run": 13.9,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-06",
+   "w": 45,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 7.6,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-06",
+   "w": 45,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-06",
+   "w": 45,
+   "m": "BAZ3",
+   "new": 4,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-09",
+   "w": 46,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 5.1,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-09",
+   "w": 46,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-09",
+   "w": 46,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-10",
+   "w": 46,
+   "m": "BAZ1",
+   "new": 3,
+   "na": 0,
+   "run": 13.5,
+   "stop": 1.6,
+   "note": "Störung: Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "2026-11-10",
+   "w": 46,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-10",
+   "w": 46,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 2,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4623, DH-3367"
+  },
+  {
+   "d": "2026-11-11",
+   "w": 46,
+   "m": "BAZ1",
+   "new": 2,
+   "na": 0,
+   "run": 12.3,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-11",
+   "w": 46,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-11",
+   "w": 46,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 1,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4625"
+  },
+  {
+   "d": "2026-11-12",
+   "w": 46,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 0.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-12",
+   "w": 46,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-12",
+   "w": 46,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 2,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4625, WK-4486"
+  },
+  {
+   "d": "2026-11-13",
+   "w": 46,
+   "m": "BAZ1",
+   "new": 2,
+   "na": 0,
+   "run": 12.2,
+   "stop": 1.8,
+   "note": "Störung: Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "2026-11-13",
+   "w": 46,
+   "m": "DZ2",
+   "new": 0,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-13",
+   "w": 46,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 2,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4627, WK-4486"
+  },
+  {
+   "d": "2026-11-16",
+   "w": 47,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 0.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-16",
+   "w": 47,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-16",
+   "w": 47,
+   "m": "BAZ3",
+   "new": 1,
+   "na": 2,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4630, DH-3514"
+  },
+  {
+   "d": "2026-11-17",
+   "w": 47,
+   "m": "BAZ1",
+   "new": 0,
+   "na": 0,
+   "run": 3.9,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-17",
+   "w": 47,
+   "m": "DZ2",
+   "new": 2,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-17",
+   "w": 47,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 1,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4631"
+  },
+  {
+   "d": "2026-11-18",
+   "w": 47,
+   "m": "BAZ1",
+   "new": 2,
+   "na": 0,
+   "run": 12.2,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-18",
+   "w": 47,
+   "m": "DZ2",
+   "new": 0,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-18",
+   "w": 47,
+   "m": "BAZ3",
+   "new": 3,
+   "na": 2,
+   "run": 15.7,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4634, WK-4635"
+  },
+  {
+   "d": "2026-11-19",
+   "w": 47,
+   "m": "BAZ1",
+   "new": 3,
+   "na": 0,
+   "run": 16.0,
+   "stop": 1.4,
+   "note": "Störung: Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "2026-11-19",
+   "w": 47,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": ""
+  },
+  {
+   "d": "2026-11-19",
+   "w": 47,
+   "m": "BAZ3",
+   "new": 2,
+   "na": 3,
+   "run": 16.0,
+   "stop": 0.0,
+   "note": "Nacharbeit DH-3519, WK-4638, WK-4638"
+  },
+  {
+   "d": "2026-11-20",
+   "w": 47,
+   "m": "BAZ1",
+   "new": 1,
+   "na": 0,
+   "run": 8.0,
+   "stop": 0.0,
+   "note": "Stand 14 Uhr"
+  },
+  {
+   "d": "2026-11-20",
+   "w": 47,
+   "m": "DZ2",
+   "new": 1,
+   "na": 0,
+   "run": 8.0,
+   "stop": 0.0,
+   "note": "Stand 14 Uhr"
+  },
+  {
+   "d": "2026-11-20",
+   "w": 47,
+   "m": "BAZ3",
+   "new": 1,
+   "na": 1,
+   "run": 8.0,
+   "stop": 0.0,
+   "note": "Nacharbeit WK-4488; Stand 14 Uhr"
+  }
+ ],
+ "flow": [
+  {
+   "d": "2026-10-05",
+   "v": 21.1
+  },
+  {
+   "d": "2026-10-06",
+   "v": 21.53
+  },
+  {
+   "d": "2026-10-07",
+   "v": 21.17
+  },
+  {
+   "d": "2026-10-08",
+   "v": 20.81
+  },
+  {
+   "d": "2026-10-09",
+   "v": 21.48
+  },
+  {
+   "d": "2026-10-12",
+   "v": 20.77
+  },
+  {
+   "d": "2026-10-13",
+   "v": 20.66
+  },
+  {
+   "d": "2026-10-14",
+   "v": 20.88
+  },
+  {
+   "d": "2026-10-15",
+   "v": 21.44
+  },
+  {
+   "d": "2026-10-16",
+   "v": 20.88
+  },
+  {
+   "d": "2026-10-19",
+   "v": 20.14
+  },
+  {
+   "d": "2026-10-20",
+   "v": 20.53
+  },
+  {
+   "d": "2026-10-21",
+   "v": 20.44
+  },
+  {
+   "d": "2026-10-22",
+   "v": 20.43
+  },
+  {
+   "d": "2026-10-23",
+   "v": 20.66
+  },
+  {
+   "d": "2026-10-26",
+   "v": 20.71
+  },
+  {
+   "d": "2026-10-27",
+   "v": 20.77
+  },
+  {
+   "d": "2026-10-28",
+   "v": 20.59
+  },
+  {
+   "d": "2026-10-29",
+   "v": 18.81
+  },
+  {
+   "d": "2026-10-30",
+   "v": 17.29
+  },
+  {
+   "d": "2026-11-02",
+   "v": 16.09
+  },
+  {
+   "d": "2026-11-03",
+   "v": 15.02
+  },
+  {
+   "d": "2026-11-04",
+   "v": 14.5
+  },
+  {
+   "d": "2026-11-05",
+   "v": 13.94
+  },
+  {
+   "d": "2026-11-06",
+   "v": 13.06
+  },
+  {
+   "d": "2026-11-09",
+   "v": 12.57
+  },
+  {
+   "d": "2026-11-10",
+   "v": 12.6
+  },
+  {
+   "d": "2026-11-11",
+   "v": 12.2
+  },
+  {
+   "d": "2026-11-12",
+   "v": 11.83
+  },
+  {
+   "d": "2026-11-13",
+   "v": 11.68
+  },
+  {
+   "d": "2026-11-16",
+   "v": 11.5
+  },
+  {
+   "d": "2026-11-17",
+   "v": 11.34
+  },
+  {
+   "d": "2026-11-18",
+   "v": 10.67
+  },
+  {
+   "d": "2026-11-19",
+   "v": 11.26
+  },
+  {
+   "d": "2026-11-20",
+   "v": 11.18
+  }
+ ],
+ "scatter": [
+  {
+   "part": "WK-4470",
+   "round": "first",
+   "end": "05 Oct 08:31",
+   "head": 26.54,
+   "y": -0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4569",
+   "round": "first",
+   "end": "05 Oct 15:14",
+   "head": 27.33,
+   "y": -0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4572",
+   "round": "first",
+   "end": "06 Oct 08:30",
+   "head": 26.27,
+   "y": 0.0,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4574",
+   "round": "first",
+   "end": "06 Oct 15:09",
+   "head": 27.09,
+   "y": 0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4575",
+   "round": "first",
+   "end": "06 Oct 20:20",
+   "head": 27.35,
+   "y": -0.006,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3336",
+   "round": "first",
+   "end": "07 Oct 08:45",
+   "head": 25.93,
+   "y": -0.006,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3435",
+   "round": "first",
+   "end": "07 Oct 13:55",
+   "head": 26.48,
+   "y": 0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4577",
+   "round": "first",
+   "end": "07 Oct 19:33",
+   "head": 27.37,
+   "y": 0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4581",
+   "round": "first",
+   "end": "08 Oct 09:05",
+   "head": 27.14,
+   "y": 0.006,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3439",
+   "round": "first",
+   "end": "08 Oct 13:32",
+   "head": 26.94,
+   "y": 0.013,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4472",
+   "round": "first",
+   "end": "08 Oct 18:31",
+   "head": 27.81,
+   "y": -0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3337",
+   "round": "first",
+   "end": "09 Oct 07:11",
+   "head": 25.06,
+   "y": 0.006,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4583",
+   "round": "first",
+   "end": "09 Oct 13:01",
+   "head": 27.92,
+   "y": 0.006,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3441",
+   "round": "first",
+   "end": "09 Oct 17:22",
+   "head": 27.36,
+   "y": 0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3445",
+   "round": "first",
+   "end": "12 Oct 10:57",
+   "head": 26.23,
+   "y": 0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3449",
+   "round": "first",
+   "end": "12 Oct 16:44",
+   "head": 26.46,
+   "y": -0.001,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4586",
+   "round": "first",
+   "end": "13 Oct 14:05",
+   "head": 27.74,
+   "y": 0.011,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3342",
+   "round": "first",
+   "end": "13 Oct 19:49",
+   "head": 27.11,
+   "y": -0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3338",
+   "round": "first",
+   "end": "14 Oct 08:35",
+   "head": 25.8,
+   "y": 0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4476",
+   "round": "first",
+   "end": "14 Oct 13:08",
+   "head": 27.27,
+   "y": 0.009,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3450",
+   "round": "first",
+   "end": "14 Oct 18:06",
+   "head": 26.74,
+   "y": 0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3453",
+   "round": "first",
+   "end": "15 Oct 14:29",
+   "head": 26.52,
+   "y": 0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3454",
+   "round": "first",
+   "end": "15 Oct 18:15",
+   "head": 26.76,
+   "y": -0.01,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3455",
+   "round": "first",
+   "end": "16 Oct 07:44",
+   "head": 25.79,
+   "y": 0.001,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4589",
+   "round": "first",
+   "end": "16 Oct 18:46",
+   "head": 28.03,
+   "y": -0.001,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3458",
+   "round": "first",
+   "end": "20 Oct 09:31",
+   "head": 26.32,
+   "y": -0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4592",
+   "round": "first",
+   "end": "20 Oct 20:56",
+   "head": 27.49,
+   "y": 0.009,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3347",
+   "round": "first",
+   "end": "21 Oct 08:29",
+   "head": 25.5,
+   "y": -0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3460",
+   "round": "first",
+   "end": "21 Oct 13:23",
+   "head": 26.11,
+   "y": 0.0,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3350",
+   "round": "first",
+   "end": "21 Oct 16:20",
+   "head": 26.21,
+   "y": 0.009,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4595",
+   "round": "first",
+   "end": "22 Oct 06:34",
+   "head": 23.59,
+   "y": -0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3463",
+   "round": "first",
+   "end": "22 Oct 11:05",
+   "head": 27.05,
+   "y": 0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3465",
+   "round": "first",
+   "end": "22 Oct 15:46",
+   "head": 27.24,
+   "y": -0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4599",
+   "round": "first",
+   "end": "22 Oct 20:23",
+   "head": 28.07,
+   "y": -0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4478",
+   "round": "first",
+   "end": "23 Oct 10:46",
+   "head": 27.31,
+   "y": -0.005,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3468",
+   "round": "first",
+   "end": "23 Oct 13:48",
+   "head": 26.78,
+   "y": -0.003,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3472",
+   "round": "first",
+   "end": "23 Oct 18:16",
+   "head": 26.96,
+   "y": -0.005,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3476",
+   "round": "first",
+   "end": "26 Oct 08:01",
+   "head": 25.82,
+   "y": 0.001,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3353",
+   "round": "first",
+   "end": "26 Oct 12:51",
+   "head": 26.79,
+   "y": -0.004,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4602",
+   "round": "first",
+   "end": "26 Oct 18:39",
+   "head": 27.76,
+   "y": 0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3477",
+   "round": "first",
+   "end": "27 Oct 06:32",
+   "head": 22.93,
+   "y": 0.002,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4606",
+   "round": "first",
+   "end": "27 Oct 12:32",
+   "head": 27.51,
+   "y": -0.001,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3478",
+   "round": "first",
+   "end": "28 Oct 07:20",
+   "head": 25.08,
+   "y": -0.001,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3354",
+   "round": "first",
+   "end": "28 Oct 11:50",
+   "head": 27.08,
+   "y": 0.005,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3481",
+   "round": "first",
+   "end": "28 Oct 15:41",
+   "head": 27.24,
+   "y": 0.0,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "WK-4481",
+   "round": "first",
+   "end": "28 Oct 20:45",
+   "head": 28.12,
+   "y": 0.006,
+   "ok": true,
+   "after": false
+  },
+  {
+   "part": "DH-3485",
+   "round": "first",
+   "end": "29 Oct 19:52",
+   "head": 27.5,
+   "y": 0.002,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4607",
+   "round": "first",
+   "end": "30 Oct 08:54",
+   "head": 27.62,
+   "y": 0.008,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4608",
+   "round": "first",
+   "end": "30 Oct 13:45",
+   "head": 28.55,
+   "y": 0.007,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4609",
+   "round": "first",
+   "end": "30 Oct 20:01",
+   "head": 28.92,
+   "y": 0.017,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3487",
+   "round": "first",
+   "end": "02 Nov 08:10",
+   "head": 26.02,
+   "y": 0.01,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4611",
+   "round": "first",
+   "end": "02 Nov 14:38",
+   "head": 28.47,
+   "y": 0.017,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3358",
+   "round": "first",
+   "end": "02 Nov 19:22",
+   "head": 27.94,
+   "y": 0.011,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3489",
+   "round": "first",
+   "end": "03 Nov 07:54",
+   "head": 26.32,
+   "y": 0.006,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4614",
+   "round": "first",
+   "end": "03 Nov 12:58",
+   "head": 29.44,
+   "y": 0.013,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3490",
+   "round": "first",
+   "end": "03 Nov 17:25",
+   "head": 28.73,
+   "y": 0.015,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4484",
+   "round": "first",
+   "end": "04 Nov 06:41",
+   "head": 23.77,
+   "y": 0.002,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4616",
+   "round": "first",
+   "end": "04 Nov 11:30",
+   "head": 29.42,
+   "y": 0.018,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3491",
+   "round": "first",
+   "end": "04 Nov 17:16",
+   "head": 28.49,
+   "y": 0.017,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3494",
+   "round": "first",
+   "end": "05 Nov 07:31",
+   "head": 26.22,
+   "y": 0.002,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3361",
+   "round": "first",
+   "end": "05 Nov 12:36",
+   "head": 29.32,
+   "y": 0.014,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3496",
+   "round": "first",
+   "end": "05 Nov 19:21",
+   "head": 29.38,
+   "y": 0.015,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3499",
+   "round": "first",
+   "end": "06 Nov 06:56",
+   "head": 24.02,
+   "y": 0.0,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3503",
+   "round": "first",
+   "end": "06 Nov 11:37",
+   "head": 28.69,
+   "y": 0.014,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3504",
+   "round": "first",
+   "end": "06 Nov 16:02",
+   "head": 29.2,
+   "y": 0.009,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4619",
+   "round": "first",
+   "end": "06 Nov 21:25",
+   "head": 30.62,
+   "y": 0.024,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4623",
+   "round": "first",
+   "end": "09 Nov 11:22",
+   "head": 30.37,
+   "y": 0.026,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3365",
+   "round": "first",
+   "end": "09 Nov 16:02",
+   "head": 29.85,
+   "y": 0.025,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3367",
+   "round": "first",
+   "end": "09 Nov 21:41",
+   "head": 30.04,
+   "y": 0.029,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4623",
+   "round": "NA",
+   "end": "10 Nov 07:56",
+   "head": 27.09,
+   "y": -0.006,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3508",
+   "round": "first",
+   "end": "10 Nov 13:24",
+   "head": 29.19,
+   "y": 0.022,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3367",
+   "round": "NA",
+   "end": "10 Nov 15:17",
+   "head": 28.89,
+   "y": 0.014,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4625",
+   "round": "first",
+   "end": "10 Nov 20:37",
+   "head": 30.73,
+   "y": 0.03,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3510",
+   "round": "first",
+   "end": "11 Nov 08:38",
+   "head": 27.68,
+   "y": 0.003,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3511",
+   "round": "first",
+   "end": "11 Nov 13:31",
+   "head": 29.59,
+   "y": 0.019,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4625",
+   "round": "NA",
+   "end": "11 Nov 16:07",
+   "head": 30.52,
+   "y": 0.029,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3512",
+   "round": "first",
+   "end": "11 Nov 20:43",
+   "head": 30.06,
+   "y": 0.024,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4486",
+   "round": "first",
+   "end": "12 Nov 10:46",
+   "head": 30.91,
+   "y": 0.03,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4625",
+   "round": "NA2",
+   "end": "12 Nov 13:09",
+   "head": 31.05,
+   "y": 0.027,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4627",
+   "round": "first",
+   "end": "12 Nov 17:16",
+   "head": 31.59,
+   "y": 0.032,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4486",
+   "round": "NA",
+   "end": "12 Nov 19:54",
+   "head": 31.33,
+   "y": 0.029,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4627",
+   "round": "NA",
+   "end": "13 Nov 09:31",
+   "head": 28.67,
+   "y": 0.009,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4630",
+   "round": "first",
+   "end": "13 Nov 14:35",
+   "head": 31.05,
+   "y": 0.035,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4486",
+   "round": "NA2",
+   "end": "13 Nov 17:38",
+   "head": 31.06,
+   "y": 0.034,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3514",
+   "round": "first",
+   "end": "13 Nov 21:02",
+   "head": 30.32,
+   "y": 0.026,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4630",
+   "round": "NA",
+   "end": "16 Nov 07:20",
+   "head": 26.19,
+   "y": 0.0,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4631",
+   "round": "first",
+   "end": "16 Nov 16:37",
+   "head": 31.53,
+   "y": 0.04,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3514",
+   "round": "NA",
+   "end": "16 Nov 18:51",
+   "head": 30.35,
+   "y": 0.019,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3515",
+   "round": "first",
+   "end": "17 Nov 07:00",
+   "head": 24.79,
+   "y": 0.005,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4631",
+   "round": "NA",
+   "end": "17 Nov 09:37",
+   "head": 30.01,
+   "y": 0.025,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4634",
+   "round": "first",
+   "end": "17 Nov 15:06",
+   "head": 32.0,
+   "y": 0.036,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4635",
+   "round": "first",
+   "end": "17 Nov 17:50",
+   "head": 31.82,
+   "y": 0.034,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3516",
+   "round": "first",
+   "end": "17 Nov 21:51",
+   "head": 31.11,
+   "y": 0.024,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4634",
+   "round": "NA",
+   "end": "18 Nov 08:09",
+   "head": 28.53,
+   "y": 0.005,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4635",
+   "round": "NA",
+   "end": "18 Nov 10:27",
+   "head": 31.4,
+   "y": 0.017,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3519",
+   "round": "first",
+   "end": "18 Nov 14:02",
+   "head": 31.5,
+   "y": 0.028,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4638",
+   "round": "first",
+   "end": "18 Nov 19:31",
+   "head": 33.04,
+   "y": 0.043,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "DH-3368",
+   "round": "first",
+   "end": "19 Nov 07:50",
+   "head": 26.88,
+   "y": 0.007,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "DH-3519",
+   "round": "NA",
+   "end": "19 Nov 09:44",
+   "head": 28.72,
+   "y": 0.015,
+   "ok": true,
+   "after": true
+  },
+  {
+   "part": "WK-4638",
+   "round": "NA",
+   "end": "19 Nov 12:37",
+   "head": 31.1,
+   "y": 0.029,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4488",
+   "round": "first",
+   "end": "19 Nov 18:02",
+   "head": 32.09,
+   "y": 0.029,
+   "ok": false,
+   "after": true
+  },
+  {
+   "part": "WK-4638",
+   "round": "NA2",
+   "end": "19 Nov 20:30",
+   "head": 31.74,
+   "y": 0.031,
+   "ok": false,
+   "after": true
+  }
+ ],
+ "stops": [
+  {
+   "d": "14 Oct",
+   "w": 42,
+   "m": "CNC 2",
+   "a": "09:30",
+   "b": "12:00",
+   "min": 150,
+   "why": "Wartung",
+   "txt": "Dichtsatz Spannzylinder"
+  },
+  {
+   "d": "19 Oct",
+   "w": 43,
+   "m": "CNC 1",
+   "a": "08:35",
+   "b": "10:40",
+   "min": 125,
+   "why": "Wartung",
+   "txt": "Jahreswartung Kühlaggregat"
+  },
+  {
+   "d": "29 Oct",
+   "w": 44,
+   "m": "CNC 3",
+   "a": "10:10",
+   "b": "12:20",
+   "min": 130,
+   "why": "Wartung",
+   "txt": "Jahreswartung Kühlaggregat"
+  },
+  {
+   "d": "05 Nov",
+   "w": 45,
+   "m": "CNC 1",
+   "a": "14:25",
+   "b": "15:55",
+   "min": 90,
+   "why": "Störung",
+   "txt": "Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "10 Nov",
+   "w": 46,
+   "m": "CNC 1",
+   "a": "14:30",
+   "b": "16:05",
+   "min": 95,
+   "why": "Störung",
+   "txt": "Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "13 Nov",
+   "w": 46,
+   "m": "CNC 1",
+   "a": "09:45",
+   "b": "11:30",
+   "min": 105,
+   "why": "Störung",
+   "txt": "Werkstückspannung nicht bestätigt"
+  },
+  {
+   "d": "19 Nov",
+   "w": 47,
+   "m": "CNC 1",
+   "a": "08:15",
+   "b": "09:40",
+   "min": 85,
+   "why": "Störung",
+   "txt": "Werkstückspannung nicht bestätigt"
+  }
+ ],
+ "f4417": [
+  {
+   "a": "Mon 05 Oct 14:26",
+   "b": "Mon 05 Oct 14:28",
+   "min": 1.8
+  },
+  {
+   "a": "Fri 09 Oct 08:17",
+   "b": "Fri 09 Oct 08:19",
+   "min": 2.2
+  },
+  {
+   "a": "Mon 12 Oct 10:41",
+   "b": "Mon 12 Oct 10:42",
+   "min": 1.6
+  },
+  {
+   "a": "Fri 16 Oct 11:34",
+   "b": "Fri 16 Oct 11:37",
+   "min": 2.7
+  },
+  {
+   "a": "Tue 20 Oct 21:07",
+   "b": "Wed 21 Oct 07:03",
+   "min": 116.5
+  },
+  {
+   "a": "Fri 23 Oct 09:13",
+   "b": "Fri 23 Oct 09:15",
+   "min": 2.1
+  },
+  {
+   "a": "Tue 27 Oct 08:22",
+   "b": "Tue 27 Oct 08:23",
+   "min": 1.4
+  },
+  {
+   "a": "Fri 30 Oct 08:05",
+   "b": "Fri 30 Oct 08:07",
+   "min": 1.9
+  },
+  {
+   "a": "Thu 05 Nov 14:24",
+   "b": "Thu 05 Nov 15:56",
+   "min": 91.8
+  },
+  {
+   "a": "Tue 10 Nov 14:31",
+   "b": "Tue 10 Nov 16:06",
+   "min": 95.3
+  },
+  {
+   "a": "Fri 13 Nov 09:44",
+   "b": "Fri 13 Nov 11:27",
+   "min": 102.7
+  },
+  {
+   "a": "Thu 19 Nov 08:12",
+   "b": "Thu 19 Nov 09:41",
+   "min": 88.5
+  }
+ ],
+ "rework": [
+  [
+   "09.11.2026",
+   "FA-205426",
+   "WK-4623",
+   "Werkzeugkopf",
+   "E-3436",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 10.11.2026"
+  ],
+  [
+   "10.11.2026",
+   "FA-204769",
+   "DH-3367",
+   "Dornhalter",
+   "26-111",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 10.11.2026"
+  ],
+  [
+   "11.11.2026",
+   "FA-205432",
+   "WK-4625",
+   "Werkzeugkopf",
+   "E-3438",
+   "Bohrungslage",
+   "2",
+   "gesperrt, zweimal nachgearbeitet"
+  ],
+  [
+   "12.11.2026",
+   "FA-204762",
+   "WK-4486",
+   "Werkzeugkopf",
+   "26-111",
+   "Bohrungslage",
+   "2",
+   "gesperrt, zweimal nachgearbeitet"
+  ],
+  [
+   "13.11.2026",
+   "FA-205447",
+   "WK-4627",
+   "Werkzeugkopf",
+   "E-3443",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 13.11.2026"
+  ],
+  [
+   "13.11.2026",
+   "FA-205454",
+   "WK-4630",
+   "Werkzeugkopf",
+   "E-3445",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 16.11.2026"
+  ],
+  [
+   "16.11.2026",
+   "FA-205457",
+   "DH-3514",
+   "Dornhalter",
+   "E-3446",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 17.11.2026"
+  ],
+  [
+   "17.11.2026",
+   "FA-205463",
+   "WK-4631",
+   "Werkzeugkopf",
+   "E-3448",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 17.11.2026"
+  ],
+  [
+   "17.11.2026",
+   "FA-205470",
+   "WK-4634",
+   "Werkzeugkopf",
+   "E-3451",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 18.11.2026"
+  ],
+  [
+   "18.11.2026",
+   "FA-205475",
+   "WK-4635",
+   "Werkzeugkopf",
+   "E-3452",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 18.11.2026"
+  ],
+  [
+   "18.11.2026",
+   "FA-205482",
+   "DH-3519",
+   "Dornhalter",
+   "E-3455",
+   "Bohrungslage",
+   "1",
+   "i.O. nach Nacharbeit am 19.11.2026"
+  ],
+  [
+   "19.11.2026",
+   "FA-205489",
+   "WK-4638",
+   "Werkzeugkopf",
+   "E-3457",
+   "Bohrungslage",
+   "2",
+   "gesperrt, zweimal nachgearbeitet"
+  ],
+  [
+   "20.11.2026",
+   "FA-204808",
+   "WK-4488",
+   "Werkzeugkopf",
+   "26-112",
+   "Bohrungslage",
+   "1",
+   "nachgearbeitet, Messung heute Nachmittag"
+  ]
+ ],
+ "fate": {
+  "WK-4631": "good after rework",
+  "DH-3515": "good first time",
+  "WK-4634": "good after rework",
+  "WK-4635": "good after rework",
+  "DH-3516": "good first time",
+  "DH-3519": "good after rework",
+  "WK-4638": "blocked",
+  "DH-3368": "good first time",
+  "WK-4488": "reworked, to be measured this afternoon",
+  "DH-3370": "first measurement running"
+ },
+ "lines": [
+  [
+   "26-105",
+   18,
+   22
+  ],
+  [
+   "26-106",
+   16,
+   20
+  ],
+  [
+   "26-107",
+   17,
+   21
+  ],
+  [
+   "26-108",
+   19,
+   null
+  ]
+ ],
+ "parts47": {
+  "BAZ1": [
+   [
+    "KF-2205",
+    "Wed 06:38"
+   ],
+   [
+    "KF-2163",
+    "Wed 10:55"
+   ],
+   [
+    "GR-2164",
+    "Thu 06:38"
+   ],
+   [
+    "KF-2167",
+    "Thu 13:11"
+   ],
+   [
+    "KF-2206",
+    "Thu 17:59"
+   ],
+   [
+    "GR-2166",
+    "Fri 08:27"
+   ]
+  ],
+  "DZ2": [
+   [
+    "ZY-2158",
+    "Mon 07:23"
+   ],
+   [
+    "ZY-2123",
+    "Tue 09:49"
+   ],
+   [
+    "SN-2135",
+    "Tue 21:40"
+   ],
+   [
+    "ZY-2124",
+    "Thu 06:05"
+   ],
+   [
+    "ZY-2161",
+    "Fri 07:12"
+   ]
+  ],
+  "BAZ3": [
+   [
+    "WK-4631",
+    "Mon 16:37"
+   ],
+   [
+    "DH-3515",
+    "Tue 07:00"
+   ],
+   [
+    "WK-4634",
+    "Tue 15:06"
+   ],
+   [
+    "WK-4635",
+    "Tue 17:50"
+   ],
+   [
+    "DH-3516",
+    "Tue 21:51"
+   ],
+   [
+    "DH-3519",
+    "Wed 14:02"
+   ],
+   [
+    "WK-4638",
+    "Wed 19:31"
+   ],
+   [
+    "DH-3368",
+    "Thu 07:50"
+   ],
+   [
+    "WK-4488",
+    "Thu 18:02"
+   ],
+   [
+    "DH-3370",
+    "Fri 08:32"
+   ]
+  ]
+ }
+}

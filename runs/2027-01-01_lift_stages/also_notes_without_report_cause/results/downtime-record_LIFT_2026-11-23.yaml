@@ -1,0 +1,31 @@
+# Downtime record for the next production report (draft, not confirmed at the lift).
+# It stands for the whole problem, which is still open. started_at is the first report; the length of the single stops is not recorded anywhere.
+# Local German time is assumed. 'site' is the name of the Teams channel: please put in the name your reports use.
+contract_version: 3
+site: Fertigung Blech
+asset_id: LIFT
+asset_id_verbatim: Lift Pufferlager
+started_at: 2026-11-23T19:42:00+01:00
+ended_at: null
+duration_minutes: null
+reason_code: null
+reason_text: Steht zeitweise, keine Störung. Lampe grün, fährt nach ein paar Minuten von selbst weiter.
+production_wo: null
+production_wo_verbatim: null
+shift: Spät
+production_day: 2026-11-23
+source_system: breakdown_diagnosis
+source_ref: diagnosis/2026-11-24/LIFT
+diagnosis_ref: diagnosis/2026-11-24/LIFT
+leading_cause: New control computer of the lift, fitted 23 Nov 2026 by Ohlwein. A setting was probably not carried over, first suspect is the clock
+leading_cause_confidence: medium
+cited_work_orders:
+- Wartungsliste_2026_Lift row 6 (23.11.26)
+- Wartungsliste_2026_Lift row 7 (24.11.26)
+- Wartungsliste_2026_Lift row 8 (24.11.26)
+safety_flagged: true
+safety_reason: 'Fault handled by restarting instead of fixing, now repeating: off and on 07:19, reported again 07:52 on 24 Nov 2026. The lift also starts by itself after standing with a green lamp (Teams, 24 Nov 2026, 06:38)'
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: advisory
+technician_step: pending

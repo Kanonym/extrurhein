@@ -1,0 +1,64 @@
+log lines read                                 9523
+log lines that could not be read               0
+transports                                     1317
+finished                                       1315
+under way at the end of the log                1
+waiting at the end of the log                  1
+before the swap                                1177
+since the swap                                 140
+result: Fits                                   1172
+result: Fits (red lamp 18 Nov)                 5
+result: Does not fit: clock                    138
+result: Open, and clock does not fit           2
+pick-ups at a station                          657
+deliveries to a station                        660
+trays                                          24
+light barrier lines                            1969
+light barrier lines with a transport           1969
+trips started                                  1316
+start: planned start                           1033
+start: trip before                             235
+start: base position                           44
+start: after the red lamp                      4
+start: unexplained                             0
+highest minus lowest order number plus one     2632
+order numbers not in the logs                  1315
+lead ST01 old                                  n=189  min 14:28  median 14:29  max 14:30
+lead ST01 new                                  n=21  min 18:38  median 18:39  max 18:40
+lead ST02+ST03 old                             n=395  min 0:43  median 0:59  max 1:14
+lead ST02+ST03 new                             n=47  min 4:55  median 5:09  max 5:22
+shift ST01 (s)                                 250.0
+tray wait ST01 old                             n=192  min 0:41  median 0:58  max 1:51
+tray wait ST01 new                             n=21  min 4:51  median 5:12  max 5:59
+tray wait ST02 old                             n=196  min 1:08  median 1:30  max 24:40
+tray wait ST02 new                             n=23  min 5:20  median 5:34  max 7:05
+tray wait ST03 old                             n=199  min 1:13  median 1:32  max 22:07
+tray wait ST03 new                             n=22  min 5:28  median 5:49  max 6:45
+trip time old                                  57.0
+trip time new                                  57.5
+orders tested                                  138
+as before with 0 s added                       0
+as before with 250 s added                     136
+best number of seconds                         [250]
+not as before with 250 s added                 [49360, 49363]
+times of the new clock in the list             897
+
+light barrier lines without a transport: []
+
+stations: no line for 'tray put on'  : [49360, 49366]
+stations: no line for 'free again'   : [49500]
+
+chat messages: 20 | maintenance entries: 7
+
+transports with a text from another file:
+   47954 0113 2-11 -> ST01 | Fits (red lamp 18 Nov) | ['18.11. 10:14 Schichtltg. Früh: „Lift rot!! Kassette hängt schief. Instandhaltung kommt“', '18.11. 10:35 Schichtltg. Früh: „geht wieder“'] | ['18.11.26: „Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet“; „Anschlag am Fach 2-11 gerichtet“ (Kö, 0,5 h)']
+   47956 0121 ST02 -> 2-02 | Fits (red lamp 18 Nov) | ['18.11. 10:35 Schichtltg. Früh: „geht wieder“'] | []
+   47959 0124 2-09 -> ST02 | Fits (red lamp 18 Nov) | ['18.11. 10:35 Schichtltg. Früh: „geht wieder“'] | []
+   47961 0104 ST03 -> 4-09 | Fits (red lamp 18 Nov) | ['18.11. 10:35 Schichtltg. Früh: „geht wieder“'] | []
+   47963 0107 1-08 -> ST03 | Fits (red lamp 18 Nov) | ['18.11. 10:35 Schichtltg. Früh: „geht wieder“'] | []
+   49356 0105 ST02 -> 2-10 | Does not fit: clock | ['23.11. 15:47 Schichtltg. Spät: „Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen“'] | []
+   49360 0124 ST01 -> 2-09 | Does not fit: clock | ['23.11. 15:47 Schichtltg. Spät: „Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen“'] | []
+   49366 0117 ST03 -> 3-08 | Does not fit: clock | ['23.11. 15:47 Schichtltg. Spät: „Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen“'] | []
+   49484 0118 ST01 -> 1-09 | Does not fit: clock | ['24.11. 06:38 Schichtltg. Früh: „Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??“ (probably this tray; needs your yes that ST01 is the laser)'] | []
+   49500 0116 2-12 -> ST01 | Does not fit: clock | ['24.11. 07:19 Instandhaltung: „Lift mal aus und ein gemacht“ (restart 6 s after this trip)'] | ['24.11.26: „Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet“; „keine Änderung“ (Kö, 0,1 h)']
+   49560 0101 ST03 -> 4-09 | Does not fit: clock | ['24.11. 09:31 Schichtltg. Früh: „Lift steht wieder, alle warten. IT angerufen, Jens kommt“ (fits this tray only if 4:10 is added)'] | []

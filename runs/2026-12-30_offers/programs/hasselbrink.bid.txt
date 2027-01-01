@@ -1,0 +1,47 @@
+contract_version: 1
+site: ExtruRhein (site not named in the files)
+event_ref: SRC-2026-11-26-FLT-4711-25
+bid_ref: SRC-2026-11-26-FLT-4711-25/hasselbrink/1
+supersedes: null
+supplier_id: unlisted
+supplier_id_verbatim: Hasselbrink Filter GmbH
+supplier_name: Hasselbrink Filter GmbH
+ingested_at: '2026-12-02T12:30:00+01:00'
+restatement_requested: true
+approval_status: not_confirmed_approved
+received_at: '2026-12-01T09:47:00+01:00'
+received_via: email
+source_ref: Offers/20261201_Hasselbrink.eml
+currency: null
+breaks:
+- quantity: 4
+  uom: ST
+  unit_price: null
+  as_quoted: 4 Stück zusammen 238,- frei Haus
+  lead_time_production: geht morgen raus, wenn Sie heute bestellen
+  source_ref: Offers/20261201_Hasselbrink.eml, para 1
+- quantity: 10
+  uom: ST
+  unit_price: null
+  as_quoted: Bei 10 Stück 520,-
+  lead_time_production: geht morgen raus, wenn Sie heute bestellen
+  source_ref: Offers/20261201_Hasselbrink.eml, para 1
+moq: null
+validity_until: '2026-12-11'
+validity_as_stated: Preis gilt diese und nächste Woche
+freight_basis: frei Haus
+quality_clause_acceptance: not_stated
+clause_exceptions: []
+exceptions: []
+conformance: off_format
+fields_missing:
+- Stückpreis (lot prices only)
+- currency
+- Mindestmenge
+- Lieferzeit in Arbeitstagen / arrival day
+- Abweichungen vom Kaufteilblatt
+- Werkszeugnis 2.2
+- Kollapsdruck
+- Durchmesser
+- Druckverlust bei 24 l/min
+- Medium

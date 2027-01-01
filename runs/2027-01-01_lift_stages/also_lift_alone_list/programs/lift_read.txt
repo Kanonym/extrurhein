@@ -1,0 +1,24 @@
+events 9523  lines that do not fit the format: 0
+
+per file: first and last event, number of events
+  LiftControl_20261116.log 2026-11-16 06:03:14 2026-11-16 21:59:01 1513 | time runs backwards at lines: []
+  LiftControl_20261117.log 2026-11-17 06:11:55 2026-11-17 21:52:15 1520 | time runs backwards at lines: []
+  LiftControl_20261118.log 2026-11-18 06:01:00 2026-11-18 21:59:59 1463 | time runs backwards at lines: []
+  LiftControl_20261119.log 2026-11-19 06:00:15 2026-11-19 21:59:55 1545 | time runs backwards at lines: []
+  LiftControl_20261120.log 2026-11-20 06:01:01 2026-11-20 21:59:33 1519 | time runs backwards at lines: []
+  LiftControl_20261123.log 2026-11-23 06:01:35 2026-11-23 21:45:51 1344 | time runs backwards at lines: []
+  LiftControl_20261124.log 2026-11-24 05:59:36 2026-11-24 13:25:30 619 | time runs backwards at lines: []
+
+events by kind: {'AUFTRAG_EIN': 1317, 'FAHRT_START': 1316, 'LHM_AUF': 1315, 'LHM_AB': 1315, 'FERTIG': 1315, 'PLATZ_FREI': 1314, 'GRUNDSTELLUNG': 959, 'PLATZ_BELEGT': 655, 'STOERUNG': 1, 'BETRIEBSART': 6, 'QUITTIERT': 1, 'PROGRAMMENDE': 2, 'PROGRAMMSTART': 2, 'FAHRT_HAND': 5}
+
+different order numbers: 1317
+   1315 (('AUFTRAG_EIN', 1), ('FAHRT_START', 1), ('LHM_AUF', 1), ('LHM_AB', 1), ('FERTIG', 1))
+   1 (('AUFTRAG_EIN', 1), ('FAHRT_START', 1), ('LHM_AUF', 0), ('LHM_AB', 0), ('FERTIG', 0))
+   1 (('AUFTRAG_EIN', 1), ('FAHRT_START', 0), ('LHM_AUF', 0), ('LHM_AB', 0), ('FERTIG', 0))
+
+orders that are not complete:
+   49636 {'AUFTRAG_EIN': 1, 'FAHRT_START': 1, 'LHM_AUF': 0, 'LHM_AB': 0, 'FERTIG': 0}
+        LiftControl_20261124.log 599 24.11.2026 13:06:51;AUFTRAG_EIN;ID=49636;LHM=0117;Q=ST01 Z=1-08 START=24.11.2026 13:25:30
+        LiftControl_20261124.log 621 24.11.2026 13:25:30;FAHRT_START;ID=49636;LHM=0117;
+   49637 {'AUFTRAG_EIN': 1, 'FAHRT_START': 0, 'LHM_AUF': 0, 'LHM_AB': 0, 'FERTIG': 0}
+        LiftControl_20261124.log 600 24.11.2026 13:06:51;AUFTRAG_EIN;ID=49637;LHM=0113;Q=2-07 Z=ST01 START=24.11.2026 13:28:00

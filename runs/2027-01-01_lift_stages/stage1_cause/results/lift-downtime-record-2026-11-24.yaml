@@ -1,0 +1,31 @@
+# Downtime record, contract version 3. Made by the skill breakdown-diagnosis on 2026-11-24.
+# Draft: the cause is a proposal until a technician confirms it.
+contract_version: 3
+site: null  # required, but not named in the files. Fill in before the record is used.
+asset_id: LIFT-PUFFERLAGER
+asset_id_verbatim: "Lift Pufferlager"
+started_at: 2026-11-23T19:42:00+01:00  # first complaint in the shift chat, not the start of the first stop. Local German time, inferred: the export names no zone.
+ended_at: null  # not solved at the last entry (24 Nov, 09:31). The lift stands for minutes, runs, and stands again.
+duration_minutes: null  # no stop has an end time in the files
+reason_code: null  # green lamp, no code shown
+reason_text: "Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet"  # maintenance list, row 7
+production_wo: null
+production_wo_verbatim: null
+shift: "Spät"
+production_day: 2026-11-23
+source_system: breakdown_diagnosis
+source_ref: "diagnosis/2026-11-24/LIFT-PUFFERLAGER"
+
+diagnosis_ref: "lift-diagnosis-2026-11-24.html"
+leading_cause: "Something on the control computer that Ohlwein put in on 2026-11-23 is different from the old one. What is different is not known."
+leading_cause_confidence: medium
+cited_work_orders:  # the maintenance list has no job numbers, so rows are cited
+  - "Wartungsliste_2026_Lift.xlsx, row 6 (23.11.26)"
+  - "Wartungsliste_2026_Lift.xlsx, row 7 (24.11.26)"
+  - "Wartungsliste_2026_Lift.xlsx, row 8 (24.11.26)"
+safety_flagged: true
+safety_reason: "A fault that was cleared by restarting rather than fixed, now repeating: switched off and on at 07:19 on 24 Nov (chat; list row 7), standing again at 07:52 (chat). The lift also drives on by itself after a few minutes with a green lamp (chat, 06:38)."
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: advisory
+technician_step: pending

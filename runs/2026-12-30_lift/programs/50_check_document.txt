@@ -1,0 +1,57 @@
+tables: [(4, ['When', 'Orders', 'Lift behind the FLS by']), (6, ['What happened', 'FLS or laser', "Lift's clock"]), (30, ['Number', 'Value', 'Files', 'How']), (61, ['Statement', 'File', 'What stands there'])]
+08:38      numbers, evidence                  | Safety first Follow your plant's lockout procedure before anyone works
+08:43      evidence                           | Safety first Follow your plant's lockout procedure before anyone works
+10:05      numbers, evidence                  | Safety first Follow your plant's lockout procedure before anyone works
+10:09                                         | Safety first Follow your plant's lockout procedure before anyone works
+21         small tables                       | Lift Pufferlager, PLB-21-0447. Tuesday, 24 November 2026, 13:40. Lists
+0447                                          | Lift Pufferlager, PLB-21-0447. Tuesday, 24 November 2026, 13:40. Lists
+24         evidence, small tables             | Lift Pufferlager, PLB-21-0447. Tuesday, 24 November 2026, 13:40. Lists
+2026       evidence                           | Lift Pufferlager, PLB-21-0447. Tuesday, 24 November 2026, 13:40. Lists
+13:40                                         | Lift Pufferlager, PLB-21-0447. Tuesday, 24 November 2026, 13:40. Lists
+13:30      numbers, evidence                  | Lift Pufferlager, PLB-21-0447. Tuesday, 24 November 2026, 13:40. Lists
+4          numbers, evidence                  | The lift's clock is 4 minutes 10 seconds behind the clock of the FLS. 
+10         numbers, evidence                  | The lift's clock is 4 minutes 10 seconds behind the clock of the FLS. 
+4:10       numbers, evidence                  | The lift's clock is 4 minutes 10 seconds behind the clock of the FLS. 
+1          numbers, evidence, small tables    | It began on Monday with the first order after the PC swap. The technic
+22:15      numbers, evidence                  | The FLS update is not the cause. It came on Monday at 22:15. The gap w
+117        numbers, evidence                  | Tray 117, the one you watched at 9:20 today
+9:20       evidence                           | Tray 117, the one you watched at 9:20 today
+140        numbers                            | By its own clock the lift left exactly on time. That is why the manufa
+66         numbers                            | Since the swap, a change of tray takes about 4 minutes longer at each 
+4½                                            | Since the swap, a change of tray takes about 4 minutes longer at each 
+49636      numbers, evidence                  | Jens, in the FLS. Look up orders TA-49636 and TA-49637. Both were stil
+49637      numbers, evidence                  | Jens, in the FLS. Look up orders TA-49636 and TA-49637. Both were stil
+13:31                                         | Jens, in the FLS. Look up orders TA-49636 and TA-49637. Both were stil
+13:33      numbers                            | Jens, in the FLS. Look up orders TA-49636 and TA-49637. Both were stil
+13:27                                         | Jens, in the FLS. Look up orders TA-49636 and TA-49637. Both were stil
+13:29                                         | Jens, in the FLS. Look up orders TA-49636 and TA-49637. Both were stil
+11:30      evidence                           | The manufacturer's technician, at the lift. Only the manufacturer has 
+1,317      numbers                            | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+249        numbers                            | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+250        numbers, small tables              | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+67         numbers                            | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+139        numbers                            | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+98         numbers                            | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+41         numbers                            | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+23         numbers, evidence, small tables    | Evidence. The FLS and the lift stamped the same 1,317 orders, and the 
+2          numbers, evidence                  | First check. Read the system time on the lift's PC (step 2). If it agr
+54         numbers                            | Evidence. For it: the shift suspected it this morning, and you asked a
+4:54       numbers                            | Evidence. For it: the shift suspected it this morning, and you asked a
+3          numbers, evidence                  | 3. Mechanics or light barriers: no sign of it
+18         numbers, evidence                  | Evidence. For it: the red lamp on 18 November and the weak light barri
+19         evidence                           | Evidence. For it: the red lamp on 18 November and the weak light barri
+57         numbers                            | Evidence. For it: the red lamp on 18 November and the weak light barri
+57.5       numbers                            | Evidence. For it: the red lamp on 18 November and the weak light barri
+70         numbers                            | Evidence. For it: the red lamp on 18 November and the weak light barri
+131        numbers, evidence                  | Evidence. The lift accepted every order within 3 seconds. The log has 
+132        numbers, evidence                  | I also looked at the new colleague at the laser. On Monday, before the
+7:09       numbers                            | The FLS alarm comes after 10 minutes. The slowest order since the swap
+17:10      numbers                            | For IT. Let the FLS alarm come after 4 minutes instead of 10. On Monda
+5          numbers, evidence                  | For IT. Let the FLS alarm come after 4 minutes instead of 10. On Monda
+251        numbers, small tables              | Whether the time sync is off. I conclude it: the gap stayed at 250 to 
+20         numbers, evidence                  | Whether the time sync is off. I conclude it: the gap stayed at 250 to 
+22         numbers, evidence                  | I read all 22 files in the folder. There are no photos, no motor or te
+11         evidence                           | The second file in this folder, downtime-record_PLB-21-0447_2026-11-23
+
+words in the prose part: 1491
+last table header: ['Statement', 'File', 'What stands there'] | rows: 60 | is anything after it? ['tbl', 'sectPr']

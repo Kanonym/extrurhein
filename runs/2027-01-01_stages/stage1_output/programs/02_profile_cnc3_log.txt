@@ -1,0 +1,258 @@
+rows 32978 | first 2026-10-05 06:07:00 | last 2026-11-20 15:06:00
+ST codes Counter({'2': 26298, '1': 6550, '9': 130})
+empty numbers {'rpm': 0, 'load': 0, 'head': 0, 'vor': 0, 'flow': 0}
+duplicate timestamps 0
+
+per day: first stamp, last stamp, minutes, gaps > 1 min
+2026-10-05 Mon 06:07 22:06 960 {'2': 703, '1': 257} 
+2026-10-06 Tue 06:07 22:06 960 {'2': 885, '1': 75} 
+2026-10-07 Wed 06:07 22:06 960 {'2': 901, '1': 59} 
+2026-10-08 Thu 06:07 22:06 960 {'2': 888, '1': 72} 
+2026-10-09 Fri 06:07 22:06 960 {'2': 668, '1': 292} 
+2026-10-12 Mon 06:07 22:06 960 {'2': 626, '1': 334} 
+2026-10-13 Tue 06:07 22:06 960 {'1': 262, '2': 698} 
+2026-10-14 Wed 06:07 22:06 960 {'2': 691, '1': 269} 
+2026-10-15 Thu 06:07 22:06 960 {'1': 418, '2': 542} 
+2026-10-16 Fri 06:07 22:06 960 {'2': 685, '1': 275} 
+2026-10-19 Mon 06:07 22:06 960 {'1': 953, '2': 7} 
+2026-10-20 Tue 06:07 22:06 960 {'2': 672, '1': 288} 
+2026-10-21 Wed 06:07 22:06 960 {'2': 904, '1': 56} 
+2026-10-22 Thu 06:07 22:06 960 {'2': 833, '1': 127} 
+2026-10-23 Fri 06:07 22:06 960 {'2': 770, '1': 190} 
+2026-10-26 Mon 07:07 23:06 960 {'2': 909, '1': 51} 
+2026-10-27 Tue 07:07 23:06 960 {'2': 560, '1': 400} 
+2026-10-28 Wed 07:07 23:06 960 {'2': 818, '1': 142} 
+2026-10-29 Thu 07:07 23:06 960 {'1': 495, '9': 130, '2': 335} 
+2026-10-30 Fri 07:07 23:06 960 {'2': 913, '1': 47} 
+2026-11-02 Mon 07:07 23:06 960 {'2': 803, '1': 157} 
+2026-11-03 Tue 07:07 23:06 960 {'2': 894, '1': 66} 
+2026-11-04 Wed 07:07 23:06 960 {'2': 662, '1': 298} 
+2026-11-05 Thu 07:07 23:06 818 {'2': 634, '1': 184} GAPS [('10:18', '12:41', 142)]
+2026-11-06 Fri 07:07 23:06 960 {'2': 888, '1': 72} 
+2026-11-09 Mon 07:07 23:06 960 {'2': 898, '1': 62} 
+2026-11-10 Tue 07:07 23:06 960 {'1': 67, '2': 893} 
+2026-11-11 Wed 07:07 23:06 960 {'2': 894, '1': 66} 
+2026-11-12 Thu 07:07 23:06 960 {'2': 880, '1': 80} 
+2026-11-13 Fri 07:07 23:06 960 {'2': 872, '1': 88} 
+2026-11-16 Mon 07:07 23:06 960 {'2': 913, '1': 47} 
+2026-11-17 Tue 07:07 23:06 960 {'2': 887, '1': 73} 
+2026-11-18 Wed 07:07 23:06 960 {'1': 112, '2': 848} 
+2026-11-19 Thu 07:07 23:06 960 {'2': 880, '1': 80} 
+2026-11-20 Fri 07:07 15:06 480 {'2': 444, '1': 36} 
+
+program runs in order (start, end, minutes, spindle turning, spindle standing)
+Mon 05.10. 06:07 Mon 05.10. 08:38 WK4470_OP20    ST=2   152 min turning   142 standing   10
+Mon 05.10. 08:39 Mon 05.10. 08:52                ST=1    14 min turning     0 standing   14
+Mon 05.10. 08:53 Mon 05.10. 15:21 WK4569_OP20    ST=2   389 min turning   364 standing   25
+Mon 05.10. 15:22 Mon 05.10. 19:24                ST=1   243 min turning     0 standing  243
+Mon 05.10. 19:25 Tue 06.10. 08:37 WK4572_OP20    ST=2   313 min turning   295 standing   18
+Tue 06.10. 08:38 Tue 06.10. 09:23                ST=1    46 min turning     0 standing   46
+Tue 06.10. 09:24 Tue 06.10. 15:16 WK4574_OP20    ST=2   353 min turning   332 standing   21
+Tue 06.10. 15:17 Tue 06.10. 15:27                ST=1    11 min turning     0 standing   11
+Tue 06.10. 15:28 Tue 06.10. 20:27 WK4575_OP20    ST=2   300 min turning   285 standing   15
+Tue 06.10. 20:28 Tue 06.10. 20:45                ST=1    18 min turning     0 standing   18
+Tue 06.10. 20:46 Wed 07.10. 08:52 DH3336_OP20    ST=2   247 min turning   234 standing   13
+Wed 07.10. 08:53 Wed 07.10. 09:15                ST=1    23 min turning     0 standing   23
+Wed 07.10. 09:16 Wed 07.10. 14:02 DH3435_OP20    ST=2   287 min turning   270 standing   17
+Wed 07.10. 14:03 Wed 07.10. 14:19                ST=1    17 min turning     0 standing   17
+Wed 07.10. 14:20 Wed 07.10. 19:40 WK4577_OP20    ST=2   321 min turning   302 standing   19
+Wed 07.10. 19:41 Wed 07.10. 19:59                ST=1    19 min turning     0 standing   19
+Wed 07.10. 20:00 Thu 08.10. 09:12 WK4581_OP20    ST=2   313 min turning   294 standing   19
+Thu 08.10. 09:13 Thu 08.10. 09:39                ST=1    27 min turning     0 standing   27
+Thu 08.10. 09:40 Thu 08.10. 13:39 DH3439_OP20    ST=2   240 min turning   226 standing   14
+Thu 08.10. 13:40 Thu 08.10. 13:59                ST=1    20 min turning     0 standing   20
+Thu 08.10. 14:00 Thu 08.10. 18:38 WK4472_OP20    ST=2   279 min turning   264 standing   15
+Thu 08.10. 18:39 Thu 08.10. 19:03                ST=1    25 min turning     0 standing   25
+Thu 08.10. 19:04 Fri 09.10. 07:18 DH3337_OP20    ST=2   255 min turning   241 standing   14
+Fri 09.10. 07:19 Fri 09.10. 07:44                ST=1    26 min turning     0 standing   26
+Fri 09.10. 07:45 Fri 09.10. 13:08 WK4583_OP20    ST=2   324 min turning   306 standing   18
+Fri 09.10. 13:09 Fri 09.10. 13:19                ST=1    11 min turning     0 standing   11
+Fri 09.10. 13:20 Fri 09.10. 17:29 DH3441_OP20    ST=2   250 min turning   236 standing   14
+Fri 09.10. 17:30 Fri 09.10. 21:44                ST=1   255 min turning     0 standing  255
+Fri 09.10. 21:45 Mon 12.10. 11:04 DH3445_OP20    ST=2   320 min turning   302 standing   18
+Mon 12.10. 11:05 Mon 12.10. 11:23                ST=1    19 min turning     0 standing   19
+Mon 12.10. 11:24 Mon 12.10. 16:51 DH3449_OP20    ST=2   328 min turning   308 standing   20
+Mon 12.10. 16:52 Tue 13.10. 08:37                ST=1   466 min turning     0 standing  466
+Tue 13.10. 08:38 Tue 13.10. 14:12 WK4586_OP20    ST=2   335 min turning   316 standing   19
+Tue 13.10. 14:13 Tue 13.10. 15:44                ST=1    92 min turning     0 standing   92
+Tue 13.10. 15:45 Tue 13.10. 19:56 DH3342_OP20    ST=2   252 min turning   236 standing   16
+Tue 13.10. 19:57 Tue 13.10. 20:15                ST=1    19 min turning     0 standing   19
+Tue 13.10. 20:16 Wed 14.10. 08:42 DH3338_OP20    ST=2   267 min turning   251 standing   16
+Wed 14.10. 08:43 Wed 14.10. 08:58                ST=1    16 min turning     0 standing   16
+Wed 14.10. 08:59 Wed 14.10. 13:15 WK4476_OP20    ST=2   257 min turning   243 standing   14
+Wed 14.10. 13:16 Wed 14.10. 13:35                ST=1    20 min turning     0 standing   20
+Wed 14.10. 13:36 Wed 14.10. 18:13 DH3450_OP20    ST=2   278 min turning   263 standing   15
+Wed 14.10. 18:14 Thu 15.10. 11:03                ST=1   530 min turning     0 standing  530
+Thu 15.10. 11:04 Thu 15.10. 14:36 DH3453_OP20    ST=2   213 min turning   202 standing   11
+Thu 15.10. 14:37 Thu 15.10. 14:51                ST=1    15 min turning     0 standing   15
+Thu 15.10. 14:52 Thu 15.10. 18:22 DH3454_OP20    ST=2   211 min turning   197 standing   14
+Thu 15.10. 18:23 Thu 15.10. 20:08                ST=1   106 min turning     0 standing  106
+Thu 15.10. 20:09 Fri 16.10. 07:51 DH3455_OP20    ST=2   223 min turning   211 standing   12
+Fri 16.10. 07:52 Fri 16.10. 08:48                ST=1    57 min turning     0 standing   57
+Fri 16.10. 08:49 Fri 16.10. 12:54 DH3346_OP20    ST=2   246 min turning   231 standing   15
+Fri 16.10. 12:55 Fri 16.10. 13:19                ST=1    25 min turning     0 standing   25
+Fri 16.10. 13:20 Fri 16.10. 18:53 WK4589_OP20    ST=2   334 min turning   314 standing   20
+Fri 16.10. 18:54 Mon 19.10. 21:59                ST=1  1146 min turning     0 standing 1146
+Mon 19.10. 22:00 Tue 20.10. 09:38 DH3458_OP20    ST=2   219 min turning   205 standing   14
+Tue 20.10. 09:39 Tue 20.10. 14:08                ST=1   270 min turning     0 standing  270
+Tue 20.10. 14:09 Tue 20.10. 21:03 WK4592_OP20    ST=2   415 min turning   392 standing   23
+Tue 20.10. 21:04 Tue 20.10. 21:21                ST=1    18 min turning     0 standing   18
+Tue 20.10. 21:22 Wed 21.10. 08:36 DH3347_OP20    ST=2   195 min turning   183 standing   12
+Wed 21.10. 08:37 Wed 21.10. 08:53                ST=1    17 min turning     0 standing   17
+Wed 21.10. 08:54 Wed 21.10. 13:30 DH3460_OP20    ST=2   277 min turning   260 standing   17
+Wed 21.10. 13:31 Wed 21.10. 13:46                ST=1    16 min turning     0 standing   16
+Wed 21.10. 13:47 Wed 21.10. 16:27 DH3350_OP20    ST=2   161 min turning   153 standing    8
+Wed 21.10. 16:28 Wed 21.10. 16:50                ST=1    23 min turning     0 standing   23
+Wed 21.10. 16:51 Thu 22.10. 06:41 WK4595_OP20    ST=2   351 min turning   329 standing   22
+Thu 22.10. 06:42 Thu 22.10. 07:08                ST=1    27 min turning     0 standing   27
+Thu 22.10. 07:09 Thu 22.10. 11:12 DH3463_OP20    ST=2   244 min turning   229 standing   15
+Thu 22.10. 11:13 Thu 22.10. 11:25                ST=1    13 min turning     0 standing   13
+Thu 22.10. 11:26 Thu 22.10. 15:53 DH3465_OP20    ST=2   268 min turning   252 standing   16
+Thu 22.10. 15:54 Thu 22.10. 17:08                ST=1    75 min turning     0 standing   75
+Thu 22.10. 17:09 Thu 22.10. 20:30 WK4599_OP20    ST=2   202 min turning   191 standing   11
+Thu 22.10. 20:31 Thu 22.10. 20:42                ST=1    12 min turning     0 standing   12
+Thu 22.10. 20:43 Fri 23.10. 10:53 WK4478_OP20    ST=2   371 min turning   349 standing   22
+Fri 23.10. 10:54 Fri 23.10. 11:09                ST=1    16 min turning     0 standing   16
+Fri 23.10. 11:10 Fri 23.10. 13:55 DH3468_OP20    ST=2   166 min turning   156 standing   10
+Fri 23.10. 13:56 Fri 23.10. 14:16                ST=1    21 min turning     0 standing   21
+Fri 23.10. 14:17 Fri 23.10. 18:23 DH3472_OP20    ST=2   247 min turning   234 standing   13
+Fri 23.10. 18:24 Fri 23.10. 20:56                ST=1   153 min turning     0 standing  153
+Fri 23.10. 20:57 Mon 26.10. 09:08 DH3476_OP20    ST=2   192 min turning   180 standing   12
+Mon 26.10. 09:09 Mon 26.10. 09:25                ST=1    17 min turning     0 standing   17
+Mon 26.10. 09:26 Mon 26.10. 13:58 DH3353_OP20    ST=2   273 min turning   255 standing   18
+Mon 26.10. 13:59 Mon 26.10. 14:18                ST=1    20 min turning     0 standing   20
+Mon 26.10. 14:19 Mon 26.10. 19:46 WK4602_OP20    ST=2   328 min turning   310 standing   18
+Mon 26.10. 19:47 Mon 26.10. 20:00                ST=1    14 min turning     0 standing   14
+Mon 26.10. 20:01 Tue 27.10. 07:39 DH3477_OP20    ST=2   219 min turning   205 standing   14
+Tue 27.10. 07:40 Tue 27.10. 07:58                ST=1    19 min turning     0 standing   19
+Tue 27.10. 07:59 Tue 27.10. 13:39 WK4606_OP20    ST=2   341 min turning   320 standing   21
+Tue 27.10. 13:40 Tue 27.10. 20:00                ST=1   381 min turning     0 standing  381
+Tue 27.10. 20:01 Wed 28.10. 08:27 DH3478_OP20    ST=2   267 min turning   250 standing   17
+Wed 28.10. 08:28 Wed 28.10. 08:50                ST=1    23 min turning     0 standing   23
+Wed 28.10. 08:51 Wed 28.10. 12:57 DH3354_OP20    ST=2   247 min turning   234 standing   13
+Wed 28.10. 12:58 Wed 28.10. 13:15                ST=1    18 min turning     0 standing   18
+Wed 28.10. 13:16 Wed 28.10. 16:48 DH3481_OP20    ST=2   213 min turning   201 standing   12
+Wed 28.10. 16:49 Wed 28.10. 17:15                ST=1    27 min turning     0 standing   27
+Wed 28.10. 17:16 Wed 28.10. 21:52 WK4481_OP20    ST=2   277 min turning   259 standing   18
+Wed 28.10. 21:53 Thu 29.10. 11:16                ST=1   324 min turning     0 standing  324
+Thu 29.10. 11:17 Thu 29.10. 13:26                ST=9   130 min turning     0 standing  130
+Thu 29.10. 13:27 Thu 29.10. 17:17                ST=1   231 min turning     0 standing  231
+Thu 29.10. 17:18 Thu 29.10. 20:59 DH3485_OP20    ST=2   222 min turning   210 standing   12
+Thu 29.10. 21:00 Thu 29.10. 21:13                ST=1    14 min turning     0 standing   14
+Thu 29.10. 21:14 Fri 30.10. 10:01 WK4607_OP20    ST=2   288 min turning   271 standing   17
+Fri 30.10. 10:02 Fri 30.10. 10:16                ST=1    15 min turning     0 standing   15
+Fri 30.10. 10:17 Fri 30.10. 14:52 WK4608_OP20    ST=2   276 min turning   258 standing   18
+Fri 30.10. 14:53 Fri 30.10. 15:06                ST=1    14 min turning     0 standing   14
+Fri 30.10. 15:07 Fri 30.10. 21:08 WK4609_OP20    ST=2   362 min turning   340 standing   22
+Fri 30.10. 21:09 Fri 30.10. 21:26                ST=1    18 min turning     0 standing   18
+Fri 30.10. 21:27 Mon 02.11. 09:17 DH3487_OP20    ST=2   231 min turning   216 standing   15
+Mon 02.11. 09:18 Mon 02.11. 11:19                ST=1   122 min turning     0 standing  122
+Mon 02.11. 11:20 Mon 02.11. 15:45 WK4611_OP20    ST=2   266 min turning   249 standing   17
+Mon 02.11. 15:46 Mon 02.11. 15:59                ST=1    14 min turning     0 standing   14
+Mon 02.11. 16:00 Mon 02.11. 20:29 DH3358_OP20    ST=2   270 min turning   256 standing   14
+Mon 02.11. 20:30 Mon 02.11. 20:50                ST=1    21 min turning     0 standing   21
+Mon 02.11. 20:51 Tue 03.11. 09:01 DH3489_OP20    ST=2   251 min turning   235 standing   16
+Tue 03.11. 09:02 Tue 03.11. 09:20                ST=1    19 min turning     0 standing   19
+Tue 03.11. 09:21 Tue 03.11. 14:05 WK4614_OP20    ST=2   285 min turning   268 standing   17
+Tue 03.11. 14:06 Tue 03.11. 14:26                ST=1    21 min turning     0 standing   21
+Tue 03.11. 14:27 Tue 03.11. 18:32 DH3490_OP20    ST=2   246 min turning   230 standing   16
+Tue 03.11. 18:33 Tue 03.11. 18:58                ST=1    26 min turning     0 standing   26
+Tue 03.11. 18:59 Wed 04.11. 07:48 WK4484_OP20    ST=2   290 min turning   275 standing   15
+Wed 04.11. 07:49 Wed 04.11. 08:07                ST=1    19 min turning     0 standing   19
+Wed 04.11. 08:08 Wed 04.11. 12:37 WK4616_OP20    ST=2   270 min turning   255 standing   15
+Wed 04.11. 12:38 Wed 04.11. 14:32                ST=1   115 min turning     0 standing  115
+Wed 04.11. 14:33 Wed 04.11. 18:23 DH3491_OP20    ST=2   231 min turning   219 standing   12
+Wed 04.11. 18:24 Wed 04.11. 21:07                ST=1   164 min turning     0 standing  164
+Wed 04.11. 21:08 Thu 05.11. 08:38 DH3494_OP20    ST=2   211 min turning   198 standing   13
+Thu 05.11. 08:39 Thu 05.11. 09:02                ST=1    24 min turning     0 standing   24
+Thu 05.11. 09:03 Thu 05.11. 13:43 DH3361_OP20    ST=2   139 min turning   130 standing    9
+Thu 05.11. 13:44 Thu 05.11. 16:02                ST=1   139 min turning     0 standing  139
+Thu 05.11. 16:03 Thu 05.11. 20:28 DH3496_OP20    ST=2   266 min turning   249 standing   17
+Thu 05.11. 20:29 Thu 05.11. 20:49                ST=1    21 min turning     0 standing   21
+Thu 05.11. 20:50 Fri 06.11. 08:03 DH3499_OP20    ST=2   194 min turning   182 standing   12
+Fri 06.11. 08:04 Fri 06.11. 08:28                ST=1    25 min turning     0 standing   25
+Fri 06.11. 08:29 Fri 06.11. 12:44 DH3503_OP20    ST=2   256 min turning   242 standing   14
+Fri 06.11. 12:45 Fri 06.11. 12:56                ST=1    12 min turning     0 standing   12
+Fri 06.11. 12:57 Fri 06.11. 17:09 DH3504_OP20    ST=2   253 min turning   238 standing   15
+Fri 06.11. 17:10 Fri 06.11. 17:20                ST=1    11 min turning     0 standing   11
+Fri 06.11. 17:21 Fri 06.11. 22:32 WK4619_OP20    ST=2   312 min turning   293 standing   19
+Fri 06.11. 22:33 Fri 06.11. 22:56                ST=1    24 min turning     0 standing   24
+Fri 06.11. 22:57 Mon 09.11. 12:29 WK4623_OP20    ST=2   333 min turning   313 standing   20
+Mon 09.11. 12:30 Mon 09.11. 12:46                ST=1    17 min turning     0 standing   17
+Mon 09.11. 12:47 Mon 09.11. 17:09 DH3365_OP20    ST=2   263 min turning   247 standing   16
+Mon 09.11. 17:10 Mon 09.11. 17:36                ST=1    27 min turning     0 standing   27
+Mon 09.11. 17:37 Mon 09.11. 22:48 DH3367_OP20    ST=2   312 min turning   293 standing   19
+Mon 09.11. 22:49 Tue 10.11. 07:11                ST=1    23 min turning     0 standing   23
+Tue 10.11. 07:12 Tue 10.11. 09:03 WK4623_NA      ST=2   112 min turning   106 standing    6
+Tue 10.11. 09:04 Tue 10.11. 09:19                ST=1    16 min turning     0 standing   16
+Tue 10.11. 09:20 Tue 10.11. 14:31 DH3508_OP20    ST=2   312 min turning   294 standing   18
+Tue 10.11. 14:32 Tue 10.11. 14:47                ST=1    16 min turning     0 standing   16
+Tue 10.11. 14:48 Tue 10.11. 16:24 DH3367_NA      ST=2    97 min turning    91 standing    6
+Tue 10.11. 16:25 Tue 10.11. 16:36                ST=1    12 min turning     0 standing   12
+Tue 10.11. 16:37 Tue 10.11. 21:44 WK4625_OP20    ST=2   308 min turning   289 standing   19
+Tue 10.11. 21:45 Tue 10.11. 22:02                ST=1    18 min turning     0 standing   18
+Tue 10.11. 22:03 Wed 11.11. 09:45 DH3510_OP20    ST=2   223 min turning   209 standing   14
+Wed 11.11. 09:46 Wed 11.11. 09:59                ST=1    14 min turning     0 standing   14
+Wed 11.11. 10:00 Wed 11.11. 14:38 DH3511_OP20    ST=2   279 min turning   262 standing   17
+Wed 11.11. 14:39 Wed 11.11. 14:55                ST=1    17 min turning     0 standing   17
+Wed 11.11. 14:56 Wed 11.11. 17:14 WK4625_NA      ST=2   139 min turning   131 standing    8
+Wed 11.11. 17:15 Wed 11.11. 17:31                ST=1    17 min turning     0 standing   17
+Wed 11.11. 17:32 Wed 11.11. 21:50 DH3512_OP20    ST=2   259 min turning   245 standing   14
+Wed 11.11. 21:51 Wed 11.11. 22:08                ST=1    18 min turning     0 standing   18
+Wed 11.11. 22:09 Thu 12.11. 11:53 WK4486_OP20    ST=2   345 min turning   325 standing   20
+Thu 12.11. 11:54 Thu 12.11. 12:08                ST=1    15 min turning     0 standing   15
+Thu 12.11. 12:09 Thu 12.11. 14:16 WK4625_NA      ST=2   128 min turning   122 standing    6
+Thu 12.11. 14:17 Thu 12.11. 14:32                ST=1    16 min turning     0 standing   16
+Thu 12.11. 14:33 Thu 12.11. 18:23 WK4627_OP20    ST=2   231 min turning   218 standing   13
+Thu 12.11. 18:24 Thu 12.11. 18:46                ST=1    23 min turning     0 standing   23
+Thu 12.11. 18:47 Thu 12.11. 21:01 WK4486_NA      ST=2   135 min turning   128 standing    7
+Thu 12.11. 21:02 Thu 12.11. 21:27                ST=1    26 min turning     0 standing   26
+Thu 12.11. 21:28 Fri 13.11. 08:47 WK4628_OP20    ST=2   200 min turning   191 standing    9
+Fri 13.11. 08:48 Fri 13.11. 09:11                ST=1    24 min turning     0 standing   24
+Fri 13.11. 09:12 Fri 13.11. 10:38 WK4627_NA      ST=2    87 min turning    81 standing    6
+Fri 13.11. 10:39 Fri 13.11. 10:57                ST=1    19 min turning     0 standing   19
+Fri 13.11. 10:58 Fri 13.11. 15:42 WK4630_OP20    ST=2   285 min turning   268 standing   17
+Fri 13.11. 15:43 Fri 13.11. 15:59                ST=1    17 min turning     0 standing   17
+Fri 13.11. 16:00 Fri 13.11. 18:45 WK4486_NA      ST=2   166 min turning   158 standing    8
+Fri 13.11. 18:46 Fri 13.11. 18:56                ST=1    11 min turning     0 standing   11
+Fri 13.11. 18:57 Fri 13.11. 22:09 DH3514_OP20    ST=2   193 min turning   182 standing   11
+Fri 13.11. 22:10 Fri 13.11. 22:26                ST=1    17 min turning     0 standing   17
+Fri 13.11. 22:27 Mon 16.11. 08:27 WK4630_NA      ST=2   121 min turning   115 standing    6
+Mon 16.11. 08:28 Mon 16.11. 08:41                ST=1    14 min turning     0 standing   14
+Mon 16.11. 08:42 Mon 16.11. 17:44 WK4631_OP20    ST=2   543 min turning   510 standing   33
+Mon 16.11. 17:45 Mon 16.11. 18:06                ST=1    22 min turning     0 standing   22
+Mon 16.11. 18:07 Mon 16.11. 19:58 DH3514_NA      ST=2   112 min turning   105 standing    7
+Mon 16.11. 19:59 Mon 16.11. 20:09                ST=1    11 min turning     0 standing   11
+Mon 16.11. 20:10 Tue 17.11. 08:07 DH3515_OP20    ST=2   238 min turning   224 standing   14
+Tue 17.11. 08:08 Tue 17.11. 08:23                ST=1    16 min turning     0 standing   16
+Tue 17.11. 08:24 Tue 17.11. 10:44 WK4631_NA      ST=2   141 min turning   133 standing    8
+Tue 17.11. 10:45 Tue 17.11. 10:57                ST=1    13 min turning     0 standing   13
+Tue 17.11. 10:58 Tue 17.11. 16:13 WK4634_OP20    ST=2   316 min turning   295 standing   21
+Tue 17.11. 16:14 Tue 17.11. 16:33                ST=1    20 min turning     0 standing   20
+Tue 17.11. 16:34 Tue 17.11. 18:57 WK4635_OP20    ST=2   144 min turning   133 standing   11
+Tue 17.11. 18:58 Tue 17.11. 19:13                ST=1    16 min turning     0 standing   16
+Tue 17.11. 19:14 Tue 17.11. 22:58 DH3516_OP20    ST=2   225 min turning   210 standing   15
+Tue 17.11. 22:59 Wed 18.11. 07:25                ST=1    27 min turning     0 standing   27
+Wed 18.11. 07:26 Wed 18.11. 09:16 WK4634_NA      ST=2   111 min turning   105 standing    6
+Wed 18.11. 09:17 Wed 18.11. 09:27                ST=1    11 min turning     0 standing   11
+Wed 18.11. 09:28 Wed 18.11. 11:34 WK4635_NA      ST=2   127 min turning   119 standing    8
+Wed 18.11. 11:35 Wed 18.11. 11:52                ST=1    18 min turning     0 standing   18
+Wed 18.11. 11:53 Wed 18.11. 15:09 DH3519_OP20    ST=2   197 min turning   185 standing   12
+Wed 18.11. 15:10 Wed 18.11. 15:50                ST=1    41 min turning     0 standing   41
+Wed 18.11. 15:51 Wed 18.11. 20:38 WK4638_OP20    ST=2   288 min turning   272 standing   16
+Wed 18.11. 20:39 Wed 18.11. 21:01                ST=1    23 min turning     0 standing   23
+Wed 18.11. 21:02 Thu 19.11. 08:57 DH3368_OP20    ST=2   236 min turning   224 standing   12
+Thu 19.11. 08:58 Thu 19.11. 09:16                ST=1    19 min turning     0 standing   19
+Thu 19.11. 09:17 Thu 19.11. 10:51 DH3519_NA      ST=2    95 min turning    89 standing    6
+Thu 19.11. 10:52 Thu 19.11. 11:06                ST=1    15 min turning     0 standing   15
+Thu 19.11. 11:07 Thu 19.11. 13:44 WK4638_NA      ST=2   158 min turning   147 standing   11
+Thu 19.11. 13:45 Thu 19.11. 13:55                ST=1    11 min turning     0 standing   11
+Thu 19.11. 13:56 Thu 19.11. 19:09 WK4488_OP20    ST=2   314 min turning   296 standing   18
+Thu 19.11. 19:10 Thu 19.11. 19:29                ST=1    20 min turning     0 standing   20
+Thu 19.11. 19:30 Thu 19.11. 21:37 WK4638_NA      ST=2   128 min turning   122 standing    6
+Thu 19.11. 21:38 Thu 19.11. 21:52                ST=1    15 min turning     0 standing   15
+Thu 19.11. 21:53 Fri 20.11. 09:39 DH3370_OP20    ST=2   227 min turning   214 standing   13
+Fri 20.11. 09:40 Fri 20.11. 09:53                ST=1    14 min turning     0 standing   14
+Fri 20.11. 09:54 Fri 20.11. 11:42 WK4488_NA      ST=2   109 min turning   103 standing    6
+Fri 20.11. 11:43 Fri 20.11. 12:04                ST=1    22 min turning     0 standing   22
+Fri 20.11. 12:05 Fri 20.11. 15:06 WK4639_OP20    ST=2   182 min turning   172 standing   10

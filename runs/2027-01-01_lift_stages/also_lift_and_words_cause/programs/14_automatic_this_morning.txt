@@ -1,0 +1,4 @@
+mode, program and fault lines on 24.11.: [['2026-11-24 07:10:10', 'PROGRAMMENDE', ''], ['2026-11-24 07:12:55', 'PROGRAMMSTART', 'LiftControl 3.2'], ['2026-11-24 07:13:03', 'BETRIEBSART', 'Automatik']]
+automatic trips between the restart and 09:20 real time: 22
+longest time without a trip: 15.4 min, from 07:13:03 to 07:28:30 lift clock = 07:17:13 to 07:32:40 real
+the maintenance list notes 0.5 h for the inspection, so the lift drove at least once during it, or it was done in parts

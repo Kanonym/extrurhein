@@ -1,0 +1,130 @@
+128 protocols
+DH-3433                      Dornhalter   05.10.2026 08:42 FA-205204   20,1  X  0.007 i.O.    Y -0.001 i.O.    D 0.022 i.O.    first i.O.
+KF-2128                      Kopfflansch  05.10.2026 06:06 FA-204566   19,9  X  0.004 i.O.    Y -0.003 i.O.    D 0.019 i.O.    first i.O.
+WK-4470                      Werkzeugkopf 05.10.2026 14:24 FA-204494   20,0  X -0.001 i.O.    Y -0.004 i.O.    D 0.015 i.O.    first i.O.
+WK-4569                      Werkzeugkopf 05.10.2026 21:12 FA-205211   20,0  X  0.004 i.O.    Y -0.004 i.O.    D 0.015 i.O.    first i.O.
+WK-4572                      Werkzeugkopf 06.10.2026 14:36 FA-205212   19,8  X  0.005 i.O.    Y  0.000 i.O.    D 0.018 i.O.    first i.O.
+WK-4574                      Werkzeugkopf 06.10.2026 20:54             20,1  X -0.001 i.O.    Y  0.003 i.O.    D 0.019 i.O.    first i.O.
+DH-3336                      Dornhalter   07.10.2026 14:20 FA-204499   19,9  X  0.004 i.O.    Y -0.006 i.O.    D 0.016 i.O.    first i.O.
+DH-3435                      Dornhalter   07.10.2026 20:00 FA-205222   20,1  X  0.005 i.O.    Y  0.003 i.O.    D 0.017 i.O.    first i.O.
+KF-2132                      Kopfflansch  07.10.2026 21:50 FA-204569   19,9  X  0.001 i.O.    Y -0.002 i.O.    D 0.014 i.O.    first i.O.
+WK-4575                      Werkzeugkopf 07.10.2026 09:55             19,8  X -0.004 i.O.    Y -0.006 i.O.    D 0.012 i.O.    first i.O.
+DH-3439                      Dornhalter   08.10.2026 19:43 FA-205230   19,8  X  0.003 i.O.    Y  0.013 i.O.    D 0.018 i.O.    first i.O.
+WK-4577                      Werkzeugkopf 08.10.2026 09:40 FA-205224   20,0  X  0.004 i.O.    Y  0.002 i.O.    D 0.013 i.O.    first i.O.
+WK-4581                      Werkzeugkopf 08.10.2026 14:57 FA-205228   20,0  X  0.004 i.O.    Y  0.006 i.O.    D 0.017 i.O.    first i.O.
+DH-3337                      Dornhalter   09.10.2026 14:00 FA-204540   20,0  X -0.003 i.O.    Y  0.006 i.O.    D 0.017 i.O.    first i.O.
+WK-4472                      Werkzeugkopf 09.10.2026 08:13             19,8  X -0.001 i.O.    Y -0.004 i.O.    D 0.011 i.O.    first i.O.
+WK-4583                      Werkzeugkopf 09.10.2026 19:02 FA-205235   19,9  X -0.004 i.O.    Y  0.006 i.O.    D 0.014 i.O.    first i.O.
+DH-3441                      Dornhalter   12.10.2026 07:12 FA-205237   19,9  X  0.004 i.O.    Y  0.003 i.O.    D 0.021 i.O.    first i.O.
+DH-3445                      Dornhalter   12.10.2026 16:40             20,1  X  0.001 i.O.    Y  0.004 i.O.    D 0.014 i.O.    first i.O.
+DH-3449                      Dornhalter   13.10.2026 06:42 FA-205252   20,0  X -0.001 i.O.    Y -0.001 i.O.    D 0.015 i.O.    first i.O.
+KF-2135                      Kopfflansch  13.10.2026 21:08 FA-204611   19,8  X  0.002 i.O.    Y  0.004 i.O.    D 0.013 i.O.    first i.O.
+KF-2191                      Kopfflansch  13.10.2026 08:27             20,1  X  0.004 i.O.    Y  0.010 i.O.    D 0.017 i.O.    first i.O.
+WK-4586                      Werkzeugkopf 13.10.2026 20:25 FA-205261   19,9  X -0.002 i.O.    Y  0.011 i.O.    D 0.014 i.O.    first i.O.
+DH-3338                      Dornhalter   14.10.2026 14:30 FA-204545   20,1  X -0.004 i.O.    Y  0.004 i.O.    D 0.011 i.O.    first i.O.
+DH-3342                      Dornhalter   14.10.2026 09:52 FA-204585   20,1  X -0.002 i.O.    Y -0.002 i.O.    D 0.016 i.O.    first i.O.
+KF-2139                      Kopfflansch  14.10.2026 10:34             19,7  X  0.003 i.O.    Y  0.008 i.O.    D 0.013 i.O.    first i.O.
+WK-4476                      Werkzeugkopf 14.10.2026 19:30 FA-204582   20,2  X  0.000 i.O.    Y  0.009 i.O.    D 0.013 i.O.    first i.O.
+DH-3450                      Dornhalter   15.10.2026 08:01 FA-205265   19,7  X  0.005 i.O.    Y  0.003 i.O.    D 0.020 i.O.    first i.O.
+DH-3453                      Dornhalter   15.10.2026 20:11 FA-205272   20,0  X -0.002 i.O.    Y  0.002 i.O.    D 0.016 i.O.    first i.O.
+DH-3364                      Dornhalter   16.10.2026 18:43 FA-204590   19,9  X  0.004 i.O.    Y  0.003 i.O.    D 0.011 i.O.    first i.O.
+DH-3454                      Dornhalter   16.10.2026 07:42 FA-205275   20,0  X  0.010 i.O.    Y -0.010 i.O.    D 0.011 i.O.    first i.O.
+DH-3455                      Dornhalter   16.10.2026 12:59             20,2  X  0.004 i.O.    Y  0.001 i.O.    D 0.014 i.O.    first i.O.
+KF-2145                      Kopfflansch  16.10.2026 08:25             19,9  X  0.003 i.O.    Y -0.003 i.O.    D 0.015 i.O.    first i.O.
+WK-4589                      Werkzeugkopf 19.10.2026 08:02             19,9  X -0.002 i.O.    Y -0.001 i.O.    D 0.013 i.O.    first i.O.
+DH-3458                      Dornhalter   20.10.2026 15:45 FA-205297   19,9  X  0.000 i.O.    Y -0.004 i.O.    D 0.017 i.O.    first i.O.
+KF-2141                      Kopfflansch  20.10.2026 21:58 FA-204656   20,0  X  0.000 i.O.    Y -0.002 i.O.    D 0.015 i.O.    first i.O.
+DH-3347                      Dornhalter   21.10.2026 14:12 FA-204630   19,9  X  0.002 i.O.    Y -0.004 i.O.    D 0.019 i.O.    first i.O.
+DH-3460                      Dornhalter   21.10.2026 19:37             20,3  X  0.007 i.O.    Y  0.000 i.O.    D 0.016 i.O.    first i.O.
+WK-4592                      Werkzeugkopf 21.10.2026 10:34 FA-205303   19,8  X  0.003 i.O.    Y  0.009 i.O.    D 0.015 i.O.    first i.O.
+DH-3350                      Dornhalter   22.10.2026 06:02 FA-204633   20,1  X -0.002 i.O.    Y  0.009 i.O.    D 0.014 i.O.    first i.O.
+DH-3463                      Dornhalter   22.10.2026 18:02 FA-205318   20,1  X  0.003 i.O.    Y  0.003 i.O.    D 0.015 i.O.    first i.O.
+DH-3465                      Dornhalter   22.10.2026 21:49 FA-205320   20,0  X  0.009 i.O.    Y -0.002 i.O.    D 0.012 i.O.    first i.O.
+WK-4595                      Werkzeugkopf 22.10.2026 13:01 FA-205312   20,1  X -0.010 i.O.    Y -0.002 i.O.    D 0.018 i.O.    first i.O.
+DH-3468                      Dornhalter   23.10.2026 19:18             20,1  X -0.003 i.O.    Y -0.003 i.O.    D 0.014 i.O.    first i.O.
+WK-4478                      Werkzeugkopf 23.10.2026 16:25             19,8  X  0.002 i.O.    Y -0.005 i.O.    D 0.013 i.O.    first i.O.
+WK-4599                      Werkzeugkopf 23.10.2026 10:23 FA-205327   19,9  X  0.003 i.O.    Y -0.003 i.O.    D 0.010 i.O.    first i.O.
+DH-3353                      Dornhalter   26.10.2026 18:28 FA-204676   19,9  X  0.007 i.O.    Y -0.004 i.O.    D 0.012 i.O.    first i.O.
+DH-3472                      Dornhalter   26.10.2026 08:32             19,7  X  0.005 i.O.    Y -0.005 i.O.    D 0.019 i.O.    first i.O.
+DH-3476                      Dornhalter   26.10.2026 14:04 FA-205336   19,9  X  0.002 i.O.    Y  0.001 i.O.    D 0.015 i.O.    first i.O.
+KF-2148                      Kopfflansch  26.10.2026 12:49 FA-204700   20,1  X  0.004 i.O.    Y  0.000 i.O.    D 0.023 i.O.    first i.O.
+KF-2149                      Kopfflansch  26.10.2026 19:10 FA-204704   19,9  X -0.003 i.O.    Y  0.004 i.O.    D 0.012 i.O.    first i.O.
+DH-3477                      Dornhalter   27.10.2026 12:56 FA-205341   20,2  X  0.004 i.O.    Y  0.002 i.O.    D 0.020 i.O.    first i.O.
+KF-2195                      Kopfflansch  27.10.2026 06:27 FA-205344   20,0  X -0.006 i.O.    Y  0.001 i.O.    D 0.018 i.O.    first i.O.
+KF-2198                      Kopfflansch  27.10.2026 11:52 FA-205350   19,8  X -0.004 i.O.    Y -0.003 i.O.    D 0.017 i.O.    first i.O.
+WK-4602                      Werkzeugkopf 27.10.2026 08:47 FA-205338   19,7  X  0.009 i.O.    Y  0.002 i.O.    D 0.015 i.O.    first i.O.
+WK-4606                      Werkzeugkopf 27.10.2026 18:57 FA-205347   20,0  X -0.002 i.O.    Y -0.001 i.O.    D 0.018 i.O.    first i.O.
+DH-3354                      Dornhalter   28.10.2026 17:38 FA-204680   20,0  X -0.006 i.O.    Y  0.005 i.O.    D 0.016 i.O.    first i.O.
+DH-3478                      Dornhalter   28.10.2026 13:07 FA-205353   20,0  X  0.001 i.O.    Y -0.001 i.O.    D 0.013 i.O.    first i.O.
+DH-3481                      Dornhalter   28.10.2026 21:50 FA-205358   20,0  X  0.007 i.O.    Y  0.000 i.O.    D 0.012 i.O.    first i.O.
+KF-2152                      Kopfflansch  29.10.2026 09:54 FA-204746   19,7  X -0.002 i.O.    Y -0.003 i.O.    D 0.013 i.O.    first i.O.
+KF-2154                      Kopfflansch  29.10.2026 20:53             20,1  X  0.003 i.O.    Y  0.006 i.O.    D 0.019 i.O.    first i.O.
+WK-4481                      Werkzeugkopf 29.10.2026 11:05 FA-204672   19,8  X  0.003 i.O.    Y  0.006 i.O.    D 0.016 i.O.    first i.O.
+DH-3485                      Dornhalter   30.10.2026 09:34 FA-205362   20,2  X  0.001 i.O.    Y  0.002 i.O.    D 0.016 i.O.    first i.O.
+WK-4607                      Werkzeugkopf 30.10.2026 15:15 FA-205366   20,0  X  0.000 i.O.    Y  0.008 i.O.    D 0.019 i.O.    first i.O.
+WK-4608                      Werkzeugkopf 30.10.2026 20:34 FA-205372   20,1  X  0.002 i.O.    Y  0.007 i.O.    D 0.012 i.O.    first i.O.
+DH-3487                      Dornhalter   02.11.2026 14:38 FA-205379   19,7  X -0.002 i.O.    Y  0.010 i.O.    D 0.019 i.O.    first i.O.
+WK-4609                      Werkzeugkopf 02.11.2026 10:01 FA-205376   19,8  X  0.005 i.O.    Y  0.017 i.O.    D 0.019 i.O.    first i.O.
+WK-4611                      Werkzeugkopf 02.11.2026 20:34 FA-205385   20,0  X  0.001 i.O.    Y  0.017 i.O.    D 0.014 i.O.    first i.O.
+DH-3358                      Dornhalter   03.11.2026 09:09 FA-204720   20,1  X  0.003 i.O.    Y  0.011 i.O.    D 0.015 i.O.    first i.O.
+DH-3489                      Dornhalter   03.11.2026 13:26             19,9  X  0.005 i.O.    Y  0.006 i.O.    D 0.013 i.O.    first i.O.
+WK-4614                      Werkzeugkopf 03.11.2026 19:03 FA-205390   20,0  X  0.008 i.O.    Y  0.013 i.O.    D 0.019 i.O.    first i.O.
+DH-3490                      Dornhalter   04.11.2026 07:33 FA-205392   20,3  X -0.005 i.O.    Y  0.015 i.O.    D 0.020 i.O.    first i.O.
+KF-2157                      Kopfflansch  04.11.2026 16:26 FA-204794   20,0  X  0.009 i.O.    Y  0.004 i.O.    D 0.013 i.O.    first i.O.
+WK-4484                      Werkzeugkopf 04.11.2026 12:21             20,1  X  0.005 i.O.    Y  0.002 i.O.    D 0.021 i.O.    first i.O.
+WK-4616                      Werkzeugkopf 04.11.2026 17:35 FA-205395   20,1  X  0.001 i.O.    Y  0.018 i.O.    D 0.013 i.O.    first i.O.
+DH-3361                      Dornhalter   05.11.2026 18:24 FA-204725   19,9  X  0.003 i.O.    Y  0.014 i.O.    D 0.016 i.O.    first i.O.
+DH-3491                      Dornhalter   05.11.2026 07:40 FA-205406   19,9  X  0.005 i.O.    Y  0.017 i.O.    D 0.016 i.O.    first i.O.
+DH-3494                      Dornhalter   05.11.2026 14:14 FA-205409   19,9  X  0.004 i.O.    Y  0.002 i.O.    D 0.012 i.O.    first i.O.
+KF-2155                      Kopfflansch  05.11.2026 15:03             20,2  X  0.001 i.O.    Y -0.002 i.O.    D 0.014 i.O.    first i.O.
+DH-3496                      Dornhalter   06.11.2026 09:17 FA-205411   20,0  X  0.005 i.O.    Y  0.015 i.O.    D 0.012 i.O.    first i.O.
+DH-3499                      Dornhalter   06.11.2026 12:41 FA-205414   19,9  X  0.000 i.O.    Y  0.000 i.O.    D 0.019 i.O.    first i.O.
+DH-3503                      Dornhalter   06.11.2026 17:15             20,1  X  0.003 i.O.    Y  0.014 i.O.    D 0.015 i.O.    first i.O.
+DH-3504                      Dornhalter   06.11.2026 21:53 FA-205421   19,9  X  0.001 i.O.    Y  0.009 i.O.    D 0.017 i.O.    first i.O.
+WK-4619                      Werkzeugkopf 09.11.2026 11:22 FA-205424   19,9  X -0.007 i.O.    Y  0.024 i.O.    D 0.019 i.O.    first i.O.
+WK-4623                      Werkzeugkopf 09.11.2026 17:18 FA-205426   19,6  X -0.001 i.O.    Y  0.026 n.i.O.  D 0.014 i.O.    first n.i.O., Teil gesperrt
+DH-3365                      Dornhalter   10.11.2026 06:09             20,1  X  0.004 i.O.    Y  0.025 i.O.    D 0.018 i.O.    first i.O.
+DH-3367                      Dornhalter   10.11.2026 11:39 FA-204769   20,0  X  0.002 i.O.    Y  0.029 n.i.O.  D 0.016 i.O.    first n.i.O., Teil gesperrt
+DH-3367                      Dornhalter   10.11.2026 21:25 FA-204769   20,2  X  0.005 i.O.    Y  0.014 i.O.    D 0.016 i.O.    NA i.O.
+DH-3508                      Dornhalter   10.11.2026 18:49 FA-205428   20,0  X  0.005 i.O.    Y  0.022 i.O.    D 0.021 i.O.    first i.O.
+KF-2160                      Kopfflansch  10.11.2026 07:48             20,0  X -0.002 i.O.    Y  0.006 i.O.    D 0.017 i.O.    first i.O.
+KF-2200                      Kopfflansch  10.11.2026 14:09             20,1  X -0.001 i.O.    Y  0.006 i.O.    D 0.015 i.O.    first i.O.
+WK-4623                      Werkzeugkopf 10.11.2026 13:33 FA-205426   20,0  X  0.001 i.O.    Y -0.006 i.O.    D 0.015 i.O.    NA i.O.
+DH-3510                      Dornhalter   11.11.2026 14:19 FA-205439   19,9  X -0.001 i.O.    Y  0.003 i.O.    D 0.018 i.O.    first i.O.
+DH-3511                      Dornhalter   11.11.2026 19:22             20,1  X  0.000 i.O.    Y  0.019 i.O.    D 0.013 i.O.    first i.O.
+KF-2158                      Kopfflansch  11.11.2026 21:17             20,0  X -0.007 i.O.    Y -0.002 i.O.    D 0.015 i.O.    first i.O.
+WK-4625                      Werkzeugkopf 11.11.2026 10:44             20,0  X  0.005 i.O.    Y  0.030 n.i.O.  D 0.012 i.O.    first n.i.O., Teil gesperrt
+WK-4625                      Werkzeugkopf 11.11.2026 21:58             20,1  X  0.005 i.O.    Y  0.029 n.i.O.  D 0.020 i.O.    NA n.i.O., Teil gesperrt
+DH-3512                      Dornhalter   12.11.2026 10:21 FA-205443   19,9  X  0.005 i.O.    Y  0.024 i.O.    D 0.014 i.O.    first i.O.
+WK-4486                      Werkzeugkopf 12.11.2026 16:05 FA-204762   19,8  X  0.005 i.O.    Y  0.030 n.i.O.  D 0.016 i.O.    first n.i.O., Teil gesperrt
+WK-4625                      Werkzeugkopf 12.11.2026 18:51 FA-205432   20,1  X  0.001 i.O.    Y  0.027 n.i.O.  D 0.017 i.O.    NA2 n.i.O., Teil gesperrt
+KF-2203                      Kopfflansch  13.11.2026 15:56             20,2  X -0.001 i.O.    Y  0.007 i.O.    D 0.017 i.O.    first i.O.
+WK-4486                      Werkzeugkopf 13.11.2026 09:53 FA-204762   20,3  X -0.003 i.O.    Y  0.029 n.i.O.  D 0.019 i.O.    NA n.i.O., Teil gesperrt
+WK-4627                      Werkzeugkopf 13.11.2026 07:34 FA-205447   19,7  X  0.000 i.O.    Y  0.032 n.i.O.  D 0.013 i.O.    first n.i.O., Teil gesperrt
+WK-4627                      Werkzeugkopf 13.11.2026 15:05 FA-205447   20,0  X  0.002 i.O.    Y  0.009 i.O.    D 0.018 i.O.    NA i.O.
+WK-4630                      Werkzeugkopf 13.11.2026 20:53 FA-205454   20,0  X  0.003 i.O.    Y  0.035 n.i.O.  D 0.015 i.O.    first n.i.O., Teil gesperrt
+WK-4682                      Werkzeugkopf 13.11.2026 13:49             20,3  X  0.003 i.O.    Y  0.000 i.O.    D 0.018 i.O.    first i.O.
+DH-3514                      Dornhalter   16.11.2026 10:30             19,9  X  0.001 i.O.    Y  0.026 n.i.O.  D 0.017 i.O.    first n.i.O., Teil gesperrt
+WK-4486                      Werkzeugkopf 16.11.2026 06:51 FA-204762   20,3  X -0.001 i.O.    Y  0.034 n.i.O.  D 0.017 i.O.    NA2 n.i.O., Teil gesperrt
+WK-4630                      Werkzeugkopf 16.11.2026 12:47 FA-205454   20,1  X  0.007 i.O.    Y  0.000 i.O.    D 0.016 i.O.    NA i.O.
+DH-3514                      Dornhalter   17.11.2026 08:31 FA-205457   20,1  X  0.007 i.O.    Y  0.019 i.O.    D 0.009 i.O.    NA i.O.
+DH-3515                      Dornhalter   17.11.2026 12:41 FA-205465   19,7  X -0.001 i.O.    Y  0.005 i.O.    D 0.016 i.O.    first i.O.
+WK-4631                      Werkzeugkopf 17.11.2026 06:23 FA-205463   19,6  X -0.001 i.O.    Y  0.040 n.i.O.  D 0.014 i.O.    first n.i.O., Teil gesperrt
+WK-4631                      Werkzeugkopf 17.11.2026 15:13 FA-205463   20,1  X  0.000 i.O.    Y  0.025 i.O.    D 0.018 i.O.    NA i.O.
+WK-4634                      Werkzeugkopf 17.11.2026 20:55 FA-205470   20,2  X -0.011 i.O.    Y  0.036 n.i.O.  D 0.015 i.O.    first n.i.O., Teil gesperrt
+DH-3516                      Dornhalter   18.11.2026 11:55 FA-205476   19,9  X -0.005 i.O.    Y  0.024 i.O.    D 0.015 i.O.    first i.O.
+DH-3519                      Dornhalter   18.11.2026 20:12 FA-205482   20,1  X  0.001 i.O.    Y  0.028 n.i.O.  D 0.013 i.O.    first n.i.O., Teil gesperrt
+KF-2163                      Kopfflansch  18.11.2026 12:54 FA-204879   20,0  X  0.000 i.O.    Y  0.005 i.O.    D 0.015 i.O.    first i.O.
+KF-2205                      Kopfflansch  18.11.2026 08:37 FA-205480   19,9  X -0.006 i.O.    Y  0.004 i.O.    D 0.015 i.O.    first i.O.
+WK-4634                      Werkzeugkopf 18.11.2026 13:57             20,2  X  0.002 i.O.    Y  0.005 i.O.    D 0.016 i.O.    NA i.O.
+WK-4635                      Werkzeugkopf 18.11.2026 08:06 FA-205475   20,1  X  0.002 i.O.    Y  0.034 n.i.O.  D 0.014 i.O.    first n.i.O., Teil gesperrt
+WK-4635                      Werkzeugkopf 18.11.2026 15:40             20,1  X  0.007 i.O.    Y  0.017 i.O.    D 0.011 i.O.    NA i.O.
+DH-3368                      Dornhalter   19.11.2026 13:28             20,2  X  0.003 i.O.    Y  0.007 i.O.    D 0.016 i.O.    first i.O.
+DH-3519                      Dornhalter   19.11.2026 15:32             19,7  X  0.006 i.O.    Y  0.015 i.O.    D 0.018 i.O.    NA i.O.
+KF-2167                      Kopfflansch  19.11.2026 14:35 FA-204882   20,1  X  0.001 i.O.    Y  0.005 i.O.    D 0.017 i.O.    first i.O.
+KF-2206                      Kopfflansch  19.11.2026 19:14 FA-205496   20,3  X  0.005 i.O.    Y  0.005 i.O.    D 0.014 i.O.    first i.O.
+WK-4638                      Werkzeugkopf 19.11.2026 09:21 FA-205489   20,2  X  0.006 i.O.    Y  0.043 n.i.O.  D 0.017 i.O.    first n.i.O., Teil gesperrt
+WK-4638                      Werkzeugkopf 19.11.2026 18:04 FA-205489   20,1  X  0.001 i.O.    Y  0.029 n.i.O.  D 0.013 i.O.    NA n.i.O., Teil gesperrt
+WK-4488                      Werkzeugkopf 20.11.2026 07:53 FA-204808   20,2  X  0.004 i.O.    Y  0.029 n.i.O.  D 0.015 i.O.    first n.i.O., Teil gesperrt
+WK-4638                      Werkzeugkopf 20.11.2026 10:31 FA-205489   19,8  X  0.001 i.O.    Y  0.031 n.i.O.  D 0.015 i.O.    NA2 n.i.O., Teil gesperrt
+not read: []

@@ -1,0 +1,85 @@
+written: /srv/desk/p/Factory_files/results/Lift-transports_16-to-24-Nov-2026.xlsx 382201 bytes
+tabs: {'Transports': (1319, 29), 'Open points': (16, 7), 'Other entries': (44, 9), 'Machine messages': (3289, 9), 'Sources': (19, 7), 'Figures': (82, 4)}
+
+FIGURES BLOCK
+  Transports in the order list                                                                                 1317   [order list (2 files)] all lines, one per order number
+  Result 'fits'                                                                                                1172   [order list (2 files)] finished, before the swap, no 'ueberfaellig'
+  Result 'late: since the computer swap'                                                                        138   [order list (2 files)] finished, order sent after the swap (from TA-49356)
+  Result 'late: fault on 18 Nov'                                                                                  5   [order list (2 files)] Meldung = 'ueberfaellig'
+  Result 'open: files end'                                                                                        2   [order list (2 files)] Fertig gemeldet empty
+  Finished transports                                                                                          1315   [order list (2 files)] Fertig gemeldet filled
+  Trips machine to shelf                                                                                        657   [order list (2 files)] Nach = PUFFER
+  Trips shelf to machine                                                                                        660   [order list (2 files)] Von = PUFFER
+  Machine messages                                                                                             3288   [machine logs (6 files)] all lines
+    of these 'Kassette eingezogen'                                                                              659   [machine logs (6 files)] Meldung = 'Kassette eingezogen'
+    of these 'Start FA-...'                                                                                     659   [machine logs (6 files)] Meldung = 'Start FA-...'
+    of these 'Fertig FA-...'                                                                                    657   [machine logs (6 files)] Meldung = 'Fertig FA-...'
+    of these 'Kassette ausgeschoben'                                                                            657   [machine logs (6 files)] Meldung = 'Kassette ausgeschoben'
+    of these 'Platz frei'                                                                                       656   [machine logs (6 files)] Meldung = 'Platz frei'
+  Machine messages placed beside a transport (proposal)                                                        3288   [machine logs (6 files)] pairing by place and sequence
+  Machine messages left over                                                                                      0   [machine logs (6 files)] no transport found
+  Transports with a proposed match (K109 = 109)                                                                1316   [both] machine message placed, waits for a yes
+  Transports without any machine message                                                                          1   [both] TA-49637, open when the files end
+  Transports matched exactly or after an approved rule                                                            0   [both] no rule is approved yet
+  Pairs where both ways of pairing give the same result, and the digits agree                                  1316   [both] way 1: place and sequence; way 2: place, digits, nearest time
+  Different trays                                                                                                24   [both] distinct Kassette in the order list
+  Breaks in a tray's way (next trip starts elsewhere than the last one ended)                                     0   [order list (2 files)] per tray, in order
+  Longest time from sent to accepted, seconds                                                                     3   [order list (2 files)] Angenommen - Gesendet, all transports
+  Trips that started before 'Start ab'                                                                            0   [both] Platz frei or Fertig gemeldet earlier than Start ab
+  Longest time an order was there before 'Start ab' on the same day, minutes                                     17   [order list (2 files)] Start ab - Angenommen
+  Push-outs at bending press and welding place                                                                  442   [both] order sent in reaction to the push-out
+    of these: order sent exactly 2 seconds later                                                                440   [both] Gesendet - Kassette ausgeschoben = 2 s
+    of these: held back during the swap                                                                           2   [both] TA-49356, TA-49366
+  Reported done to tray pulled in, seconds, all three places, before and after the swap                     5 to 24   [both] Kassette eingezogen - Fertig gemeldet, without the trays that stood longer (n=651)
+  Before the swap: Start ab to reported done, median                                                           1:00   [order list (2 files)] finished, before the swap, not overdue (n=1172)
+  Before the swap: Start ab to reported done, shortest                                                         0:43   [order list (2 files)] same
+  Before the swap: Start ab to reported done, longest                                                          2:30   [order list (2 files)] same
+  After the swap: Start ab to reported done, shortest                                                          4:54   [order list (2 files)] finished, after the swap (n=138)
+  After the swap: Start ab to reported done, median                                                            5:12   [order list (2 files)] same
+  After the swap: Start ab to reported done, longest                                                           7:09   [order list (2 files)] same
+  Start ab to tray gone, laser, before, median                                                                 0:27   [both] trips that did not wait for the trip before (n=167)
+  Start ab to tray gone, laser, after, median                                                                  4:36   [both] same (n=17)
+    difference, laser, seconds                                                                                  249   [both] after - before
+  Start ab to tray gone, bending press, before, median                                                         0:24   [both] trips that did not wait for the trip before (n=155)
+  Start ab to tray gone, bending press, after, median                                                          4:35   [both] same (n=20)
+    difference, bending press, seconds                                                                          251   [both] after - before
+  Start ab to tray gone, welding place, before, median                                                         0:31   [both] trips that did not wait for the trip before (n=165)
+  Start ab to tray gone, welding place, after, median                                                          4:41   [both] same (n=15)
+    difference, welding place, seconds                                                                          250   [both] after - before
+  Start ab to tray gone, all three places, before, median                                                      0:27   [both] n=487
+  Start ab to tray gone, all three places, after, median                                                       4:36   [both] n=52
+  How much later the lift starts since the swap                                                   4:10 (4 min 10 s)   [both] median of the three places
+  Start ab to tray gone after the swap, before the FLS update                                                  4:36   [both] n=16
+  Start ab to tray gone after the FLS update                                                                   4:36   [both] n=36
+  Start ab to tray gone on 24 Nov, before off and on (07:19)                                                   4:36   [both] n=5
+  Start ab to tray gone on 24 Nov, after off and on                                                            4:36   [both] n=31
+  Late trips finished before the FLS update (23 Nov 22:15)                                                       54   [order list (2 files)] late since the swap, Fertig gemeldet < 22:15
+  First late trip before the FLS update                                                                   5 h 8 min   [order list (2 files)] 22:15 - Start ab of TA-49356 (17:06:30)
+  Move machine to shelf, before, median, seconds                                                                 29   [both] Platz frei to Fertig gemeldet (n=587)
+  Move machine to shelf, after, median, seconds                                                                  30   [both] n=69
+  Shortest delay marked 'ueberfaellig'                                                                        20:28   [order list (2 files)] the five of 18 Nov
+  Longest delay marked 'ueberfaellig'                                                                         24:20   [order list (2 files)] the five of 18 Nov
+  First six automatic trips after the swap: Start ab to reported done                                  5:00 to 7:06   [order list (2 files)] TA-49356 to TA-49367, done 17:11:30 to 17:16:36
+  Machine waits for the next tray, laser, before, median                                                       4:17   [machine logs (6 files)] ausgeschoben to next eingezogen, under 15 min (n=187)
+  Machine waits for the next tray, laser, after, median                                                        8:32   [machine logs (6 files)] same (n=20)
+  Machine waits for the next tray, bending press, before, median                                               4:50   [machine logs (6 files)] ausgeschoben to next eingezogen, under 15 min (n=193)
+  Machine waits for the next tray, bending press, after, median                                                8:56   [machine logs (6 files)] same (n=23)
+  Machine waits for the next tray, welding place, before, median                                               4:49   [machine logs (6 files)] ausgeschoben to next eingezogen, under 15 min (n=196)
+  Machine waits for the next tray, welding place, after, median                                                9:07   [machine logs (6 files)] same (n=22)
+  Jobs finished at the three machines on 24 Nov, 06:00 to 13:25                                                  42   [machine logs (6 files)] Fertig FA-...
+  Jobs finished in the same hours on the six working days before                                           46 to 50   [machine logs (6 files)] 16, 17, 18, 19, 20, 23 Nov
+  Trays that stood at a machine for about half an hour or longer before they were pulled in                       8   [both] eingezogen - Fertig gemeldet > 60 s: TA-47168 28:55, TA-47559 26:50, TA-47969 29:05, TA-48148 27:23, TA-48248 480:15, TA-48400 28:13, TA-49271 27:48, TA-49589 30:16
+    of these at times that look like a break                                                                      7   [both] delivered about 11:00, 11:30, 12:00 or 18:00
+    how long these stood                                                                             26:50 to 30:16   [both] shortest and longest
+  Order numbers between the first and the last that are not in the list                                        1315   [order list (2 files)] TA-47011 to TA-49642
+  Order numbers that appear twice                                                                                 0   [order list (2 files)] 
+  Different jobs (FA numbers)                                                                                   231   [machine logs (6 files)] 
+  Jobs that appear on more than one tray                                                                          0   [machine logs (6 files)] 
+  Trips that overlap with the trip before                                                                         0   [both] Platz frei earlier than the previous Fertig gemeldet
+  Entries with an end before the start                                                                            0   [order list (2 files)] Angenommen < Gesendet, or Fertig < Angenommen
+  Entries later than today 13:40 (planned times left out)                                                         0   [both] 
+  Last entry in all files                                                                       24.11.2026 13:25:24   [both] 
+  Messages in the Teams export                                                                                   20   [Teams export] 
+  Entries in the maintenance list                                                                                 7   [maintenance list] 
+  Entries in the FLS change list                                                                                  3   [FLS change list] 
+  Computers in the computer list                                                                                  5   [computer list] 

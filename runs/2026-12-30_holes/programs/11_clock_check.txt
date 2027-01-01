@@ -1,0 +1,57 @@
+messages: 133 {'6002': 8, '3204': 4, '5204': 6, '5110': 9, '3310': 6, '9000': 1, '9001': 1, '7041': 96, '3207': 2}
+note 7041: 96 from 2026-11-02 11:38:33 to 2026-11-20 12:32:35 | on 15 days
+shift notes: 30 | written between 13:41 and 21:54
+
+a) notes that give a number of 7041 in the shift: 16
+   clock ahead by (minutes): shift notes whose number fits, counted to the minute of writing / to the end of the shift
+        0:  11 / 11 of 16
+        7:  11 / 12 of 16
+       30:  14 / 15 of 16
+       50:  15 / 15 of 16
+       55:  15 / 15 of 16
+       60:  15 / 15 of 16
+       65:  15 / 16 of 16
+       67:  15 / 16 of 16
+       70:  15 / 16 of 16
+       75:  13 / 13 of 16
+       80:  14 / 13 of 16
+       90:  11 / 12 of 16
+      120:  12 / 12 of 16
+   best to the minute of writing: 15 of 16 at [42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+   best to the end of the shift:  16 of 16 at [62, 63, 64, 65, 66, 67, 68, 69, 70]
+   details with 67 minutes:
+     03.11. 21:41 Spät note says 3, list has 3 by the minute of writing, 3 in the whole shift
+     05.11. 21:50 Spät note says 3, list has 3 by the minute of writing, 3 in the whole shift
+     06.11. 13:41 Früh note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     06.11. 21:49 Spät note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     09.11. 21:50 Spät note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     10.11. 13:54 Früh note says 3, list has 3 by the minute of writing, 3 in the whole shift
+     10.11. 21:54 Spät note says 3, list has 3 by the minute of writing, 3 in the whole shift
+     11.11. 21:49 Spät note says 3, list has 3 by the minute of writing, 3 in the whole shift
+     12.11. 21:45 Spät note says 5, list has 5 by the minute of writing, 5 in the whole shift
+     13.11. 13:49 Früh note says 5, list has 5 by the minute of writing, 5 in the whole shift
+     13.11. 21:46 Spät note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     16.11. 13:43 Früh note says 3, list has 3 by the minute of writing, 3 in the whole shift
+     17.11. 21:48 Spät note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     18.11. 21:48 Spät note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     19.11. 13:46 Früh note says 4, list has 4 by the minute of writing, 4 in the whole shift
+     19.11. 21:45 Spät note says 4, list has 3 by the minute of writing, 4 in the whole shift
+
+b) T14: tool life over (message list) and change (shift notes)
+   message 06.10. 09:07, put right 09:00 | note 06.10. 13:48 Früh | message as it stands lies in that shift before the note: True | put right: True
+   message 09.10. 18:27, put right 18:20 | note 09.10. 21:47 Spät | message as it stands lies in that shift before the note: True | put right: True
+   message 15.10. 11:08, put right 11:01 | note 15.10. 13:50 Früh | message as it stands lies in that shift before the note: True | put right: True
+   message 22.10. 09:23, put right 09:16 | note 22.10. 13:52 Früh | message as it stands lies in that shift before the note: True | put right: True
+   message 28.10. 10:50, put right 09:43 | note 28.10. 13:51 Früh | message as it stands lies in that shift before the note: True | put right: True
+   message 05.11. 09:34, put right 08:27 | note 05.11. 13:41 Früh | message as it stands lies in that shift before the note: True | put right: True
+   message 12.11. 19:56, put right 18:49 | note 12.11. 21:45 Spät | message as it stands lies in that shift before the note: True | put right: True
+   message 20.11. 14:30, put right 13:23 | note 20.11. 13:54 Früh | message as it stands lies in that shift before the note: False | put right: True
+
+c) first and last minute per day in the log
+   06:07 to 22:06: 15 days, 05.10.2026 to 23.10.2026
+   07:07 to 23:06: 19 days, 26.10.2026 to 19.11.2026
+   07:07 to 15:06: 1 days, 20.11.2026 to 20.11.2026
+   summer time ended on Sunday 25 October 2026; the step of one hour falls exactly there
+
+service mode in the message list: [('29.10. 11:17', 'put right 10:10'), ('29.10. 13:27', 'put right 12:20')]
+last message in the list: (datetime.datetime(2026, 11, 20, 14, 30, 15), '6002', 'Werkzeugstandzeit T14 abgelaufen')

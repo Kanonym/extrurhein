@@ -1,0 +1,52 @@
+trip start minus planned start, by period (without 18 Nov 10:12 to 10:45):
+    before n 1173 on the second 935 median 0:00 max 1:35
+    after n 139 on the second 98 median 0:00 max 1:53
+
+held up by the red lamp on 18 Nov: trips whose planned start was before the lift ran again
+    47954 0113 2-11 -> ST01 planned 10:11:30 started 10:11:30 late 0:00 done 10:35:23
+    47956 0121 ST02 -> 2-02 planned 10:12:00 started 10:35:25 late 23:25 done 10:36:20
+    47959 0124 2-09 -> ST02 planned 10:14:30 started 10:36:22 late 21:52 done 10:37:21
+    47961 0104 ST03 -> 4-09 planned 10:16:30 started 10:37:23 late 20:53 done 10:38:20
+    47963 0107 1-08 -> ST03 planned 10:19:00 started 10:38:22 late 19:22 done 10:39:26
+    47966 0113 ST01 -> 4-02 planned 10:57:30 started 10:57:30 late 0:00 done 10:58:30
+    47972 0124 ST02 -> 2-11 planned 10:57:30 started 10:58:32 late 1:02 done 10:59:33
+    47969 0105 4-01 -> ST01 planned 11:00:00 started 11:00:00 late 0:00 done 11:01:08
+    47975 0108 3-01 -> ST02 planned 11:00:00 started 11:01:10 late 1:10 done 11:02:09
+    47976 0107 ST03 -> 3-07 planned 11:01:00 started 11:02:11 late 1:11 done 11:03:06
+    47977 0101 3-03 -> ST03 planned 11:03:30 started 11:03:30 late 0:00 done 11:04:34
+
+exchange at a station: finished tray put down by the worker -> next tray brought by the lift
+    ST01 before n 192 min 3:34 median 4:02 max 27:00
+    ST01 after n 21 min 7:47 median 8:19 max 8:51
+    ST02 before n 196 min 4:00 median 4:33 max 26:07
+    ST02 after n 23 min 8:21 median 8:41 max 10:44
+    ST03 before n 199 min 4:05 median 4:32 max 23:44
+    ST03 after n 22 min 8:18 median 8:48 max 10:01
+
+24 Nov, between the restart and the chat message 'maintenance finds nothing' (08:41):
+   trips started: 16 | mode lines: ['24.11.2026 07:10:10;PROGRAMMENDE;;;', '24.11.2026 07:12:55;PROGRAMMSTART;;;LiftControl 3.2', '24.11.2026 07:13:03;BETRIEBSART;;;Automatik']
+   longest times without a trip: [('15:27', '07:13:03', '07:28:30'), ('14:10', '07:42:50', '07:57:00'), ('7:38', '08:15:52', '08:23:30'), ('7:26', '08:27:04', '08:34:30'), ('5:50', '08:06:40', '08:12:30')]
+   until 10:20 (maintenance list saved): 37 trips, longest times without a trip: [('15:27', '07:13:03', '07:28:30'), ('14:44', '09:34:16', '09:49:00'), ('14:10', '07:42:50', '07:57:00'), ('13:34', '09:06:26', '09:20:00'), ('11:34', '10:04:26', '10:16:00')]
+
+shelf 2-11:
+   trips to or from 2-11: 29 | after the repair on 18 Nov 10:34: 15 | faults after that: 0
+
+trips that had to wait for a light barrier (source not yet occupied or target not yet free):
+   found: 0 of 1311 checked; smallest time between signal and due moment: 17.0 s
+
+stops in the log:
+    LiftControl_20261118.log 433 18.11.2026 10:12:07;STOERUNG;;;E-117 Kassette schief auf Gabel, Lampe rot
+    LiftControl_20261118.log 437 18.11.2026 10:27:32;BETRIEBSART;;;Hand
+    LiftControl_20261118.log 438 18.11.2026 10:34:24;QUITTIERT;;;E-117
+    LiftControl_20261118.log 439 18.11.2026 10:34:45;BETRIEBSART;;;Automatik
+    LiftControl_20261123.log 962 23.11.2026 15:49:10;BETRIEBSART;;;Service
+    LiftControl_20261123.log 963 23.11.2026 15:50:25;PROGRAMMENDE;;;
+    LiftControl_20261123.log 964 23.11.2026 16:48:10;PROGRAMMSTART;;;LiftControl 3.2
+    LiftControl_20261123.log 965 23.11.2026 16:48:18;BETRIEBSART;;;Hand
+    LiftControl_20261123.log 971 23.11.2026 17:00:20;BETRIEBSART;;;Automatik
+    LiftControl_20261124.log 123 24.11.2026 07:10:10;PROGRAMMENDE;;;
+    LiftControl_20261124.log 124 24.11.2026 07:12:55;PROGRAMMSTART;;;LiftControl 3.2
+    LiftControl_20261124.log 125 24.11.2026 07:13:03;BETRIEBSART;;;Automatik
+   red lamp 18 Nov: fault to automatic 22:38
+   PC swap: service to automatic 1:11:10 as printed (two different clocks)
+   restart: program end to automatic 2:53

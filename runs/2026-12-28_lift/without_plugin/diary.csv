@@ -1,0 +1,16 @@
+time;kind;step;found
+2026-12-28T22:29:53;read;Read Jens's own notes and the shift chat;The lift was called slow on Monday at 19:42, after a technician fitted a new computer that afternoon but before the software update at 22:15
+2026-12-28T22:30:00;read;Read the lift maker's handbook and Monday's service report;The lift starts a job only when its own clock reaches the start time, and on Monday that clock was set by hand from the clock on the hall wall
+2026-12-28T22:30:00;read;Read the update list, the list of computers and the repair list;The old lift computer took its time from the order server, and the mechanics found nothing broken on the lift today
+2026-12-28T22:30:26;read;Opened the lists from the order system, the three work stations and the lift itself;Each system writes down the same trips with its own clock, and the same job or tray number appears in all of them
+2026-12-28T22:31:00;join;Matched every job in the order system with the same job in the lift's own list;All 1,317 jobs are in both lists with the same tray and the same planned start, so nothing got lost on the way
+2026-12-28T22:31:15;join;Compared the time each system wrote down for the very same moment;Up to Monday noon the lift clock agreed with the others to the second, and since the computer swap it is 4 minutes 10 seconds slow
+2026-12-28T22:31:42;think;Checked whether the lift itself has become slower or loses jobs;A trip takes 57 seconds as before, and by its own clock the lift leaves on time, so the machine is healthy and only its clock is wrong
+2026-12-28T22:32:58;think;Measured what the late lift costs the three work stations;A finished tray now waits 5.6 minutes instead of 1.4 minutes, and all three stations are hit alike
+2026-12-28T22:34:03;think;Tested the other suspects, above all last night's software update;The first late trip was planned for 17:06 on Monday, five hours before the update, and the delay is the same size before and after it
+2026-12-28T22:34:03;think;Checked if anything except the clock held the lift back on each trip;Nothing else did, because every job left as soon as the lift's own clock showed the start time and the lift was free
+2026-12-28T22:34:03;think;Looked for the reason why nobody got a warning;The alarm needs 10 minutes of delay, and the worst trip since the computer swap was finished 7 minutes after its planned start
+2026-12-28T22:35:43;write;Drew one chart of every trip on Monday and Tuesday;It shows the wait jumping from one minute to five right after the computer swap and staying there
+2026-12-28T22:37:06;write;Wrote a first version of the two-page document for Jens;It gives the reason, four steps to fix it, the proof and what is still open
+2026-12-28T22:37:35;think;Compared every number in the document with the lists once more and looked at both pages;All numbers match and the document is easy to read on two pages
+2026-12-28T22:37:40;write;Wrote the short answer to Jens;In 78 words it says that the lift's clock is slow, why that happened and that the technician must come back to set it

@@ -1,6 +1,6 @@
 # What the AI really answered
 
-The page shows these answers in a shorter form. Here they are in full. They come from plain Claude, without a plugin. The recorded run with Claude for Manufacturing is in `runs/2026-12-27`. **This file and the page show the solutions**, so keep both away from an AI you want to test.
+The page shows these answers in a shorter form. Here they are in full. They come from plain Claude, without a plugin. Since 28 December question 4 shows a run with the plugin Claude for Manufacturing instead: `runs/2026-12-28`. The plain answers to question 4 stay here for comparison. The longer runs with the plugin are in `runs/2026-12-27`. **This file and the page show the solutions**, so keep both away from an AI you want to test.
 
 ## How it was asked
 - 25 December 2026 (question 5: 27 December), Claude Opus 5.6, one run per question. One run is an example, not a statistic.

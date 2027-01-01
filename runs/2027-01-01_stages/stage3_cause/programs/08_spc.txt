@@ -1,0 +1,34 @@
+new parts measured: 89  bored before the service: 47  after: 42
+
+Y: baseline 05 Oct to 28 Oct, n=47, individuals chart: centreline +0.0009  UCL +0.0155  LCL -0.0136  (sigma from moving range 0.0049, sample SD 0.0049) mm
+  baseline points beyond limits: 0 []
+  after service: beyond limits 23 of 42 ; first: ['WK4609_OP20', Timestamp('2026-10-30 20:01:00'), Timestamp('2026-11-02 10:01:00'), np.float64(0.017)]
+  run rule (8 in a row on one side) after service: longest run 16  first completed at ('DH3489_OP20', Timestamp('2026-11-03 13:26:00'))
+  same rule on the baseline: longest run 5
+  mean before +0.0009  after +0.0183  max |dev| before 0.013  after 0.043
+
+X: baseline 05 Oct to 28 Oct, n=47, individuals chart: centreline +0.0016  UCL +0.0134  LCL -0.0102  (sigma from moving range 0.0039, sample SD 0.0042) mm
+  baseline points beyond limits: 0 []
+  after service: beyond limits 1 of 42 ; first: ['WK4634_OP20', Timestamp('2026-11-17 15:06:00'), Timestamp('2026-11-17 20:55:00'), np.float64(-0.011)]
+  run rule (8 in a row on one side) after service: longest run 4  first completed at None
+  same rule on the baseline: longest run 6
+  mean before +0.0016  after +0.0016  max |dev| before 0.010  after 0.011
+
+hole diameter deviation: mean before 0.0151 after 0.0159, max 0.021 (limit 0.030), min 0.010 (limit 0)
+
+specification limits +-0.025 (drawing); control limits above are computed from the process, not from the drawing
+new parts out of tolerance in Y: 13  first measured: 2026-11-09 17:18:00 WK4623_OP20 ; all with positive sign: True  out of tolerance in X: 0
+all measurements incl. rework: out in Y 19  of 104  out in X 0
+
+flanges from BAZ1 on the same CMM: n 13 before / 10 after 30 Oct; mean Y +0.0013 -> +0.0038; max |Y| 0.010 -> 0.007
+
+by week of measurement:
+       parts  mean_y  max_y  out  mean_x
+week                                    
+KW 41     13  0.0012  0.013    0  0.0012
+KW 42     12  0.0022  0.011    0  0.0014
+KW 43     12 -0.0003  0.009    0  0.0010
+KW 44     13  0.0017  0.008    0  0.0025
+KW 45     16  0.0112  0.018    0  0.0026
+KW 46     13  0.0230  0.035    6  0.0018
+KW 47     10  0.0272  0.043    7 -0.0001

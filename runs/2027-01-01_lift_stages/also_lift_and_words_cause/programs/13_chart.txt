@@ -1,0 +1,1 @@
+dots old 587 new 67 above scale [[47956.0, 24.2], [47961.0, 21.7]] font ['Liberation Sans']

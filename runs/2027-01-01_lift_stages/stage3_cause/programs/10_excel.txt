@@ -1,0 +1,14 @@
+orders 1317, old 1177, new 140, saved /srv/desk/k/scratch/xl/Lift_orders_both_clocks_2026-11-24.xlsx
+('Clock error of the new control PC, seconds', 250, "Measured at the machines (-250 to -249 s) and at the orders (see below). Added to the lift's times of the new PC in column K.")
+(None, 'Old control PC', 'New control PC (since 23 Nov)')
+('Orders', 1177, 140)
+('Lift clock minus FLS clock, lowest, seconds', -1, -251)
+('Lift clock minus FLS clock, highest, seconds', 0, -250)
+('Started after planned start, shortest, min:s', datetime.timedelta(0), datetime.timedelta(seconds=250))
+('Started after planned start, median, min:s', datetime.timedelta(0), datetime.timedelta(seconds=250))
+('Started after planned start, longest, min:s', datetime.timedelta(seconds=1405), datetime.timedelta(seconds=363))
+('Orders finished', 1177, 138)
+('Finished more than 4:00 after planned start', 5, 138)
+('Marked “ueberfaellig” by FLS', 5, 0)
+('The longest delay on the old PC (23:25) and its five late orders belong to the real fault of 18 November: tray at an angle on the fork, E-117, red lamp.', None, None)
+errors: 0

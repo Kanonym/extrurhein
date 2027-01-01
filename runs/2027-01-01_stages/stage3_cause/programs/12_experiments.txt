@@ -1,0 +1,103 @@
+1. BATCH x before/after the service (new parts)
+                         parts  mean_Y  max_Y  out
+after batch                                       
+False S-2588                41  0.0010  0.013    0
+      S-2611                 4  0.0025  0.006    0
+      not in the export      2 -0.0040 -0.004    0
+True  S-2588                 9  0.0234  0.040    5
+      S-2611                33  0.0169  0.043    8
+   after service, out of tolerance:  {'S-2588': {'sum': 5, 'size': 9}, 'S-2611': {'sum': 8, 'size': 33}}
+   as in the quality round of 17 Nov (first measurements 2 Nov to 17 Nov 10:00): 31 parts, 8 out; {('S-2588', False): 3, ('S-2588', True): 5, ('S-2611', False): 20, ('S-2611', True): 3}  out by shift {'early': 2, 'late': 6}  base by shift {'early': 15, 'late': 16}
+   blocked 10 Nov 08:30 to 16 Nov 12:00; parts from the OLD batch bored after the service: 9 of which out 5
+   flanges (BAZ1) from S-2611: 10 max |Y| 0.006
+
+2. PEOPLE: parts bored after the service but before the new colleague's first day (Mon 2 Nov 06:00)
+        prg             bore_t1  flow_bore  T_bore  excess     y
+DH3485_OP20 2026-10-29 19:52:00     17.694  27.506   0.660 0.002
+WK4607_OP20 2026-10-30 08:54:00     17.753  27.593   1.062 0.008
+WK4608_OP20 2026-10-30 13:45:00     17.270  28.570   1.268 0.007
+WK4609_OP20 2026-10-30 20:01:00     16.925  28.933   1.616 0.017 
+   upper control limit 0.0155
+
+3. SHIFT (new parts since 9 Nov, and since the service)
+   since service
+       parts  out  mean_Y  mean_T  mean_excess   run_h
+shift                                                 
+early     19    2   0.011  27.615        1.532   3.704
+late      23   11   0.024  30.277        3.062  10.765
+   Fisher exact p = 0.017
+   bored since 9 Nov
+       parts  out  mean_Y  mean_T  mean_excess   run_h
+shift                                                 
+early      8    2   0.014  28.257        1.993   3.967
+late      14   11   0.031  31.215        3.978  11.461
+   Fisher exact p = 0.026
+   early-shift parts out: [['WK4623_OP20', Timestamp('2026-11-09 11:22:00'), 323, 30.403, 0.026], ['WK4486_OP20', Timestamp('2026-11-12 10:46:00'), 287, 30.886, 0.03]]
+
+4. COLD HEAD after the service: all borings (new + rework) by running minutes since the start of the day
+              parts  mean_Y  max_Y  out       T   T_max
+band                                                   
+up to 2:15 h     11   0.003  0.010    0  25.979  28.544
+2:15-4 h          8   0.012  0.025    0  28.866  31.475
+4-6:40 h          7   0.021  0.030    3  29.772  31.080
+over 6:40 h      31   0.025  0.043   16  30.410  33.083
+   same, bored since 9 Nov only
+              parts  mean_Y  max_Y  out       T   T_max
+band                                                   
+up to 2:15 h      6   0.002  0.007    0  26.694  28.544
+2:15-4 h          5   0.014  0.025    0  29.299  31.475
+4-6:40 h          3   0.028  0.030    3  30.790  31.080
+over 6:40 h      23   0.029  0.043   16  30.903  33.083
+        prg  batch             bore_t1  run_since_shift_start  flow_bore  T_bore      y
+DH3487_OP20 S-2611 2026-11-02 08:10:00                    131     16.433  26.033  0.010
+DH3489_OP20 S-2611 2026-11-03 07:54:00                    115     15.406  26.228  0.006
+WK4484_OP20 S-2611 2026-11-04 06:41:00                     42     14.756  23.130  0.002
+DH3494_OP20 S-2611 2026-11-05 07:31:00                     92     14.200  26.164  0.002
+DH3499_OP20 S-2611 2026-11-06 06:56:00                     57     13.356  24.044  0.000
+  WK4623_NA S-2611 2026-11-10 07:56:00                    112     12.633  27.100 -0.006
+WK4628_OP20 S-2588 2026-11-13 07:40:00                    101     11.810  26.830  0.000
+  WK4630_NA S-2588 2026-11-16 07:20:00                     81     11.680  26.190  0.000
+DH3515_OP20 S-2588 2026-11-17 07:00:00                     61     11.312  24.629  0.005
+  WK4634_NA S-2611 2026-11-18 08:09:00                    111     10.722  28.544  0.005
+DH3368_OP20 S-2611 2026-11-19 07:50:00                    111     11.300  26.873  0.007
+   by head temperature while boring, since the service:
+              parts  mean_Y  max_Y  out
+Tband                                  
+(0.0, 27.7]      13   0.003  0.010    0
+(27.7, 29.0]     11   0.013  0.017    0
+(29.0, 30.0]      8   0.017  0.025    0
+(30.0, 31.0]     10   0.026  0.030    6
+(31.0, 40.0]     15   0.031  0.043   13
+
+5. REWORK on the same machine
+      prg  k             bore_t1  run_since_shift_start  T_bore  excess      y   out
+WK4623_NA  1 2026-11-10 07:56:00                    112  27.100   1.349 -0.006 False
+DH3367_NA  1 2026-11-10 15:17:00                    521  28.890   1.848  0.014 False
+WK4625_NA  1 2026-11-11 16:07:00                    577  30.511   3.288  0.029  True
+WK4625_NA  2 2026-11-12 13:09:00                    415  31.050   3.828  0.027  True
+WK4486_NA  1 2026-11-12 19:54:00                    781  31.330   4.212  0.029  True
+WK4627_NA  1 2026-11-13 09:31:00                    188  28.686   2.316  0.009 False
+WK4486_NA  2 2026-11-13 17:38:00                    639  31.060   3.836  0.034  True
+WK4630_NA  1 2026-11-16 07:20:00                     81  26.190   1.500  0.000 False
+DH3514_NA  1 2026-11-16 18:51:00                    736  30.350   3.416  0.019 False
+WK4631_NA  1 2026-11-17 09:37:00                    202  30.010   3.202  0.025 False
+WK4634_NA  1 2026-11-18 08:09:00                    111  28.544   2.714  0.005 False
+WK4635_NA  1 2026-11-18 10:27:00                    238  31.475   4.425  0.017 False
+DH3519_NA  1 2026-11-19 09:44:00                    206  28.720   2.118  0.015 False
+WK4638_NA  1 2026-11-19 12:37:00                    364  31.080   3.946  0.029  True
+WK4638_NA  2 2026-11-19 20:30:00                    806  31.740   4.578  0.031  True
+   reworks measured 15  out again 6 ; mean head temp of failed 31.1, of passed 28.9
+
+6. TOOL: T14 life between changes, running minutes (spindle program running)
+   [('10-09 18:20', 3169), ('10-15 11:01', 2042), ('10-22 09:16', 2975), ('10-28 09:43', 3103), ('11-05 08:27', 4348), ('11-12 18:49', 4799), ('11-20 13:23', 4972)]
+   roughing load %, mean: before service 54.4, after 53.4; S-2588 54.1, S-2611 53.5
+   borings with a fresh T14 (under 400 min): [['DH3361_OP20', 107.0, 29.329, 0.014], ['DH3496_OP20', 373.0, 29.4, 0.015], ['WK4486_NA', 65.0, 31.33, 0.029], ['WK4628_OP20', 265.0, 26.83, 0.0], ['WK4627_NA', 352.0, 28.686, 0.009]]
+
+7. TWO PARTS, SAME BATCH, SAME EVENING: 
+        prg  batch             bore_t1  flow_bore  t14_age  run_since_shift_start  T_bore     y
+WK4627_OP20 S-2588 2026-11-12 17:16:00     11.877   4729.0                    646  31.623 0.032
+WK4628_OP20 S-2588 2026-11-13 07:40:00     11.810    265.0                    101  26.830 0.000
+
+8. 2024 against now: direction. Now out in X 0 ; SD of X after the service 0.0036, before 0.0042; out in Y all positive: True
+
+9. borderline passes (Y 0.022 to 0.025) since the service: [['WK4619_OP20', 0, Timestamp('2026-11-09 11:22:00'), 0.024], ['DH3365_OP20', 0, Timestamp('2026-11-10 06:09:00'), 0.025], ['DH3508_OP20', 0, Timestamp('2026-11-10 18:49:00'), 0.022], ['DH3512_OP20', 0, Timestamp('2026-11-12 10:21:00'), 0.024], ['WK4631_NA', 1, Timestamp('2026-11-17 15:13:00'), 0.025], ['DH3516_OP20', 0, Timestamp('2026-11-18 11:55:00'), 0.024]]

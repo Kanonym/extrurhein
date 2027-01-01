@@ -1,0 +1,9 @@
+written: /srv/cases/holes/CNC3_holes/results/Defect-report_CNC3_seat-hole_approved.docx
+words that changed:
+   old: Draft of 20 November 2026, 14:00, for S. Berger, Quality, to check. Numbers in brackets lead to the source table at the end.
+   old: Name:	Date:
+   new: Written 20 November 2026, 14:00. Checked and approved by S. Berger, Quality, 20 November 2026. Numbers in brackets lead to the source table at the end.
+   new: Name: S. Berger, Quality	Date: 20 November 2026
+   new: Answers with the approval
+   new: Question 1: the drawings say 0.025 mm too. Question 2: no finished part has left the house.
+record: approval approved by S. Berger | register row: open | D1 to D5 and D7 drafted; D6 and D8 placeholders | supplier caused: False | stored: False

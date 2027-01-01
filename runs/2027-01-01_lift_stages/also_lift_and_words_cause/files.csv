@@ -1,0 +1,288 @@
+seconds;what;detail
+8;runs;ls -laR . | head -200
+28;runs;"P=PLUGIN; cd && env -u CLAUDE_PLUGIN_DATA python3 -I $P/skills/breakdown-diagnosis/../../shared/scripts/plant_setup.py find | python3 -I -c ""import json,sys; d=json.load(sys.stdin); d['setup_page_first']=d['setup_page_first'][:200]+'...'; print(json.dumps(d,indent=1))""; ls -la "
+36;runs;"cd """"; file ""Shift leaders""/* ""The lift""/* Maintenance/*; echo; cat -A ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"" | head -5; echo ------; cat ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"""
+36;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+36;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+36;opens;The lift/LiftControl_20261116.log
+36;opens;The lift/LiftControl_20261117.log
+36;opens;The lift/LiftControl_20261118.log
+36;opens;The lift/LiftControl_20261119.log
+36;opens;The lift/LiftControl_20261120.log
+36;opens;The lift/LiftControl_20261123.log
+36;opens;The lift/LiftControl_20261124.log
+36;opens;Maintenance/Servicebericht_20261123.pdf
+36;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+36;runs;"cd ""The lift""; wc -l *.log; for f in *.log; do echo ""=== $f""; head -25 ""$f""; done | head -120"
+36;opens;The lift/LiftControl_20261116.log
+36;opens;The lift/LiftControl_20261117.log
+36;opens;The lift/LiftControl_20261118.log
+36;opens;The lift/LiftControl_20261119.log
+36;opens;The lift/LiftControl_20261120.log
+47;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+47;opens;Maintenance/Servicebericht_20261123.pdf
+47;runs;"cd ; python3 -I - <<'EOF' ... ; unzip -l Maintenance/Wartungsliste_2026_Lift.xlsx"
+47;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+59;opens;programs/00_first_look.py
+59;opens;programs/00_first_look.txt
+59;opens;The lift/LiftControl_20261116.log
+59;opens;The lift/LiftControl_20261117.log
+59;opens;The lift/LiftControl_20261118.log
+59;opens;The lift/LiftControl_20261119.log
+59;opens;The lift/LiftControl_20261120.log
+59;opens;The lift/LiftControl_20261123.log
+59;opens;The lift/LiftControl_20261124.log
+59;saves;programs/00_first_look.py
+59;saves;programs/00_first_look.txt
+66;runs;"cd ""The lift""; sed -n '330,625p' LiftControl_20261124.log | tr -d '\r'"
+66;opens;The lift/LiftControl_20261124.log
+119;opens;Maintenance/Servicebericht_20261123.pdf
+119;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+119;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+119;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+119;opens;The lift/LiftControl_20261116.log
+119;opens;The lift/LiftControl_20261117.log
+119;opens;The lift/LiftControl_20261118.log
+119;opens;The lift/LiftControl_20261119.log
+119;opens;The lift/LiftControl_20261120.log
+119;opens;The lift/LiftControl_20261123.log
+119;opens;The lift/LiftControl_20261124.log
+175;runs;"cat > liftlog.py <<'EOF' ... ; cat > 01_integrity.py <<'EOF' ... ; cd && python3 01_integrity.py | tee 01_integrity.txt"
+175;opens;programs/liftlog.py
+175;opens;programs/01_integrity.py
+175;opens;programs/01_integrity.txt
+175;opens;The lift/LiftControl_20261116.log
+175;opens;The lift/LiftControl_20261117.log
+175;opens;The lift/LiftControl_20261118.log
+175;opens;The lift/LiftControl_20261119.log
+175;opens;The lift/LiftControl_20261120.log
+175;opens;The lift/LiftControl_20261123.log
+175;opens;The lift/LiftControl_20261124.log
+185;opens;programs/02_lead_time.py
+185;opens;programs/02_lead_time.txt
+175;saves;programs/liftlog.py
+175;saves;programs/01_integrity.py
+175;saves;programs/01_integrity.txt
+185;saves;programs/02_lead_time.py
+185;saves;programs/02_lead_time.txt
+185;runs;"cat > 02_lead_time.py <<'EOF' ... ; cd && python3 02_lead_time.py | tee 02_lead_time.txt"
+185;opens;programs/02_lead_time.py
+185;opens;The lift/LiftControl_20261116.log
+185;opens;The lift/LiftControl_20261117.log
+185;opens;The lift/LiftControl_20261118.log
+185;opens;The lift/LiftControl_20261119.log
+185;opens;The lift/LiftControl_20261120.log
+185;opens;The lift/LiftControl_20261123.log
+185;opens;The lift/LiftControl_20261124.log
+202;opens;programs/03_what_held_the_lift.py
+202;opens;programs/03_what_held_the_lift.txt
+185;saves;programs/02_lead_time.txt
+202;saves;programs/03_what_held_the_lift.py
+202;saves;programs/03_what_held_the_lift.txt
+233;runs;"cat > 04_rest_and_odd_trips.py <<'EOF' ... ; cd && python3 04_rest_and_odd_trips.py | tee 04_rest_and_odd_trips.txt; grep -n -E '23.11.2026 20:0[0-4]' ""The lift/LiftControl_20261123.log"""
+233;opens;programs/04_rest_and_odd_trips.py
+233;opens;programs/04_rest_and_odd_trips.txt
+234;opens;The lift/LiftControl_20261116.log
+234;opens;The lift/LiftControl_20261117.log
+234;opens;The lift/LiftControl_20261118.log
+234;opens;The lift/LiftControl_20261119.log
+234;opens;The lift/LiftControl_20261120.log
+234;opens;The lift/LiftControl_20261123.log
+234;opens;The lift/LiftControl_20261124.log
+233;saves;programs/04_rest_and_odd_trips.py
+233;saves;programs/04_rest_and_odd_trips.txt
+235;runs;"cat > 05_waiting.py <<'EOF' ... ; python3 05_waiting.py | tee 05_waiting.txt"
+235;opens;programs/05_waiting.py
+261;opens;programs/05_waiting.txt
+235;saves;programs/05_waiting.py
+261;saves;programs/05_waiting.txt
+261;runs;cd && python3 05_waiting.py | tee 05_waiting.txt
+261;opens;programs/05_waiting.py
+261;opens;The lift/LiftControl_20261116.log
+261;opens;The lift/LiftControl_20261117.log
+261;opens;The lift/LiftControl_20261118.log
+261;opens;The lift/LiftControl_20261119.log
+261;opens;The lift/LiftControl_20261120.log
+261;opens;The lift/LiftControl_20261123.log
+261;opens;The lift/LiftControl_20261124.log
+271;opens;programs/06_which_clock.py
+271;opens;programs/06_which_clock.txt
+261;saves;programs/05_waiting.txt
+271;saves;programs/06_which_clock.py
+271;saves;programs/06_which_clock.txt
+271;runs;"cat > 06_which_clock.py <<'EOF' ... ; cd && python3 06_which_clock.py | tee 06_which_clock.txt"
+271;opens;programs/06_which_clock.py
+272;opens;The lift/LiftControl_20261116.log
+272;opens;The lift/LiftControl_20261117.log
+272;opens;The lift/LiftControl_20261118.log
+272;opens;The lift/LiftControl_20261119.log
+272;opens;The lift/LiftControl_20261120.log
+272;opens;The lift/LiftControl_20261123.log
+272;opens;The lift/LiftControl_20261124.log
+272;saves;programs/06_which_clock.txt
+364;opens;programs/07_offset_and_chat.py
+364;opens;programs/07_offset_and_chat.txt
+364;saves;programs/07_offset_and_chat.py
+364;saves;programs/07_offset_and_chat.txt
+364;runs;"cat > 07_offset_and_chat.py <<'EOF' ... ; cd && python3 07_offset_and_chat.py | tee 07_offset_and_chat.txt"
+364;opens;programs/07_offset_and_chat.py
+364;opens;The lift/LiftControl_20261116.log
+364;opens;The lift/LiftControl_20261117.log
+364;opens;The lift/LiftControl_20261118.log
+364;opens;The lift/LiftControl_20261119.log
+364;opens;The lift/LiftControl_20261120.log
+364;opens;The lift/LiftControl_20261123.log
+364;opens;The lift/LiftControl_20261124.log
+368;saves;programs/07_offset_and_chat.txt
+368;runs;"cat > 08_rule_out.py <<'EOF' ... ; cd && python3 08_rule_out.py | tee 08_rule_out.txt"
+368;opens;programs/08_rule_out.py
+368;opens;programs/08_rule_out.txt
+368;opens;The lift/LiftControl_20261116.log
+368;opens;The lift/LiftControl_20261117.log
+368;opens;The lift/LiftControl_20261118.log
+368;opens;The lift/LiftControl_20261119.log
+368;opens;The lift/LiftControl_20261120.log
+368;opens;The lift/LiftControl_20261123.log
+368;opens;The lift/LiftControl_20261124.log
+391;opens;programs/09_breaks_as_third_clock.py
+391;opens;programs/09_breaks_as_third_clock.txt
+368;saves;programs/08_rule_out.py
+368;saves;programs/08_rule_out.txt
+391;saves;programs/09_breaks_as_third_clock.py
+391;saves;programs/09_breaks_as_third_clock.txt
+391;runs;"cat > 09_breaks_as_third_clock.py <<'EOF' ... ; cd && python3 09_breaks_as_third_clock.py | tee 09_breaks_as_third_clock.txt"
+391;opens;programs/09_breaks_as_third_clock.py
+391;opens;The lift/LiftControl_20261116.log
+391;opens;The lift/LiftControl_20261117.log
+391;opens;The lift/LiftControl_20261118.log
+391;opens;The lift/LiftControl_20261119.log
+391;opens;The lift/LiftControl_20261120.log
+391;opens;The lift/LiftControl_20261123.log
+391;opens;The lift/LiftControl_20261124.log
+416;opens;programs/10_effect.py
+416;opens;programs/10_effect.txt
+391;saves;programs/09_breaks_as_third_clock.txt
+416;saves;programs/10_effect.py
+416;saves;programs/10_effect.txt
+416;runs;"cat > 10_effect.py <<'EOF' ... ; cd && python3 10_effect.py | tee 10_effect.txt"
+416;opens;programs/10_effect.py
+416;opens;The lift/LiftControl_20261116.log
+416;opens;The lift/LiftControl_20261117.log
+416;opens;The lift/LiftControl_20261118.log
+416;opens;The lift/LiftControl_20261119.log
+416;opens;The lift/LiftControl_20261120.log
+416;opens;The lift/LiftControl_20261123.log
+416;opens;The lift/LiftControl_20261124.log
+416;saves;programs/10_effect.txt
+491;opens;programs/11_maintenance_list.py
+491;opens;programs/12_figures.py
+491;opens;programs/11_maintenance_list.txt
+491;saves;programs/11_maintenance_list.py
+491;saves;programs/12_figures.py
+491;saves;programs/11_maintenance_list.txt
+491;runs;"cat > 11_maintenance_list.py <<'EOF' ... ; cat > 12_figures.py <<'EOF' ... ; cd && python3 11_maintenance_list.py | tee 11_maintenance_list.txt && python3 12_figures.py | tee 12_figures.txt"
+491;opens;programs/11_maintenance_list.py
+492;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+492;opens;programs/12_figures.txt
+492;opens;programs/12_figures.py
+492;opens;The lift/LiftControl_20261116.log
+492;opens;The lift/LiftControl_20261117.log
+492;opens;The lift/LiftControl_20261118.log
+492;opens;The lift/LiftControl_20261119.log
+492;opens;The lift/LiftControl_20261120.log
+492;opens;The lift/LiftControl_20261123.log
+492;opens;The lift/LiftControl_20261124.log
+492;saves;programs/11_maintenance_list.txt
+492;saves;programs/12_figures.txt
+626;runs;"mkdir -p .mpl && cat > 13_chart.py <<'EOF' ... ; cd && MPLCONFIGDIR=.mpl python3 13_chart.py | tee 13_chart.txt"
+626;opens;programs/13_chart.py
+626;opens;programs/13_chart.txt
+626;saves;programs/13_chart.py
+626;saves;programs/13_chart.txt
+673;runs;"cd && python3 - <<'EOF' ... ; MPLCONFIGDIR=.mpl python3 13_chart.py | tee 13_chart.txt"
+673;opens;programs/13_chart.py
+673;opens;programs/13_chart.txt
+682;opens;programs/14_automatic_this_morning.py
+682;opens;programs/14_automatic_this_morning.txt
+673;saves;programs/13_chart.py
+674;saves;programs/13_chart.txt
+682;saves;programs/14_automatic_this_morning.py
+682;saves;programs/14_automatic_this_morning.txt
+682;runs;"cat > 14_automatic_this_morning.py <<'EOF' ... ; cd && python3 14_automatic_this_morning.py | tee 14_automatic_this_morning.txt"
+682;opens;programs/14_automatic_this_morning.py
+682;opens;The lift/LiftControl_20261116.log
+682;opens;The lift/LiftControl_20261117.log
+682;opens;The lift/LiftControl_20261118.log
+682;opens;The lift/LiftControl_20261119.log
+682;opens;The lift/LiftControl_20261120.log
+682;opens;The lift/LiftControl_20261123.log
+682;opens;The lift/LiftControl_20261124.log
+682;saves;programs/14_automatic_this_morning.txt
+742;opens;programs/20_report.py
+742;opens;programs/20_report.txt
+742;saves;programs/20_report.py
+742;saves;programs/20_report.txt
+742;runs;cat > 20_report.py <<'EOF' ...
+742;opens;programs/20_report.py
+742;opens;results/Lift_report_2026-11-24.docx
+742;saves;results/Lift_report_2026-11-24.docx
+742;saves;programs/20_report.txt
+746;runs;cd render && rm -f p-*.png && pdftoppm -r 90 -png Lift_report_2026-11-24.pdf p && ls
+808;runs;cd && python3 - <<'EOF' ...
+808;opens;programs/20_report.py
+808;opens;programs/20_report.txt
+808;opens;results/Lift_report_2026-11-24.docx
+808;saves;programs/20_report.py
+808;saves;results/Lift_report_2026-11-24.docx
+808;saves;programs/20_report.txt
+874;runs;"cd && python3 - <<'EOF' ... ; python3 20_report.py | tee 20_report.txt && rm -f render/* && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir"
+874;opens;programs/20_report.py
+874;opens;programs/20_report.txt
+874;opens;results/Lift_report_2026-11-24.docx
+874;saves;programs/20_report.py
+874;saves;results/Lift_report_2026-11-24.docx
+874;saves;programs/20_report.txt
+878;runs;cd render && python3 - <<'EOF' ...
+893;runs;"cd && python3 - <<'EOF' ... ; python3 20_report.py | tee 20_report.txt && rm -f render/* && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir render results/Lift_report_2026-11-24.docx >/dev/null 2>&1; pdfinfo render/Lift_report_2026-11-24.pdf | grep Pages; pdftoppm -r 90 -png render/Lift_report_2026-11-24.pdf render/p ; cat > 21_downtime_record.py <<'EOF' ..."
+893;opens;programs/20_report.py
+893;opens;programs/20_report.txt
+894;opens;results/Lift_report_2026-11-24.docx
+894;opens;programs/21_downtime_record.py
+894;opens;programs/21_downtime_record.txt
+894;opens;results/downtime-record_PLB-21-0447.yaml
+893;saves;programs/20_report.py
+894;saves;results/Lift_report_2026-11-24.docx
+894;saves;programs/20_report.txt
+894;saves;programs/21_downtime_record.py
+894;saves;programs/21_downtime_record.txt
+894;saves;results/downtime-record_PLB-21-0447.yaml
+921;runs;"cd && python3 - <<'EOF' ... ; python3 00_documents.py > 00_documents.txt; wc -l 00_documents.txt ; python3 21_downtime_record.py | tee 21_downtime_record.txt; grep -E ""started_at:|production_day:"" results/downtime-record_PLB-21-0447.yaml ; python3 2"
+921;opens;programs/20_report.py
+921;opens;programs/21_downtime_record.py
+921;opens;programs/00_documents.py
+921;opens;programs/00_documents.txt
+921;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+921;opens;Maintenance/Servicebericht_20261123.pdf
+921;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+921;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+921;opens;programs/21_downtime_record.txt
+921;opens;results/downtime-record_PLB-21-0447.yaml
+921;opens;programs/20_report.txt
+921;opens;results/Lift_report_2026-11-24.docx
+921;saves;programs/20_report.py
+921;saves;programs/21_downtime_record.py
+921;saves;programs/00_documents.py
+921;saves;programs/00_documents.txt
+921;saves;results/downtime-record_PLB-21-0447.yaml
+921;saves;programs/21_downtime_record.txt
+921;saves;results/Lift_report_2026-11-24.docx
+921;saves;programs/20_report.txt
+951;runs;"cd && python3 - <<'EOF' ... ; python3 20_report.py | tee 20_report.txt; which pandoc"
+951;opens;programs/20_report.py
+951;opens;programs/20_report.txt
+951;opens;results/Lift_report_2026-11-24.docx
+951;saves;programs/20_report.py
+951;saves;results/Lift_report_2026-11-24.docx
+951;saves;programs/20_report.txt
+954;runs;"cd && wc -w reply_1.md && rm -f render/* && pandoc reply_1.md -o render/reply.docx && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir render render/reply.docx >/dev/null 2>&1; pdfinfo render/reply.pdf | grep -E ""Pages|Page size""; pdftoppm -r 70 -png render/reply.pdf render/r; ls render"
+978;runs;"cd && wc -w reply_1.md && rm -f render/* && pandoc reply_1.md -o render/reply.docx && python3 - <<'EOF' ... ; soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir render render/reply.docx >/dev/null 2>&1; pdfinfo render/reply.pdf | grep -E ""Pages|Page size""; pdftoppm -r 80 -png render/reply.pdf render/r; ls render"

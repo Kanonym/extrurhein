@@ -1,0 +1,42 @@
+1  QUOTED WORDING
+  look  [2] numbers ['2026'] not literally in the wording: They want our price by Friday 4 December 2026. Then their manager decides on the budget.
+  look  [13] numbers ['0', '4'] not literally in the wording: Runout 0.04 over the whole length. Flights ground, Ra 0.4.
+  look  [31] numbers ['75'] not literally in the wording: Three 75 mm screws in 1.8550 were finished between 22 October and 9 November 2026. They took 14.5, 13.8 and 15.1 h on DZ2. They have other drawing numbers.
+  ok    85 quoted pieces stand in their files
+
+3  ROW NUMBERS
+  ok    the source table is the last thing in the sheet
+  ok    rows 1 to 52 stand in the table without a gap
+  ok    every row number used in the text exists
+  ok    every row is used in the text or in a calculation (not used: [])
+        used only in a calculation: [28]
+
+4  NUMBERS
+  ok    sheet: every number is known from a file or a calculation 
+  ok    mail: every number is known from a file or a calculation 
+  ok    reply: every number is known from a file or a calculation 
+
+5  WEEKDAYS
+  ok    21 weekdays stand with a date, wrong ones would be listed above
+
+6  MAIL AND REPLY
+  ok    mail searched for internal words
+  ok    the mail does not accept their conditions
+  ok    the mail does not promise the date
+        reply: 80 words with the last line and the dashes, 73 without
+  ok    reply has at most 80 words
+  ok    one line under three dashes at the end
+  ok    no markup left in the sheet
+
+7  FILES
+  ok    results/ holds the two files only
+  ok    Spare_parts_list.xlsx unchanged since the first reading
+  ok    SN-1907_RevB.pdf unchanged since the first reading
+  ok    Purchasing_conditions_2026_page_2.pdf unchanged since the first reading
+  ok    20261112_Servicebericht_M-19044.pdf unchanged since the first reading
+  ok    Maschinen_und_Grenzen_2026.xlsx unchanged since the first reading
+  ok    Belegung_DZ2_KW48_bis_KW5.xlsx unchanged since the first reading
+  ok    Intake_sheet_Brabant_20261126.docx is a sound file
+  ok    Mail_draft_Brabant_20261126.docx is a sound file
+
+RESULT: all checks passed

@@ -1,0 +1,195 @@
+seconds;what;detail
+5;runs;"find . -xdev | head -200; echo; ls -laR . | head -200"
+34;runs;"cd . && P=PLUGIN; python3 -I ""$P/shared/scripts/plant_setup.py"" find"
+35;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+35;opens;Maintenance/Servicebericht_20261123.pdf
+35;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+35;opens;IT/Aenderungen_FLS_2026.xlsx
+35;opens;IT/Rechnerliste_Blech.xlsx
+48;saves;programs/01_read_all.py
+50;runs;cd && python3 01_read_all.py 2>&1 | tee 01_read_all.txt
+50;opens;programs/01_read_all.txt
+50;opens;programs/01_read_all.py
+50;opens;IT/Aenderungen_FLS_2026.xlsx
+50;opens;IT/Rechnerliste_Blech.xlsx
+50;opens;Maintenance/Servicebericht_20261123.pdf
+50;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+50;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+50;saves;programs/01_read_all.txt
+208;runs;"cd . && python3 - <<'EOF' ... ; which soffice libreoffice chromium chromium-browser google-chrome wkhtmltopdf pdftotext pdftoppm 2>/dev/null; python3 -c ""import openpyxl,sys;print('openpyxl',openpyxl.__version__)""; python3 -c ""import playwright;print('playwright ok')""; python3 -c ""import weasyprint;print('weasyprint ok')"""
+208;opens;IT/Aenderungen_FLS_2026.xlsx
+208;opens;IT/Rechnerliste_Blech.xlsx
+208;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+208;opens;Maintenance/Servicebericht_20261123.pdf
+208;runs;"cd && pdfinfo ""Maintenance/Servicebericht_20261123.pdf""; pdffonts ""Maintenance/Servicebericht_20261123.pdf""; pdftoppm -png -r 110 ""Maintenance/Servicebericht_20261123.pdf"" servicebericht && ls -la "
+208;opens;Maintenance/Servicebericht_20261123.pdf
+477;saves;programs/02_search_transports.py
+478;runs;"cd && python3 02_search_transports.py 2>&1 | tee 02_search_transports.txt; python3 -c ""import xlsxwriter;print('xlsxwriter',xlsxwriter.__version__)"""
+478;opens;programs/02_search_transports.txt
+478;opens;programs/02_search_transports.py
+478;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+478;opens;Maintenance/Servicebericht_20261123.pdf
+478;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+478;opens;IT/Aenderungen_FLS_2026.xlsx
+478;opens;IT/Rechnerliste_Blech.xlsx
+478;saves;programs/02_search_transports.txt
+720;opens;programs/lift_data.txt
+720;opens;programs/lift_data.py
+720;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+720;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+720;opens;Maintenance/Servicebericht_20261123.pdf
+720;opens;IT/Aenderungen_FLS_2026.xlsx
+720;opens;IT/Rechnerliste_Blech.xlsx
+719;saves;programs/lift_data.py
+720;saves;programs/lift_data.txt
+807;runs;"cd && python3 - <<'EOF' ... ; grep -n ""runs after all\|last night's update\|assert t in EN"" lift_data.py"
+807;opens;programs/lift_data.py
+807;saves;programs/lift_data.py
+807;saves;programs/03_build_list.py
+808;runs;cd && export PYTHONDONTWRITEBYTECODE=1 && python3 lift_data.py > lift_data.txt 2>&1 && tail -2 lift_data.txt && python3 03_build_list.py 2>&1 | tee 03_build_list.txt && ls -la results
+808;opens;programs/lift_data.txt
+808;opens;programs/lift_data.py
+808;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+808;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+808;opens;Maintenance/Servicebericht_20261123.pdf
+808;opens;IT/Aenderungen_FLS_2026.xlsx
+808;opens;IT/Rechnerliste_Blech.xlsx
+808;opens;programs/03_build_list.txt
+808;opens;programs/03_build_list.py
+808;opens;results/Lift_list_2026-11-24.xlsx
+808;saves;programs/lift_data.txt
+808;saves;programs/03_build_list.txt
+808;saves;results/Lift_list_2026-11-24.xlsx
+813;runs;"cd && mkdir -p _view/tmp && export TMPDIR=_view/tmp HOME=_view && timeout 170 soffice -env:UserInstallation=file://_view/lo --headless --convert-to pdf --outdir _view results/Lift_list_2026-11-24.xlsx 2>&1 | tail -2; pdfinfo _view/Lift_list_2026-11-24.pdf | grep -E ""Pages|Page size""; pdftoppm -png -r 100 _view/Lift_list_2026-11-24.pdf _view/x && ls _view/*.png"
+813;opens;results/Lift_list_2026-11-24.xlsx
+894;runs;cd && python3 - <<'EOF' ...
+894;opens;programs/lift_data.py
+894;opens;programs/03_build_list.py
+894;opens;programs/lift_data.txt
+894;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+894;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+894;opens;Maintenance/Servicebericht_20261123.pdf
+894;opens;IT/Aenderungen_FLS_2026.xlsx
+894;opens;IT/Rechnerliste_Blech.xlsx
+894;opens;programs/03_build_list.txt
+895;opens;results/Lift_list_2026-11-24.xlsx
+894;saves;programs/lift_data.py
+894;saves;programs/03_build_list.py
+894;saves;programs/lift_data.txt
+895;saves;results/Lift_list_2026-11-24.xlsx
+895;saves;programs/03_build_list.txt
+992;runs;"cd . && ls -la scratch Factory_files/results 2>&1; ls -la .; cd scratch 2>/dev/null && PYTHONDONTWRITEBYTECODE=1 python3 lift_data.py | tail -2; grep ""sha256"" 01_read_all.txt; cd && sha256sum IT/*.xlsx Maintenance/* ""Shift leaders""/*.txt | cut -c1-16,65-"
+992;opens;programs/lift_data.py
+992;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+992;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+992;opens;Maintenance/Servicebericht_20261123.pdf
+992;opens;IT/Aenderungen_FLS_2026.xlsx
+992;opens;IT/Rechnerliste_Blech.xlsx
+992;opens;programs/01_read_all.txt
+1098;saves;programs/04_build_report.py
+1099;runs;cd && export PYTHONDONTWRITEBYTECODE=1 && python3 04_build_report.py 2>&1 | tee 04_build_report.txt
+1099;opens;programs/04_build_report.txt
+1099;opens;programs/04_build_report.py
+1099;opens;programs/lift_data.py
+1099;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1099;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1099;opens;Maintenance/Servicebericht_20261123.pdf
+1099;opens;IT/Aenderungen_FLS_2026.xlsx
+1099;opens;IT/Rechnerliste_Blech.xlsx
+1099;opens;results/Lift_report_2026-11-24.html
+1099;saves;programs/04_build_report.txt
+1099;saves;results/Lift_report_2026-11-24.html
+1105;runs;"cd && mkdir -p _view/chrome && rm -f _view/r_*.png; export HOME=_view TMPDIR=_view/tmp; timeout 100 google-chrome --headless=new --no-sandbox --disable-gpu --disable-background-networking --disable-sync --no-first-run --user-data-dir=_view/chrome --hide-scrollbars --force-device-scale-factor=1 --window-size=1000,5600 --screenshot=_view/r_light.png ""file://results/Lift_report_2026-11-24.html"" 2>&1 | tail -1; python3 - <<'EOF' ... ; ls _view/r_*.png"
+1106;opens;results/Lift_report_2026-11-24.html
+1140;opens;programs/04_build_report.py
+1140;opens;programs/04_build_report.txt
+1141;opens;programs/lift_data.py
+1141;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1141;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1141;opens;Maintenance/Servicebericht_20261123.pdf
+1141;opens;IT/Aenderungen_FLS_2026.xlsx
+1141;opens;IT/Rechnerliste_Blech.xlsx
+1141;opens;results/Lift_report_2026-11-24.html
+1140;saves;programs/04_build_report.py
+1141;saves;results/Lift_report_2026-11-24.html
+1141;saves;programs/04_build_report.txt
+1158;runs;"cd && python3 - <<'EOF' ... ; export PYTHONDONTWRITEBYTECODE=1 HOME=_view TMPDIR=_view/tmp; python3 04_build_report.py > 04_build_report.txt 2>&1; head -1 04_build_report.txt ; sed 's/<html lang=""en"">/<html lang=""en"" data-theme=""dark"">/' results/Lift_report_2026-11-24.html > _view/dark.html ; rm -f _view/r_*.png ; timeout 100 google-chrome --headless=new --no-sandbox --disable-gpu --disable-background-networking --disable-sync --no-first-run --user-data-dir=_view/chrome --hide-scrollbars --window-size=1000,2700 --screenshot=_view/r_dark.png ""file://_view/dark.html"" 2>&1 | tail -1 ; timeout 100 ..."
+1158;opens;programs/04_build_report.py
+1158;opens;programs/04_build_report.txt
+1158;opens;programs/lift_data.py
+1158;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1158;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1158;opens;Maintenance/Servicebericht_20261123.pdf
+1158;opens;IT/Aenderungen_FLS_2026.xlsx
+1158;opens;IT/Rechnerliste_Blech.xlsx
+1158;opens;results/Lift_report_2026-11-24.html
+1158;saves;programs/04_build_report.py
+1158;saves;results/Lift_report_2026-11-24.html
+1158;saves;programs/04_build_report.txt
+1216;runs;"cd && python3 - <<'EOF' ... ; export PYTHONDONTWRITEBYTECODE=1 HOME=_view TMPDIR=_view/tmp; python3 04_build_report.py > 04_build_report.txt 2>&1; head -1 04_build_report.txt ; rm -f _view/r_p*.png _view/r_print.png ; timeout 100 google-chrome --headless=new --no-sandbox --disable-gpu --disable-background-networking --disable-sync --no-first-run --user-data-dir=_view/chrome --no-pdf-header-footer --print-to-pdf=_view/report_print.pdf ""file://results/Lift_report_2026-11-24.html"" 2>&1 | tail -1 ; pdfinfo _view/report_print.pdf | grep Pages; pdftoppm -png -r 70 _view/report_print.pdf _view/r_p; p ..."
+1216;opens;programs/04_build_report.py
+1216;opens;programs/04_build_report.txt
+1216;opens;programs/lift_data.py
+1216;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1216;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1216;opens;Maintenance/Servicebericht_20261123.pdf
+1216;opens;IT/Aenderungen_FLS_2026.xlsx
+1216;opens;IT/Rechnerliste_Blech.xlsx
+1216;opens;results/Lift_report_2026-11-24.html
+1216;saves;programs/04_build_report.py
+1216;saves;results/Lift_report_2026-11-24.html
+1216;saves;programs/04_build_report.txt
+1246;runs;"cd && python3 - <<'EOF' ... ; PYTHONDONTWRITEBYTECODE=1 python3 04_build_report.py > 04_build_report.txt 2>&1; head -1 04_build_report.txt; python3 -c ""import markdown;print('markdown',markdown.__version__)""; which pandoc"
+1246;opens;programs/04_build_report.py
+1246;opens;programs/04_build_report.txt
+1246;opens;programs/lift_data.py
+1246;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1246;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1246;opens;Maintenance/Servicebericht_20261123.pdf
+1246;opens;IT/Aenderungen_FLS_2026.xlsx
+1246;opens;IT/Rechnerliste_Blech.xlsx
+1246;opens;results/Lift_report_2026-11-24.html
+1246;saves;programs/04_build_report.py
+1246;saves;results/Lift_report_2026-11-24.html
+1246;saves;programs/04_build_report.txt
+1275;saves;programs/05_check_results.py
+1278;runs;"cd && PYTHONDONTWRITEBYTECODE=1 timeout 400 python3 05_check_results.py 2>&1 | tee 05_check_results.txt; [ -f _view/reply.pdf ] && pdftoppm -png -r 80 _view/reply.pdf _view/reply && ls _view/reply*"
+1278;opens;programs/05_check_results.txt
+1278;opens;programs/05_check_results.py
+1278;opens;programs/lift_data.py
+1278;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1278;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1278;opens;Maintenance/Servicebericht_20261123.pdf
+1278;opens;IT/Aenderungen_FLS_2026.xlsx
+1278;opens;IT/Rechnerliste_Blech.xlsx
+1278;opens;programs/01_read_all.txt
+1278;opens;results/Lift_list_2026-11-24.xlsx
+1279;opens;results/Lift_report_2026-11-24.html
+1278;saves;programs/05_check_results.txt
+1286;runs;"cd && python3 - <<'EOF' ... ; PYTHONDONTWRITEBYTECODE=1 timeout 400 python3 05_check_results.py 2>&1 | tee 05_check_results.txt; [ -f _view/reply.pdf ] && pdftoppm -png -r 80 _view/reply.pdf _view/reply && ls _view/reply*"
+1286;opens;programs/05_check_results.py
+1286;opens;programs/05_check_results.txt
+1286;opens;programs/lift_data.py
+1286;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1286;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1286;opens;Maintenance/Servicebericht_20261123.pdf
+1286;opens;IT/Aenderungen_FLS_2026.xlsx
+1286;opens;IT/Rechnerliste_Blech.xlsx
+1286;opens;programs/01_read_all.txt
+1286;opens;results/Lift_list_2026-11-24.xlsx
+1287;opens;results/Lift_report_2026-11-24.html
+1308;opens;programs/05_check_results.py
+1308;opens;programs/05_check_results.txt
+1308;opens;programs/lift_data.py
+1308;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1308;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1308;opens;Maintenance/Servicebericht_20261123.pdf
+1308;opens;IT/Aenderungen_FLS_2026.xlsx
+1308;opens;IT/Rechnerliste_Blech.xlsx
+1308;opens;programs/01_read_all.txt
+1308;opens;results/Lift_list_2026-11-24.xlsx
+1309;opens;results/Lift_report_2026-11-24.html
+1286;saves;programs/05_check_results.py
+1288;saves;programs/05_check_results.txt
+1308;saves;programs/05_check_results.py
+1310;saves;programs/05_check_results.txt

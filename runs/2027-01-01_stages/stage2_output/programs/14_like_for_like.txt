@@ -1,0 +1,57 @@
+new parts finished, up to Friday 14:00 and full week
+   new_f14          new_full          rew_f14          rew_full         
+M     BAZ1 BAZ3 DZ2     BAZ1 BAZ3 DZ2    BAZ1 BAZ3 DZ2     BAZ1 BAZ3 DZ2
+KW                                                                      
+41       3   13   4        3   14   4       0    0   0        0    0   0
+42       7   11   4        9   12   5       0    0   0        0    0   0
+43       3   10   5        3   12   5       0    0   0        0    0   0
+44      10   12   4       10   13   4       0    0   0        0    0   0
+45       5   14   4        6   16   5       0    0   0        0    0   0
+46       5   11   4        7   13   4       0    6   0        0    7   0
+47       6   10   5        6   10   5       0    9   0        0    9   0
+mean of the six weeks before
+      new_f14  new_full
+M                      
+BAZ1     5.50      6.33
+BAZ3    11.83     13.33
+DZ2      4.17      4.50
+mean KW 41 to 45
+      new_f14  new_full
+M                      
+BAZ1      5.6       6.2
+BAZ3     12.0      13.4
+DZ2       4.2       4.6
+
+BAZ3 first checks (by end of measuring): full week n, good | to Friday 14:00 n, good
+ KW  n  good  n_f14  good_f14
+ 41 13    13     11        11
+ 42 12    12     11        11
+ 43 12    12     10        10
+ 44 12    12     10        10
+ 45 16    16     14        14
+ 46 13     7     12         7
+ 47 10     3     10         3
+
+usable parts by the week of the passing measurement: first time good / good after rework
+nok_list  first time  after rework  total
+UW                                       
+41                13             0     13
+42                12             0     12
+43                12             0     12
+44                12             0     12
+45                16             0     16
+46                 7             3     10
+47                 3             6      9
+
+state of the 10 new parts that came off CNC 3 this week
+       FA Zeichnung Auftrag  nok_list  n_na                                    stand                m_an                m_ab
+FA-205463   WK-4631  E-3448      True   1.0       i.O. nach Nacharbeit am 17.11.2026 2026-11-16 21:16:00 2026-11-17 06:23:00
+FA-205465   DH-3515  E-3449     False   NaN                                      NaN 2026-11-17 11:46:00 2026-11-17 12:41:00
+FA-205470   WK-4634  E-3451      True   1.0       i.O. nach Nacharbeit am 18.11.2026 2026-11-17 19:36:00 2026-11-17 21:38:00
+FA-205475   WK-4635  E-3452      True   1.0       i.O. nach Nacharbeit am 18.11.2026 2026-11-18 06:58:00 2026-11-18 08:06:00
+FA-205476   DH-3516  E-3453     False   NaN                                      NaN 2026-11-18 10:39:00 2026-11-18 11:55:00
+FA-205482   DH-3519  E-3455      True   1.0       i.O. nach Nacharbeit am 19.11.2026 2026-11-18 19:04:00 2026-11-18 21:49:00
+FA-205489   WK-4638  E-3457      True   2.0         gesperrt, zweimal nachgearbeitet 2026-11-19 08:27:00 2026-11-19 09:21:00
+FA-204812   DH-3368  26-112     False   NaN                                      NaN 2026-11-19 12:21:00 2026-11-19 13:28:00
+FA-204808   WK-4488  26-112      True   1.0 nachgearbeitet, Messung heute Nachmittag 2026-11-20 06:39:00 2026-11-20 07:53:00
+FA-204814   DH-3370  26-112     False   NaN                                      NaN 2026-11-20 13:03:00                 NaT

@@ -1,0 +1,90 @@
+== reply
+            4  4 minutes, or kinds/first 4
+           03  figures
+           10  4 min 10 s
+           16  date
+           18  date
+           1½  1:24
+           23  date
+           24  date
+           5½  5:34
+           01  figures
+           02  figures
+          139  figures
+          140  figures
+          8.4  manual
+         4:10  figures
+        07:10  figures
+        1,315  figures
+        1,317  figures
+        10:12  figures
+        10:34  figures
+        13:25  last log line
+        15:49  Service
+        17:00  Automatik
+        47011  figures
+        49500  figures
+        49637  figures
+        49642  figures
+        49360  figures
+        49366  figures
+        49636  figures
+   without a source: []
+   words in the reply: 456
+== running text of the report (without tables and chart)
+            1  figures
+            3  figures
+            4  4 minutes, or kinds/first 4
+           10  4 min 10 s
+           16  date
+           17  figures
+           21  date
+           22  date
+           23  date
+           24  date
+           85  figures
+           94  figures
+          100  figures
+          135  figures
+          140  figures
+          189  figures
+          210  189 + 21, both in the figures
+          3.2  manual
+          8.4  manual
+          897  figures
+          959  figures
+         1:24  figures
+         2026  date
+         4:06  figures
+         4:10  figures
+         4:13  figures
+         5:34  figures
+        06:00  chart axis, start of day
+        06:03  first log line
+        07:10  figures
+        1,178  figures
+        1,315  figures
+        1,317  figures
+        1,969  figures
+        13:25  last log line
+        14:29  figures
+        15:49  Service
+        17:00  Automatik
+        17:01  first order after the stop
+        18:39  figures
+        22:00  chart axis, end of day
+        49355  figures
+        49356  figures
+        57:45  figures
+        6,578  figures
+        9,523  figures
+        49356  figures
+        49360  figures
+      1:11:10  figures
+     05:59:36  figures
+     15:37:58  figures
+     15:50:25  figures
+     17:01:32  figures
+   without a source: []
+== words: 'five transports' delayed by the fault: 5 | three signals: 3 | two open: 2 | 5½ and 1½ min: 5.56 1.4 | 139 trips since the stop: 139
+   faults in the log after Monday's stop: 0

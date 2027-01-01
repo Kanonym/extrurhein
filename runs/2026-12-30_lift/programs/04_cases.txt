@@ -1,0 +1,78 @@
+1. Cassette 117 at the laser, 24.11. about 9:20 (Jens, note 09:40)
+  station  LASER1_KW48.csv line 187 | 2026-11-24 09:19:26 117 Fertig FA-209885
+  station  LASER1_KW48.csv line 188 | 2026-11-24 09:19:30 117 Kassette ausgeschoben
+  station  LASER1_KW48.csv line 189 | 2026-11-24 09:24:36 117 Platz frei
+  station  LASER1_KW48.csv line 190 | 2026-11-24 09:28:08 114 Kassette eingezogen
+  station  LASER1_KW48.csv line 191 | 2026-11-24 09:29:09 114 Start FA-209889
+  FLS      FLS/Transportauftraege_KW48.csv line 226 | TA-49552 K117 LASER1>PUFFER Start ab 09:20:00 sent 09:05:30 accepted 09:05:32 done 09:25:05
+      lift LiftControl_20261124.log line 280 | 24.11.2026 09:01:21;AUFTRAG_EIN;ID=49552;LHM=0117;Q=ST01 Z=3-08 START=24.11.2026 09:20:00 | = FLS time 09:05:31
+      lift LiftControl_20261124.log line 298 | 24.11.2026 09:20:00;FAHRT_START;ID=49552;LHM=0117; | = FLS time 09:24:10
+      lift LiftControl_20261124.log line 299 | 24.11.2026 09:20:25;LHM_AUF;ID=49552;LHM=0117;ST01 | = FLS time 09:24:35
+      lift LiftControl_20261124.log line 301 | 24.11.2026 09:20:54;LHM_AB;ID=49552;LHM=0117;3-08 | = FLS time 09:25:04
+      lift LiftControl_20261124.log line 302 | 24.11.2026 09:20:55;FERTIG;ID=49552;LHM=0117; | = FLS time 09:25:05
+  FLS      FLS/Transportauftraege_KW48.csv line 227 | TA-49553 K114 PUFFER>LASER1 Start ab 09:22:30 sent 09:05:31 accepted 09:05:32 done 09:27:53
+      lift LiftControl_20261124.log line 281 | 24.11.2026 09:01:22;AUFTRAG_EIN;ID=49553;LHM=0114;Q=4-12 Z=ST01 START=24.11.2026 09:22:30 | = FLS time 09:05:32
+      lift LiftControl_20261124.log line 304 | 24.11.2026 09:22:30;FAHRT_START;ID=49553;LHM=0114; | = FLS time 09:26:40
+      lift LiftControl_20261124.log line 305 | 24.11.2026 09:23:07;LHM_AUF;ID=49553;LHM=0114;4-12 | = FLS time 09:27:17
+      lift LiftControl_20261124.log line 306 | 24.11.2026 09:23:41;LHM_AB;ID=49553;LHM=0114;ST01 | = FLS time 09:27:51
+      lift LiftControl_20261124.log line 307 | 24.11.2026 09:23:42;FERTIG;ID=49553;LHM=0114; | = FLS time 09:27:52
+      lift 294 24.11.2026 09:15:20;PLATZ_BELEGT;;LHM=0117;ST01 | = FLS time 09:19:30
+      lift 300 24.11.2026 09:20:26;PLATZ_FREI;;LHM=0117;ST01 | = FLS time 09:24:36
+      lift 309 24.11.2026 09:23:58;PLATZ_FREI;;LHM=0114;ST01 | = FLS time 09:28:08
+
+2. All log lines 08:20-08:50 and 10:00-10:40 on 24.11. (FLS time): was the lift in automatic, did it move?
+  window 08:20:00 08:50:00
+    214 FERTIG       lift 08:15:52 = FLS 08:20:02  49526
+    220 FAHRT_START  lift 08:23:30 = FLS 08:27:40  49534
+    224 FERTIG       lift 08:24:22 = FLS 08:28:32  49534
+    226 FAHRT_START  lift 08:26:00 = FLS 08:30:10  49535
+    229 FERTIG       lift 08:27:04 = FLS 08:31:14  49535
+    237 FAHRT_START  lift 08:34:30 = FLS 08:38:40  49541
+    241 FERTIG       lift 08:35:37 = FLS 08:39:47  49541
+    243 FAHRT_START  lift 08:37:00 = FLS 08:41:10  49543
+    246 FERTIG       lift 08:37:59 = FLS 08:42:09  49543
+  window 09:40:00 10:50:00
+    341 FAHRT_START  lift 09:49:00 = FLS 09:53:10  49569
+    345 FERTIG       lift 09:49:43 = FLS 09:53:53  49569
+    347 FAHRT_START  lift 09:51:30 = FLS 09:55:40  49564
+    351 FERTIG       lift 09:52:22 = FLS 09:56:32  49564
+    352 FAHRT_START  lift 09:52:24 = FLS 09:56:34  49570
+    355 FERTIG       lift 09:53:17 = FLS 09:57:27  49570
+    358 FAHRT_START  lift 09:54:00 = FLS 09:58:10  49566
+    361 FERTIG       lift 09:55:07 = FLS 09:59:17  49566
+    369 FAHRT_START  lift 10:01:00 = FLS 10:05:10  49572
+    373 FERTIG       lift 10:01:55 = FLS 10:06:05  49572
+    375 FAHRT_START  lift 10:03:30 = FLS 10:07:40  49575
+    378 FERTIG       lift 10:04:26 = FLS 10:08:36  49575
+    385 FAHRT_START  lift 10:16:00 = FLS 10:20:10  49582
+    389 FERTIG       lift 10:16:52 = FLS 10:21:02  49582
+    391 FAHRT_START  lift 10:18:30 = FLS 10:22:40  49584
+    394 FERTIG       lift 10:19:38 = FLS 10:23:48  49584
+    395 FAHRT_START  lift 10:19:40 = FLS 10:23:50  49576
+    400 FERTIG       lift 10:20:30 = FLS 10:24:40  49576
+    402 FAHRT_START  lift 10:22:00 = FLS 10:26:10  49579
+    405 FERTIG       lift 10:22:53 = FLS 10:27:03  49579
+    411 FAHRT_START  lift 10:32:00 = FLS 10:36:10  49585
+    415 FERTIG       lift 10:33:03 = FLS 10:37:13  49585
+    417 FAHRT_START  lift 10:34:30 = FLS 10:38:40  49586
+    422 FERTIG       lift 10:35:26 = FLS 10:39:36  49586
+  BETRIEBSART lines on 24.11.: [(125, '24.11.2026 07:13:03;BETRIEBSART;;;Automatik')]
+
+3. Wait at the stations: 'Kassette ausgeschoben' until 'Platz frei' (full cassette stands and waits), and 'Fertig' until next 'Start' (machine without work)
+   LASER1     old | cassette waits: n=192 min=43 median=59.0 mean=61.53 max=112 (s) median 0:59 | machine idle between two jobs: n=191 min=264 median=309.0 mean=343.20 max=2045 (s) median 5:09
+   LASER1     new | cassette waits: n=21 min=292 median=313.0 mean=314.48 max=360 (s) median 5:13 | machine idle between two jobs: n=21 min=537 median=565.0 mean=648.05 max=2343 (s) median 9:25
+      extra idle time since the swap against the median before it: 119 min over 21 changes
+   KANT2      old | cassette waits: n=196 min=69 median=92.0 mean=103.79 max=1481 (s) median 1:32 | machine idle between two jobs: n=195 min=289 median=342.0 mean=360.97 max=2041 (s) median 5:42
+   KANT2      new | cassette waits: n=23 min=322 median=335.0 mean=342.22 max=426 (s) median 5:35 | machine idle between two jobs: n=23 min=560 median=593.0 mean=601.39 max=704 (s) median 9:53
+      extra idle time since the swap against the median before it: 99 min over 23 changes
+   SCHWEISS1  old | cassette waits: n=199 min=74 median=94.0 mean=105.61 max=1328 (s) median 1:34 | machine idle between two jobs: n=198 min=302 median=344.0 mean=377.96 max=2129 (s) median 5:44
+   SCHWEISS1  new | cassette waits: n=22 min=330 median=350.5 mean=352.73 max=407 (s) median 5:50 | machine idle between two jobs: n=22 min=556 median=585.0 mean=594.32 max=684 (s) median 9:45
+      extra idle time since the swap against the median before it: 92 min over 22 changes
+
+4. An alarm at 4:00 instead of 10:00 ('Fertig gemeldet' minus 'Start ab'): how often would it have come?
+  limit 3:00 | before the swap: 5 of 1177 on ['2026-11-18'] | after: 138 of 138 first 2026-11-23 17:09:30
+  limit 4:00 | before the swap: 5 of 1177 on ['2026-11-18'] | after: 138 of 138 first 2026-11-23 17:10:30
+  limit 5:00 | before the swap: 5 of 1177 on ['2026-11-18'] | after: 121 of 138 first 2026-11-23 17:12:00
+  limit 10:00 | before the swap: 5 of 1177 on ['2026-11-18'] | after: 0 of 138 first None
+  longest 'late' order before the swap apart from 18.11.: (144.0, 47280, '2026-11-16 15:58:30')
+  18.11. all over 2:00: [('24:20', 47956, '2026-11-18 10:12:00'), ('23:55', 47954, '2026-11-18 10:11:30'), ('22:53', 47959, '2026-11-18 10:14:30'), ('21:52', 47961, '2026-11-18 10:16:30'), ('20:28', 47963, '2026-11-18 10:19:00'), ('2:30', 48010, '2026-11-18 12:49:00'), ('2:25', 48042, '2026-11-18 14:00:30'), ('2:21', 48029, '2026-11-18 13:35:30'), ('2:10', 47975, '2026-11-18 11:00:00'), ('2:08', 47976, '2026-11-18 11:01:00'), ('2:06', 47911, '2026-11-18 08:28:00'), ('2:06', 47868, '2026-11-18 07:03:30'), ('2:05', 48080, '2026-11-18 15:46:30'), ('2:03', 48123, '2026-11-18 17:06:00'), ('2:03', 48094, '2026-11-18 16:14:00'), ('2:03', 48088, '2026-11-18 15:45:30'), ('2:03', 47972, '2026-11-18 10:57:30'), ('2:01', 48052, '2026-11-18 14:28:30')]

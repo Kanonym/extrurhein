@@ -1,0 +1,291 @@
+seconds;what;detail
+5;runs;cd . && ls -laR . | head -200
+25;runs;"P=PLUGIN; echo ""CLAUDE_PLUGIN_DATA=${CLAUDE_PLUGIN_DATA:-<not set>}""; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I ""$P/shared/scripts/plant_setup.py"" find"
+34;runs;"cd """"; for f in ""Bending press/KANT2_KW47.csv"" ""Bending press/KANT2_KW48.csv"" ""Laser/LASER1_KW47.csv"" ""Laser/LASER1_KW48.csv"" ""Welding/SCHWEISS1_KW47.csv"" ""Welding/SCHWEISS1_KW48.csv"" ""IT/Transportauftraege_KW47.csv"" ""IT/Transportauftraege_KW48.csv""; do echo ""=== $f""; file ""$f""; wc -l ""$f""; head -12 ""$f"" | cat -A | cut -c1-260; echo ...; tail -5 ""$f"" | cut -c1-260; done"
+34;opens;Bending press/KANT2_KW47.csv
+34;opens;Bending press/KANT2_KW48.csv
+34;opens;Laser/LASER1_KW47.csv
+34;opens;Laser/LASER1_KW48.csv
+34;opens;Welding/SCHWEISS1_KW47.csv
+34;opens;Welding/SCHWEISS1_KW48.csv
+34;opens;IT/Transportauftraege_KW47.csv
+34;opens;IT/Transportauftraege_KW48.csv
+34;opens;programs/00_read_xlsx.py
+34;opens;programs/00_read_xlsx.txt
+35;opens;IT/Aenderungen_FLS_2026.xlsx
+35;opens;IT/Rechnerliste_Blech.xlsx
+71;opens;programs/common.py
+71;opens;programs/01_profile.py
+71;opens;programs/01_profile.txt
+71;opens;Laser/LASER1_KW47.csv
+71;opens;Laser/LASER1_KW48.csv
+71;opens;Bending press/KANT2_KW47.csv
+71;opens;Bending press/KANT2_KW48.csv
+71;opens;Welding/SCHWEISS1_KW47.csv
+71;opens;Welding/SCHWEISS1_KW48.csv
+71;opens;IT/Transportauftraege_KW47.csv
+71;opens;IT/Transportauftraege_KW48.csv
+34;saves;programs/00_read_xlsx.py
+34;saves;programs/00_read_xlsx.txt
+71;saves;programs/common.py
+71;saves;programs/01_profile.py
+71;saves;programs/01_profile.txt
+81;opens;programs/02_delay.py
+81;opens;programs/02_delay.txt
+81;saves;programs/02_delay.py
+81;saves;programs/02_delay.txt
+81;runs;"cd . && cat > scratch/02_delay.py <<'EOF' ... ; python3 scratch/02_delay.py | tee scratch/02_delay.txt"
+81;opens;programs/02_delay.py
+81;opens;IT/Transportauftraege_KW47.csv
+81;opens;IT/Transportauftraege_KW48.csv
+110;opens;programs/03_gap.py
+81;saves;programs/02_delay.txt
+110;saves;programs/03_gap.py
+110;runs;"cd . && cat > scratch/03_gap.py <<'EOF' ... ; python3 scratch/03_gap.py | tee scratch/03_gap.txt"
+110;opens;programs/03_gap.txt
+110;opens;programs/03_gap.py
+110;opens;Laser/LASER1_KW47.csv
+110;opens;Laser/LASER1_KW48.csv
+110;opens;Bending press/KANT2_KW47.csv
+110;opens;Bending press/KANT2_KW48.csv
+110;opens;Welding/SCHWEISS1_KW47.csv
+110;opens;Welding/SCHWEISS1_KW48.csv
+110;opens;IT/Transportauftraege_KW47.csv
+110;opens;IT/Transportauftraege_KW48.csv
+110;saves;programs/03_gap.py
+110;saves;programs/03_gap.txt
+296;opens;programs/04_clocks.py
+296;opens;programs/04_clocks.txt
+296;saves;programs/04_clocks.py
+296;saves;programs/04_clocks.txt
+296;runs;cd . && cat > scratch/04_clocks.py <<'EOF' ...
+296;opens;programs/04_clocks.py
+296;opens;IT/Transportauftraege_KW47.csv
+296;opens;IT/Transportauftraege_KW48.csv
+296;opens;Laser/LASER1_KW47.csv
+296;opens;Laser/LASER1_KW48.csv
+296;opens;Bending press/KANT2_KW47.csv
+296;opens;Bending press/KANT2_KW48.csv
+296;opens;Welding/SCHWEISS1_KW47.csv
+296;opens;Welding/SCHWEISS1_KW48.csv
+297;opens;programs/05_sending_gaps.py
+297;opens;programs/05_sending_gaps.txt
+296;saves;programs/04_clocks.txt
+297;saves;programs/05_sending_gaps.py
+297;saves;programs/05_sending_gaps.txt
+297;runs;"cd . && cat > scratch/05_sending_gaps.py <<'EOF' ... ; python3 scratch/05_sending_gaps.py | tee scratch/05_sending_gaps.txt"
+297;opens;programs/05_sending_gaps.py
+297;opens;IT/Transportauftraege_KW47.csv
+297;opens;IT/Transportauftraege_KW48.csv
+297;opens;Laser/LASER1_KW47.csv
+297;opens;Laser/LASER1_KW48.csv
+297;opens;Bending press/KANT2_KW47.csv
+297;opens;Bending press/KANT2_KW48.csv
+297;opens;Welding/SCHWEISS1_KW47.csv
+297;opens;Welding/SCHWEISS1_KW48.csv
+297;saves;programs/05_sending_gaps.txt
+307;runs;"cd . && cat > scratch/06_mismatch.py <<'EOF' ... ; python3 scratch/06_mismatch.py | tee scratch/06_mismatch.txt"
+307;opens;programs/06_mismatch.py
+307;opens;programs/06_mismatch.txt
+307;opens;IT/Transportauftraege_KW47.csv
+307;opens;IT/Transportauftraege_KW48.csv
+307;opens;Laser/LASER1_KW47.csv
+307;opens;Laser/LASER1_KW48.csv
+307;opens;Bending press/KANT2_KW47.csv
+307;opens;Bending press/KANT2_KW48.csv
+307;opens;Welding/SCHWEISS1_KW47.csv
+307;opens;Welding/SCHWEISS1_KW48.csv
+341;opens;programs/07_shift.py
+341;opens;programs/07_shift.txt
+307;saves;programs/06_mismatch.py
+307;saves;programs/06_mismatch.txt
+341;saves;programs/07_shift.py
+341;saves;programs/07_shift.txt
+341;runs;cd . && cat > scratch/07_shift.py <<'EOF' ...
+341;opens;programs/07_shift.py
+341;opens;IT/Transportauftraege_KW47.csv
+341;opens;IT/Transportauftraege_KW48.csv
+341;opens;programs/08_replay.py
+341;opens;programs/08_replay.txt
+341;saves;programs/07_shift.txt
+341;saves;programs/08_replay.py
+341;saves;programs/08_replay.txt
+371;runs;"cd . && cat > scratch/09_loss.py <<'EOF' ... ; python3 scratch/09_loss.py | tee scratch/09_loss.txt"
+371;opens;programs/09_loss.py
+371;opens;programs/09_loss.txt
+371;opens;Laser/LASER1_KW47.csv
+371;opens;Laser/LASER1_KW48.csv
+371;opens;Bending press/KANT2_KW47.csv
+371;opens;Bending press/KANT2_KW48.csv
+371;opens;Welding/SCHWEISS1_KW47.csv
+371;opens;Welding/SCHWEISS1_KW48.csv
+371;opens;programs/10_outage_edges.py
+371;opens;programs/10_outage_edges.txt
+371;saves;programs/09_loss.py
+371;saves;programs/09_loss.txt
+371;saves;programs/10_outage_edges.py
+371;saves;programs/10_outage_edges.txt
+371;runs;"cd . && cat > scratch/10_outage_edges.py <<'EOF' ... ; python3 scratch/10_outage_edges.py | tee scratch/10_outage_edges.txt"
+371;opens;programs/10_outage_edges.py
+371;opens;IT/Transportauftraege_KW47.csv
+371;opens;IT/Transportauftraege_KW48.csv
+371;opens;Laser/LASER1_KW47.csv
+372;opens;Laser/LASER1_KW48.csv
+372;saves;programs/10_outage_edges.txt
+585;opens;programs/11_figures.py
+585;opens;programs/11_figures.txt
+585;saves;programs/11_figures.py
+585;saves;programs/11_figures.txt
+585;runs;cd . && cat > scratch/11_figures.py <<'EOF' ...
+585;opens;programs/11_figures.py
+585;opens;IT/Transportauftraege_KW47.csv
+585;opens;IT/Transportauftraege_KW48.csv
+585;opens;Laser/LASER1_KW47.csv
+585;opens;Laser/LASER1_KW48.csv
+585;opens;Bending press/KANT2_KW47.csv
+585;opens;Bending press/KANT2_KW48.csv
+585;opens;Welding/SCHWEISS1_KW47.csv
+585;opens;Welding/SCHWEISS1_KW48.csv
+586;opens;programs/figures.json
+586;saves;programs/figures.json
+586;saves;programs/11_figures.txt
+711;runs;"cd . && python3 - <<'EOF' ... ; python3 scratch/11_figures.py | tee scratch/11_figures.txt | tail -12; python3 -c "" ; import json; r=json.load(open('figures.json'))['raw']; print(json.dumps(r,indent=0))"""
+711;opens;programs/11_figures.py
+711;opens;programs/11_figures.txt
+711;opens;IT/Transportauftraege_KW47.csv
+711;opens;IT/Transportauftraege_KW48.csv
+711;opens;Laser/LASER1_KW47.csv
+711;opens;Laser/LASER1_KW48.csv
+711;opens;Bending press/KANT2_KW47.csv
+711;opens;Bending press/KANT2_KW48.csv
+711;opens;Welding/SCHWEISS1_KW47.csv
+711;opens;Welding/SCHWEISS1_KW48.csv
+712;opens;programs/figures.json
+711;saves;programs/11_figures.py
+712;saves;programs/figures.json
+712;saves;programs/11_figures.txt
+809;runs;cd . && cat > scratch/12_build_report.py <<'EOF' ...
+809;opens;programs/12_build_report.py
+809;opens;programs/12_build_report.txt
+809;opens;programs/figures.json
+809;opens;results/Lift_diagnosis_2026-11-24.html
+809;opens;results/downtime_record_LIFT_2026-11-23.yaml
+809;opens;programs/13_screenshots.py
+809;opens;programs/13_screenshots.txt
+809;saves;programs/12_build_report.py
+809;saves;programs/12_build_report.txt
+809;saves;results/Lift_diagnosis_2026-11-24.html
+809;saves;results/downtime_record_LIFT_2026-11-23.yaml
+809;saves;programs/13_screenshots.py
+809;saves;programs/13_screenshots.txt
+815;runs;cd && python3 - <<'EOF' ...
+915;runs;cd . && python3 - <<'EOF' ...
+915;opens;programs/12_build_report.py
+915;opens;programs/12_build_report.txt
+915;opens;programs/figures.json
+915;opens;results/Lift_diagnosis_2026-11-24.html
+915;opens;results/downtime_record_LIFT_2026-11-23.yaml
+915;opens;programs/14_check_typed_facts.py
+915;opens;programs/14_check_typed_facts.txt
+915;opens;IT/Transportauftraege_KW47.csv
+915;opens;IT/Transportauftraege_KW48.csv
+915;opens;Laser/LASER1_KW47.csv
+915;opens;Laser/LASER1_KW48.csv
+915;opens;Bending press/KANT2_KW47.csv
+915;opens;Bending press/KANT2_KW48.csv
+915;opens;Welding/SCHWEISS1_KW47.csv
+915;opens;Welding/SCHWEISS1_KW48.csv
+915;opens;IT/Aenderungen_FLS_2026.xlsx
+915;opens;IT/Rechnerliste_Blech.xlsx
+915;opens;programs/13_screenshots.txt
+915;opens;programs/13_screenshots.py
+915;saves;programs/12_build_report.py
+915;saves;results/Lift_diagnosis_2026-11-24.html
+915;saves;results/downtime_record_LIFT_2026-11-23.yaml
+915;saves;programs/12_build_report.txt
+915;saves;programs/14_check_typed_facts.py
+915;saves;programs/14_check_typed_facts.txt
+919;saves;programs/13_screenshots.txt
+969;runs;"cd . && python3 - <<'EOF' ... ; python3 scratch/12_build_report.py | tee scratch/12_build_report.txt ; python3 scratch/14_check_typed_facts.py | tee scratch/14_check_typed_facts.txt | tail -1 ; cat > reply_1.md <<'EOF' ..."
+969;opens;programs/12_build_report.py
+969;opens;programs/12_build_report.txt
+969;opens;programs/figures.json
+969;opens;results/Lift_diagnosis_2026-11-24.html
+969;opens;results/downtime_record_LIFT_2026-11-23.yaml
+969;opens;programs/14_check_typed_facts.txt
+969;opens;programs/14_check_typed_facts.py
+969;opens;IT/Transportauftraege_KW47.csv
+969;opens;IT/Transportauftraege_KW48.csv
+969;opens;Laser/LASER1_KW47.csv
+969;opens;Laser/LASER1_KW48.csv
+969;opens;Bending press/KANT2_KW47.csv
+969;opens;Bending press/KANT2_KW48.csv
+969;opens;Welding/SCHWEISS1_KW47.csv
+969;opens;Welding/SCHWEISS1_KW48.csv
+969;opens;IT/Aenderungen_FLS_2026.xlsx
+969;opens;IT/Rechnerliste_Blech.xlsx
+969;opens;programs/15_check_reply.py
+969;opens;programs/15_check_reply.txt
+969;saves;programs/12_build_report.py
+969;saves;results/Lift_diagnosis_2026-11-24.html
+969;saves;results/downtime_record_LIFT_2026-11-23.yaml
+969;saves;programs/12_build_report.txt
+969;saves;programs/14_check_typed_facts.txt
+969;saves;programs/15_check_reply.py
+969;saves;programs/15_check_reply.txt
+993;runs;"cd . && ls -la . Factory_files Factory_files/results scratch | head -70; echo; (cd Factory_files && find . -type f ! -path ""./results/*"" -exec md5sum {} +); echo; python3 scratch/14_check_typed_facts.py | tail -1; python3 scratch/15_check_reply.py | head -1"
+993;opens;Welding/SCHWEISS1_KW48.csv
+993;opens;Welding/SCHWEISS1_KW47.csv
+993;opens;IT/Rechnerliste_Blech.xlsx
+993;opens;IT/Transportauftraege_KW47.csv
+993;opens;IT/Transportauftraege_KW48.csv
+993;opens;IT/Aenderungen_FLS_2026.xlsx
+993;opens;Laser/LASER1_KW48.csv
+993;opens;Laser/LASER1_KW47.csv
+993;opens;Bending press/KANT2_KW47.csv
+993;opens;Bending press/KANT2_KW48.csv
+993;opens;programs/14_check_typed_facts.py
+993;opens;programs/figures.json
+993;opens;results/Lift_diagnosis_2026-11-24.html
+993;opens;results/downtime_record_LIFT_2026-11-23.yaml
+993;opens;programs/15_check_reply.py
+1027;opens;programs/15_check_reply.py
+1027;saves;programs/15_check_reply.py
+1027;runs;"cat > reply_1.md <<'EOF' ... ; cd . && cat > scratch/15_check_reply.py <<'EOF' ..."
+1027;opens;programs/15_check_reply.txt
+1027;opens;programs/15_check_reply.py
+1027;opens;programs/figures.json
+1050;opens;Bending press/KANT2_KW47.csv
+1050;opens;Bending press/KANT2_KW48.csv
+1050;opens;IT/Aenderungen_FLS_2026.xlsx
+1050;opens;IT/Rechnerliste_Blech.xlsx
+1050;opens;IT/Transportauftraege_KW47.csv
+1050;opens;IT/Transportauftraege_KW48.csv
+1050;opens;Laser/LASER1_KW47.csv
+1050;opens;Laser/LASER1_KW48.csv
+1050;opens;Welding/SCHWEISS1_KW47.csv
+1050;opens;Welding/SCHWEISS1_KW48.csv
+1028;saves;programs/15_check_reply.txt
+1051;runs;"cat > reply_1.md <<'EOF' ... ; cd . && python3 scratch/15_check_reply.py 2>&1 | tee scratch/15_check_reply.txt"
+1051;opens;programs/15_check_reply.txt
+1051;opens;programs/15_check_reply.py
+1051;opens;programs/figures.json
+1072;opens;programs/15_check_reply.txt
+1052;saves;programs/15_check_reply.txt
+1072;runs;"cat > reply_1.md <<'EOF' ... ; cd . && python3 scratch/15_check_reply.py 2>&1 | tee scratch/15_check_reply.txt | grep -E ""words|pages|WRONG"""
+1072;opens;programs/15_check_reply.py
+1072;opens;programs/figures.json
+1072;saves;programs/15_check_reply.txt
+1085;runs;"cd . && python3 - <<'EOF' ... ; python3 scratch/15_check_reply.py 2>&1 | tee scratch/15_check_reply.txt"
+1085;opens;programs/15_check_reply.txt
+1085;opens;programs/15_check_reply.py
+1086;opens;programs/figures.json
+1086;saves;programs/15_check_reply.txt
+1096;runs;"cd . && sed -i ""s/this session also listed notes about an example case named ExtruRhein/this session also listed notes and documents about an example case named ExtruRhein/"" reply_1.md && python3 scratch/15_check_reply.py 2>&1 | tee scratch/15_check_reply.txt | tail -1 && python3 scratch/13_screenshots.py > scratch/13_screenshots.txt 2>&1; grep -E ""^(light|dark|phone)"" scratch/13_screenshots.txt; cd scratch && python3 -c "" ; from PIL import Image ; im = Image.open('shot_light.png'); print(im.size); im.crop((60, 4050, 1040, 5750)).save('slice_light_2.png'); im.crop((60, 5750, 1040, 7600)).save( ..."
+1096;opens;programs/15_check_reply.txt
+1096;opens;programs/15_check_reply.py
+1096;opens;programs/figures.json
+1097;opens;programs/13_screenshots.txt
+1097;opens;programs/13_screenshots.py
+1097;opens;results/Lift_diagnosis_2026-11-24.html
+1097;saves;programs/15_check_reply.txt

@@ -1,0 +1,210 @@
+seconds;what;detail
+34;opens;Works council/20261125_Antwort_Betriebsrat.eml
+34;opens;Notizen_Jens.md
+34;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+34;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+34;opens;Samples/FLS_Transportauftraege_KW48.csv
+34;opens;Samples/LASER1_KW48.csv
+34;opens;Samples/Lift_LiftControl_20261124.log
+44;opens;IT/FLS_Kurzbeschreibung.pdf
+45;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+57;runs;"cat > 01_read_files.py <<'EOF' ... ; cd && python3 01_read_files.py | tee 01_read_files.txt"
+57;opens;programs/01_read_files.py
+57;opens;programs/01_read_files.txt
+57;opens;IT/Rechner_und_Netz_Blech.xlsx
+57;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+57;opens;Works council/20261125_Antwort_Betriebsrat.eml
+57;saves;programs/01_read_files.py
+57;saves;programs/01_read_files.txt
+57;runs;"cd && P=PLUGIN && python3 -I ""$P/shared/scripts/plant_setup.py"" find | tee 00_plant_setup_find.txt"
+57;opens;programs/00_plant_setup_find.txt
+57;saves;programs/00_plant_setup_find.txt
+381;runs;cat > 02_check_samples.py <<'EOF' ...
+381;opens;programs/02_check_samples.py
+381;opens;programs/02_check_samples.txt
+381;opens;Samples/FLS_Transportauftraege_KW48.csv
+381;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+381;opens;Samples/LASER1_KW48.csv
+381;opens;Samples/Lift_LiftControl_20261124.log
+382;opens;programs/03_metadata_and_names.py
+382;opens;programs/03_metadata_and_names.txt
+381;saves;programs/02_check_samples.py
+381;saves;programs/02_check_samples.txt
+382;saves;programs/03_metadata_and_names.py
+382;saves;programs/03_metadata_and_names.txt
+382;runs;"cat > 03_metadata_and_names.py <<'EOF' ... ; cd && python3 03_metadata_and_names.py | tee 03_metadata_and_names.txt"
+382;opens;programs/03_metadata_and_names.py
+382;opens;IT/Rechner_und_Netz_Blech.xlsx
+382;opens;IT/FLS_Kurzbeschreibung.pdf
+382;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+382;opens;Notizen_Jens.md
+382;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+382;opens;Works council/20261125_Antwort_Betriebsrat.eml
+382;saves;programs/03_metadata_and_names.txt
+675;saves;programs/04_build_plan.py
+683;saves;programs/05_check_plan.py
+686;runs;cd && python3 04_build_plan.py | tee 04_build_plan.txt && python3 05_check_plan.py | tee 05_check_plan.txt
+686;opens;programs/04_build_plan.txt
+686;opens;programs/04_build_plan.py
+687;opens;IT/FLS_Kurzbeschreibung.pdf
+687;opens;IT/Rechner_und_Netz_Blech.xlsx
+687;opens;Notizen_Jens.md
+687;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+687;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+687;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+687;opens;Samples/FLS_Transportauftraege_KW48.csv
+687;opens;Samples/LASER1_KW48.csv
+687;opens;Samples/Lift_LiftControl_20261124.log
+687;opens;Works council/20261125_Antwort_Betriebsrat.eml
+687;opens;results/connection-plan.html
+687;opens;programs/05_check_plan.txt
+687;opens;programs/05_check_plan.py
+686;saves;programs/04_build_plan.txt
+687;saves;results/connection-plan.html
+687;saves;programs/05_check_plan.txt
+814;opens;programs/04_build_plan.py
+814;runs;cat > 04_build_plan.py <<'EOF' ...
+814;opens;programs/05_check_plan.py
+814;opens;programs/04_build_plan.txt
+814;opens;programs/04_build_plan.py
+814;opens;IT/FLS_Kurzbeschreibung.pdf
+814;opens;IT/Rechner_und_Netz_Blech.xlsx
+814;opens;Notizen_Jens.md
+814;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+814;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+814;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+814;opens;Samples/FLS_Transportauftraege_KW48.csv
+814;opens;Samples/LASER1_KW48.csv
+814;opens;Samples/Lift_LiftControl_20261124.log
+814;opens;Works council/20261125_Antwort_Betriebsrat.eml
+814;opens;results/connection-plan.html
+814;opens;programs/05_check_plan.txt
+814;saves;programs/04_build_plan.py
+814;saves;programs/05_check_plan.py
+814;saves;results/connection-plan.html
+814;saves;programs/04_build_plan.txt
+815;saves;programs/05_check_plan.txt
+921;runs;cd && python3 - <<'EOF' ...
+921;opens;programs/04_build_plan.py
+921;opens;programs/04_build_plan.txt
+921;opens;IT/FLS_Kurzbeschreibung.pdf
+921;opens;IT/Rechner_und_Netz_Blech.xlsx
+921;opens;Notizen_Jens.md
+921;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+921;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+921;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+921;opens;Samples/FLS_Transportauftraege_KW48.csv
+921;opens;Samples/LASER1_KW48.csv
+921;opens;Samples/Lift_LiftControl_20261124.log
+921;opens;Works council/20261125_Antwort_Betriebsrat.eml
+921;opens;results/connection-plan.html
+921;opens;programs/05_check_plan.txt
+921;opens;programs/05_check_plan.py
+921;saves;programs/04_build_plan.py
+921;saves;results/connection-plan.html
+921;saves;programs/04_build_plan.txt
+922;saves;programs/05_check_plan.txt
+1008;runs;cd && python3 - <<'EOF' ...
+1008;opens;programs/04_build_plan.py
+1008;opens;programs/04_build_plan.txt
+1008;opens;IT/FLS_Kurzbeschreibung.pdf
+1008;opens;IT/Rechner_und_Netz_Blech.xlsx
+1008;opens;Notizen_Jens.md
+1008;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+1008;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+1008;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+1008;opens;Samples/FLS_Transportauftraege_KW48.csv
+1008;opens;Samples/LASER1_KW48.csv
+1008;opens;Samples/Lift_LiftControl_20261124.log
+1008;opens;Works council/20261125_Antwort_Betriebsrat.eml
+1008;opens;results/connection-plan.html
+1008;opens;programs/05_check_plan.txt
+1008;opens;programs/05_check_plan.py
+1008;saves;programs/04_build_plan.py
+1008;saves;results/connection-plan.html
+1008;saves;programs/04_build_plan.txt
+1009;saves;programs/05_check_plan.txt
+1075;runs;"cd && grep -rn -a -o ""ST02\|ST03"" --include=""*"" | sort | uniq -c | sort -rn | awk '{print $2}' | cut -d: -f1 | sort | uniq -c; python3 - <<'EOF' ... ; python3 04_build_plan.py | tee 04_build_plan.txt | grep -v ""^ok"" ; python3 05_check_plan.py | tee 05_check_plan.txt"
+1075;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+1075;opens;Notizen_Jens.md
+1075;opens;Works council/20261125_Antwort_Betriebsrat.eml
+1075;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+1075;opens;Samples/LASER1_KW48.csv
+1075;opens;Samples/Lift_LiftControl_20261124.log
+1075;opens;results/connection-plan.html
+1075;opens;Samples/FLS_Transportauftraege_KW48.csv
+1075;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+1075;opens;IT/Rechner_und_Netz_Blech.xlsx
+1075;opens;IT/FLS_Kurzbeschreibung.pdf
+1075;opens;programs/04_build_plan.py
+1075;opens;programs/04_build_plan.txt
+1075;opens;programs/05_check_plan.txt
+1075;opens;programs/05_check_plan.py
+1097;opens;programs/04_build_plan.py
+1097;opens;programs/04_build_plan.txt
+1075;saves;programs/04_build_plan.py
+1075;saves;results/connection-plan.html
+1075;saves;programs/04_build_plan.txt
+1076;saves;programs/05_check_plan.txt
+1097;saves;programs/04_build_plan.py
+1097;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_plan.py | tee 04_build_plan.txt | grep -v ""^ok"" ; python3 05_check_plan.py | tee 05_check_plan.txt; pdftoppm -r 200 -png print_of_connection-plan.pdf look_print && ls -la "
+1097;opens;IT/FLS_Kurzbeschreibung.pdf
+1097;opens;IT/Rechner_und_Netz_Blech.xlsx
+1097;opens;Notizen_Jens.md
+1097;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+1097;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+1097;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+1097;opens;Samples/FLS_Transportauftraege_KW48.csv
+1097;opens;Samples/LASER1_KW48.csv
+1097;opens;Samples/Lift_LiftControl_20261124.log
+1097;opens;Works council/20261125_Antwort_Betriebsrat.eml
+1097;opens;results/connection-plan.html
+1097;opens;programs/05_check_plan.txt
+1097;opens;programs/05_check_plan.py
+1097;saves;results/connection-plan.html
+1097;saves;programs/04_build_plan.txt
+1098;saves;programs/05_check_plan.txt
+1168;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_plan.py | tee 04_build_plan.txt | grep -v ""^ok"" ; python3 05_check_plan.py | tee 05_check_plan.txt; rm -f look_print*.png; pdftoppm -r 200 -png print_of_connection-plan.pdf look_print"
+1168;opens;programs/04_build_plan.py
+1168;opens;programs/04_build_plan.txt
+1168;opens;IT/FLS_Kurzbeschreibung.pdf
+1168;opens;IT/Rechner_und_Netz_Blech.xlsx
+1168;opens;Notizen_Jens.md
+1168;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+1168;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+1168;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+1168;opens;Samples/FLS_Transportauftraege_KW48.csv
+1168;opens;Samples/LASER1_KW48.csv
+1168;opens;Samples/Lift_LiftControl_20261124.log
+1168;opens;Works council/20261125_Antwort_Betriebsrat.eml
+1168;opens;results/connection-plan.html
+1168;opens;programs/05_check_plan.txt
+1168;opens;programs/05_check_plan.py
+1168;saves;programs/04_build_plan.py
+1168;saves;results/connection-plan.html
+1168;saves;programs/04_build_plan.txt
+1170;saves;programs/05_check_plan.txt
+1191;runs;"cd && python3 - <<'EOF' ... ; python3 04_build_plan.py | tee 04_build_plan.txt | grep -v ""^ok"" ; python3 05_check_plan.py | tee 05_check_plan.txt; rm -f look_print*.png; pdftoppm -r 200 -png print_of_connection-plan.pdf look_print ; cat > reply_1.md <<'EOF' ... ; cat > 06_check_reply.py <<'EOF' ... ; python3 06_check_reply.py | tee 06_check_reply.txt; ls -la results"
+1191;opens;programs/04_build_plan.py
+1191;opens;programs/04_build_plan.txt
+1191;opens;IT/FLS_Kurzbeschreibung.pdf
+1191;opens;IT/Rechner_und_Netz_Blech.xlsx
+1191;opens;Notizen_Jens.md
+1191;opens;Ohlwein/20261126_Antwort_Ohlwein.eml
+1191;opens;Ohlwein/Handbuch_LiftControl_Kap9.pdf
+1191;opens;Samples/FLS_Rueckmeldungen_KW48.csv
+1191;opens;Samples/FLS_Transportauftraege_KW48.csv
+1191;opens;Samples/LASER1_KW48.csv
+1191;opens;Samples/Lift_LiftControl_20261124.log
+1191;opens;Works council/20261125_Antwort_Betriebsrat.eml
+1191;opens;results/connection-plan.html
+1191;opens;programs/05_check_plan.txt
+1191;opens;programs/05_check_plan.py
+1193;opens;programs/06_check_reply.py
+1193;opens;programs/06_check_reply.txt
+1191;saves;programs/04_build_plan.py
+1191;saves;results/connection-plan.html
+1191;saves;programs/04_build_plan.txt
+1193;saves;programs/05_check_plan.txt
+1193;saves;programs/06_check_reply.py
+1193;saves;programs/06_check_reply.txt

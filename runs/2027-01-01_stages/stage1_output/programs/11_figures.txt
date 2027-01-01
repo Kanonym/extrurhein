@@ -1,0 +1,919 @@
+148 figures
+moved          Bookings of one job booked to BAZ1 at the CNC 3 terminal                 2                            bookings    | FLS bookings | Platz = BAZ1 and Terminal = T09 (FA-205432, 10 Nov 15:30 and 21:48)
+n_bookings     Bookings read                                                            1654                         rows        | FLS bookings | all rows
+last_booking   Last booking                                                             Fri 20 Nov 13:51                         | FLS bookings | latest Buchung
+booked_fa      Work orders with a booking                                               242                          work orders | FLS bookings | distinct FA-Nr
+m3_fa          Work orders booked at CNC 1, 2 or 3                                      169                          work orders | FLS bookings | distinct FA-Nr with Platz BAZ1, DZ2 or BAZ3
+m3_fa_noorder  Work orders booked at CNC 1, 2 or 3 without an entry in the work package 101                          work orders | FLS bookings and FLS work packages | FA-Nr not in FLS_Arbeitspakete.csv
+n_log          Minutes in the CNC 3 log                                                 32978                        rows        | CNC 3 machine log | all rows of the seven weekly files
+log_last_raw   Last log line, CNC 3's own clock                                         Fri 20 Nov 15:06                         | CNC 3 machine log | last ZEIT
+log_last       Last log line, corrected to plant time                                   Fri 20 Nov 13:59                         | CNC 3 machine log | last ZEIT minus 67 min
+matched        Program starts on CNC 3 matched one to one with a log-on                 106                          pairs       | CNC 3 machine log and FLS bookings | n-th program start = n-th log-on at terminal T09; part name fits in every pair
+matched_drawing Program starts on CNC 3 with the drawing confirmed by the work package l 22                           pairs       | CNC 3 machine log and FLS work packages | program WK4476_OP20 = drawing WK-4476 (hyphen differs)
+clock0         CNC 3 clock minus booking time before 25 Oct                             1 to 7                       min         | CNC 3 machine log and FLS bookings | 38 pairs
+clock1         CNC 3 clock minus booking time since 25 Oct                              61 to 67                     min         | CNC 3 machine log and FLS bookings | 68 pairs
+clock          CNC 3 clock runs ahead since 25 October                                  67                           min         | CNC 3 machine log | log days run 07:07 to 23:06 instead of 06:00 to 21:59; before 25 October 06:07 to 22:06 (7 min)
+h_part         Shift time Monday 06:00 to Friday 14:00                                  72                           h           | CNC 3 machine log | two shifts, 06:00 to 22:00, as the log is written and as all bookings fall
+out_cnc1       CNC 1: work orders finished this week                                    6                            work orders | FLS bookings | week 47 up to Friday 14:00; finish = earliest of own log-off, next log-on at the machine, first booking at the next station
+avg_cnc1       CNC 1: average of weeks 41 to 46, same stretch                           5.5                          work orders | FLS bookings | Monday 06:00 to Friday 14:00 of each week: 3, 7, 3, 10, 5, 5
+out_cnc2       CNC 2: work orders finished this week                                    5                            work orders | FLS bookings | week 47 up to Friday 14:00; finish = earliest of own log-off, next log-on at the machine, first booking at the next station
+avg_cnc2       CNC 2: average of weeks 41 to 46, same stretch                           4.2                          work orders | FLS bookings | Monday 06:00 to Friday 14:00 of each week: 4, 4, 5, 4, 4, 4
+out_cnc3       CNC 3: work orders finished this week                                    10                           work orders | CNC 3 machine log | week 47 up to Friday 14:00; finish = end of the first program run in the log
+avg_cnc3       CNC 3: average of weeks 41 to 46, same stretch                           12                           work orders | CNC 3 machine log | Monday 06:00 to Friday 14:00 of each week: 13, 11, 11, 12, 14, 11
+rft5_ok        CNC 3, weeks 41 to 45: right first time                                  67                           work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft5_n         CNC 3, weeks 41 to 45: first runs measured                               67                           work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft46_ok       CNC 3, week 46: right first time                                         6                            work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft46_n        CNC 3, week 46: first runs measured                                      13                           work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft47_ok       CNC 3, week 47: right first time                                         3                            work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft47_n        CNC 3, week 47: first runs measured                                      9                            work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft47_back     CNC 3, week 47: first runs that came back                                6                            work orders | CNC 3 machine log and FLS bookings | first run ended in the week, measured, never logged on at CNC 3 again
+rft47_open     CNC 3, week 47: still in the measuring room                              1                            work orders | FLS bookings | measuring log-on today without a log-off: DH-3370 since 13:03
+back_all       Work orders that came back to CNC 3 since 9 November                     13                           work orders | CNC 3 machine log and FLS bookings | second log-on at T09 and a program ending in _NA
+back_runs      Rework runs started on CNC 3                                             16                           runs        | CNC 3 machine log | programs ending in _NA
+na_after_measure Rework runs that started after a measurement of the same work order      16                           runs        | CNC 3 machine log and FLS bookings | measuring log-off between the end of the run before and the start of the rework run, checked for each
+back_twice     Work orders that came back twice                                         3                            work orders | CNC 3 machine log | WK-4625, WK-4486, WK-4638
+back_first     First rework run on CNC 3                                                Tue 10 Nov 06:05                         | CNC 3 machine log | first program ending in _NA
+th_n           Tool heads finished and measured since 9 November                        11                           work orders | CNC 3 machine log and FLS bookings | program WK..., first run ended since 9 November
+th_back        Tool heads since 9 November that came back                               10                           work orders | CNC 3 machine log and FLS bookings | program WK..., first run ended since 9 November
+mh_n           Mandrel holders finished and measured since 9 November                   11                           work orders | CNC 3 machine log and FLS bookings | program DH..., first run ended since 9 November, without the one being measured
+mh_back        Mandrel holders since 9 November that came back                          3                            work orders | CNC 3 machine log and FLS bookings | program DH..., first run ended since 9 November, without the one being measured
+back_cnc1      Work orders logged on twice at CNC 1                                     0                            work orders | FLS bookings | Terminal = T07
+back_cnc2      Work orders logged on twice at CNC 2                                     0                            work orders | FLS bookings | Terminal = T08
+back_noorder   Returned work orders without an order number in the files                10                           work orders | FLS work packages | FA-Nr not in the work package list
+remeasured     Repeat measurements this week                                            9                            log-ons     | FLS bookings | second or later log-on of a work order in the measuring room, week 47
+others_n       Other work orders measured since 9 November                              25                           work orders | FLS bookings | parts not made on CNC 3
+others_twice   Other work orders measured twice since 9 November                        0                            work orders | FLS bookings | parts not made on CNC 3
+run47          CNC 3: share of shift time with a program running, week 47               91.9                         %           | CNC 3 machine log | ST = 2, Monday 06:00 to Friday 14:00
+run5           CNC 3: share of shift time with a program running, weeks 41 to 45        66 to 88                     %           | CNC 3 machine log | lowest and highest week
+rework47       CNC 3: rework programs running, week 47                                  17.7                         h           | CNC 3 machine log | ST = 2 and program ends in _NA, 1062 min
+change47       CNC 3: changeover before the rework runs, week 47                        2.4                          h           | CNC 3 machine log | ready minutes directly before each rework run started in week 47, 144 min
+lost47         CNC 3: time lost to rework, week 47                                      20.1                         h           | CNC 3 machine log | rework plus changeover, 1206 min
+lost47_share   CNC 3: time lost to rework, week 47, share of 72 h                       28                           %           | CNC 3 machine log | 1206 of 4320 min
+lost_all       CNC 3: time lost to rework since 10 November                             37.7                         h           | CNC 3 machine log | all rework runs plus their changeovers, 2262 min
+first_med      CNC 3: usual program time of a first run                                 4.4                          h           | CNC 3 machine log | median of 88 first runs (without the running one, the one already running on 5 October and the one with the recording gap)
+lost47_wo      Work orders that fit into the time lost this week                        4.2                          work orders | CNC 3 machine log | lost time divided by a usual first run plus a usual changeover (266 + 19 min)
+ready47        CNC 3: ready without a program, week 47                                  5.8                          h           | CNC 3 machine log | ST = 1, 348 min in 20 blocks, no reason recorded
+ready5         CNC 3: ready without a program, average of weeks 41 to 45                17.2                         h           | CNC 3 machine log | ST = 1, Monday 06:00 to Friday 14:00
+longest47      CNC 3: longest time without a program, week 47                           41                           min         | CNC 3 machine log | longest ready block
+ready_blocks47 CNC 3: ready blocks without a reason, week 47                            20                           blocks      | CNC 3 machine log | ST = 1
+gap            CNC 3: minutes missing in the log                                        142                          min         | CNC 3 machine log | one gap, Thu 5 Nov 09:12 to 11:34, while DH-3361 was running
+svc            CNC 3: service mode                                                      Thu 29 Oct 10:10 to 12:20                | CNC 3 machine log | ST = 9, 130 min; same in the message list (9000, 9001)
+svc_noflow     CNC 3: minutes with zero cooling flow in the whole log                   130                          min         | CNC 3 machine log | AI_022 = 0, all of them during the service: True
+flow_b4        Spindle cooling flow before the service                                  20.8                         l/min       | CNC 3 machine log | mean of AI_022, 5 October to the start of the service
+flow_aft       Spindle cooling flow in the first five hours after the service           18.0                         l/min       | CNC 3 machine log | mean of the first 300 minutes
+flow_now       Spindle cooling flow today                                               11.2                         l/min       | CNC 3 machine log | mean, 20 November 06:00 to 13:59
+flow_share     Spindle cooling flow today as a share of the old level                   54                           %           | CNC 3 machine log | flow today divided by flow before the service
+head_b4        Highest spindle head temperature before the service                      28.6                         °C          | CNC 3 machine log | maximum of AI_018, 5 October to the service
+head47         Highest spindle head temperature, week 47                                33.3                         °C          | CNC 3 machine log | maximum of AI_018
+lo_n           First runs with the spindle head always below 30 °C                      68                           work orders | CNC 3 machine log | highest AI_018 during the run below 30, measured
+lo_back        First runs below 30 °C that came back                                    0                            work orders | CNC 3 machine log and FLS bookings | highest AI_018 during the run below 30, measured
+hi_n           First runs with the spindle head at 30 °C or more                        21                           work orders | CNC 3 machine log | highest AI_018 during the run 30 or more, measured
+hi_back        First runs at 30 °C or more that came back                               13                           work orders | CNC 3 machine log and FLS bookings | highest AI_018 during the run 30 or more, measured
+late_b4_n      First runs ended in the late shift before 9 November                     30                           work orders | CNC 3 machine log | end 14:00 to 22:00
+late_b4_back   Late shift before 9 November: came back                                  0                            work orders | CNC 3 machine log and FLS bookings | end 14:00 to 22:00
+late_n         First runs ended in the late shift since 9 November                      14                           work orders | CNC 3 machine log | end 14:00 to 22:00, measured
+late_back      Late shift since 9 November: came back                                   11                           work orders | CNC 3 machine log and FLS bookings | end 14:00 to 22:00, measured
+early_n        First runs ended in the early shift since 9 November                     8                            work orders | CNC 3 machine log | end 06:00 to 14:00, measured
+early_back     Early shift since 9 November: came back                                  2                            work orders | CNC 3 machine log and FLS bookings | end 06:00 to 14:00, measured
+load_b4        Spindle load in first runs, weeks 41 to 43                               38.8                         %           | CNC 3 machine log | mean of AI_017 with the spindle turning
+load47         Spindle load in first runs, week 47                                      38.5                         %           | CNC 3 machine log | mean of AI_017 with the spindle turning
+n_m1           Messages of CNC 1                                                        62                           lines       | CNC 1 message list | all lines
+n_m3           Messages of CNC 3                                                        133                          lines       | CNC 3 message list | all lines
+m1_last        Last message of CNC 1                                                    Thu 19 Nov 20:15                         | CNC 1 message list | last line
+m3_last_raw    Last message of CNC 3, its own clock                                     Fri 20 Nov 14:30                         | CNC 3 message list | last line, later than now
+m3_last        Last message of CNC 3, corrected                                         Fri 20 Nov 13:23                         | CNC 3 message list | minus 67 min
+low_all        CNC 3 notes 'spindle cooling flow low'                                   96                           notes       | CNC 3 message list | code 7041 (Durchfluss Spindelkuehlung niedrig), class HINWEIS
+low47          CNC 3 notes 'spindle cooling flow low' this week                         31                           notes       | CNC 3 message list | week 47
+low_first      First note 'spindle cooling flow low'                                    Mon 2 Nov 10:31                          | CNC 3 message list | first 7041, corrected time
+clamp_all      CNC 1 clamping faults since 5 October                                    12                           stops       | CNC 1 message list | code 4417 (Werkstueckspannung nicht bestaetigt, Vorschub gesperrt)
+clamp_allh     CNC 1 clamping faults since 5 October, shift time lost                   8.5                          h           | CNC 1 message list | minutes between 06:00 and 22:00 only
+clamp47        CNC 1 clamping faults this week                                          1                            stops       | CNC 1 message list | week 47
+clamp47h       CNC 1 clamping faults this week, shift time lost                         1.5                          h           | CNC 1 message list | 88.5 min
+clamp_avg      CNC 1 clamping faults, average shift time lost per week, weeks 41 to 46  1.2                          h           | CNC 1 message list | weeks 41 to 46
+clamp5_n       CNC 1 clamping faults since 5 November                                   4                            stops       | CNC 1 message list | start on or after 5 November
+clamp5_h       CNC 1 clamping faults since 5 November, shift time lost                  6.3                          h           | CNC 1 message list | start on or after 5 November
+clamp5_rng     CNC 1 clamping faults since 5 November, length of each                   88 to 103                    min         | CNC 1 message list | start on or after 5 November
+clamp0_n       CNC 1 clamping faults before 5 November                                  8                            stops       | CNC 1 message list | start before 5 November
+clamp0_short   CNC 1 clamping faults before 5 November cleared within three minutes     7                            stops       | CNC 1 message list | start before 5 November
+clamp_night    Clamping fault of 20 October: clock time and shift time                  9.9 and 1.9                  h           | CNC 1 message list | 21:07 to 07:03 next day, the plant was closed from 22:00 to 06:00
+svc1           CNC 1: service mode                                                      Mon 19 Oct 08:34 to 10:41                | CNC 1 message list | 9000, 9001, 128 min
+nojob_cnc1     CNC 1: shift time without a booked job, week 47                          32.1                         h           | FLS bookings | Monday 06:00 to Friday 14:00, from the earliest sign of finish to the next log-on
+nojobavg_cnc1  CNC 1: shift time without a booked job, average of weeks 41 to 46        36.8                         h           | FLS bookings | 51.5, 22.1, 51.4, 23.6, 36.6, 35.3
+nojob_cnc2     CNC 2: shift time without a booked job, week 47                          0.2                          h           | FLS bookings | Monday 06:00 to Friday 14:00, from the earliest sign of finish to the next log-on
+nojobavg_cnc2  CNC 2: shift time without a booked job, average of weeks 41 to 46        0.1                          h           | FLS bookings | 0.0, 0.1, 0.1, 0.2, 0.2, 0.1
+queue_cnc1     CNC 1: work orders waiting now                                           1                            work orders | FLS bookings | previous station logged off, machine not logged on, 20 November 14:00
+queue_cnc2     CNC 2: work orders waiting now                                           3                            work orders | FLS bookings | previous station logged off, machine not logged on, 20 November 14:00
+queue_cnc3     CNC 3: work orders waiting now                                           3                            work orders | FLS bookings | previous station logged off, machine not logged on, 20 November 14:00
+queue3_hist    CNC 3: waiting on Fridays at 14:00, weeks 41 to 47                       0, 0, 1, 0, 1, 3, 3          work orders | FLS bookings | same rule at each Friday 14:00
+gap1_h         CNC 1: gap at the start of the week, hours inside week 47                28.1                         h           | FLS bookings | Monday 16 November 06:00 to Tuesday 18:06; no work order for CNC 1 was ready in front of it
+gap1_ready     CNC 1: work orders ready during that gap before Tuesday 17:52            0                            work orders | FLS bookings | previous station logged off, CNC 1 not logged on
+now3           On CNC 3 now                                                             WK-4639 (FA-205492), since 10:58             | CNC 3 machine log | last program in the log
+now3_end       On CNC 3 now: expected end                                               16:10                                    | CNC 3 machine log | start plus the median program time of 37 tool heads, 313 min, rounded to 10 min; estimate
+now1           On CNC 1 now                                                             AZ-2128 (FA-204912), since 08:30             | FLS bookings | last log-on, no log-off
+now2           On CNC 2 now                                                             SN-2139 (FA-204851), since 07:12             | FLS bookings | last log-on, no log-off
+miss_off       Jobs at the three machines without a log-off                             8                            jobs        | FLS bookings | CNC 1: FA-204553, FA-204794; CNC 2: FA-205400; CNC 3: FA-205303, FA-205385, FA-205392, FA-205414, FA-205432
+late_off_n     Log-offs on CNC 3 that can be compared with the program end              101                          log-offs    | FLS bookings and CNC 3 machine log | every run with a log-off
+late_off       Log-offs on CNC 3 more than 30 minutes late                              34                           log-offs    | FLS bookings and CNC 3 machine log | log-off minus program end
+late_off_eve   Late log-offs on CNC 3 booked between 21:30 and 22:00                    32                           log-offs    | FLS bookings and CNC 3 machine log | log-off minus program end
+hold           Parts of the three machines logged on in the measuring room and never lo 4                            work orders | FLS bookings | FA-205358 Mandrel holder (Dornhalter)  since Wed 28 Oct 20:46; FA-205401 Screw (Schnecke)  since Tue 10 Nov 18:52; FA-204803 Barrel (Zylinder) ZY-2123 since Tue 17 Nov 10:08; FA-205496 Head flange (Kopfflansch)  since Thu 19 Nov 18:28
+open113        Order 26-113: parts for CNC 3 without any booking                        3                            work orders | FLS bookings and FLS work packages | FA-204853 WK-4492, FA-204856 DH-3372, FA-204860 DH-3373
+weekend        Bookings or log lines on a Saturday or Sunday                            0                            rows        | FLS bookings and CNC 3 machine log | all seven weeks
+rework47_share CNC 3: rework programs as a share of shift time, week 47                 24.6                         %           | CNC 3 machine log | 1062 of 4320 min
+lost46         CNC 3: time lost to rework, whole of week 46                             17.6                         h           | CNC 3 machine log | rework plus changeover, Monday to Friday 22:00
+unc_ev         Stops and standstills this week without a reason code                    20                           of 21 events | CNC 3 machine log and CNC 1 message list | CNC 3 ready blocks against all events of CNC 1 and CNC 3
+unc_min        Standstills this week without a reason code, minutes                     348                          of 436 min  | CNC 3 machine log and CNC 1 message list | CNC 3 ready blocks against all events of CNC 1 and CNC 3
+unc_min_share  Standstills this week without a reason code, share of minutes            80                           %           | CNC 3 machine log and CNC 1 message list | CNC 3 ready blocks against all events of CNC 1 and CNC 3
+backs_since    CNC 3: first runs measured since 9 November                              22                           work orders | CNC 3 machine log and FLS bookings | weeks 46 and 47
+mv_cnc_1_work_orders_finished Mover, CNC 1: work orders finished                                       5.6 | 5 | 6                  weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_2_work_orders_finished Mover, CNC 2: work orders finished                                       4.2 | 4 | 5                  weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_3_work_orders_finished Mover, CNC 3: work orders finished                                       12.2 | 11 | 10               weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_3_right_first_time Mover, CNC 3: right first time                                           100 % (67 of 67) | 46 % (6 of 13) | 33 % (3 of 9) weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_3_rework_programs_hours Mover, CNC 3: rework programs, hours                                     0.0 | 11.6 | 17.7            weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_3_ready_without_a_program_hours Mover, CNC 3: ready without a program, hours                             17.2 | 5.3 | 5.8             weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_3_spindle_cooling_flow_l_min Mover, CNC 3: spindle cooling flow, l/min                                19.4 | 12.2 | 11.2           weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_3_highest_spindle_head_temperature_c Mover, CNC 3: highest spindle head temperature, °C                       28.9 | 31.9 | 33.3           weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_1_clamping_fault_hours Mover, CNC 1: clamping fault, hours                                      0.8 | 3.3 | 1.5              weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+mv_cnc_1_without_a_booked_job_hours Mover, CNC 1: without a booked job, hours                                37.0 | 35.3 | 32.1           weeks 41-45 | 46 | 47 | as the metric above | Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes
+svc3_min       CNC 3 service, 29 October                                                130                          min         | CNC 3 machine log | ST = 9
+svc1_min       CNC 1 service, 19 October                                                128                          min         | CNC 1 message list | 9000 to 9001
+clamp_allmin   CNC 1 clamping faults since 5 October, shift time                        508                          min         | CNC 1 message list | 06:00 to 22:00 only
+import113      Import of order 26-113 on 3 November                                     failed 02:00, loaded by hand 07:42             | FLS import log | FEHLER in line 14 of 26113.ORD, then 15 work orders created; 15 of them are in the work package list
+shifts         Shifts in week 47 so far                                                 9 of 10                                  | CNC 3 machine log | two shifts a day, Monday early shift to Friday early shift
+clock_old      CNC 3 clock ran ahead before 25 October                                  7                            min         | CNC 3 machine log | log days ran 06:07 to 22:06 instead of 06:00 to 21:59
+wk4488_end     WK-4488: rework ended today                                              10:36                                    | CNC 3 machine log | end of the program WK4488_NA; last booking in the measuring room Fri 20 Nov 07:53, before the rework
+dh3370_since   DH-3370: being measured since                                            13:03                                    | FLS bookings | log-on without a log-off today
+cover_m1       Message list of CNC 1 covers                                             Mon 5 Oct 14:26 to Thu 19 Nov 20:15             | CNC 1 message list | first and last line
+cover_m3       Message list of CNC 3 covers, its own clock                              Tue 6 Oct 09:07 to Fri 20 Nov 14:30             | CNC 3 message list | first and last line
+gap_when       CNC 3: gap in the log                                                    Thu 5 Nov 09:12 to 11:34                 | CNC 3 machine log | corrected time
+fa204570       Bookings of FA-204570 (GR-2128, order 26-107)                            0                            bookings    | FLS bookings | FA-Nr = FA-204570; every other part of order 26-107 has bookings or was finished by 5 October: True
+off2           FA-205454: log-offs at CNC 3                                             2                            log-offs    | FLS bookings | 13 Nov 21:56 for the first run, 16 Nov 07:35 for the rework
+
+{
+"output": [
+{
+"machine": "CNC 1",
+"part": "all",
+"to14": [
+3,
+7,
+3,
+10,
+5,
+5,
+6
+],
+"full": [
+3,
+9,
+3,
+10,
+6,
+7,
+6
+]
+},
+{
+"machine": "CNC 1",
+"part": "Haul-off frame (Abzugsrahmen)",
+"to14": [
+1,
+1,
+1,
+1,
+1,
+1,
+0
+],
+"full": [
+1,
+2,
+1,
+1,
+1,
+2,
+0
+]
+},
+{
+"machine": "CNC 1",
+"part": "Base frame (Grundrahmen)",
+"to14": [
+1,
+2,
+1,
+3,
+2,
+1,
+2
+],
+"full": [
+1,
+3,
+1,
+3,
+3,
+1,
+2
+]
+},
+{
+"machine": "CNC 1",
+"part": "Head flange (Kopfflansch)",
+"to14": [
+1,
+4,
+1,
+6,
+2,
+3,
+4
+],
+"full": [
+1,
+4,
+1,
+6,
+2,
+4,
+4
+]
+},
+{
+"machine": "CNC 2",
+"part": "all",
+"to14": [
+4,
+4,
+5,
+4,
+4,
+4,
+5
+],
+"full": [
+4,
+5,
+5,
+4,
+5,
+4,
+5
+]
+},
+{
+"machine": "CNC 2",
+"part": "Screw (Schnecke)",
+"to14": [
+2,
+1,
+3,
+3,
+2,
+3,
+1
+],
+"full": [
+2,
+2,
+3,
+3,
+3,
+3,
+1
+]
+},
+{
+"machine": "CNC 2",
+"part": "Barrel (Zylinder)",
+"to14": [
+2,
+3,
+2,
+1,
+2,
+1,
+4
+],
+"full": [
+2,
+3,
+2,
+1,
+2,
+1,
+4
+]
+},
+{
+"machine": "CNC 3",
+"part": "all",
+"to14": [
+13,
+11,
+11,
+12,
+14,
+11,
+10
+],
+"full": [
+14,
+12,
+12,
+13,
+16,
+13,
+10
+]
+},
+{
+"machine": "CNC 3",
+"part": "Mandrel holder (Dornhalter)",
+"to14": [
+4,
+9,
+7,
+7,
+10,
+6,
+5
+],
+"full": [
+5,
+9,
+8,
+7,
+11,
+7,
+5
+]
+},
+{
+"machine": "CNC 3",
+"part": "Tool head (Werkzeugkopf)",
+"to14": [
+9,
+2,
+4,
+5,
+4,
+5,
+5
+],
+"full": [
+9,
+3,
+4,
+6,
+5,
+6,
+5
+]
+}
+],
+"rft": [
+{
+"week": 41,
+"first": 14,
+"open": 0,
+"back": 0,
+"ok": 14
+},
+{
+"week": 42,
+"first": 12,
+"open": 0,
+"back": 0,
+"ok": 12
+},
+{
+"week": 43,
+"first": 12,
+"open": 0,
+"back": 0,
+"ok": 12
+},
+{
+"week": 44,
+"first": 13,
+"open": 0,
+"back": 0,
+"ok": 13
+},
+{
+"week": 45,
+"first": 16,
+"open": 0,
+"back": 0,
+"ok": 16
+},
+{
+"week": 46,
+"first": 13,
+"open": 0,
+"back": 7,
+"ok": 6
+},
+{
+"week": 47,
+"first": 10,
+"open": 1,
+"back": 6,
+"ok": 3
+}
+],
+"states": [
+{
+"week": 41,
+"first": 3820,
+"rework": 0,
+"ready": 500,
+"service": 0,
+"missing": 0,
+"blocks": 13,
+"longest": 243,
+"share": 88.4
+},
+{
+"week": 42,
+"first": 2955,
+"rework": 0,
+"ready": 1365,
+"service": 0,
+"missing": 0,
+"blocks": 13,
+"longest": 315,
+"share": 68.4
+},
+{
+"week": 43,
+"first": 2869,
+"rework": 0,
+"ready": 1451,
+"service": 0,
+"missing": 0,
+"blocks": 12,
+"longest": 953,
+"share": 66.4
+},
+{
+"week": 44,
+"first": 3073,
+"rework": 0,
+"ready": 1117,
+"service": 130,
+"missing": 0,
+"blocks": 14,
+"longest": 381,
+"share": 71.1
+},
+{
+"week": 45,
+"first": 3436,
+"rework": 0,
+"ready": 742,
+"service": 0,
+"missing": 142,
+"blocks": 14,
+"longest": 164,
+"share": 82.2
+},
+{
+"week": 46,
+"first": 3304,
+"rework": 698,
+"ready": 318,
+"service": 0,
+"missing": 0,
+"blocks": 18,
+"longest": 27,
+"share": 92.6
+},
+{
+"week": 47,
+"first": 2910,
+"rework": 1062,
+"ready": 348,
+"service": 0,
+"missing": 0,
+"blocks": 20,
+"longest": 41,
+"share": 91.9
+}
+],
+"returned": [
+{
+"part": "WK-4623",
+"bez": "Tool head",
+"fa": "FA-205426",
+"order": "none in the files",
+"ended": "Mon 9 Nov 11:23",
+"head": 30.7,
+"flow": 12.7,
+"returns": 1,
+"rework_min": 112,
+"last": "measured again, has not come back"
+},
+{
+"part": "DH-3367",
+"bez": "Mandrel holder",
+"fa": "FA-204769",
+"order": "26-111",
+"ended": "Mon 9 Nov 21:42",
+"head": 30.4,
+"flow": 12.4,
+"returns": 1,
+"rework_min": 97,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4625",
+"bez": "Tool head",
+"fa": "FA-205432",
+"order": "none in the files",
+"ended": "Tue 10 Nov 20:38",
+"head": 31.2,
+"flow": 12.5,
+"returns": 2,
+"rework_min": 267,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4486",
+"bez": "Tool head",
+"fa": "FA-204762",
+"order": "26-111",
+"ended": "Thu 12 Nov 10:47",
+"head": 31.0,
+"flow": 11.9,
+"returns": 2,
+"rework_min": 301,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4627",
+"bez": "Tool head",
+"fa": "FA-205447",
+"order": "none in the files",
+"ended": "Thu 12 Nov 17:17",
+"head": 31.9,
+"flow": 11.8,
+"returns": 1,
+"rework_min": 87,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4630",
+"bez": "Tool head",
+"fa": "FA-205454",
+"order": "none in the files",
+"ended": "Fri 13 Nov 14:36",
+"head": 31.4,
+"flow": 11.7,
+"returns": 1,
+"rework_min": 121,
+"last": "measured again, has not come back"
+},
+{
+"part": "DH-3514",
+"bez": "Mandrel holder",
+"fa": "FA-205457",
+"order": "none in the files",
+"ended": "Fri 13 Nov 21:03",
+"head": 30.6,
+"flow": 11.6,
+"returns": 1,
+"rework_min": 112,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4631",
+"bez": "Tool head",
+"fa": "FA-205463",
+"order": "none in the files",
+"ended": "Mon 16 Nov 16:38",
+"head": 32.4,
+"flow": 11.5,
+"returns": 1,
+"rework_min": 141,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4634",
+"bez": "Tool head",
+"fa": "FA-205470",
+"order": "none in the files",
+"ended": "Tue 17 Nov 15:07",
+"head": 32.4,
+"flow": 11.3,
+"returns": 1,
+"rework_min": 111,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4635",
+"bez": "Tool head",
+"fa": "FA-205475",
+"order": "none in the files",
+"ended": "Tue 17 Nov 17:51",
+"head": 31.9,
+"flow": 11.3,
+"returns": 1,
+"rework_min": 127,
+"last": "measured again, has not come back"
+},
+{
+"part": "DH-3519",
+"bez": "Mandrel holder",
+"fa": "FA-205482",
+"order": "none in the files",
+"ended": "Wed 18 Nov 14:03",
+"head": 31.7,
+"flow": 10.7,
+"returns": 1,
+"rework_min": 95,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4638",
+"bez": "Tool head",
+"fa": "FA-205489",
+"order": "none in the files",
+"ended": "Wed 18 Nov 19:32",
+"head": 33.3,
+"flow": 10.6,
+"returns": 2,
+"rework_min": 286,
+"last": "measured again, has not come back"
+},
+{
+"part": "WK-4488",
+"bez": "Tool head",
+"fa": "FA-204808",
+"order": "26-112",
+"ended": "Thu 19 Nov 18:03",
+"head": 32.6,
+"flow": 11.2,
+"returns": 1,
+"rework_min": 109,
+"last": "rework ended Fri 20 Nov 10:36, not measured since"
+}
+],
+"clamp": [
+{
+"start": "Mon 5 Oct 14:26",
+"end": "Mon 5 Oct 14:28",
+"clock": 1.8,
+"shift": 1.8,
+"week": 41,
+"job": "FA-204553  Haul-off frame (Abzugsrahmen)"
+},
+{
+"start": "Fri 9 Oct 08:17",
+"end": "Fri 9 Oct 08:19",
+"clock": 2.2,
+"shift": 2.2,
+"week": 41,
+"job": "FA-204617 GR-2131 Base frame (Grundrahmen)"
+},
+{
+"start": "Mon 12 Oct 10:41",
+"end": "Mon 12 Oct 10:42",
+"clock": 1.6,
+"shift": 1.6,
+"week": 42,
+"job": "FA-204664 GR-2142 Base frame (Grundrahmen)"
+},
+{
+"start": "Fri 16 Oct 11:34",
+"end": "Fri 16 Oct 11:37",
+"clock": 2.7,
+"shift": 2.7,
+"week": 42,
+"job": "FA-204660 GR-2138 Base frame (Grundrahmen)"
+},
+{
+"start": "Tue 20 Oct 21:07",
+"end": "Wed 21 Oct 07:03",
+"clock": 596.5,
+"shift": 116.5,
+"week": 43,
+"job": "FA-204688 AZ-2116 Haul-off frame (Abzugsrahmen)"
+},
+{
+"start": "Fri 23 Oct 09:13",
+"end": "Fri 23 Oct 09:15",
+"clock": 2.1,
+"shift": 2.1,
+"week": 43,
+"job": "FA-204705 GR-2146 Base frame (Grundrahmen)"
+},
+{
+"start": "Tue 27 Oct 08:22",
+"end": "Tue 27 Oct 08:23",
+"clock": 1.4,
+"shift": 1.4,
+"week": 44,
+"job": "FA-205350  Head flange (Kopfflansch)"
+},
+{
+"start": "Fri 30 Oct 08:05",
+"end": "Fri 30 Oct 08:07",
+"clock": 1.9,
+"shift": 1.9,
+"week": 44,
+"job": "FA-204753 GR-2154 Base frame (Grundrahmen)"
+},
+{
+"start": "Thu 5 Nov 14:24",
+"end": "Thu 5 Nov 15:56",
+"clock": 91.8,
+"shift": 91.8,
+"week": 45,
+"job": "FA-204779 AZ-2120 Haul-off frame (Abzugsrahmen)"
+},
+{
+"start": "Tue 10 Nov 14:31",
+"end": "Tue 10 Nov 16:06",
+"clock": 95.3,
+"shift": 95.3,
+"week": 46,
+"job": "FA-204823 AZ-2122 Haul-off frame (Abzugsrahmen)"
+},
+{
+"start": "Fri 13 Nov 09:44",
+"end": "Fri 13 Nov 11:27",
+"clock": 102.7,
+"shift": 102.7,
+"week": 46,
+"job": "FA-205467  Head flange (Kopfflansch)"
+},
+{
+"start": "Thu 19 Nov 08:12",
+"end": "Thu 19 Nov 09:41",
+"clock": 88.5,
+"shift": 88.5,
+"week": 47,
+"job": "FA-204882 KF-2167 Head flange (Kopfflansch)"
+}
+],
+"nojob": [
+{
+"machine": "CNC 1",
+"hours": [
+51.5,
+22.1,
+51.4,
+23.6,
+36.6,
+35.3,
+32.1
+],
+"gaps": [
+{
+"start": "Fri 13 Nov 20:37",
+"end": "Tue 17 Nov 18:06",
+"hours": 29.5
+},
+{
+"start": "Wed 18 Nov 10:55",
+"end": "Wed 18 Nov 14:31",
+"hours": 3.6
+}
+]
+},
+{
+"machine": "CNC 2",
+"hours": [
+0.0,
+0.1,
+0.1,
+0.2,
+0.2,
+0.1,
+0.2
+],
+"gaps": []
+}
+],
+"queue": {
+"CNC 1": [
+{
+"fa": "FA-204932",
+"part": "GR-2170",
+"bez": "Base frame (Grundrahmen)",
+"order": "26-115",
+"since": "Fri 20 Nov 12:56"
+}
+],
+"CNC 2": [
+{
+"fa": "FA-204893",
+"part": "ZY-2125",
+"bez": "Barrel (Zylinder)",
+"order": "26-114",
+"since": "Fri 13 Nov 08:15"
+},
+{
+"fa": "FA-205498",
+"part": "no drawing in the files",
+"bez": "Barrel (Zylinder)",
+"order": "none in the files",
+"since": "Wed 18 Nov 19:02"
+},
+{
+"fa": "FA-205502",
+"part": "no drawing in the files",
+"bez": "Barrel (Zylinder)",
+"order": "none in the files",
+"since": "Wed 18 Nov 20:59"
+}
+],
+"CNC 3": [
+{
+"fa": "FA-205504",
+"part": "no drawing in the files",
+"bez": "Mandrel holder (Dornhalter)",
+"order": "none in the files",
+"since": "Thu 19 Nov 10:27"
+},
+{
+"fa": "FA-205507",
+"part": "no drawing in the files",
+"bez": "Mandrel holder (Dornhalter)",
+"order": "none in the files",
+"since": "Thu 19 Nov 14:07"
+},
+{
+"fa": "FA-205511",
+"part": "no drawing in the files",
+"bez": "Tool head (Werkzeugkopf)",
+"order": "none in the files",
+"since": "Fri 20 Nov 13:45"
+}
+]
+},
+"progress": [
+{
+"order": "26-107",
+"CNC 1": "4 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "3 of 3"
+},
+{
+"order": "26-108",
+"CNC 1": "5 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "3 of 3"
+},
+{
+"order": "26-109",
+"CNC 1": "5 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "3 of 3"
+},
+{
+"order": "26-110",
+"CNC 1": "5 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "3 of 3"
+},
+{
+"order": "26-111",
+"CNC 1": "5 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "3 of 3"
+},
+{
+"order": "26-112",
+"CNC 1": "5 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "3 of 3"
+},
+{
+"order": "26-113",
+"CNC 1": "5 of 5",
+"CNC 2": "2 of 2",
+"CNC 3": "0 of 3"
+},
+{
+"order": "26-114",
+"CNC 1": "3 of 5",
+"CNC 2": "0 of 2",
+"CNC 3": "0 of 3"
+},
+{
+"order": "26-115",
+"CNC 1": "0 of 5",
+"CNC 2": "0 of 2",
+"CNC 3": "0 of 3"
+},
+{
+"order": "26-116",
+"CNC 1": "0 of 5",
+"CNC 2": "0 of 2",
+"CNC 3": "0 of 3"
+}
+]
+}
+checks passed: returns, first runs, hours per week and clamping stops all add up

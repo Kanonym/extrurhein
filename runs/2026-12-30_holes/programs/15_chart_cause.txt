@@ -1,0 +1,2 @@
+days: 35 first 21.0990625 last 11.184375 | holes before 47 since, inside 38 since, outside 19
+written: chart_cause.png

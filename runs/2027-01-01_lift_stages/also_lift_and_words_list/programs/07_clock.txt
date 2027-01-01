@@ -1,0 +1,42 @@
+orders before the swap: 1177 | after: 140 | together: 1317
+over night (planned start on another day): before 6 | after 2
+
+lead by kind (seconds)
+  from ST01  old n=189  14:28..14:30 median 14:29 | new n=22 5:23..18:40 median 18:39 | median shift 4:10
+  from ST02  old n=196  0:43..1:14 median 1:01 | new n=24 4:55..5:21 median 5:07 | median shift 4:06
+  from ST03  old n=199  0:43..1:14 median 0:57 | new n=23 4:55..5:22 median 5:11 | median shift 4:14
+  to ST01    old n=190  0:56..16:59 median 16:58 | new n=22 7:52..21:09 median 21:08 | median shift 4:10
+  to ST02    old n=197  0:58..3:43 median 3:29 | new n=24 7:25..7:51 median 7:36 | median shift 4:06
+  to ST03    old n=200  0:46..3:43 median 3:26 | new n=23 7:22..7:51 median 7:40 | median shift 4:14
+
+leads before the swap that are not in the main group:
+    47011 to ST03 2026-11-16 06:03:14 start 2026-11-16 06:04:00 0:46
+    47014 to ST02 2026-11-16 06:03:32 start 2026-11-16 06:04:30 0:58
+    47015 to ST01 2026-11-16 06:04:04 start 2026-11-16 06:05:00 0:56
+leads after the swap that are not in the main group:
+    49360 from ST01 2026-11-23 17:01:37 start 2026-11-23 17:07:00 5:23
+    49363 to ST01 2026-11-23 17:01:38 start 2026-11-23 17:09:30 7:52
+    night: 49470 from ST01 2026-11-23 21:45:50 start 2026-11-24 06:04:30 8:18:40
+    night: 49471 to ST01 2026-11-23 21:45:51 start 2026-11-24 06:07:00 8:21:09
+
+for which shift do the orders after the swap fit the old range of their kind? (not over night)
+   best: 137 of 138 with a shift of ['4:10']
+   with no shift: 1 of 138
+   does not fit with 4:10: 49360 from ST01 5:23 old range 14:28 14:30
+
+main group only, ST01 pick-ups:
+   old 189 868.0 869.021164021164 870.0 | new 21 1118.0 1118.8095238095239 1120.0 | mean shift 249.79 s
+   from ST02 old 196 43.0 59.7 74.0 | new 24 295.0 306.6 321.0 | mean shift 247.0 s
+   from ST03 old 199 43.0 58.1 74.0 | new 23 295.0 309.3 322.0 | mean shift 251.2 s
+   both together old 395 43.0 74.0 | new 47 295.0 322.0 | shift of the low end 252.0 high end 248.0
+
+last order before the swap: 49355 2026-11-23 15:37:58 3:32 | first after: 49356 2026-11-23 17:01:32 4:58
+
+first and last line of each log:
+    LiftControl_20261116.log 06:03:14 AUFTRAG_EIN | 21:59:01 GRUNDSTELLUNG | lines 1513
+    LiftControl_20261117.log 06:11:55 PLATZ_BELEGT | 21:52:15 GRUNDSTELLUNG | lines 1520
+    LiftControl_20261118.log 06:01:00 AUFTRAG_EIN | 21:59:59 FERTIG | lines 1463
+    LiftControl_20261119.log 06:00:15 PLATZ_FREI | 21:59:55 GRUNDSTELLUNG | lines 1545
+    LiftControl_20261120.log 06:01:01 AUFTRAG_EIN | 21:59:33 AUFTRAG_EIN | lines 1519
+    LiftControl_20261123.log 06:01:35 PLATZ_BELEGT | 21:45:51 AUFTRAG_EIN | lines 1344
+    LiftControl_20261124.log 05:59:36 PLATZ_BELEGT | 13:25:30 FAHRT_START | lines 619

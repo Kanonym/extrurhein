@@ -1,0 +1,37 @@
+All bookings on BAZ1 or at T09/T07, 9 to 11 Nov (MES time):
+   09.11.2026 11:40 FA-205426 Werkzeugkopf Platz BAZ3 AB T09
+   09.11.2026 11:46 FA-204765 Dornhalter Platz BAZ3 AN T09
+   09.11.2026 16:30 FA-204765 Dornhalter Platz BAZ3 AB T09
+   09.11.2026 16:34 FA-204769 Dornhalter Platz BAZ3 AN T09
+   09.11.2026 16:57 FA-204838 Kopfflansch Platz BAZ1 AN T07
+   10.11.2026 06:05 FA-204769 Dornhalter Platz BAZ3 AB T09
+   10.11.2026 06:10 FA-205426 Werkzeugkopf Platz BAZ3 AN T09
+   10.11.2026 06:44 FA-204838 Kopfflansch Platz BAZ1 AB T07
+   10.11.2026 06:47 FA-205434 Kopfflansch Platz BAZ1 AN T07
+   10.11.2026 08:13 FA-205426 Werkzeugkopf Platz BAZ3 AB T09
+   10.11.2026 08:14 FA-205428 Dornhalter Platz BAZ3 AN T09
+   10.11.2026 12:22 FA-205434 Kopfflansch Platz BAZ1 AB T07
+   10.11.2026 12:24 FA-204823 Abzugsrahmen Platz BAZ1 AN T07
+   10.11.2026 13:41 FA-205428 Dornhalter Platz BAZ3 AB T09
+   10.11.2026 13:44 FA-204769 Dornhalter Platz BAZ3 AN T09
+   10.11.2026 15:30 FA-205432 Werkzeugkopf Platz BAZ1 AN T09
+   10.11.2026 19:28 FA-204823 Abzugsrahmen Platz BAZ1 AB T07
+   10.11.2026 20:57 FA-205439 Dornhalter Platz BAZ3 AN T09
+   10.11.2026 21:48 FA-205432 Werkzeugkopf Platz BAZ1 AB T09
+   10.11.2026 21:49 FA-204769 Dornhalter Platz BAZ3 AB T09
+   11.11.2026 07:43 FA-204841 Grundrahmen Platz BAZ1 AN T07
+   11.11.2026 08:53 FA-205439 Dornhalter Platz BAZ3 AB T09
+   11.11.2026 08:57 FA-205441 Dornhalter Platz BAZ3 AN T09
+   11.11.2026 13:49 FA-205441 Dornhalter Platz BAZ3 AB T09
+   11.11.2026 13:55 FA-205432 Werkzeugkopf Platz BAZ3 AN T09
+   11.11.2026 14:39 FA-204841 Grundrahmen Platz BAZ1 AB T07
+   11.11.2026 14:40 FA-204834 Kopfflansch Platz BAZ1 AN T07
+   11.11.2026 16:25 FA-205432 Werkzeugkopf Platz BAZ3 AB T09
+   11.11.2026 16:27 FA-205443 Dornhalter Platz BAZ3 AN T09
+   11.11.2026 20:04 FA-204834 Kopfflansch Platz BAZ1 AB T07
+   11.11.2026 21:02 FA-205443 Dornhalter Platz BAZ3 AB T09
+   11.11.2026 21:07 FA-204762 Werkzeugkopf Platz BAZ3 AN T09
+WK4625_OP20 in the BAZ3 log: 2026-11-10 16:37:00 -> 2026-11-10 21:44:00 = plant time 2026-11-10 15:30:00 -> 2026-11-10 20:37:00 minutes 308
+What else ran on BAZ3 between 15:30 and 21:48 plant time on 10 Nov: ['', 'DH3510_OP20', 'WK4625_OP20']
+BAZ1 fault 4417 on 10 Nov: 14:31:02 to 16:06:20 (feed locked)
+Part names ever booked on BAZ1: ['Abzugsrahmen', 'Grundrahmen', 'Kopfflansch', 'Werkzeugkopf'] | Werkzeugkopf on BAZ1: [('10.11.2026 15:30', 'FA-205432', 'T09'), ('10.11.2026 21:48', 'FA-205432', 'T09')]

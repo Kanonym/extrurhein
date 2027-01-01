@@ -1,0 +1,1336 @@
+==============================================================================================================
+Factory management/Ausbeute_Mechanik_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 12:40:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Wochen A1:G22 state= visible hidden rows [] hidden cols [] merged []
+  1 | Woche | Maschine | Erste Prüfung | auf Anhieb gut | nicht gut | Erstausbeute | Bemerkung
+  2 | KW 41 | BAZ1 | 3 | 3 |  | 100 % | 
+  3 | KW 41 | DZ2 | 4 | 4 |  | 100 % | 
+  4 | KW 41 | BAZ3 | 14 | 14 |  | 100 % | 
+  5 | KW 42 | BAZ1 | 9 | 8 | 1 | 89 % | 
+  6 | KW 42 | DZ2 | 5 | 5 |  | 100 % | 
+  7 | KW 42 | BAZ3 | 12 | 12 |  | 100 % | 
+  8 | KW 43 | BAZ1 | 3 | 2 | 1 | 67 % | 
+  9 | KW 43 | DZ2 | 5 | 4 | 1 | 80 % | 
+ 10 | KW 43 | BAZ3 | 12 | 12 |  | 100 % | 
+ 11 | KW 44 | BAZ1 | 10 | 10 |  | 100 % | 
+ 12 | KW 44 | DZ2 | 4 | 4 |  | 100 % | 
+ 13 | KW 44 | BAZ3 | 13 | 13 |  | 100 % | 
+ 14 | KW 45 | BAZ1 | 6 | 4 | 2 | 67 % | 
+ 15 | KW 45 | DZ2 | 5 | 5 |  | 100 % | 
+ 16 | KW 45 | BAZ3 | 16 | 16 |  | 100 % | 
+ 17 | KW 46 | BAZ1 | 7 | 6 | 1 | 86 % | 
+ 18 | KW 46 | DZ2 | 4 | 4 |  | 100 % | 
+ 19 | KW 46 | BAZ3 | 13 | 7 | 6 | 54 % | 
+ 20 | KW 47 | BAZ1 | 6 | 6 |  | 100 % | bis Freitag 14 Uhr
+ 21 | KW 47 | DZ2 | 5 | 5 |  | 100 % | bis Freitag 14 Uhr
+ 22 | KW 47 | BAZ3 | 10 | 3 | 7 | 30 % | bis Freitag 14 Uhr
+----------------------------------------------------------------------------------------------------
+SHEET Nacharbeit und Sperre BAZ3 A1:H14 state= visible hidden rows [] hidden cols [] merged []
+  1 | Nicht gut am | FA-Nr | Zeichnung | Teil | Auftrag | Grund | Nacharbeiten | Stand 20.11., 14 Uhr
+  2 | 09.11.2026 | FA-205426 | WK-4623 | Werkzeugkopf | E-3436 | Bohrungslage | 1 | i.O. nach Nacharbeit am 10.11.2026
+  3 | 10.11.2026 | FA-204769 | DH-3367 | Dornhalter | 26-111 | Bohrungslage | 1 | i.O. nach Nacharbeit am 10.11.2026
+  4 | 11.11.2026 | FA-205432 | WK-4625 | Werkzeugkopf | E-3438 | Bohrungslage | 2 | gesperrt, zweimal nachgearbeitet
+  5 | 12.11.2026 | FA-204762 | WK-4486 | Werkzeugkopf | 26-111 | Bohrungslage | 2 | gesperrt, zweimal nachgearbeitet
+  6 | 13.11.2026 | FA-205447 | WK-4627 | Werkzeugkopf | E-3443 | Bohrungslage | 1 | i.O. nach Nacharbeit am 13.11.2026
+  7 | 13.11.2026 | FA-205454 | WK-4630 | Werkzeugkopf | E-3445 | Bohrungslage | 1 | i.O. nach Nacharbeit am 16.11.2026
+  8 | 16.11.2026 | FA-205457 | DH-3514 | Dornhalter | E-3446 | Bohrungslage | 1 | i.O. nach Nacharbeit am 17.11.2026
+  9 | 17.11.2026 | FA-205463 | WK-4631 | Werkzeugkopf | E-3448 | Bohrungslage | 1 | i.O. nach Nacharbeit am 17.11.2026
+ 10 | 17.11.2026 | FA-205470 | WK-4634 | Werkzeugkopf | E-3451 | Bohrungslage | 1 | i.O. nach Nacharbeit am 18.11.2026
+ 11 | 18.11.2026 | FA-205475 | WK-4635 | Werkzeugkopf | E-3452 | Bohrungslage | 1 | i.O. nach Nacharbeit am 18.11.2026
+ 12 | 18.11.2026 | FA-205482 | DH-3519 | Dornhalter | E-3455 | Bohrungslage | 1 | i.O. nach Nacharbeit am 19.11.2026
+ 13 | 19.11.2026 | FA-205489 | WK-4638 | Werkzeugkopf | E-3457 | Bohrungslage | 2 | gesperrt, zweimal nachgearbeitet
+ 14 | 20.11.2026 | FA-204808 | WK-4488 | Werkzeugkopf | 26-112 | Bohrungslage | 1 | nachgearbeitet, Messung heute Nachmittag
+----------------------------------------------------------------------------------------------------
+SHEET Regeln A1:B4 state= visible hidden rows [] hidden cols [] merged []
+  1 | Punkt | Wert
+  2 | Erstausbeute | Teile, die bei der ersten Prüfung gut sind, geteilt durch alle zum ersten Mal geprüften Teile
+  3 | Woche | BAZ3: Tag der Messung im Messraum, das Teil liegt vorher mindestens vier Stunden. BAZ1 und DZ2: Prüfung am Platz
+  4 | Ziel | 97 %
+==============================================================================================================
+Factory management/Feinplan_KW47.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 11:30:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET KW 47 A1:F15 state= visible hidden rows [] hidden cols [] merged []
+  1 | Platz | Mo 16.11. | Di 17.11. | Mi 18.11. | Do 19.11. | Fr 20.11.
+  2 | WE | FA-204890 (26-114)
+FA-205470 (E-3451) | FA-205475 (E-3452)
+FA-205476 (E-3453)
+FA-205480 (E-3454)
+FA-205482 (E-3455)
+FA-204879 (26-113) | FA-204932 (26-115)
+FA-205487 (E-3456)
+FA-205489 (E-3457)
+FA-205492 (E-3458)
+FA-204882 (26-113)
+FA-205496 (E-3459)
+FA-204812 (26-112)
+FA-205498 (E-3460)
+FA-204912 (26-114)
+FA-205502 (E-3461)
+FA-204951 (26-115) | FA-204954 (26-115)
+FA-204808 (26-112)
+FA-205504 (E-3462)
+FA-204814 (26-112)
+FA-205507 (E-3463) | FA-204935 (26-115)
+FA-205511 (E-3464)
+FA-204894 (26-114)
+  3 | LASER | FA-204886 (26-114)
+FA-204873 (26-113)
+FA-204890 (26-114) |  | FA-204872 (26-113)
+FA-204932 (26-115)
+FA-204912 (26-114) | FA-204951 (26-115)
+FA-204954 (26-115)
+FA-204877 (26-113) | FA-204918 (26-114)
+FA-204935 (26-115)
+  4 | KANT | FA-204907 (26-114)
+FA-204832 (26-112)
+FA-204886 (26-114)
+FA-204873 (26-113) | FA-204890 (26-114) | FA-204872 (26-113)
+FA-204932 (26-115) | FA-204912 (26-114)
+FA-204951 (26-115)
+FA-204954 (26-115) | FA-204877 (26-113)
+FA-204918 (26-114)
+  5 | ROBSW | FA-204907 (26-114) | FA-204886 (26-114) | FA-204890 (26-114) | FA-204912 (26-114)
+FA-204932 (26-115) | FA-204951 (26-115)
+  6 | BAZ1 |  | FA-205480 (E-3454) | FA-204879 (26-113)
+FA-204886 (26-114) | FA-204882 (26-113)
+FA-205496 (E-3459)
+FA-204890 (26-114) | FA-204912 (26-114)
+  7 | DZ2 | FA-204803 (26-112) | FA-204806 (26-112)
+FA-204848 (26-113) |  | FA-205487 (E-3456) | FA-204851 (26-113)
+  8 | BAZ3 | FA-205463 (E-3448)
+FA-205457 (E-3446)
+FA-205465 (E-3449) | FA-205463 (E-3448)
+FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205476 (E-3453) | FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-204812 (26-112) | FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-204808 (26-112)
+FA-205489 (E-3457)
+FA-204814 (26-112) | FA-204808 (26-112)
+FA-205492 (E-3458)
+  9 | MESSR | FA-204762 (26-111)
+FA-205459 (E-3447)
+FA-205457 (E-3446)
+FA-205454 (E-3445)
+FA-204910 (26-114)
+FA-205463 (E-3448) | FA-205457 (E-3446)
+FA-204803 (26-112)
+FA-205465 (E-3449)
+FA-205463 (E-3448)
+FA-204907 (26-114)
+FA-205470 (E-3451)
+FA-204806 (26-112) | FA-205475 (E-3452)
+FA-205480 (E-3454)
+FA-205476 (E-3453)
+FA-204879 (26-113)
+FA-205470 (E-3451)
+FA-205475 (E-3452)
+FA-205482 (E-3455) | FA-204848 (26-113)
+FA-204886 (26-114)
+FA-205489 (E-3457)
+FA-204812 (26-112)
+FA-204882 (26-113)
+FA-205482 (E-3455)
+FA-205489 (E-3457)
+FA-205496 (E-3459) | FA-204808 (26-112)
+FA-205487 (E-3456)
+FA-204890 (26-114)
+FA-205489 (E-3457)
+FA-204814 (26-112)
+ 10 | LACK | FA-204832 (26-112)
+FA-204910 (26-114) | FA-204873 (26-113)
+FA-204907 (26-114) | FA-204872 (26-113) | FA-204886 (26-114) | FA-204890 (26-114)
+ 11 | VORM |  |  |  |  | 
+ 12 | ENDM |  |  |  |  | 
+ 13 | PROBE |  |  |  | FA-208908 (26-108) | 
+ 14 | VERS | FA-208907 (26-107) |  |  |  | 
+ 15 | VORM offen | 26-111 wartet auf WK-4486 |  |  |  | 
+==============================================================================================================
+Factory management/Stillstaende_Mechanik_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 12:40:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET ab Oktober A1:G8 state= visible hidden rows [] hidden cols [] merged []
+  1 | Datum | Maschine | Von | Bis | Minuten | Grund | Text
+  2 | 14.10.2026 | DZ2 | 09:30 | 12:00 | 150 | Wartung | Dichtsatz Spannzylinder
+  3 | 19.10.2026 | BAZ1 | 08:35 | 10:40 | 125 | Wartung | Jahreswartung Kühlaggregat
+  4 | 29.10.2026 | BAZ3 | 10:10 | 12:20 | 130 | Wartung | Jahreswartung Kühlaggregat
+  5 | 05.11.2026 | BAZ1 | 14:25 | 15:55 | 90 | Störung | Werkstückspannung nicht bestätigt
+  6 | 10.11.2026 | BAZ1 | 14:30 | 16:05 | 95 | Störung | Werkstückspannung nicht bestätigt
+  7 | 13.11.2026 | BAZ1 | 09:45 | 11:30 | 105 | Störung | Werkstückspannung nicht bestätigt
+  8 | 19.11.2026 | BAZ1 | 08:15 | 09:40 | 85 | Störung | Werkstückspannung nicht bestätigt
+==============================================================================================================
+Factory management/Tagesbericht_Mechanik_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 12:40:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Tage A1:H106 state= visible hidden rows [] hidden cols [] merged []
+  1 | Datum | Woche | Maschine | Neuteile fertig | Nacharbeiten fertig | Laufzeit h | Stillstand h | Bemerkung
+  2 | 05.10.2026 | KW 41 | BAZ1 | 1 |  | 4,9 |  | 
+  3 | 05.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+  4 | 05.10.2026 | KW 41 | BAZ3 | 2 |  | 12,3 |  | 
+  5 | 06.10.2026 | KW 41 | BAZ1 | 0 |  | 0,0 |  | 
+  6 | 06.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+  7 | 06.10.2026 | KW 41 | BAZ3 | 3 |  | 15,4 |  | 
+  8 | 07.10.2026 | KW 41 | BAZ1 | 1 |  | 4,4 |  | 
+  9 | 07.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+ 10 | 07.10.2026 | KW 41 | BAZ3 | 3 |  | 16,0 |  | 
+ 11 | 08.10.2026 | KW 41 | BAZ1 | 0 |  | 4,1 |  | 
+ 12 | 08.10.2026 | KW 41 | DZ2 | 1 |  | 16,0 |  | 
+ 13 | 08.10.2026 | KW 41 | BAZ3 | 3 |  | 16,0 |  | 
+ 14 | 09.10.2026 | KW 41 | BAZ1 | 1 |  | 4,8 |  | 
+ 15 | 09.10.2026 | KW 41 | DZ2 | 0 |  | 16,0 |  | 
+ 16 | 09.10.2026 | KW 41 | BAZ3 | 3 |  | 12,0 |  | 
+ 17 | 12.10.2026 | KW 42 | BAZ1 | 1 |  | 14,3 |  | 
+ 18 | 12.10.2026 | KW 42 | DZ2 | 2 |  | 16,0 |  | 
+ 19 | 12.10.2026 | KW 42 | BAZ3 | 2 |  | 11,1 |  | 
+ 20 | 13.10.2026 | KW 42 | BAZ1 | 3 |  | 16,0 |  | 
+ 21 | 13.10.2026 | KW 42 | DZ2 | 1 |  | 16,0 |  | 
+ 22 | 13.10.2026 | KW 42 | BAZ3 | 2 |  | 12,2 |  | 
+ 23 | 14.10.2026 | KW 42 | BAZ1 | 2 |  | 10,5 |  | 
+ 24 | 14.10.2026 | KW 42 | DZ2 | 0 |  | 13,5 | 2,5 | Wartung: Dichtsatz Spannzylinder
+ 25 | 14.10.2026 | KW 42 | BAZ3 | 3 |  | 12,4 |  | 
+ 26 | 15.10.2026 | KW 42 | BAZ1 | 0 |  | 4,7 |  | 
+ 27 | 15.10.2026 | KW 42 | DZ2 | 1 |  | 16,0 |  | 
+ 28 | 15.10.2026 | KW 42 | BAZ3 | 2 |  | 9,6 |  | 
+ 29 | 16.10.2026 | KW 42 | BAZ1 | 3 |  | 13,2 |  | 
+ 30 | 16.10.2026 | KW 42 | DZ2 | 1 |  | 16,0 |  | 
+ 31 | 16.10.2026 | KW 42 | BAZ3 | 3 |  | 12,2 |  | 
+ 32 | 19.10.2026 | KW 43 | BAZ1 | 0 |  | 0,0 | 2,1 | Wartung: Jahreswartung Kühlaggregat
+ 33 | 19.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+ 34 | 19.10.2026 | KW 43 | BAZ3 | 0 |  | 0,1 |  | 
+ 35 | 20.10.2026 | KW 43 | BAZ1 | 1 |  | 6,9 |  | 
+ 36 | 20.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+ 37 | 20.10.2026 | KW 43 | BAZ3 | 2 |  | 11,9 |  | 
+ 38 | 21.10.2026 | KW 43 | BAZ1 | 1 |  | 6,2 |  | 
+ 39 | 21.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+ 40 | 21.10.2026 | KW 43 | BAZ3 | 3 |  | 16,0 |  | 
+ 41 | 22.10.2026 | KW 43 | BAZ1 | 0 |  | 2,4 |  | 
+ 42 | 22.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+ 43 | 22.10.2026 | KW 43 | BAZ3 | 4 |  | 15,2 |  | 
+ 44 | 23.10.2026 | KW 43 | BAZ1 | 1 |  | 12,1 |  | 
+ 45 | 23.10.2026 | KW 43 | DZ2 | 1 |  | 16,0 |  | 
+ 46 | 23.10.2026 | KW 43 | BAZ3 | 3 |  | 13,7 |  | 
+ 47 | 26.10.2026 | KW 44 | BAZ1 | 4 |  | 15,3 |  | 
+ 48 | 26.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+ 49 | 26.10.2026 | KW 44 | BAZ3 | 3 |  | 16,0 |  | 
+ 50 | 27.10.2026 | KW 44 | BAZ1 | 1 |  | 3,7 |  | 
+ 51 | 27.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+ 52 | 27.10.2026 | KW 44 | BAZ3 | 2 |  | 10,0 |  | 
+ 53 | 28.10.2026 | KW 44 | BAZ1 | 1 |  | 8,6 |  | 
+ 54 | 28.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+ 55 | 28.10.2026 | KW 44 | BAZ3 | 4 |  | 15,1 |  | 
+ 56 | 29.10.2026 | KW 44 | BAZ1 | 3 |  | 15,1 |  | 
+ 57 | 29.10.2026 | KW 44 | DZ2 | 0 |  | 16,0 |  | 
+ 58 | 29.10.2026 | KW 44 | BAZ3 | 1 |  | 5,8 | 2,2 | Wartung: Jahreswartung Kühlaggregat
+ 59 | 30.10.2026 | KW 44 | BAZ1 | 1 |  | 6,2 |  | 
+ 60 | 30.10.2026 | KW 44 | DZ2 | 1 |  | 16,0 |  | 
+ 61 | 30.10.2026 | KW 44 | BAZ3 | 3 |  | 15,9 |  | 
+ 62 | 02.11.2026 | KW 45 | BAZ1 | 0 |  | 0,0 |  | 
+ 63 | 02.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+ 64 | 02.11.2026 | KW 45 | BAZ3 | 3 |  | 14,2 |  | 
+ 65 | 03.11.2026 | KW 45 | BAZ1 | 1 |  | 8,5 |  | 
+ 66 | 03.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+ 67 | 03.11.2026 | KW 45 | BAZ3 | 3 |  | 16,0 |  | 
+ 68 | 04.11.2026 | KW 45 | BAZ1 | 2 |  | 9,4 |  | 
+ 69 | 04.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+ 70 | 04.11.2026 | KW 45 | BAZ3 | 3 |  | 12,0 |  | 
+ 71 | 05.11.2026 | KW 45 | BAZ1 | 2 |  | 12,0 | 1,5 | Störung: Werkstückspannung nicht bestätigt
+ 72 | 05.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+ 73 | 05.11.2026 | KW 45 | BAZ3 | 3 |  | 13,9 |  | 
+ 74 | 06.11.2026 | KW 45 | BAZ1 | 1 |  | 7,6 |  | 
+ 75 | 06.11.2026 | KW 45 | DZ2 | 1 |  | 16,0 |  | 
+ 76 | 06.11.2026 | KW 45 | BAZ3 | 4 |  | 16,0 |  | 
+ 77 | 09.11.2026 | KW 46 | BAZ1 | 0 |  | 5,1 |  | 
+ 78 | 09.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+ 79 | 09.11.2026 | KW 46 | BAZ3 | 2 |  | 16,0 |  | 
+ 80 | 10.11.2026 | KW 46 | BAZ1 | 3 |  | 13,5 | 1,6 | Störung: Werkstückspannung nicht bestätigt
+ 81 | 10.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+ 82 | 10.11.2026 | KW 46 | BAZ3 | 3 | 2 | 16,0 |  | Nacharbeit WK-4623, DH-3367
+ 83 | 11.11.2026 | KW 46 | BAZ1 | 2 |  | 12,3 |  | 
+ 84 | 11.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+ 85 | 11.11.2026 | KW 46 | BAZ3 | 3 | 1 | 16,0 |  | Nacharbeit WK-4625
+ 86 | 12.11.2026 | KW 46 | BAZ1 | 0 |  | 0,0 |  | 
+ 87 | 12.11.2026 | KW 46 | DZ2 | 1 |  | 16,0 |  | 
+ 88 | 12.11.2026 | KW 46 | BAZ3 | 2 | 2 | 16,0 |  | Nacharbeit WK-4625, WK-4486
+ 89 | 13.11.2026 | KW 46 | BAZ1 | 2 |  | 12,2 | 1,8 | Störung: Werkstückspannung nicht bestätigt
+ 90 | 13.11.2026 | KW 46 | DZ2 | 0 |  | 16,0 |  | 
+ 91 | 13.11.2026 | KW 46 | BAZ3 | 3 | 2 | 16,0 |  | Nacharbeit WK-4627, WK-4486
+ 92 | 16.11.2026 | KW 47 | BAZ1 | 0 |  | 0,0 |  | 
+ 93 | 16.11.2026 | KW 47 | DZ2 | 1 |  | 16,0 |  | 
+ 94 | 16.11.2026 | KW 47 | BAZ3 | 1 | 2 | 16,0 |  | Nacharbeit WK-4630, DH-3514
+ 95 | 17.11.2026 | KW 47 | BAZ1 | 0 |  | 3,9 |  | 
+ 96 | 17.11.2026 | KW 47 | DZ2 | 2 |  | 16,0 |  | 
+ 97 | 17.11.2026 | KW 47 | BAZ3 | 3 | 1 | 16,0 |  | Nacharbeit WK-4631
+ 98 | 18.11.2026 | KW 47 | BAZ1 | 2 |  | 12,2 |  | 
+ 99 | 18.11.2026 | KW 47 | DZ2 | 0 |  | 16,0 |  | 
+100 | 18.11.2026 | KW 47 | BAZ3 | 3 | 2 | 15,7 |  | Nacharbeit WK-4634, WK-4635
+101 | 19.11.2026 | KW 47 | BAZ1 | 3 |  | 16,0 | 1,4 | Störung: Werkstückspannung nicht bestätigt
+102 | 19.11.2026 | KW 47 | DZ2 | 1 |  | 16,0 |  | 
+103 | 19.11.2026 | KW 47 | BAZ3 | 2 | 3 | 16,0 |  | Nacharbeit DH-3519, WK-4638, WK-4638
+104 | 20.11.2026 | KW 47 | BAZ1 | 1 |  | 8,0 |  | Stand 14 Uhr
+105 | 20.11.2026 | KW 47 | DZ2 | 1 |  | 8,0 |  | Stand 14 Uhr
+106 | 20.11.2026 | KW 47 | BAZ3 | 1 | 1 | 8,0 |  | Nacharbeit WK-4488; Stand 14 Uhr
+----------------------------------------------------------------------------------------------------
+SHEET Wochen A1:H22 state= visible hidden rows [] hidden cols [] merged []
+  1 | Woche | Maschine | Soll Neuteile | Ist Neuteile | Nacharbeiten | Laufzeit h | Belegungszeit h | Bemerkung
+  2 | KW 41 | BAZ1 | 7 | 3 |  | 18,2 | 80,0 | 
+  3 | KW 41 | DZ2 | 5 | 4 |  | 80,0 | 80,0 | 
+  4 | KW 41 | BAZ3 | 14 | 14 |  | 71,7 | 80,0 | 
+  5 | KW 42 | BAZ1 | 7 | 9 |  | 58,7 | 80,0 | 
+  6 | KW 42 | DZ2 | 5 | 5 |  | 77,5 | 80,0 | 
+  7 | KW 42 | BAZ3 | 14 | 12 |  | 57,5 | 80,0 | 
+  8 | KW 43 | BAZ1 | 7 | 3 |  | 27,6 | 80,0 | 
+  9 | KW 43 | DZ2 | 5 | 5 |  | 80,0 | 80,0 | 
+ 10 | KW 43 | BAZ3 | 14 | 12 |  | 56,9 | 80,0 | 
+ 11 | KW 44 | BAZ1 | 7 | 10 |  | 48,9 | 80,0 | 
+ 12 | KW 44 | DZ2 | 5 | 4 |  | 80,0 | 80,0 | 
+ 13 | KW 44 | BAZ3 | 14 | 13 |  | 62,8 | 80,0 | 
+ 14 | KW 45 | BAZ1 | 7 | 6 |  | 37,5 | 80,0 | 
+ 15 | KW 45 | DZ2 | 5 | 5 |  | 80,0 | 80,0 | 
+ 16 | KW 45 | BAZ3 | 14 | 16 |  | 72,1 | 80,0 | 
+ 17 | KW 46 | BAZ1 | 7 | 7 |  | 43,1 | 80,0 | 
+ 18 | KW 46 | DZ2 | 5 | 4 |  | 80,0 | 80,0 | 
+ 19 | KW 46 | BAZ3 | 14 | 13 | 7 | 80,0 | 80,0 | 
+ 20 | KW 47 | BAZ1 | 7 | 6 |  | 40,1 | 72,0 | bis Freitag 14 Uhr
+ 21 | KW 47 | DZ2 | 5 | 5 |  | 72,0 | 72,0 | bis Freitag 14 Uhr
+ 22 | KW 47 | BAZ3 | 14 | 10 | 9 | 71,7 | 72,0 | bis Freitag 14 Uhr
+----------------------------------------------------------------------------------------------------
+SHEET Regeln A1:B18 state= visible hidden rows [] hidden cols [] merged []
+  1 | Punkt | Wert
+  2 | Schichten | Früh 06:00 bis 14:00, Spät 14:00 bis 22:00, Montag bis Freitag
+  3 | Pausen | Die Maschinen laufen durch
+  4 | Belegungszeit | 16 Stunden am Tag
+  5 | Laufzeit | Zeit mit einem Auftrag auf der Maschine laut FLS. Rüsten und Störungen sind darin, Wartung nicht
+  6 | Soll Neuteile je Woche | BAZ1 7, DZ2 5, BAZ3 14 (Grobplan)
+  7 | Fertig | Programm beendet und Teil abgespannt. Ob es gut ist, sagt erst die Messung
+  8 | Stillstand | ab 15 Minuten, von der Schichtleitung gemeldet
+  9 | Ziel Erstausbeute | 97 %
+ 10 | Ziel OEE | 65 %
+ 11 | Richtzeit Grundrahmen an BAZ1 | 430 min mit Rüsten
+ 12 | Richtzeit Abzugsrahmen an BAZ1 | 330 min mit Rüsten
+ 13 | Richtzeit Kopfflansch an BAZ1 | 300 min mit Rüsten
+ 14 | Richtzeit Zylinder an DZ2 | 980 min mit Rüsten
+ 15 | Richtzeit Schnecke an DZ2 | 1150 min mit Rüsten
+ 16 | Richtzeit Werkzeugkopf an BAZ3 | 330 min mit Rüsten
+ 17 | Richtzeit Dornhalter an BAZ3 | 260 min mit Rüsten
+ 18 | Richtzeit Nacharbeit Bohrung an BAZ3 | 140 min mit Rüsten
+==============================================================================================================
+Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+   props: creator=ExtruRhein modified=2026-01-12 10:00:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET 2026 A1:D5 state= visible hidden rows [] hidden cols [] merged []
+  1 | Platz | EUR je Stunde | Gültig ab | Freigegeben
+  2 | BAZ1 | 142 | 01.01.2026 | Finanzen, 12.01.2026
+  3 | DZ2 | 128 | 01.01.2026 | Finanzen, 12.01.2026
+  4 | BAZ3 | 165 | 01.01.2026 | Finanzen, 12.01.2026
+  5 | MESSR | 74 | 01.01.2026 | Finanzen, 12.01.2026
+==============================================================================================================
+IT/Stationen_und_Anlagen_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-02 08:00:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Stationen A1:H35 state= visible hidden rows [] hidden cols [] merged []
+  1 | Nr | Platz | PC | Station-App | Holt sich | Aus | Uhr | Wer kommt ran
+  2 | 1 | WE | PC-WE-1 | Wareneingang | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  3 | 2 | WE | PC-WE-2 | Wareneingang | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  4 | 3 | LASER | PC-LASER-1 | Laser laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  5 | 4 | LASER | PC-LASER-2 | Laser laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  6 | 5 | KANT | PC-KANT-1 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  7 | 6 | KANT | PC-KANT-2 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  8 | 7 | KANT | PC-KANT-3 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+  9 | 8 | ROBSW | PC-ROBSW-1 | Schweißzelle | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+ 10 | 9 | SCHWEISS | PC-SCHWEISS-1 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 11 | 10 | SCHWEISS | PC-SCHWEISS-2 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 12 | 11 | SCHWEISS | PC-SCHWEISS-3 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 13 | 12 | SCHWEISS | PC-SCHWEISS-4 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 14 | 13 | BAZ1 | PC-BAZ1-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 15 | 14 | DZ2 | PC-DZ2-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 16 | 15 | DZ2 | PC-DZ2-2 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 17 | 16 | DZ2 | PC-DZ2-3 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 18 | 17 | BAZ3 | PC-BAZ3-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+ 19 | 18 | BAZ3 | PC-BAZ3-2 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 20 | 19 | MESSR | PC-MESSR-1 | Messplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 21 | 20 | MESSR | PC-MESSR-2 | Messplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 22 | 21 | LACK | PC-LACK-1 | Lackierplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+ 23 | 22 | LACK | PC-LACK-2 | Lackierplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 24 | 23 | SUMA | PC-SUMA-1 | Stellplatz | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 25 | 24 | SUMA | PC-SUMA-2 | Stellplatz | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 26 | 25 | VORM | PC-VORM-1 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 27 | 26 | VORM | PC-VORM-2 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 28 | 27 | VORM | PC-VORM-3 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 29 | 28 | ENDM | PC-ENDM-1 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 30 | 29 | ENDM | PC-ENDM-2 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 31 | 30 | ENDM | PC-ENDM-3 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 32 | 31 | ENDM | PC-ENDM-4 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 33 | 32 | PROBE | PC-PROBE-1 | Probelauf | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 34 | 33 | VERS | PC-VERS-1 | Packliste | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+ 35 | 34 | VERS | PC-VERS-2 | Packliste | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+----------------------------------------------------------------------------------------------------
+SHEET Anlagen A1:D57 state= visible hidden rows [] hidden cols [] merged []
+  1 | Nr | Anlage | Baujahr | Daten
+  2 | 1 | Flachbettlaser 1 | 2019 | nur am Gerät
+  3 | 2 | Flachbettlaser 2 | 2020 | nur am Gerät
+  4 | 3 | Kantbank 1 | 2008 | keine
+  5 | 4 | Kantbank 2 | 2009 | keine
+  6 | 5 | Kantbank 3 | 2010 | keine
+  7 | 6 | Tafelschere | 1998 | keine
+  8 | 7 | Schweißplatz 1 | 2011 | keine
+  9 | 8 | Schweißplatz 2 | 2012 | keine
+ 10 | 9 | Schweißplatz 3 | 2013 | keine
+ 11 | 10 | Schweißplatz 4 | 2014 | keine
+ 12 | 11 | Schweißplatz 5 | 2015 | keine
+ 13 | 12 | Schweißplatz 6 | 2016 | keine
+ 14 | 13 | Schweißplatz 7 | 2017 | keine
+ 15 | 14 | Schweißplatz 8 | 2018 | keine
+ 16 | 15 | Robi-Zelle | 2018 | nur am Gerät
+ 17 | 16 | Strahlkabine | 2006 | keine
+ 18 | 17 | Grundierkabine | 2006 | keine
+ 19 | 18 | Portalfräse BAZ1 | 2012 | nur am Gerät
+ 20 | 19 | Drehmaschine 1 | 2004 | keine
+ 21 | 20 | Drehmaschine 2 | 2005 | keine
+ 22 | 21 | Drehmaschine 3 | 2006 | keine
+ 23 | 22 | Drehmaschine 4 | 2007 | keine
+ 24 | 23 | Drehmaschine 5 | 2008 | keine
+ 25 | 24 | Bearbeitungszentrum 1 | 2014 | Protokoll auf fs01
+ 26 | 25 | Bearbeitungszentrum 2 | 2015 | Protokoll auf fs01
+ 27 | 26 | Bearbeitungszentrum 3 | 2016 | Protokoll auf fs01
+ 28 | 27 | Bearbeitungszentrum 4 | 2017 | Protokoll auf fs01
+ 29 | 28 | Tieflochbohrmaschine | 2001 | keine
+ 30 | 29 | Rundschleifmaschine 1 | 1999 | keine
+ 31 | 30 | Rundschleifmaschine 2 | 2000 | keine
+ 32 | 31 | Säge 1 | 2009 | keine
+ 33 | 32 | Säge 2 | 2010 | keine
+ 34 | 33 | Säge 3 | 2011 | keine
+ 35 | 34 | Lackierkabine 1 | 2016 | nur am Gerät
+ 36 | 35 | Lackierkabine 2 | 2017 | nur am Gerät
+ 37 | 36 | Trockner | 2016 | nur am Gerät
+ 38 | 37 | Messmaschine KMG | 2017 | Protokoll auf fs01
+ 39 | 38 | Lift mit Pufferlager Blech, Steuerung vom Hersteller | 2021 | nur am Gerät
+ 40 | 39 | Kran 1 | 2003 | keine
+ 41 | 40 | Kran 2 | 2004 | keine
+ 42 | 41 | Kran 3 | 2005 | keine
+ 43 | 42 | Kran 4 | 2006 | keine
+ 44 | 43 | Kran 5 | 2007 | keine
+ 45 | 44 | Kran 6 | 2008 | keine
+ 46 | 45 | Kran 7 | 2009 | keine
+ 47 | 46 | Kran 8 | 2010 | keine
+ 48 | 47 | Montageplatz mit Hubtisch 1 | 2013 | nur am Gerät
+ 49 | 48 | Montageplatz mit Hubtisch 2 | 2014 | nur am Gerät
+ 50 | 49 | Montageplatz mit Hubtisch 3 | 2015 | nur am Gerät
+ 51 | 50 | Montageplatz mit Hubtisch 4 | 2016 | nur am Gerät
+ 52 | 51 | Teststand | 2015 | nur am Gerät
+ 53 | 52 | Kompressor 1 | 2010 | keine
+ 54 | 53 | Kompressor 2 | 2011 | keine
+ 55 | 54 | Stapler 1 | 2020 | nur am Gerät
+ 56 | 55 | Stapler 2 | 2021 | nur am Gerät
+ 57 | 56 | Stapler 3 | 2022 | nur am Gerät
+==============================================================================================================
+Logistics/Stellplaetze_Teilelager.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 12:20:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Stand 20.11. A1:D7 state= visible hidden rows [] hidden cols [] merged []
+  1 | Stellplatz | Auftrag | Teile da | Es fehlt
+  2 | T01 | 26-111 | 14 von 15 | WK-4486 (gesperrt)
+  3 | T02 | 26-112 | 13 von 15 | WK-4488, DH-3370
+  4 | T03 | 26-113 | 10 von 15 | SN-2139, WK-4492, DH-3372, DH-3373, SV-2197
+  5 | T04 | 26-114 | 3 von 15 | 12 Teile
+  6 | T05 | 26-115 | 0 von 15 | 15 Teile
+  7 | T06 | 26-116 | 0 von 15 | 15 Teile
+==============================================================================================================
+Logistics/Wareneingang_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 12:05:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Kaufteile A1:F40 state= visible hidden rows [] hidden cols [] merged []
+  1 | Datum | Bestellung | Lieferant | Was | Projekt | Fach
+  2 | 05.10.2026 | 4500116271 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26104 | R3-1
+  3 | 05.10.2026 | 4500116325 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26106 | R4-2
+  4 | 06.10.2026 | 4500116309 | Nordmark Antriebe GmbH | Hauptmotor 250 kW, am Umrichter | P-26106 | R5-3
+  5 | 08.10.2026 | 4500116299 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26105 | R6-4
+  6 | 08.10.2026 | 4500116339 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26106 | R7-1
+  7 | 08.10.2026 | 4500116362 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26107 | R8-2
+  8 | 09.10.2026 | 4500116293 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-90 | P-26106 | R3-3
+  9 | 12.10.2026 | 4500116317 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-60 | P-26107 | R4-4
+ 10 | 14.10.2026 | 4500116307 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 90-36, 8 Zonen, 400 V | P-26106 | R5-1
+ 11 | 14.10.2026 | 4500116378 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26107 | R6-2
+ 12 | 16.10.2026 | 4500116332 | Nordmark Antriebe GmbH | Hauptmotor 110 kW, am Umrichter | P-26107 | R7-3
+ 13 | 16.10.2026 | 4500116471 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26109 | R8-4
+ 14 | 19.10.2026 | 4500116418 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26108 | R3-1
+ 15 | 20.10.2026 | 4500116350 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 60-36, 8 Zonen, 400 V | P-26107 | R4-2
+ 16 | 20.10.2026 | 4500116393 | Nordmark Antriebe GmbH | Hauptmotor 160 kW, am Umrichter | P-26108 | R5-3
+ 17 | 23.10.2026 | 4500116385 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-45 | P-26109 | R6-4
+ 18 | 26.10.2026 | 4500116370 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-75 | P-26108 | R7-1
+ 19 | 26.10.2026 | 4500116407 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 75-36, 8 Zonen, 400 V | P-26108 | R8-2
+ 20 | 26.10.2026 | 4500116420 | Nordmark Antriebe GmbH | Hauptmotor 75 kW, am Umrichter | P-26109 | R3-3
+ 21 | 28.10.2026 | 4500116461 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26109 | R4-4
+ 22 | 28.10.2026 | 4500116512 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26110 | R5-1
+ 23 | 29.10.2026 | 4500116448 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26108 | R6-2
+ 24 | 30.10.2026 | 4500116433 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 45-36, 8 Zonen, 400 V | P-26109 | R7-3
+ 25 | 02.11.2026 | 4500116475 | Nordmark Antriebe GmbH | Hauptmotor 160 kW, am Umrichter | P-26110 | R8-4
+ 26 | 05.11.2026 | 4500116487 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 75-36, 8 Zonen, 400 V | P-26110 | R3-1
+ 27 | 05.11.2026 | 4500116498 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-75 | P-26111 | R4-2
+ 28 | 05.11.2026 | 4500116568 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, UL 508A | P-26111 | R5-3
+ 29 | 09.11.2026 | 4500116628 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26112 | R6-4
+ 30 | 10.11.2026 | 4500116500 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26110 | R7-1
+ 31 | 11.11.2026 | 4500116516 | Nordmark Antriebe GmbH | Hauptmotor 160 kW, am Umrichter | P-26111 | R8-2
+ 32 | 13.11.2026 | 4500116527 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 75-36, 8 Zonen, 400 V | P-26111 | R3-3
+ 33 | 13.11.2026 | 4500116551 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26111 | R4-4
+ 34 | 13.11.2026 | 4500116604 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-60 | P-26113 | R5-1
+ 35 | 16.11.2026 | 4500116540 | Getriebebau Ostermoor GmbH | Extrudergetriebe GX-90 | P-26112 | R6-2
+ 36 | 16.11.2026 | 4500116580 | Nordmark Antriebe GmbH | Hauptmotor 250 kW, am Umrichter | P-26112 | R7-3
+ 37 | 16.11.2026 | 4500116621 | Vakuumtechnik Selbach GmbH | Vakuumpumpensatz, 2 x 5,5 kW, 400/480 V, 50/60 Hz | P-26112 | R8-4
+ 38 | 17.11.2026 | 4500116687 | Elektrohandel Rheinkamp GmbH | Steuerungspaket S7-1500 mit Bedienpult, CE | P-26113 | R3-1
+ 39 | 18.11.2026 | 4500116641 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 60-36, 8 Zonen, 400 V | P-26113 | R4-2
+ 40 | 19.11.2026 | 4500116587 | Wärmetechnik Hollerbach GmbH | Heizbandsatz ER 90-36, 8 Zonen, 400 V | P-26112 | R5-3
+==============================================================================================================
+Maintenance/Wartungsliste_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 12:40:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET 2026 A1:F23 state= visible hidden rows [] hidden cols [] merged []
+  1 | Datum | Anlage | Was gemacht | Wer | Std. | Bemerkung
+  2 | 02.09.26 | Laser | Düse gewechselt | Kö | 0,5 | 
+  3 | 07.09.26 | BAZ1 | Führungen abgeschmiert | Ha | 1 | 
+  4 | 10.09.26 | Kantbank 2 | Hydraulik undicht, Schlauch neu | Kö | 3 | Schlauch auf Lager
+  5 | 16.09.26 | BAZ3 | Späneförderer klemmt | Ha | 1,5 | 
+  6 | 22.09.26 | Robi-Zelle | Brenner getauscht | Kö | 1 | 
+  7 | 28.09.26 | DZ2 | Spannzylinder verliert Druck | Ha | 2 | Dichtsatz bestellt
+  8 | 05.10.26 | Laser | Optik gereinigt | Kö | 1 | 
+  9 | 8.10. | Schaltschränke Halle 2 | Filtermatten | Ha | 2 | 
+ 10 | 14.10.26 | DZ2 | Dichtsatz Spannzylinder eingebaut | Ha | 2,5 | 
+ 11 | 19.10.26 | BAZ1 | Jahreswartung Kühlaggregat, Filterelement gew. | Ha | 2 | i.O.
+ 12 | 22.10.26 | Lackierkabine | Zuluft Filter | Kö | 1 | 
+ 13 | 29.10.26 | BAZ3 | Jahreswartung Kühlaggregat, Filterelement gew. | Ha | 2 | läuft
+ 14 | 30.10.26 | Kran Halle 1 | UVV Prüfung | extern | 4 | Plakette bis 10/27
+ 15 | 03.11.26 | Kantbank 1 | Öl nachgefüllt | Kö | 0,5 | 
+ 16 | 5.11. | BAZ3 | Log-PC hängt, Hersteller hat per Fernwartung neu gestartet | Ha |  | läuft wieder
+ 17 | 05.11.26 | BAZ1 | Spannung nicht bestätigt, Näherungsschalter gewechselt | Kö | 1,5 | läuft wieder
+ 18 | 10.11.26 | Schaltschränke Halle 1 | Filtermatten | Ha | 1 | 
+ 19 | 10.11.26 | BAZ1 | wieder Spannung, Druck und Kabel geprüft | Ha | 1,5 | nichts gefunden, läuft
+ 20 | 12.11.26 | Robi-Zelle | Drahtvorschub | Kö | 1,5 | 
+ 21 | 13.11.26 | BAZ1 | wieder Spannung, Schalter noch mal neu | Kö | 1,5 | läuft
+ 22 | 17.11.26 | Laser | Düse gewechselt | Kö | 0,5 | 
+ 23 | 19.11.26 | BAZ1 | wieder Spannung, Hersteller angerufen | Ha | 1,5 | Techniker frühestens KW 50
+==============================================================================================================
+Manufacturing/Schichtplan_KW47.xlsx
+   props: creator=ExtruRhein modified=2026-11-13 13:00:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET KW 47 A1:C5 state= visible hidden rows [] hidden cols [] merged []
+  1 | Bereich | Früh | Spät
+  2 | Blech und Schweißen | 14 | 11
+  3 | Mechanik | 12 | 10
+  4 | Lackierung | 5 | 4
+  5 | Springer, Ausbildung | 8 | 4
+==============================================================================================================
+Quality/QM-Meldungen_2026.xlsx
+   props: creator=ExtruRhein modified=2026-11-20 11:30:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET QM-Meldungen A1:I38 state= visible hidden rows [] hidden cols [] merged []
+  1 | Meldung | Datum | FA | Zeichnung | Fehlerbild | Abw. Y [mm] | Maßnahme | Vermutete Ursache | Status
+  2 | QM-26-287 | 08.09.2026 | FA-204349 | GR-2106 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+  3 | QM-26-288 | 09.09.2026 | FA-204332 | SV-2101 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+  4 | QM-26-289 | 16.09.2026 | FA-204418 | AZ-2106 | Farbton falsch |  | neu lackiert | Auftrag falsch gelesen | erledigt
+  5 | QM-26-290 | 17.09.2026 | FA-204437 | GR-2113 | Farbton falsch |  | neu lackiert | Auftrag falsch gelesen | erledigt
+  6 | QM-26-291 | 21.09.2026 | FA-204461 | KT-2122 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+  7 | QM-26-292 | 25.09.2026 | FA-204525 | GR-2123 | Schweißnaht porös |  | nachgeschweißt | Gasdüse | erledigt
+  8 | QM-26-293 | 28.09.2026 | FA-204525 | GR-2123 | Kratzer |  | ausgebessert | Transport | erledigt
+  9 | QM-26-294 | 28.09.2026 | FA-205170 | SV-2222 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+ 10 | QM-26-295 | 05.10.2026 | FA-204553 | AZ-2111 | Verzug Rahmen 2 mm |  | gerichtet | Schweißfolge | erledigt
+ 11 | QM-26-296 | 13.10.2026 | FA-204641 | KT-2142 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+ 12 | QM-26-297 | 13.10.2026 | FA-205255 | SV-2225 | Läufer im Lack |  | geschliffen, neu lackiert | zu dick aufgetragen | erledigt
+ 13 | QM-26-298 | 14.10.2026 | FA-204614 | KF-2139 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+ 14 | QM-26-299 | 14.10.2026 | FA-204598 | AZ-2112 | Kratzer |  | ausgebessert | Transport | erledigt
+ 15 | QM-26-300 | 20.10.2026 | FA-205288 | ZY-2152 | Oberfläche Rz zu hoch |  | nachgedreht | Werkzeug | erledigt
+ 16 | QM-26-301 | 21.10.2026 | FA-204688 | AZ-2116 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+ 17 | QM-26-302 | 21.10.2026 | FA-204694 | SV-2169 | Grat an Schnittkante |  | entgratet | Düse verschlissen | erledigt
+ 18 | QM-26-303 | 30.10.2026 | FA-204819 | KT-2164 | Grat an Schnittkante |  | entgratet | Düse verschlissen | erledigt
+ 19 | QM-26-304 | 03.11.2026 | FA-204779 | AZ-2120 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+ 20 | QM-26-305 | 05.11.2026 | FA-204789 | KF-2155 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+ 21 | QM-26-306 | 05.11.2026 | FA-204779 | AZ-2120 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+ 22 | QM-26-307 | 09.11.2026 | FA-205426 | WK-4623 | Bohrungslage Y außer Tol. | 0,026 | aufbohren, Buchse setzen, neu fertigbohren | Charge S-2611 ? | erledigt
+ 23 | QM-26-308 | 10.11.2026 | FA-204769 | DH-3367 | Bohrungslage Y außer Tol. | 0,029 | aufbohren, Buchse setzen, neu fertigbohren | Charge S-2611 ? | erledigt
+ 24 | QM-26-309 | 10.11.2026 | FA-204823 | AZ-2122 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+ 25 | QM-26-310 | 11.11.2026 | FA-205432 | WK-4625 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,030 | gesperrt, Entscheidung offen | Charge S-2611 ? | offen
+ 26 | QM-26-311 | 12.11.2026 | FA-204762 | WK-4486 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,030 | gesperrt, Entscheidung offen | offen | offen
+ 27 | QM-26-312 | 12.11.2026 | FA-204866 | KT-2166 | Kratzer |  | ausgebessert | Transport | erledigt
+ 28 | QM-26-313 | 13.11.2026 | FA-205447 | WK-4627 | Bohrungslage Y außer Tol. | 0,032 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 29 | QM-26-314 | 13.11.2026 | FA-204829 | SV-2190 | Farbton falsch |  | neu lackiert | Auftrag falsch gelesen | erledigt
+ 30 | QM-26-315 | 13.11.2026 | FA-205454 | WK-4630 | Bohrungslage Y außer Tol. | 0,035 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 31 | QM-26-316 | 16.11.2026 | FA-205457 | DH-3514 | Bohrungslage Y außer Tol. | 0,026 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 32 | QM-26-317 | 17.11.2026 | FA-205463 | WK-4631 | Bohrungslage Y außer Tol. | 0,040 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 33 | QM-26-318 | 17.11.2026 | FA-205470 | WK-4634 | Bohrungslage Y außer Tol. | 0,036 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 34 | QM-26-319 | 18.11.2026 | FA-205475 | WK-4635 | Bohrungslage Y außer Tol. | 0,034 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 35 | QM-26-320 | 18.11.2026 | FA-205482 | DH-3519 | Bohrungslage Y außer Tol. | 0,028 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+ 36 | QM-26-321 | 19.11.2026 | FA-205489 | WK-4638 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,043 | gesperrt, Entscheidung offen | offen | offen
+ 37 | QM-26-322 | 20.11.2026 | FA-204808 | WK-4488 | Bohrungslage Y außer Tol. | 0,029 | aufbohren, Buchse setzen, neu fertigbohren | offen | offen
+ 38 | QM-26-323 | 20.11.2026 | FA-204918 | SV-2199 | Grat an Schnittkante |  | entgratet | Düse verschlissen | offen
+==============================================================================================================
+Sales/26-111_Auftragsblatt.xlsx
+   props: creator=ExtruRhein modified=2026-10-21 12:05:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Kopfdaten A1:D40 state= visible hidden rows [] hidden cols [] merged []
+  1 | Auftragsblatt 26-111 |  |  | 
+  2 | Revision C, 12.10.2026. Status: freigegeben |  |  | 
+  3 | Gelbe Felder ausfüllen. Spalte C sagt, wer. Danach an den Verteiler schicken (Blatt Änderungen). |  |  | 
+  5 | Feld | Wert | Wer füllt aus | Quelle
+  6 | Auftrag |  |  | 
+  7 | Auftragsnummer | 26-111 | Vertrieb | SAP
+  8 | Bezeichnung | PE-Rohrlinie 32 bis 110 mm | Vertrieb | Angebot
+  9 | Kunde | Tamarack Pipe Works Inc. | Vertrieb | SAP
+ 10 | Kundennummer | 10256 | Vertrieb | SAP
+ 11 | Bestellung des Kunden | PO-77120 vom 06.07.2026 | Vertrieb | E-Mail des Kunden
+ 12 | Aufstellort | USA | Vertrieb | E-Mail des Kunden
+ 13 | Angebot | AN-26-0231, Rev 2 | Vertrieb | Angebotsprogramm (PDF)
+ 14 | Zahlung | 3 Raten: 30 / 60 / 10 % | Vertrieb | Angebot
+ 15 | Lieferung | FCA Werk | Vertrieb | Angebot
+ 16 | Projektleitung | T. Vogt | Vertrieb | 
+ 17 | Technik |  |  | 
+ 18 | Rohrwerkstoff | PE 100 | Vertrieb | Angebot
+ 19 | Rohrdurchmesser | 32 bis 110 mm | Vertrieb | Änderung vom 19.08.2026
+ 20 | Ausstoß | max. 650 kg/h | Vertrieb | Angebot
+ 21 | Extruder | ER 75-36 | Konstruktion | 
+ 22 | Netzspannung | 480 V, 60 Hz | Konstruktion | E-Mail des Kunden vom 08.10.2026
+ 23 | Vorschriften Elektrik | UL 508A, NFPA 79 | Konstruktion | 
+ 24 | Steuerung | S7-1500, TIA V18 | Konstruktion | 
+ 25 | Farbe | RAL 6018 | Vertrieb | Angebot
+ 26 | Sprache der Bedienung | Englisch | Vertrieb | 
+ 27 | Termine |  |  | 
+ 28 | Auftragseingang | 06.07.2026 | Vertrieb | 
+ 29 | Konstruktion fertig | 16.10.2026 | Auftragsplanung | Grobplan
+ 30 | Teilestart | 22.10.2026 | Auftragsplanung | Grobplan
+ 31 | Montagestart | 12.11.2026 | Auftragsplanung | Grobplan
+ 32 | Probelauf | 03.12.2026 | Auftragsplanung | Grobplan
+ 33 | Versand zugesagt | 10.12.2026 | Vertrieb | Grobplan
+ 34 | Nummern |  |  | 
+ 35 | SAP-Projekt | P-26111 | Vertrieb | SAP
+ 36 | Zeichnungssatz | EL-111 | Konstruktion | CAD-Ablage
+ 37 | Fertigungsauftrag Linie | FA-208911 | Werksplanung | SAP
+ 38 | Stationsdatei | 26111.ORD | Werksplanung | fs01
+ 39 | Maschinennummer | M-26111 | Service | 
+ 40 | Steuerungsprogramm | EL111_V14.ap18 | Konstruktion | liegt lokal auf PC KON-E04
+----------------------------------------------------------------------------------------------------
+SHEET Baugruppen A1:E7 state= visible hidden rows [] hidden cols [] merged []
+  1 | Gruppe | Baugruppe | Eigene Teile (Zeichnung) | Kaufteile | Wer
+  2 | 10 | Extruder | GR-2152, GR-2154, ZY-2120, SN-2134, SV-2181, SV-2183, SV-2184 | Getriebe, Hauptmotor, Heizbandsatz | Konstruktion
+  3 | 20 | Werkzeugkopf | WK-4486, DH-3365, DH-3367, KF-2155, KF-2157 |  | Konstruktion
+  4 | 30 | Kühlung | KT-2155, KT-2159 | Vakuumpumpen | Konstruktion
+  5 | 40 | Abzug | AZ-2120 |  | Konstruktion
+  6 | 50 | Säge |  | Antrieb im Steuerungspaket | Konstruktion
+  7 | 60 | Steuerung | Schaltschrank | Steuerungspaket | Elektro
+----------------------------------------------------------------------------------------------------
+SHEET Änderungen A1:E4 state= visible hidden rows [] hidden cols [] merged []
+  1 | Revision | Datum | Was | Wer | Geschickt an
+  2 | A | 08.07.2026 | Erste Ausgabe | T. Vogt | konstruktion, auftragsplanung, einkauf, finanzen, montage, planung
+  3 | B | 21.08.2026 | Rohrdurchmesser bis 110 mm statt 90 mm | T. Vogt | konstruktion, auftragsplanung, einkauf, montage, planung
+  4 | C | 12.10.2026 | Netz 480 V, 60 Hz statt 400 V, 50 Hz (Angabe des Kunden) | T. Vogt | konstruktion, auftragsplanung, planung
+----------------------------------------------------------------------------------------------------
+SHEET Ablage A1:C12 state= visible hidden rows [] hidden cols [] merged []
+  1 | Abteilung | Wo liegt der Auftrag | Name dort
+  2 | Vertrieb | SharePoint/Projekte/26-111 Tamarack Pipe | 26-111
+  3 | Vertrieb, Angebot | SharePoint/Vertrieb/Angebote 2026/AN-26-0231 Tamarack | AN-26-0231
+  4 | Konstruktion | SharePoint/Konstruktion/Auftraege/EL-111 | EL-111
+  5 | Auftragsplanung | SharePoint/Auftragsplanung/Grobplan_2026.xlsx | 26-111
+  6 | Einkauf | SharePoint/Einkauf/Bestellungen | 4500116498 und weitere
+  7 | Finanzen | SAP, Projekt | P-26111
+  8 | Werksplanung | Fileserver_fs01/Auftraege/26-111 | FA-208911
+  9 | Fertigung | Fileserver_fs01/Auftraege/26-111 | 26111.ORD
+ 10 | Montage | SharePoint/Montage/Auftraege/26-111 | 26-111
+ 11 | Service | SharePoint/Service/Maschinenakten (nach dem Versand) | M-26111
+ 12 | Kunde |  | PO-77120
+==============================================================================================================
+Sales/26-112_Auftragsblatt.xlsx
+   props: creator=ExtruRhein modified=2026-10-27 13:05:00 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Kopfdaten A1:D40 state= visible hidden rows [] hidden cols [] merged []
+  1 | Auftragsblatt 26-112 |  |  | 
+  2 | Revision B, 03.09.2026. Status: freigegeben |  |  | 
+  3 | Gelbe Felder ausfüllen. Spalte C sagt, wer. Danach an den Verteiler schicken (Blatt Änderungen). |  |  | 
+  5 | Feld | Wert | Wer füllt aus | Quelle
+  6 | Auftrag |  |  | 
+  7 | Auftragsnummer | 26-112 | Vertrieb | SAP
+  8 | Bezeichnung | PE-Rohrlinie 75 bis 250 mm | Vertrieb | Angebot
+  9 | Kunde | Tubos Alcarria S.L. | Vertrieb | SAP
+ 10 | Kundennummer | 10229 | Vertrieb | SAP
+ 11 | Bestellung des Kunden | PED-1216 vom 10.07.2026 | Vertrieb | E-Mail des Kunden
+ 12 | Aufstellort | Spanien | Vertrieb | E-Mail des Kunden
+ 13 | Angebot | AN-26-0234, Rev 2 | Vertrieb | Angebotsprogramm (PDF)
+ 14 | Zahlung | 3 Raten: 30 / 60 / 10 % | Vertrieb | Angebot
+ 15 | Lieferung | DAP Kunde | Vertrieb | Angebot
+ 16 | Projektleitung | M. Reuter | Vertrieb | 
+ 17 | Technik |  |  | 
+ 18 | Rohrwerkstoff | PE 100 | Vertrieb | Angebot
+ 19 | Rohrdurchmesser | 75 bis 250 mm | Vertrieb | Angebot
+ 20 | Ausstoß | max. 900 kg/h | Vertrieb | Angebot
+ 21 | Extruder | ER 90-36 | Konstruktion | 
+ 22 | Netzspannung | 400 V, 50 Hz | Konstruktion | Vorgabe im Angebotsprogramm
+ 23 | Vorschriften Elektrik | CE | Konstruktion | 
+ 24 | Steuerung | S7-1500, TIA V18 | Konstruktion | 
+ 25 | Farbe | RAL 5015 | Vertrieb | Angebot
+ 26 | Sprache der Bedienung | Spanisch | Vertrieb | Änderung vom 01.09.2026
+ 27 | Termine |  |  | 
+ 28 | Auftragseingang | 10.07.2026 | Vertrieb | 
+ 29 | Konstruktion fertig | 22.10.2026 | Auftragsplanung | Grobplan
+ 30 | Teilestart | 28.10.2026 | Auftragsplanung | Grobplan
+ 31 | Montagestart | 18.11.2026 | Auftragsplanung | Grobplan
+ 32 | Probelauf | 09.12.2026 | Auftragsplanung | Grobplan
+ 33 | Versand zugesagt | 16.12.2026 | Vertrieb | Grobplan
+ 34 | Nummern |  |  | 
+ 35 | SAP-Projekt | P-26112 | Vertrieb | SAP
+ 36 | Zeichnungssatz | EL-112 | Konstruktion | CAD-Ablage
+ 37 | Fertigungsauftrag Linie | FA-208912 | Werksplanung | SAP
+ 38 | Stationsdatei | 26112.ORD | Werksplanung | fs01
+ 39 | Maschinennummer | M-26112 | Service | 
+ 40 | Steuerungsprogramm | EL112_V8.ap18 | Konstruktion | liegt lokal auf PC KON-E04
+----------------------------------------------------------------------------------------------------
+SHEET Baugruppen A1:E7 state= visible hidden rows [] hidden cols [] merged []
+  1 | Gruppe | Baugruppe | Eigene Teile (Zeichnung) | Kaufteile | Wer
+  2 | 10 | Extruder | GR-2156, GR-2158, ZY-2123, SN-2135, SV-2186, SV-2190, SV-2191 | Getriebe, Hauptmotor, Heizbandsatz | Konstruktion
+  3 | 20 | Werkzeugkopf | WK-4488, DH-3368, DH-3370, KF-2158, KF-2160 |  | Konstruktion
+  4 | 30 | Kühlung | KT-2163, KT-2164 | Vakuumpumpen | Konstruktion
+  5 | 40 | Abzug | AZ-2122 |  | Konstruktion
+  6 | 50 | Säge |  | Antrieb im Steuerungspaket | Konstruktion
+  7 | 60 | Steuerung | Schaltschrank | Steuerungspaket | Elektro
+----------------------------------------------------------------------------------------------------
+SHEET Änderungen A1:E3 state= visible hidden rows [] hidden cols [] merged []
+  1 | Revision | Datum | Was | Wer | Geschickt an
+  2 | A | 13.07.2026 | Erste Ausgabe | M. Reuter | konstruktion, auftragsplanung, einkauf, finanzen, montage, planung
+  3 | B | 03.09.2026 | Bedienung auf Spanisch statt Englisch | M. Reuter | konstruktion, auftragsplanung, einkauf, montage, planung
+----------------------------------------------------------------------------------------------------
+SHEET Ablage A1:C12 state= visible hidden rows [] hidden cols [] merged []
+  1 | Abteilung | Wo liegt der Auftrag | Name dort
+  2 | Vertrieb | SharePoint/Projekte/26-112 Tubos Alcarria | 26-112
+  3 | Vertrieb, Angebot | SharePoint/Vertrieb/Angebote 2026/AN-26-0234 Tubos | AN-26-0234
+  4 | Konstruktion | SharePoint/Konstruktion/Auftraege/EL-112 | EL-112
+  5 | Auftragsplanung | SharePoint/Auftragsplanung/Grobplan_2026.xlsx | 26-112
+  6 | Einkauf | SharePoint/Einkauf/Bestellungen | 4500116540 und weitere
+  7 | Finanzen | SAP, Projekt | P-26112
+  8 | Werksplanung | Fileserver_fs01/Auftraege/26-112 | FA-208912
+  9 | Fertigung | Fileserver_fs01/Auftraege/26-112 | 26112.ORD
+ 10 | Montage | SharePoint/Montage/Auftraege/26-112 | 26-112
+ 11 | Service | SharePoint/Service/Maschinenakten (nach dem Versand) | M-26112
+ 12 | Kunde |  | PED-1216
+==============================================================================================================
+results/CNC_week47_figures.xlsx
+   props: creator=openpyxl modified=2027-01-01 02:46:23 title=None
+----------------------------------------------------------------------------------------------------
+SHEET Weeks A1:R22 state= visible hidden rows [] hidden cols [] merged []
+  1 | Week | Machine | Plan, new parts (week 47: so far) | New parts finished | Reworks finished | Hours with a job (bookings) | Shift hours | First checks | Right first time | First-pass yield | Unplanned stops (list) | Stop minutes | Availability | Performance | Quality | OEE | Direct cost of rework and stops, EUR | Note
+  2 | 41 | CNC 1 | 7 | 3 |  | 18.2 | 80 | 3 | 3 | =IF(H2=0,"",I2/H2) -> 1 | 0 | 0 | 0.2275 | 0.970696 | 1 | =M2*N2*O2 -> 0.22083334 | 0 | 
+  3 | 41 | CNC 2 | 5 | 4 |  | 80 | 80 | 4 | 4 | =IF(H3=0,"",I3/H3) -> 1 | 0 | 0 | 1 | 0.8875 | 1 | =M3*N3*O3 -> 0.8875 | 0 | 
+  4 | 41 | CNC 3 | 14 | 14 | 0 | 71.7 | 80 | 14 | 14 | =IF(H4=0,"",I4/H4) -> 1 | 0 | 0 | 0.89625 | 0.992562 | 1 | =M4*N4*O4 -> 0.8895836925 | 0 | 
+  5 | 42 | CNC 1 | 7 | 9 |  | 58.7 | 80 | 9 | 8 | =IF(H5=0,"",I5/H5) -> 0.888888888888889 | 0 | 0 | 0.73375 | 0.894378 | 0.888889 | =M5*N5*O5 -> 0.583333279583318 | 0 | 
+  6 | 42 | CNC 2 | 5 | 5 |  | 77.5 | 80 | 5 | 5 | =IF(H6=0,"",I6/H6) -> 1 | 0 | 0 | 0.96875 | 1.126882 | 1 | =M6*N6*O6 -> 1.0916669375 | 0 | 
+  7 | 42 | CNC 3 | 14 | 12 | 0 | 57.5 | 80 | 12 | 12 | =IF(H7=0,"",I7/H7) -> 1 | 0 | 0 | 0.71875 | 0.965217 | 1 | =M7*N7*O7 -> 0.69374971875 | 0 | 
+  8 | 43 | CNC 1 | 7 | 3 |  | 27.6 | 80 | 3 | 2 | =IF(H8=0,"",I8/H8) -> 0.666666666666667 | 0 | 0 | 0.345 | 0.640097 | 0.666667 | =M8*N8*O8 -> 0.147222383611155 | 0 | 
+  9 | 43 | CNC 2 | 5 | 5 |  | 80 | 80 | 5 | 4 | =IF(H9=0,"",I9/H9) -> 0.8 | 0 | 0 | 1 | 1.127083 | 0.8 | =M9*N9*O9 -> 0.9016664 | 0 | 
+ 10 | 43 | CNC 3 | 14 | 12 | 0 | 56.9 | 80 | 12 | 12 | =IF(H10=0,"",I10/H10) -> 1 | 0 | 0 | 0.71125 | 0.995899 | 1 | =M10*N10*O10 -> 0.70833316375 | 0 | 
+ 11 | 44 | CNC 1 | 7 | 10 |  | 48.9 | 80 | 10 | 10 | =IF(H11=0,"",I11/H11) -> 1 | 0 | 0 | 0.61125 | 1.165644 | 1 | =M11*N11*O11 -> 0.712499895 | 0 | 
+ 12 | 44 | CNC 2 | 5 | 4 |  | 80 | 80 | 4 | 4 | =IF(H12=0,"",I12/H12) -> 1 | 0 | 0 | 1 | 0.922917 | 1 | =M12*N12*O12 -> 0.922917 | 0 | 
+ 13 | 44 | CNC 3 | 14 | 13 | 0 | 62.8 | 80 | 13 | 13 | =IF(H13=0,"",I13/H13) -> 1 | 0 | 0 | 0.785 | 1.008493 | 1 | =M13*N13*O13 -> 0.791667005 | 0 | 
+ 14 | 45 | CNC 1 | 7 | 6 |  | 37.5 | 80 | 6 | 4 | =IF(H14=0,"",I14/H14) -> 0.666666666666667 | 1 | 90 | 0.45 | 1.027778 | 0.666667 | =M14*N14*O14 -> 0.3083335541667 | 213 | 
+ 15 | 45 | CNC 2 | 5 | 5 |  | 80 | 80 | 5 | 5 | =IF(H15=0,"",I15/H15) -> 1 | 0 | 0 | 1 | 1.127083 | 1 | =M15*N15*O15 -> 1.127083 | 0 | 
+ 16 | 45 | CNC 3 | 14 | 16 | 0 | 72.1 | 80 | 16 | 16 | =IF(H16=0,"",I16/H16) -> 1 | 0 | 0 | 0.90125 | 1.042534 | 1 | =M16*N16*O16 -> 0.9395837675 | 0 | 
+ 17 | 46 | CNC 1 | 7 | 7 |  | 43.1 | 80 | 7 | 6 | =IF(H17=0,"",I17/H17) -> 0.857142857142857 | 2 | 200 | 0.497083 | 0.959765 | 0.857143 | =M17*N17*O17 -> 0.408928238578981 | 473.3333 | 
+ 18 | 46 | CNC 2 | 5 | 4 |  | 80 | 80 | 4 | 4 | =IF(H18=0,"",I18/H18) -> 1 | 0 | 0 | 1 | 0.922917 | 1 | =M18*N18*O18 -> 0.922917 | 0 | 
+ 19 | 46 | CNC 3 | 14 | 13 | 7 | 80 | 80 | 13 | 7 | =IF(H19=0,"",I19/H19) -> 0.538461538461538 | 0 | 0 | 1 | 0.791667 | 0.538462 | =M19*N19*O19 -> 0.426282596154 | 3340.8667 | 
+ 20 | 47 | CNC 1 | 6.3 | 6 |  | 40.1 | 72 | 6 | 6 | =IF(H20=0,"",I20/H20) -> 1 | 1 | 85 | 0.537269 | 0.887548 | 1 | =M20*N20*O20 -> 0.476852026412 | 201.1667 | to Friday 14:00, 9 of 10 shifts
+ 21 | 47 | CNC 2 | 4.5 | 5 |  | 72 | 72 | 5 | 5 | =IF(H21=0,"",I21/H21) -> 1 | 0 | 0 | 1 | 1.173611 | 1 | =M21*N21*O21 -> 1.173611 | 0 | to Friday 14:00, 9 of 10 shifts
+ 22 | 47 | CNC 3 | 12.6 | 10 | 9 | 71.7 | 72 | 10 | 3 | =IF(H22=0,"",I22/H22) -> 0.3 | 0 | 0 | 0.995833 | 0.685728 | 0.3 | =M22*N22*O22 -> 0.2048611714272 | 4363.2333 | to Friday 14:00, 9 of 10 shifts
+----------------------------------------------------------------------------------------------------
+SHEET CNC 3 bores A1:G103 state= visible hidden rows [] hidden cols [] merged []
+  1 | Part | Measurement | Program finished (clock corrected) | Spindle temperature at the end, °C | Deviation in Y, mm (limit 0.025) | In tolerance | Before or after the service of 29 Oct
+  2 | WK-4470 | first check | 05 Oct 08:31 | 26.54 | -0.004 | yes | before
+  3 | WK-4569 | first check | 05 Oct 15:14 | 27.33 | -0.004 | yes | before
+  4 | WK-4572 | first check | 06 Oct 08:30 | 26.27 | 0 | yes | before
+  5 | WK-4574 | first check | 06 Oct 15:09 | 27.09 | 0.003 | yes | before
+  6 | WK-4575 | first check | 06 Oct 20:20 | 27.35 | -0.006 | yes | before
+  7 | DH-3336 | first check | 07 Oct 08:45 | 25.93 | -0.006 | yes | before
+  8 | DH-3435 | first check | 07 Oct 13:55 | 26.48 | 0.003 | yes | before
+  9 | WK-4577 | first check | 07 Oct 19:33 | 27.37 | 0.002 | yes | before
+ 10 | WK-4581 | first check | 08 Oct 09:05 | 27.14 | 0.006 | yes | before
+ 11 | DH-3439 | first check | 08 Oct 13:32 | 26.94 | 0.013 | yes | before
+ 12 | WK-4472 | first check | 08 Oct 18:31 | 27.81 | -0.004 | yes | before
+ 13 | DH-3337 | first check | 09 Oct 07:11 | 25.06 | 0.006 | yes | before
+ 14 | WK-4583 | first check | 09 Oct 13:01 | 27.92 | 0.006 | yes | before
+ 15 | DH-3441 | first check | 09 Oct 17:22 | 27.36 | 0.003 | yes | before
+ 16 | DH-3445 | first check | 12 Oct 10:57 | 26.23 | 0.004 | yes | before
+ 17 | DH-3449 | first check | 12 Oct 16:44 | 26.46 | -0.001 | yes | before
+ 18 | WK-4586 | first check | 13 Oct 14:05 | 27.74 | 0.011 | yes | before
+ 19 | DH-3342 | first check | 13 Oct 19:49 | 27.11 | -0.002 | yes | before
+ 20 | DH-3338 | first check | 14 Oct 08:35 | 25.8 | 0.004 | yes | before
+ 21 | WK-4476 | first check | 14 Oct 13:08 | 27.27 | 0.009 | yes | before
+ 22 | DH-3450 | first check | 14 Oct 18:06 | 26.74 | 0.003 | yes | before
+ 23 | DH-3453 | first check | 15 Oct 14:29 | 26.52 | 0.002 | yes | before
+ 24 | DH-3454 | first check | 15 Oct 18:15 | 26.76 | -0.01 | yes | before
+ 25 | DH-3455 | first check | 16 Oct 07:44 | 25.79 | 0.001 | yes | before
+ 26 | WK-4589 | first check | 16 Oct 18:46 | 28.03 | -0.001 | yes | before
+ 27 | DH-3458 | first check | 20 Oct 09:31 | 26.32 | -0.004 | yes | before
+ 28 | WK-4592 | first check | 20 Oct 20:56 | 27.49 | 0.009 | yes | before
+ 29 | DH-3347 | first check | 21 Oct 08:29 | 25.5 | -0.004 | yes | before
+ 30 | DH-3460 | first check | 21 Oct 13:23 | 26.11 | 0 | yes | before
+ 31 | DH-3350 | first check | 21 Oct 16:20 | 26.21 | 0.009 | yes | before
+ 32 | WK-4595 | first check | 22 Oct 06:34 | 23.59 | -0.002 | yes | before
+ 33 | DH-3463 | first check | 22 Oct 11:05 | 27.05 | 0.003 | yes | before
+ 34 | DH-3465 | first check | 22 Oct 15:46 | 27.24 | -0.002 | yes | before
+ 35 | WK-4599 | first check | 22 Oct 20:23 | 28.07 | -0.003 | yes | before
+ 36 | WK-4478 | first check | 23 Oct 10:46 | 27.31 | -0.005 | yes | before
+ 37 | DH-3468 | first check | 23 Oct 13:48 | 26.78 | -0.003 | yes | before
+ 38 | DH-3472 | first check | 23 Oct 18:16 | 26.96 | -0.005 | yes | before
+ 39 | DH-3476 | first check | 26 Oct 08:01 | 25.82 | 0.001 | yes | before
+ 40 | DH-3353 | first check | 26 Oct 12:51 | 26.79 | -0.004 | yes | before
+ 41 | WK-4602 | first check | 26 Oct 18:39 | 27.76 | 0.002 | yes | before
+ 42 | DH-3477 | first check | 27 Oct 06:32 | 22.93 | 0.002 | yes | before
+ 43 | WK-4606 | first check | 27 Oct 12:32 | 27.51 | -0.001 | yes | before
+ 44 | DH-3478 | first check | 28 Oct 07:20 | 25.08 | -0.001 | yes | before
+ 45 | DH-3354 | first check | 28 Oct 11:50 | 27.08 | 0.005 | yes | before
+ 46 | DH-3481 | first check | 28 Oct 15:41 | 27.24 | 0 | yes | before
+ 47 | WK-4481 | first check | 28 Oct 20:45 | 28.12 | 0.006 | yes | before
+ 48 | DH-3485 | first check | 29 Oct 19:52 | 27.5 | 0.002 | yes | after
+ 49 | WK-4607 | first check | 30 Oct 08:54 | 27.62 | 0.008 | yes | after
+ 50 | WK-4608 | first check | 30 Oct 13:45 | 28.55 | 0.007 | yes | after
+ 51 | WK-4609 | first check | 30 Oct 20:01 | 28.92 | 0.017 | yes | after
+ 52 | DH-3487 | first check | 02 Nov 08:10 | 26.02 | 0.01 | yes | after
+ 53 | WK-4611 | first check | 02 Nov 14:38 | 28.47 | 0.017 | yes | after
+ 54 | DH-3358 | first check | 02 Nov 19:22 | 27.94 | 0.011 | yes | after
+ 55 | DH-3489 | first check | 03 Nov 07:54 | 26.32 | 0.006 | yes | after
+ 56 | WK-4614 | first check | 03 Nov 12:58 | 29.44 | 0.013 | yes | after
+ 57 | DH-3490 | first check | 03 Nov 17:25 | 28.73 | 0.015 | yes | after
+ 58 | WK-4484 | first check | 04 Nov 06:41 | 23.77 | 0.002 | yes | after
+ 59 | WK-4616 | first check | 04 Nov 11:30 | 29.42 | 0.018 | yes | after
+ 60 | DH-3491 | first check | 04 Nov 17:16 | 28.49 | 0.017 | yes | after
+ 61 | DH-3494 | first check | 05 Nov 07:31 | 26.22 | 0.002 | yes | after
+ 62 | DH-3361 | first check | 05 Nov 12:36 | 29.32 | 0.014 | yes | after
+ 63 | DH-3496 | first check | 05 Nov 19:21 | 29.38 | 0.015 | yes | after
+ 64 | DH-3499 | first check | 06 Nov 06:56 | 24.02 | 0 | yes | after
+ 65 | DH-3503 | first check | 06 Nov 11:37 | 28.69 | 0.014 | yes | after
+ 66 | DH-3504 | first check | 06 Nov 16:02 | 29.2 | 0.009 | yes | after
+ 67 | WK-4619 | first check | 06 Nov 21:25 | 30.62 | 0.024 | yes | after
+ 68 | WK-4623 | first check | 09 Nov 11:22 | 30.37 | 0.026 | no | after
+ 69 | DH-3365 | first check | 09 Nov 16:02 | 29.85 | 0.025 | yes | after
+ 70 | DH-3367 | first check | 09 Nov 21:41 | 30.04 | 0.029 | no | after
+ 71 | WK-4623 | after 1st rework | 10 Nov 07:56 | 27.09 | -0.006 | yes | after
+ 72 | DH-3508 | first check | 10 Nov 13:24 | 29.19 | 0.022 | yes | after
+ 73 | DH-3367 | after 1st rework | 10 Nov 15:17 | 28.89 | 0.014 | yes | after
+ 74 | WK-4625 | first check | 10 Nov 20:37 | 30.73 | 0.03 | no | after
+ 75 | DH-3510 | first check | 11 Nov 08:38 | 27.68 | 0.003 | yes | after
+ 76 | DH-3511 | first check | 11 Nov 13:31 | 29.59 | 0.019 | yes | after
+ 77 | WK-4625 | after 1st rework | 11 Nov 16:07 | 30.52 | 0.029 | no | after
+ 78 | DH-3512 | first check | 11 Nov 20:43 | 30.06 | 0.024 | yes | after
+ 79 | WK-4486 | first check | 12 Nov 10:46 | 30.91 | 0.03 | no | after
+ 80 | WK-4625 | after 2nd rework | 12 Nov 13:09 | 31.05 | 0.027 | no | after
+ 81 | WK-4627 | first check | 12 Nov 17:16 | 31.59 | 0.032 | no | after
+ 82 | WK-4486 | after 1st rework | 12 Nov 19:54 | 31.33 | 0.029 | no | after
+ 83 | WK-4627 | after 1st rework | 13 Nov 09:31 | 28.67 | 0.009 | yes | after
+ 84 | WK-4630 | first check | 13 Nov 14:35 | 31.05 | 0.035 | no | after
+ 85 | WK-4486 | after 2nd rework | 13 Nov 17:38 | 31.06 | 0.034 | no | after
+ 86 | DH-3514 | first check | 13 Nov 21:02 | 30.32 | 0.026 | no | after
+ 87 | WK-4630 | after 1st rework | 16 Nov 07:20 | 26.19 | 0 | yes | after
+ 88 | WK-4631 | first check | 16 Nov 16:37 | 31.53 | 0.04 | no | after
+ 89 | DH-3514 | after 1st rework | 16 Nov 18:51 | 30.35 | 0.019 | yes | after
+ 90 | DH-3515 | first check | 17 Nov 07:00 | 24.79 | 0.005 | yes | after
+ 91 | WK-4631 | after 1st rework | 17 Nov 09:37 | 30.01 | 0.025 | yes | after
+ 92 | WK-4634 | first check | 17 Nov 15:06 | 32 | 0.036 | no | after
+ 93 | WK-4635 | first check | 17 Nov 17:50 | 31.82 | 0.034 | no | after
+ 94 | DH-3516 | first check | 17 Nov 21:51 | 31.11 | 0.024 | yes | after
+ 95 | WK-4634 | after 1st rework | 18 Nov 08:09 | 28.53 | 0.005 | yes | after
+ 96 | WK-4635 | after 1st rework | 18 Nov 10:27 | 31.4 | 0.017 | yes | after
+ 97 | DH-3519 | first check | 18 Nov 14:02 | 31.5 | 0.028 | no | after
+ 98 | WK-4638 | first check | 18 Nov 19:31 | 33.04 | 0.043 | no | after
+ 99 | DH-3368 | first check | 19 Nov 07:50 | 26.88 | 0.007 | yes | after
+100 | DH-3519 | after 1st rework | 19 Nov 09:44 | 28.72 | 0.015 | yes | after
+101 | WK-4638 | after 1st rework | 19 Nov 12:37 | 31.1 | 0.029 | no | after
+102 | WK-4488 | first check | 19 Nov 18:02 | 32.09 | 0.029 | no | after
+103 | WK-4638 | after 2nd rework | 19 Nov 20:30 | 31.74 | 0.031 | no | after
+----------------------------------------------------------------------------------------------------
+SHEET Figures A1:G489 state= visible hidden rows [] hidden cols [] merged []
+  1 | Figure | Value | Unit | Period | Source | Filter or calculation | ID
+  2 | Shift hours of the week so far | 72 | h | week 47 to Fri 14:00 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | 16 h a day, Mon-Thu 4 x 16 + Fri 06:00-14:00 | hours_elapsed
+  3 | Shift hours of a full week | 80 | h | full week | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | 5 days x 16 h | hours_week
+  4 | Share of the week done | 90 | % | week 47 to Fri 14:00 | computed | 72 / 80 | share
+  5 | Shifts done | 9 | of 10 | week 47 to Fri 14:00 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | two shifts a day, Friday late shift still to come | shifts_done
+  6 | CNC 1 plan, full week | 7 | new parts | full week | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | Soll Neuteile je Woche, Grobplan | cnc1_plan_week
+  7 | CNC 1 plan to Friday 14:00 | 6.3 | new parts | week 47 to Fri 14:00 | computed | weekly plan x 72 / 80 | cnc1_plan_todate
+  8 | CNC 1 new parts finished | 6 | parts | week 47 to Fri 14:00 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen, Tage]; FLS | finished = program ended, part unclamped; not yet known to be good | cnc1_new
+  9 | CNC 1 new parts against plan to date | -0.3 | parts | week 47 to Fri 14:00 | computed |  | cnc1_diff
+ 10 | CNC 1 new parts, average full week | 6.3333 | parts | weeks 41-46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | [3, 9, 3, 10, 6, 7] | cnc1_avg_full
+ 11 | range CNC 1 | 3 to 10 | parts | weeks 41-46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_range
+ 12 | CNC 1 new parts by Friday 14:00, average | 5.5 | parts | weeks 41-46 | FLS | parts finished Mon 06:00 to Fri 14:00 in each week: [3, 7, 3, 10, 5, 5] | cnc1_same_window
+ 13 | CNC 1 new parts finished | 3 | parts | week 41 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w41
+ 14 | CNC 1 new parts finished | 9 | parts | week 42 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w42
+ 15 | CNC 1 new parts finished | 3 | parts | week 43 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w43
+ 16 | CNC 1 new parts finished | 10 | parts | week 44 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w44
+ 17 | CNC 1 new parts finished | 6 | parts | week 45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w45
+ 18 | CNC 1 new parts finished | 7 | parts | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w46
+ 19 | CNC 1 new parts finished | 6 | parts | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc1_new_w47
+ 20 | CNC 1 hours with a job logged on | 18.2 | h | week 41 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w41
+ 21 | CNC 1 hours with a job logged on | 58.7 | h | week 42 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w42
+ 22 | CNC 1 hours with a job logged on | 27.6 | h | week 43 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w43
+ 23 | CNC 1 hours with a job logged on | 48.9 | h | week 44 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w44
+ 24 | CNC 1 hours with a job logged on | 37.5 | h | week 45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w45
+ 25 | CNC 1 hours with a job logged on | 43.1 | h | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w46
+ 26 | CNC 1 hours with a job logged on | 40.1 | h | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc1_run_w47
+ 27 | CNC 2 plan, full week | 5 | new parts | full week | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | Soll Neuteile je Woche, Grobplan | cnc2_plan_week
+ 28 | CNC 2 plan to Friday 14:00 | 4.5 | new parts | week 47 to Fri 14:00 | computed | weekly plan x 72 / 80 | cnc2_plan_todate
+ 29 | CNC 2 new parts finished | 5 | parts | week 47 to Fri 14:00 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen, Tage]; FLS | finished = program ended, part unclamped; not yet known to be good | cnc2_new
+ 30 | CNC 2 new parts against plan to date | 0.5 | parts | week 47 to Fri 14:00 | computed |  | cnc2_diff
+ 31 | CNC 2 new parts, average full week | 4.5 | parts | weeks 41-46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | [4, 5, 5, 4, 5, 4] | cnc2_avg_full
+ 32 | range CNC 2 | 4 to 5 | parts | weeks 41-46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_range
+ 33 | CNC 2 new parts by Friday 14:00, average | 4.1667 | parts | weeks 41-46 | FLS | parts finished Mon 06:00 to Fri 14:00 in each week: [4, 4, 5, 4, 4, 4] | cnc2_same_window
+ 34 | CNC 2 new parts finished | 4 | parts | week 41 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w41
+ 35 | CNC 2 new parts finished | 5 | parts | week 42 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w42
+ 36 | CNC 2 new parts finished | 5 | parts | week 43 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w43
+ 37 | CNC 2 new parts finished | 4 | parts | week 44 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w44
+ 38 | CNC 2 new parts finished | 5 | parts | week 45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w45
+ 39 | CNC 2 new parts finished | 4 | parts | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w46
+ 40 | CNC 2 new parts finished | 5 | parts | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc2_new_w47
+ 41 | CNC 2 hours with a job logged on | 80 | h | week 41 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w41
+ 42 | CNC 2 hours with a job logged on | 77.5 | h | week 42 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w42
+ 43 | CNC 2 hours with a job logged on | 80 | h | week 43 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w43
+ 44 | CNC 2 hours with a job logged on | 80 | h | week 44 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w44
+ 45 | CNC 2 hours with a job logged on | 80 | h | week 45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w45
+ 46 | CNC 2 hours with a job logged on | 80 | h | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w46
+ 47 | CNC 2 hours with a job logged on | 72 | h | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc2_run_w47
+ 48 | CNC 3 plan, full week | 14 | new parts | full week | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | Soll Neuteile je Woche, Grobplan | cnc3_plan_week
+ 49 | CNC 3 plan to Friday 14:00 | 12.6 | new parts | week 47 to Fri 14:00 | computed | weekly plan x 72 / 80 | cnc3_plan_todate
+ 50 | CNC 3 new parts finished | 10 | parts | week 47 to Fri 14:00 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen, Tage]; CNC 3 log | finished = program ended, part unclamped; not yet known to be good | cnc3_new
+ 51 | CNC 3 new parts against plan to date | -2.6 | parts | week 47 to Fri 14:00 | computed |  | cnc3_diff
+ 52 | CNC 3 new parts, average full week | 13.3333 | parts | weeks 41-46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | [14, 12, 12, 13, 16, 13] | cnc3_avg_full
+ 53 | range CNC 3 | 12 to 16 | parts | weeks 41-46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_range
+ 54 | CNC 3 new parts by Friday 14:00, average | 12 | parts | weeks 41-46 | CNC 3 log | parts finished Mon 06:00 to Fri 14:00 in each week: [13, 11, 11, 12, 14, 11] | cnc3_same_window
+ 55 | CNC 3 new parts finished | 14 | parts | week 41 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w41
+ 56 | CNC 3 new parts finished | 12 | parts | week 42 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w42
+ 57 | CNC 3 new parts finished | 12 | parts | week 43 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w43
+ 58 | CNC 3 new parts finished | 13 | parts | week 44 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w44
+ 59 | CNC 3 new parts finished | 16 | parts | week 45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w45
+ 60 | CNC 3 new parts finished | 13 | parts | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w46
+ 61 | CNC 3 new parts finished | 10 | parts | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | cnc3_new_w47
+ 62 | CNC 3 hours with a job logged on | 71.7 | h | week 41 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w41
+ 63 | CNC 3 hours with a job logged on | 57.5 | h | week 42 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w42
+ 64 | CNC 3 hours with a job logged on | 56.9 | h | week 43 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w43
+ 65 | CNC 3 hours with a job logged on | 62.8 | h | week 44 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w44
+ 66 | CNC 3 hours with a job logged on | 72.1 | h | week 45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w45
+ 67 | CNC 3 hours with a job logged on | 80 | h | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w46
+ 68 | CNC 3 hours with a job logged on | 71.7 | h | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] | Laufzeit: set-up and faults are inside, maintenance is not | cnc3_run_w47
+ 69 | CNC 3 reworks finished | 7 | reworks | week 46 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]; CNC 3 log |  | cnc3_rework_w46
+ 70 | CNC 3 reworks finished | 9 | reworks | week 47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen]; CNC 3 log |  | cnc3_rework_w47
+ 71 | CNC 3 reworks finished since 9 Nov | 16 | reworks | weeks 46-47 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | rework_total
+ 72 | CNC 3 reworks, weeks 41-45 | 0 | reworks | weeks 41-45 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Wochen] |  | rework_before
+ 73 | CNC 1 first checks | 3 | parts | week 41 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w41
+ 74 | CNC 1 right first time | 3 | parts | week 41 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w41
+ 75 | CNC 1 first-pass yield | 100 | % | week 41 | computed | right first time / first checks | cnc1_fpy_w41
+ 76 | CNC 1 first checks | 9 | parts | week 42 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w42
+ 77 | CNC 1 right first time | 8 | parts | week 42 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w42
+ 78 | CNC 1 first-pass yield | 88.8889 | % | week 42 | computed | right first time / first checks | cnc1_fpy_w42
+ 79 | CNC 1 first checks | 3 | parts | week 43 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w43
+ 80 | CNC 1 right first time | 2 | parts | week 43 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w43
+ 81 | CNC 1 first-pass yield | 66.6667 | % | week 43 | computed | right first time / first checks | cnc1_fpy_w43
+ 82 | CNC 1 first checks | 10 | parts | week 44 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w44
+ 83 | CNC 1 right first time | 10 | parts | week 44 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w44
+ 84 | CNC 1 first-pass yield | 100 | % | week 44 | computed | right first time / first checks | cnc1_fpy_w44
+ 85 | CNC 1 first checks | 6 | parts | week 45 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w45
+ 86 | CNC 1 right first time | 4 | parts | week 45 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w45
+ 87 | CNC 1 first-pass yield | 66.6667 | % | week 45 | computed | right first time / first checks | cnc1_fpy_w45
+ 88 | CNC 1 first checks | 7 | parts | week 46 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w46
+ 89 | CNC 1 right first time | 6 | parts | week 46 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w46
+ 90 | CNC 1 first-pass yield | 85.7143 | % | week 46 | computed | right first time / first checks | cnc1_fpy_w46
+ 91 | CNC 1 first checks | 6 | parts | week 47 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_first_w47
+ 92 | CNC 1 right first time | 6 | parts | week 47 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc1_good_w47
+ 93 | CNC 1 first-pass yield | 100 | % | week 47 | computed | right first time / first checks | cnc1_fpy_w47
+ 94 | CNC 1 first checks | 31 | parts | weeks 41-45 | Factory management/Ausbeute_Mechanik_2026.xlsx |  | cnc1_first_41_45
+ 95 | CNC 1 right first time | 27 | parts | weeks 41-45 | Factory management/Ausbeute_Mechanik_2026.xlsx |  | cnc1_good_41_45
+ 96 | CNC 1 first-pass yield | 87.0968 | % | weeks 41-45 | computed |  | cnc1_fpy_41_45
+ 97 | CNC 2 first checks | 4 | parts | week 41 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w41
+ 98 | CNC 2 right first time | 4 | parts | week 41 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w41
+ 99 | CNC 2 first-pass yield | 100 | % | week 41 | computed | right first time / first checks | cnc2_fpy_w41
+100 | CNC 2 first checks | 5 | parts | week 42 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w42
+101 | CNC 2 right first time | 5 | parts | week 42 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w42
+102 | CNC 2 first-pass yield | 100 | % | week 42 | computed | right first time / first checks | cnc2_fpy_w42
+103 | CNC 2 first checks | 5 | parts | week 43 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w43
+104 | CNC 2 right first time | 4 | parts | week 43 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w43
+105 | CNC 2 first-pass yield | 80 | % | week 43 | computed | right first time / first checks | cnc2_fpy_w43
+106 | CNC 2 first checks | 4 | parts | week 44 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w44
+107 | CNC 2 right first time | 4 | parts | week 44 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w44
+108 | CNC 2 first-pass yield | 100 | % | week 44 | computed | right first time / first checks | cnc2_fpy_w44
+109 | CNC 2 first checks | 5 | parts | week 45 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w45
+110 | CNC 2 right first time | 5 | parts | week 45 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w45
+111 | CNC 2 first-pass yield | 100 | % | week 45 | computed | right first time / first checks | cnc2_fpy_w45
+112 | CNC 2 first checks | 4 | parts | week 46 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w46
+113 | CNC 2 right first time | 4 | parts | week 46 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w46
+114 | CNC 2 first-pass yield | 100 | % | week 46 | computed | right first time / first checks | cnc2_fpy_w46
+115 | CNC 2 first checks | 5 | parts | week 47 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_first_w47
+116 | CNC 2 right first time | 5 | parts | week 47 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc2_good_w47
+117 | CNC 2 first-pass yield | 100 | % | week 47 | computed | right first time / first checks | cnc2_fpy_w47
+118 | CNC 2 first checks | 23 | parts | weeks 41-45 | Factory management/Ausbeute_Mechanik_2026.xlsx |  | cnc2_first_41_45
+119 | CNC 2 right first time | 22 | parts | weeks 41-45 | Factory management/Ausbeute_Mechanik_2026.xlsx |  | cnc2_good_41_45
+120 | CNC 2 first-pass yield | 95.6522 | % | weeks 41-45 | computed |  | cnc2_fpy_41_45
+121 | CNC 3 first checks | 14 | parts | week 41 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w41
+122 | CNC 3 right first time | 14 | parts | week 41 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w41
+123 | CNC 3 first-pass yield | 100 | % | week 41 | computed | right first time / first checks | cnc3_fpy_w41
+124 | CNC 3 first checks | 12 | parts | week 42 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w42
+125 | CNC 3 right first time | 12 | parts | week 42 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w42
+126 | CNC 3 first-pass yield | 100 | % | week 42 | computed | right first time / first checks | cnc3_fpy_w42
+127 | CNC 3 first checks | 12 | parts | week 43 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w43
+128 | CNC 3 right first time | 12 | parts | week 43 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w43
+129 | CNC 3 first-pass yield | 100 | % | week 43 | computed | right first time / first checks | cnc3_fpy_w43
+130 | CNC 3 first checks | 13 | parts | week 44 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w44
+131 | CNC 3 right first time | 13 | parts | week 44 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w44
+132 | CNC 3 first-pass yield | 100 | % | week 44 | computed | right first time / first checks | cnc3_fpy_w44
+133 | CNC 3 first checks | 16 | parts | week 45 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w45
+134 | CNC 3 right first time | 16 | parts | week 45 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w45
+135 | CNC 3 first-pass yield | 100 | % | week 45 | computed | right first time / first checks | cnc3_fpy_w45
+136 | CNC 3 first checks | 13 | parts | week 46 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w46
+137 | CNC 3 right first time | 7 | parts | week 46 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w46
+138 | CNC 3 first-pass yield | 53.8462 | % | week 46 | computed | right first time / first checks | cnc3_fpy_w46
+139 | CNC 3 first checks | 10 | parts | week 47 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_first_w47
+140 | CNC 3 right first time | 3 | parts | week 47 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | cnc3_good_w47
+141 | CNC 3 first-pass yield | 30 | % | week 47 | computed | right first time / first checks | cnc3_fpy_w47
+142 | CNC 3 first checks | 67 | parts | weeks 41-45 | Factory management/Ausbeute_Mechanik_2026.xlsx |  | cnc3_first_41_45
+143 | CNC 3 right first time | 67 | parts | weeks 41-45 | Factory management/Ausbeute_Mechanik_2026.xlsx |  | cnc3_good_41_45
+144 | CNC 3 first-pass yield | 100 | % | weeks 41-45 | computed |  | cnc3_fpy_41_45
+145 | Target first-pass yield | 97 | % | 2026 | Factory management/Ausbeute_Mechanik_2026.xlsx [Regeln] |  | fpy_target
+146 | CNC 3 first checks, tool heads | 7 | parts | week 46 | Measuring room protocols |  | cnc3_WK_first_w46
+147 | CNC 3 right first time, tool heads | 2 | parts | week 46 | Measuring room protocols | WK-4619 ok, WK-4623 not ok, WK-4625 not ok, WK-4486 not ok, WK-4627 not ok, WK-4630 not ok, WK-4628 ok | cnc3_WK_good_w46
+148 | CNC 3 first checks, tool heads | 5 | parts | week 47 | Measuring room protocols |  | cnc3_WK_first_w47
+149 | CNC 3 right first time, tool heads | 0 | parts | week 47 | Measuring room protocols | WK-4631 not ok, WK-4634 not ok, WK-4635 not ok, WK-4638 not ok, WK-4488 not ok | cnc3_WK_good_w47
+150 | CNC 3 first checks, mandrel holders | 6 | parts | week 46 | Measuring room protocols |  | cnc3_DH_first_w46
+151 | CNC 3 right first time, mandrel holders | 5 | parts | week 46 | Measuring room protocols | DH-3365 ok, DH-3367 not ok, DH-3508 ok, DH-3510 ok, DH-3511 ok, DH-3512 ok | cnc3_DH_good_w46
+152 | CNC 3 first checks, mandrel holders | 5 | parts | week 47 | Measuring room protocols |  | cnc3_DH_first_w47
+153 | CNC 3 right first time, mandrel holders | 3 | parts | week 47 | Measuring room protocols | DH-3514 not ok, DH-3515 ok, DH-3516 ok, DH-3519 not ok, DH-3368 ok | cnc3_DH_good_w47
+154 | Failed measurements since 9 Nov (first checks and reworks) | 19 | measurements | weeks 46-47 | Measuring room protocols |  | fails_all
+155 | of these, only the bore position in Y was out | 19 | measurements | weeks 46-47 | Measuring room protocols |  | fails_y_only
+156 | of these, always to the plus side | 19 | measurements | weeks 46-47 | Measuring room protocols |  | fails_y_positive
+157 | CNC 1 flanges with the same bore tolerance, measured on the same machine | 4 | parts | week 47 to Fri 14:00 | Measuring room protocols | KF, week 47 | kf_w47
+158 | of these in tolerance | 4 | parts | week 47 to Fri 14:00 | Measuring room protocols |  | kf_ok_w47
+159 | largest Y deviation of these | 0.005 | mm | week 47 to Fri 14:00 | Measuring room protocols |  | kf_maxy_w47
+160 | Bore position tolerance, X and Y | 0.025 | mm | drawing | Engineering/Messplan_*.pdf |  | tol
+161 | CNC 3, new parts of this week: good first time | 3 | parts | week 47 to Fri 14:00 | Measuring room protocols; CNC 3 log | DH-3515, DH-3516, DH-3368 | fate_first
+162 | CNC 3, new parts of this week: good after rework | 4 | parts | week 47 to Fri 14:00 | Measuring room protocols; CNC 3 log | WK-4631, WK-4634, WK-4635, DH-3519 | fate_rework
+163 | CNC 3, new parts of this week: blocked | 1 | parts | week 47 to Fri 14:00 | Measuring room protocols; CNC 3 log | WK-4638 | fate_blocked
+164 | CNC 3, new parts of this week: reworked, to be measured this afternoon | 1 | parts | week 47 to Fri 14:00 | Measuring room protocols; CNC 3 log | WK-4488 | fate_re
+165 | CNC 3, new parts of this week: first measurement running | 1 | parts | week 47 to Fri 14:00 | Measuring room protocols; CNC 3 log | DH-3370 | fate_open
+166 | CNC 3, new parts of this week that are good by now | 7 | parts | week 47 to Fri 14:00 | computed |  | fate_good_now
+167 | CNC 3, new parts of this week still to be measured | 2 | parts | week 47 to Fri 14:00 | computed |  | fate_wait
+168 | CNC 1 unplanned stops | 0 | stops | week 41 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w41
+169 | CNC 1 unplanned stop minutes | 0 | min | week 41 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w41
+170 | CNC 1 unplanned stops | 0 | stops | week 42 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w42
+171 | CNC 1 unplanned stop minutes | 0 | min | week 42 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w42
+172 | CNC 1 unplanned stops | 0 | stops | week 43 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w43
+173 | CNC 1 unplanned stop minutes | 0 | min | week 43 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w43
+174 | CNC 1 unplanned stops | 0 | stops | week 44 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w44
+175 | CNC 1 unplanned stop minutes | 0 | min | week 44 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w44
+176 | CNC 1 unplanned stops | 1 | stops | week 45 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w45
+177 | CNC 1 unplanned stop minutes | 90 | min | week 45 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w45
+178 | CNC 1 unplanned stops | 2 | stops | week 46 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w46
+179 | CNC 1 unplanned stop minutes | 200 | min | week 46 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w46
+180 | CNC 1 unplanned stops | 1 | stops | week 47 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stops_w47
+181 | CNC 1 unplanned stop minutes | 85 | min | week 47 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc1_stopmin_w47
+182 | CNC 2 unplanned stops | 0 | stops | week 41 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w41
+183 | CNC 2 unplanned stop minutes | 0 | min | week 41 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w41
+184 | CNC 2 unplanned stops | 0 | stops | week 42 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w42
+185 | CNC 2 unplanned stop minutes | 0 | min | week 42 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w42
+186 | CNC 2 unplanned stops | 0 | stops | week 43 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w43
+187 | CNC 2 unplanned stop minutes | 0 | min | week 43 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w43
+188 | CNC 2 unplanned stops | 0 | stops | week 44 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w44
+189 | CNC 2 unplanned stop minutes | 0 | min | week 44 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w44
+190 | CNC 2 unplanned stops | 0 | stops | week 45 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w45
+191 | CNC 2 unplanned stop minutes | 0 | min | week 45 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w45
+192 | CNC 2 unplanned stops | 0 | stops | week 46 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w46
+193 | CNC 2 unplanned stop minutes | 0 | min | week 46 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w46
+194 | CNC 2 unplanned stops | 0 | stops | week 47 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stops_w47
+195 | CNC 2 unplanned stop minutes | 0 | min | week 47 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc2_stopmin_w47
+196 | CNC 3 unplanned stops | 0 | stops | week 41 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w41
+197 | CNC 3 unplanned stop minutes | 0 | min | week 41 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w41
+198 | CNC 3 unplanned stops | 0 | stops | week 42 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w42
+199 | CNC 3 unplanned stop minutes | 0 | min | week 42 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w42
+200 | CNC 3 unplanned stops | 0 | stops | week 43 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w43
+201 | CNC 3 unplanned stop minutes | 0 | min | week 43 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w43
+202 | CNC 3 unplanned stops | 0 | stops | week 44 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w44
+203 | CNC 3 unplanned stop minutes | 0 | min | week 44 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w44
+204 | CNC 3 unplanned stops | 0 | stops | week 45 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w45
+205 | CNC 3 unplanned stop minutes | 0 | min | week 45 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w45
+206 | CNC 3 unplanned stops | 0 | stops | week 46 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w46
+207 | CNC 3 unplanned stop minutes | 0 | min | week 46 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w46
+208 | CNC 3 unplanned stops | 0 | stops | week 47 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stops_w47
+209 | CNC 3 unplanned stop minutes | 0 | min | week 47 | Factory management/Stillstaende_Mechanik_2026.xlsx | Grund = Störung | cnc3_stopmin_w47
+210 | Planned maintenance stops since 5 Oct | 3 | stops | weeks 41-47 | Factory management/Stillstaende_Mechanik_2026.xlsx | CNC 2 14.10. 150 min, CNC 1 19.10. 125 min, CNC 3 29.10. 130 min | planned_stops
+211 | CNC 1 clamping stops since 5 Nov | 4 | stops | 5-20 Nov | Factory management/Stillstaende_Mechanik_2026.xlsx |  | cnc1_fault_n
+212 | CNC 1 clamping stop minutes since 5 Nov | 375 | min | 5-20 Nov | Factory management/Stillstaende_Mechanik_2026.xlsx |  | cnc1_fault_min
+213 | CNC 1 fault 4417 in October | 8 | events | 5-30 Oct | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt |  | f4417_oct
+214 | of these gone in under three minutes | 7 | events | 5-30 Oct | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt | longest 2.7 min | f4417_oct_short
+215 | average length of the short ones | 1.9667 | min | 5-30 Oct | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt |  | f4417_oct_short_avg
+216 | CNC 1 fault over the night of 20/21 Oct, minutes inside the shifts | 116.5333 | min | 20-21 Oct | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt | 20.10. 21:07 to 21.10. 07:03; not on the stop list | f4417_night
+217 | CNC 1 fault 4417 in November | 4 | events | 5-19 Nov | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt |  | f4417_nov
+218 | average length in November | 94.5625 | min | 5-19 Nov | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt | 89 to 103 min | f4417_nov_avg
+219 | CNC 1 fault this week by the control | 88.5333 | min | week 47 to Fri 14:00 | IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt | 19.11. 08:12 to 09:41; the stop list says 85 min | f4417_w47
+220 | CNC 3 longest standstill between two programs this week | 41 | min | week 47 to Fri 14:00 | CNC 3 log | state 1; Wed 18 Nov, change of part and shift | cnc3_longest_gap
+221 | CNC 3 hours with a program running this week | 66.2 | h | week 47 to Fri 14:00 | CNC 3 log | state 2 | cnc3_prog_h
+222 | CNC 1 hours without a job this week | 32.1333 | h | week 47 to Fri 14:00 | FLS bookings BAZ1 | shift time without a logged-on job | cnc1_empty_h
+223 | CNC 1 empty from Monday 06:00 to Tuesday 18:06 | 28.1 | h | week 47 to Fri 14:00 | FLS bookings BAZ1 | no part was ready from the step before | cnc1_empty_first_h
+224 | Hourly rate CNC 1 | 142 | EUR/h | 2026 | Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026) |  | rate_BAZ1
+225 | Hourly rate CNC 2 | 128 | EUR/h | 2026 | Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026) |  | rate_DZ2
+226 | Hourly rate CNC 3 | 165 | EUR/h | 2026 | Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026) |  | rate_BAZ3
+227 | Hourly rate measuring room | 74 | EUR/h | 2026 | Finance/Maschinenstundensaetze_2026_Mechanik.xlsx (released by Finance, 12 Jan 2026) |  | rate_MESSR
+228 | Bush for a rework | 38 | EUR | 2026 | Finance/Standardkosten_Mechanik_2026.csv |  | bush
+229 | Standard cost of a tool head | 1780 | EUR | 2026 | Finance/Standardkosten_Mechanik_2026.csv |  | std_head
+230 | Standard time of a bore rework on CNC 3, with set-up | 140 | min | 2026 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] |  | std_rework_min
+231 | Cost of one rework, machine and bush | 423 | EUR | 2026 | computed | 140 min x 165 EUR/h + 38 EUR | rework_each
+232 | rework on CNC 3, machine time | 0 | EUR | week 41 | computed | rates and standard times of Finance and the plant rules | cost_rework_w41
+233 | bushes | 0 | EUR | week 41 | computed | rates and standard times of Finance and the plant rules | cost_bush_w41
+234 | measuring again | 0 | EUR | week 41 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w41
+235 | unplanned stops on CNC 1 | 0 | EUR | week 41 | computed | rates and standard times of Finance and the plant rules | cost_stop_w41
+236 | direct cost of rework and stops | 0 | EUR | week 41 | computed | rates and standard times of Finance and the plant rules | cost_total_w41
+237 | rework on CNC 3, machine time | 0 | EUR | week 42 | computed | rates and standard times of Finance and the plant rules | cost_rework_w42
+238 | bushes | 0 | EUR | week 42 | computed | rates and standard times of Finance and the plant rules | cost_bush_w42
+239 | measuring again | 0 | EUR | week 42 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w42
+240 | unplanned stops on CNC 1 | 0 | EUR | week 42 | computed | rates and standard times of Finance and the plant rules | cost_stop_w42
+241 | direct cost of rework and stops | 0 | EUR | week 42 | computed | rates and standard times of Finance and the plant rules | cost_total_w42
+242 | rework on CNC 3, machine time | 0 | EUR | week 43 | computed | rates and standard times of Finance and the plant rules | cost_rework_w43
+243 | bushes | 0 | EUR | week 43 | computed | rates and standard times of Finance and the plant rules | cost_bush_w43
+244 | measuring again | 0 | EUR | week 43 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w43
+245 | unplanned stops on CNC 1 | 0 | EUR | week 43 | computed | rates and standard times of Finance and the plant rules | cost_stop_w43
+246 | direct cost of rework and stops | 0 | EUR | week 43 | computed | rates and standard times of Finance and the plant rules | cost_total_w43
+247 | rework on CNC 3, machine time | 0 | EUR | week 44 | computed | rates and standard times of Finance and the plant rules | cost_rework_w44
+248 | bushes | 0 | EUR | week 44 | computed | rates and standard times of Finance and the plant rules | cost_bush_w44
+249 | measuring again | 0 | EUR | week 44 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w44
+250 | unplanned stops on CNC 1 | 0 | EUR | week 44 | computed | rates and standard times of Finance and the plant rules | cost_stop_w44
+251 | direct cost of rework and stops | 0 | EUR | week 44 | computed | rates and standard times of Finance and the plant rules | cost_total_w44
+252 | rework on CNC 3, machine time | 0 | EUR | week 45 | computed | rates and standard times of Finance and the plant rules | cost_rework_w45
+253 | bushes | 0 | EUR | week 45 | computed | rates and standard times of Finance and the plant rules | cost_bush_w45
+254 | measuring again | 0 | EUR | week 45 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w45
+255 | unplanned stops on CNC 1 | 213 | EUR | week 45 | computed | rates and standard times of Finance and the plant rules | cost_stop_w45
+256 | direct cost of rework and stops | 213 | EUR | week 45 | computed | rates and standard times of Finance and the plant rules | cost_total_w45
+257 | rework on CNC 3, machine time | 2695 | EUR | week 46 | computed | rates and standard times of Finance and the plant rules | cost_rework_w46
+258 | bushes | 266 | EUR | week 46 | computed | rates and standard times of Finance and the plant rules | cost_bush_w46
+259 | measuring again | 379.8667 | EUR | week 46 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w46
+260 | unplanned stops on CNC 1 | 473.3333 | EUR | week 46 | computed | rates and standard times of Finance and the plant rules | cost_stop_w46
+261 | direct cost of rework and stops | 3814.2 | EUR | week 46 | computed | rates and standard times of Finance and the plant rules | cost_total_w46
+262 | rework on CNC 3, machine time | 3465 | EUR | week 47 | computed | rates and standard times of Finance and the plant rules | cost_rework_w47
+263 | bushes | 342 | EUR | week 47 | computed | rates and standard times of Finance and the plant rules | cost_bush_w47
+264 | measuring again | 556.2333 | EUR | week 47 | computed | rates and standard times of Finance and the plant rules | cost_remeasure_w47
+265 | unplanned stops on CNC 1 | 201.1667 | EUR | week 47 | computed | rates and standard times of Finance and the plant rules | cost_stop_w47
+266 | direct cost of rework and stops | 4564.4 | EUR | week 47 | computed | rates and standard times of Finance and the plant rules | cost_total_w47
+267 | direct cost of rework on CNC 3 | 4363.2333 | EUR | week 47 to Fri 14:00 | computed |  | cost_cnc3_w47
+268 | direct cost of rework on CNC 3 | 3340.8667 | EUR | week 46 | computed |  | cost_cnc3_w46
+269 | Measurements repeated after rework | 9 | measurements | week 47 to Fri 14:00 | Measuring room protocols |  | remeasure_n_w47
+270 | Hours for these | 7.5167 | h | week 47 to Fri 14:00 | FLS log-on to protocol time |  | remeasure_h_w47
+271 | CNC 3 hours for rework this week, standard time | 21 | h | week 47 to Fri 14:00 | computed | 9 x 140 min | rework_h_w47
+272 | Share of CNC 3 shift hours used for rework | 29.1667 | % | week 47 to Fri 14:00 | computed |  | rework_share_w47
+273 | CNC 3 hours for rework since 9 Nov, standard time | 37.3333 | h | weeks 46-47 | computed |  | rework_h_total
+274 | CNC 3 hours with a rework program running this week | 17.7 | h | week 47 to Fri 14:00 | CNC 3 log | without set-up | rework_h_log_w47
+275 | Blocked tool heads today | 3 | parts | Fri 20 Nov 14:00 | Factory management/Ausbeute_Mechanik_2026.xlsx [Nacharbeit und Sperre BAZ3] | WK-4625, WK-4486, WK-4638 | blocked_n
+276 | Blocked tool heads at standard cost | 5340 | EUR | Fri 20 Nov 14:00 | computed | exposure if they are scrapped, not a booked loss | blocked_eur
+277 | Direct cost this week plus blocked heads | 9904.4 | EUR | week 47 to Fri 14:00 | computed |  | exposure_total
+278 | Direct cost of rework and stops, weeks 46 and 47 | 8378.6 | EUR | weeks 46-47 | computed |  | cost_two_weeks
+279 | CNC 3 cooling flow, mean 5 to 28 Oct | 20.8332 | l/min | 5-28 Oct | CNC 3 log, AI_022 |  | flow_before
+280 | CNC 3 cooling flow on 29 Oct before the service | 20.9872 | l/min | 29 Oct | CNC 3 log, AI_022 |  | flow_before_day
+281 | CNC 3 cooling flow on 29 Oct after the service | 18.089 | l/min | 29 Oct | CNC 3 log, AI_022 |  | flow_after_day
+282 | CNC 3 cooling flow today | 11.1844 | l/min | Fri 20 Nov | CNC 3 log, AI_022 |  | flow_now
+283 | CNC 3 cooling flow on 9 Nov | 12.5701 | l/min | 9 Nov | CNC 3 log, AI_022 |  | flow_9nov
+284 | Flow for full compensation accuracy | 20 to 24 | l/min | manual | Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7 |  | flow_full
+285 | Smallest flow for the compensation | 16 | l/min | manual | Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7 | message 7041 below it | flow_min
+286 | Flow at which the machine stops | 8 | l/min | manual | Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7 | message 7042 | flow_stop
+287 | Filter element in the manual | 25 | µm | manual | Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf, chapter 7 |  | filter_should
+288 | Filter element drawn from stock on the day of the service | 10 | µm | 29 Oct | Logistics/MB51_Materialbelege.csv | FLT-4711-10, document 4900318598, cost centre 4410 | filter_drawn
+289 | CNC 3 message "cooling flow low" (7041) | 31 | messages | week 47 to Fri 14:00 | MELDUNGEN_BAZ3_EXPORT.txt |  | m7041_w47
+290 | the same since 2 Nov | 96 | messages | 2-20 Nov | MELDUNGEN_BAZ3_EXPORT.txt |  | m7041_all
+291 | the same before 2 Nov | 0 | messages | 5 Oct-1 Nov | MELDUNGEN_BAZ3_EXPORT.txt |  | m7041_before
+292 | Measurements after the service that could be matched to the log | 56 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | join_after
+293 | Measurements before the service matched to the log | 46 | measurements | 5-28 Oct | protocols joined with CNC 3 log |  | join_before
+294 | finished with the spindle head below 29 degC | 23 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log | mean of the last 10 min of the program | cool_n_29
+295 | of these in tolerance | 23 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | cool_ok_29
+296 | finished at 29 degC or more | 33 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | hot_n_29
+297 | of these out of tolerance | 19 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | hot_bad_29
+298 | finished with the spindle head below 30 degC | 31 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log | mean of the last 10 min of the program | cool_n_30
+299 | of these in tolerance | 31 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | cool_ok_30
+300 | finished at 30 degC or more | 25 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | hot_n_30
+301 | of these out of tolerance | 19 | measurements | 29 Oct-20 Nov | protocols joined with CNC 3 log |  | hot_bad_30
+302 | the same since 9 Nov, below 29 degC | 9 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | cool_n_29_nov9
+303 | of these in tolerance | 9 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | cool_ok_29_nov9
+304 | Warmest spindle head at the end of a program before the service | 28.12 | degC | 5-28 Oct | CNC 3 log, AI_018 |  | head_max_before
+305 | Correlation head temperature / Y deviation after the service | 0.8829 |  | 29 Oct-20 Nov | computed |  | corr_y
+306 | Correlation head temperature / X deviation after the service | -0.1214 |  | 29 Oct-20 Nov | computed |  | corr_x
+307 | Correlation head temperature / Y deviation before the service | 0.0849 |  | 5-28 Oct | computed |  | corr_y_before
+308 | Mean Y deviation before the service | 0.0009 | mm | 5-28 Oct | Measuring room protocols |  | y_before
+309 | Mean Y deviation in week 45, when all parts still passed | 0.0112 | mm | week 45 | Measuring room protocols |  | y_w45
+310 | Y deviation per degree of head temperature | 0.0049 | mm/degC | 29 Oct-20 Nov | computed |  | y_per_deg
+311 | scatter around that line | 0.0055 | mm | 29 Oct-20 Nov | computed |  | y_sd
+312 | Spindle head at the end of WK4488_NA | 31.07 | degC | Fri 20 Nov | CNC 3 log | 10:35 | wk4488_head
+313 | Y deviation to expect from that | 0.0273 | mm | Fri 20 Nov | computed from the line above |  | wk4488_pred
+314 | Chance to pass by that line | 36.8527 | % | Fri 20 Nov | computed |  | wk4488_p
+315 | Spindle head at the end of DH3370_OP20 | 28.91 | degC | Fri 20 Nov | CNC 3 log | 08:32 | dh3370_head
+316 | Y deviation to expect from that | 0.0167 | mm | Fri 20 Nov | computed from the line above |  | dh3370_pred
+317 | Chance to pass by that line | 94.5459 | % | Fri 20 Nov | computed |  | dh3370_p
+318 | CNC 3 spindle head now | 32.7 | degC | Fri 20 Nov 14:00 | CNC 3 log, last row |  | head_now
+319 | WK-4639 started | 10:58 |  | Fri 20 Nov | CNC 3 log, clock corrected |  | run_start
+320 | Tool head, first operation, minutes of running program | 313 | min | weeks 41-47 | CNC 3 log | middle half 278 to 338 min, n = 37 | head_min_median
+321 | WK-4639 should end about | 16:11 |  | Fri 20 Nov | computed | start + median run time | run_end
+322 | WK-4639 earliest likely end | 15:36 |  | Fri 20 Nov | computed | start + lower quartile | run_end_early
+323 | WK-4631 on Monday, hours of running program | 9.05 | h | Mon 16 Nov | CNC 3 log |  | wk4631_h
+324 | Standstill needed to cool the head from 33 to 28.5 degC | 50.1741 | min | 9-20 Nov | computed from CNC 3 log | from the pauses between programs | cool_min
+325 | Protocols with swapped digits, held out of the temperature comparison | 2 | protocols | 5 Oct-20 Nov | Measuring room | DH-3364 for DH-3346, WK-4682 for WK-4628 | held_out
+326 | finished at 29 degC or more since 9 Nov | 27 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | hot_n_29_nov9
+327 | of these out of tolerance | 19 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | hot_bad_29_nov9
+328 | since 9 Nov at 29 degC or more, finished in the early shift | 8 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | hot_n_early
+329 | of these out of tolerance, early shift | 4 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | hot_bad_early
+330 | since 9 Nov at 29 degC or more, finished in the late shift | 19 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | hot_n_late
+331 | of these out of tolerance, late shift | 15 | measurements | 9-20 Nov | protocols joined with CNC 3 log |  | hot_bad_late
+332 | Flow fell below 16 l/min for good | Mon 02 Nov 16:04 |  | Nov | CNC 3 log | first hour with a mean below 16 l/min | flow_below16
+333 | Shift hours from the service to that point | 35.7333 | h | 29 Oct-2 Nov | computed |  | h_to_16
+334 | First part out of tolerance | Mon 09 Nov 17:18 |  | Nov | Measuring room protocols | WK-4623, Y 0.026 | first_bad
+335 | The stop of 20/21 Oct that is missing on the list, priced | 275.7956 | EUR | 20-21 Oct | computed |  | cost_night_oct
+336 | Standard hours for WK-4492, DH-3372, DH-3373 (line 26-113) | 14.1667 | h | line 26-113 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] | 330 + 260 + 260 min | std_h_113
+337 | Late shift left on CNC 3 after WK-4639 | 5.8167 | h | Fri 20 Nov | computed |  | late_shift_left
+338 | Passed measurements since 9 Nov at 0.022 mm or more | 6 | measurements | 9-20 Nov | Measuring room protocols | WK-4619 0.024, DH-3365 0.025, DH-3508 0.022, DH-3512 0.024, WK-4631 0.025, DH-3516 0.024 | near_limit
+339 | Passed measurements since 9 Nov on CNC 3 parts | 19 | measurements | 9-20 Nov | Measuring room protocols |  | ok_since9
+340 | Working days since the planned start of pre-assembly of 26-111 (12 Nov) | 6 | working days | line 26-111 | computed |  | l111_late
+341 | SAP: blocked heads still open | FA-205432 due 27 Nov, FA-204762 due 12 Nov, FA-205489 due 8 Dec |  |  | SAP COOIS, Eckendtermin |  | sap_blocked
+342 | CNC 3 parts left in the machine overnight and finished within three hours next morning | 10 | parts | 30 Oct-20 Nov | CNC 3 log, protocols | WK4607_OP20 175 min 0.008, DH3487_OP20 131 min 0.010, DH3489_OP20 115 min 0.006, WK4484_OP20 42 min 0.002, DH3494_OP20 92 min 0.002, DH3499_OP20 57 min 0.000, DH3510_OP20 159 min 0.003, WK4630_NA 81 min 0.000, DH3515_OP20 61 min 0.005, DH3368_OP20 111 min 0.007 | night_n
+343 | of these in tolerance | 10 | parts | 30 Oct-20 Nov | CNC 3 log, protocols |  | night_ok
+344 | largest Y deviation of these | 0.01 | mm | 30 Oct-20 Nov | Measuring room protocols |  | night_maxy
+345 | parts that still ran for more than three hours next morning | 2 | parts | 30 Oct-20 Nov | CNC 3 log, protocols | WK4623_OP20 323 min 0.026, WK4486_OP20 287 min 0.030 | night_long_n
+346 | of these out of tolerance | 2 | parts | 30 Oct-20 Nov | CNC 3 log, protocols |  | night_long_bad
+347 | WK-4630 after its rework, finished Mon 16 Nov 07:20 | 0 | mm | Mon 16 Nov | 20261116_WK-4630_NA.pdf |  | wk4630_y
+348 | CNC 1 new parts by Friday 14:00, week 46 | 5 | parts | week 46 to Fri 14:00 | FLS |  | cnc1_same_w46
+349 | CNC 2 new parts by Friday 14:00, week 46 | 4 | parts | week 46 to Fri 14:00 | FLS |  | cnc2_same_w46
+350 | CNC 3 new parts by Friday 14:00, week 46 | 11 | parts | week 46 to Fri 14:00 | CNC 3 log |  | cnc3_same_w46
+351 | Planned stops: Jahreswartung Kühlaggregat | 2 | stops | 5 Oct-20 Nov | Factory management/Stillstaende_Mechanik_2026.xlsx |  | stops_service_n
+352 | Planned stop minutes: Jahreswartung Kühlaggregat | 255 | min | 5 Oct-20 Nov | Factory management/Stillstaende_Mechanik_2026.xlsx |  | stops_service_min
+353 | Planned stops: Dichtsatz Spannzylinder | 1 | stops | 5 Oct-20 Nov | Factory management/Stillstaende_Mechanik_2026.xlsx |  | stops_seals_n
+354 | Planned stop minutes: Dichtsatz Spannzylinder | 150 | min | 5 Oct-20 Nov | Factory management/Stillstaende_Mechanik_2026.xlsx |  | stops_seals_min
+355 | New parts CNC 3 could have made in the rework hours | 4.2712 | parts | week 47 to Fri 14:00 | computed | 21.0 h / mean standard hours of this week's new parts | rework_as_parts
+356 | CNC 3 new parts by tonight at best | 11 | parts | week 47, full | computed | WK-4639 on the machine | cnc3_tonight
+357 | Gap in the CNC 3 machine log | 143 | min | 5 Nov | CNC 3 log | 09:11 to 11:34; the machine PC hung, DH-3361 was running | log_gap
+358 | Hardness of batch S-2611, supplier | 296 to 309 | HB | 16 Nov | Purchasing/20261116_AW_Charge_S-2611.eml | 12 pieces; allowed 280 to 325 | hardness
+359 | Hardness allowed | 280 to 325 | HB |  | the same mail |  | hardness_spec
+360 | Spindle temperature used for the cooling time | 33 to 28.5 | degC |  | assumption |  | cool_to
+361 | Passed but close: from | 0.022 | mm |  | assumption |  | near_limit_from
+362 | CNC 3 parts that failed the first check | 7 | parts | week 47 to Fri 14:00 | Factory management/Ausbeute_Mechanik_2026.xlsx [Wochen] |  | failed_first
+363 | Last pass of WK-4639 should begin about | 15:45 |  | Fri 20 Nov | computed from CNC 3 log | start 10:58 + median of 36 tool heads, 288 min; rounded to 5 min | last_pass
+364 | the same, early case | 15:15 |  | Fri 20 Nov | computed from CNC 3 log | start + lower quartile 258 min; rounded to 5 min | last_pass_early
+365 | WK-4639 should end about, rounded | 16:10 |  | Fri 20 Nov | computed | start + median run time | run_end_r
+366 | First checks since 9 Nov, batch S-2588 | 9 | parts | 9-20 Nov | protocols, MB51 |  | s2588_n
+367 | of these out of tolerance | 5 | parts | 9-20 Nov | protocols, MB51 |  | s2588_bad
+368 | First checks since 9 Nov, batch S-2611 | 14 | parts | 9-20 Nov | protocols, MB51 |  | s2611_n
+369 | of these out of tolerance | 8 | parts | 9-20 Nov | protocols, MB51 |  | s2611_bad
+370 | Working days from pre-assembly start to trial run, shortest | 16 | working days | last 4 lines | FLS bookings VORM, PROBE, VERS | [('26-105', 18, 22), ('26-106', 16, 20), ('26-107', 17, 21), ('26-108', 19, None)] | line_trial_min
+371 | the same, longest | 19 | working days | last 4 lines | FLS bookings VORM, PROBE, VERS |  | line_trial_max
+372 | Working days from pre-assembly start to shipped, shortest | 20 | working days | last 3 lines | FLS bookings VORM, PROBE, VERS |  | line_ship_min
+373 | the same, longest | 22 | working days | last 3 lines | FLS bookings VORM, PROBE, VERS |  | line_ship_max
+374 | Lines this rests on | 4 | lines | Oct-Nov | FLS bookings VORM, PROBE, VERS |  | line_n
+375 | Working days from Mon 23 Nov to the trial run planned for 3 Dec | 8 | working days | line 26-111 | computed |  | l111_days
+376 | Working days from Mon 23 Nov to the promised shipping on 10 Dec | 13 | working days | line 26-111 | computed |  | l111_days_ship
+377 | Earliest trial run on past pace with a start on Mon 23 Nov | 2026-12-15 |  | line 26-111 | computed |  | l111_trial_first
+378 | Latest on past pace | 2026-12-18 |  | line 26-111 | computed |  | l111_trial_last
+379 | Earliest shipping on past pace | 2026-12-21 |  | line 26-111 | computed |  | l111_ship_first
+380 | Working days from Mon 23 Nov to the trial run planned for 9 Dec | 12 | working days | line 26-112 | computed |  | l112_days
+381 | Pre-assembly of one line | 2 to 3 | working days | last 6 lines | FLS bookings VORM, PROBE, VERS |  | preassembly_days
+382 | Pre-assembly has had no line since | 10 Nov 19:42 |  | Nov | FLS bookings VORM, PROBE, VERS |  | preassembly_empty
+383 | CNC 1 availability | 22.75 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w41
+384 | CNC 1 performance | 97.0696 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w41
+385 | CNC 1 quality (first pass) | 100 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w41
+386 | CNC 1 OEE | 22.0833 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w41
+387 | CNC 1 availability | 73.375 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w42
+388 | CNC 1 performance | 89.4378 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w42
+389 | CNC 1 quality (first pass) | 88.8889 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w42
+390 | CNC 1 OEE | 58.3333 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w42
+391 | CNC 1 availability | 34.5 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w43
+392 | CNC 1 performance | 64.0097 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w43
+393 | CNC 1 quality (first pass) | 66.6667 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w43
+394 | CNC 1 OEE | 14.7222 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w43
+395 | CNC 1 availability | 61.125 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w44
+396 | CNC 1 performance | 116.5644 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w44
+397 | CNC 1 quality (first pass) | 100 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w44
+398 | CNC 1 OEE | 71.25 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w44
+399 | CNC 1 availability | 45 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w45
+400 | CNC 1 performance | 102.7778 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w45
+401 | CNC 1 quality (first pass) | 66.6667 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w45
+402 | CNC 1 OEE | 30.8333 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w45
+403 | CNC 1 availability | 49.7083 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w46
+404 | CNC 1 performance | 95.9765 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w46
+405 | CNC 1 quality (first pass) | 85.7143 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w46
+406 | CNC 1 OEE | 40.8929 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w46
+407 | CNC 1 availability | 53.7269 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w47
+408 | CNC 1 performance | 88.7548 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w47
+409 | CNC 1 quality (first pass) | 100 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w47
+410 | CNC 1 OEE | 47.6852 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w47
+411 | CNC 1 availability | 47.35 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_a_w41_45
+412 | CNC 1 performance | 96.0049 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_p_w41_45
+413 | CNC 1 quality (first pass) | 87.0968 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_q_w41_45
+414 | CNC 1 OEE | 39.5927 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc1_oee_w41_45
+415 | CNC 2 availability | 100 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w41
+416 | CNC 2 performance | 88.75 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w41
+417 | CNC 2 quality (first pass) | 100 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w41
+418 | CNC 2 OEE | 88.75 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w41
+419 | CNC 2 availability | 96.875 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w42
+420 | CNC 2 performance | 112.6882 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w42
+421 | CNC 2 quality (first pass) | 100 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w42
+422 | CNC 2 OEE | 109.1667 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w42
+423 | CNC 2 availability | 100 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w43
+424 | CNC 2 performance | 112.7083 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w43
+425 | CNC 2 quality (first pass) | 80 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w43
+426 | CNC 2 OEE | 90.1667 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w43
+427 | CNC 2 availability | 100 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w44
+428 | CNC 2 performance | 92.2917 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w44
+429 | CNC 2 quality (first pass) | 100 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w44
+430 | CNC 2 OEE | 92.2917 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w44
+431 | CNC 2 availability | 100 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w45
+432 | CNC 2 performance | 112.7083 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w45
+433 | CNC 2 quality (first pass) | 100 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w45
+434 | CNC 2 OEE | 112.7083 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w45
+435 | CNC 2 availability | 100 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w46
+436 | CNC 2 performance | 92.2917 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w46
+437 | CNC 2 quality (first pass) | 100 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w46
+438 | CNC 2 OEE | 92.2917 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w46
+439 | CNC 2 availability | 100 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w47
+440 | CNC 2 performance | 117.3611 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w47
+441 | CNC 2 quality (first pass) | 100 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w47
+442 | CNC 2 OEE | 117.3611 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w47
+443 | CNC 2 availability | 99.375 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_a_w41_45
+444 | CNC 2 performance | 103.7736 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_p_w41_45
+445 | CNC 2 quality (first pass) | 95.6522 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_q_w41_45
+446 | CNC 2 OEE | 98.6413 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc2_oee_w41_45
+447 | CNC 3 availability | 89.625 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w41
+448 | CNC 3 performance | 99.2562 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w41
+449 | CNC 3 quality (first pass) | 100 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w41
+450 | CNC 3 OEE | 88.9583 | % | week 41 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w41
+451 | CNC 3 availability | 71.875 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w42
+452 | CNC 3 performance | 96.5217 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w42
+453 | CNC 3 quality (first pass) | 100 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w42
+454 | CNC 3 OEE | 69.375 | % | week 42 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w42
+455 | CNC 3 availability | 71.125 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w43
+456 | CNC 3 performance | 99.5899 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w43
+457 | CNC 3 quality (first pass) | 100 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w43
+458 | CNC 3 OEE | 70.8333 | % | week 43 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w43
+459 | CNC 3 availability | 78.5 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w44
+460 | CNC 3 performance | 100.8493 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w44
+461 | CNC 3 quality (first pass) | 100 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w44
+462 | CNC 3 OEE | 79.1667 | % | week 44 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w44
+463 | CNC 3 availability | 90.125 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w45
+464 | CNC 3 performance | 104.2534 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w45
+465 | CNC 3 quality (first pass) | 100 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w45
+466 | CNC 3 OEE | 93.9583 | % | week 45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w45
+467 | CNC 3 availability | 100 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w46
+468 | CNC 3 performance | 79.1667 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w46
+469 | CNC 3 quality (first pass) | 53.8462 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w46
+470 | CNC 3 OEE | 42.6282 | % | week 46 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w46
+471 | CNC 3 availability | 99.5833 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w47
+472 | CNC 3 performance | 68.5728 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w47
+473 | CNC 3 quality (first pass) | 30 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w47
+474 | CNC 3 OEE | 20.4861 | % | week 47 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w47
+475 | CNC 3 availability | 80.25 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_a_w41_45
+476 | CNC 3 performance | 100.2596 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_p_w41_45
+477 | CNC 3 quality (first pass) | 100 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_q_w41_45
+478 | CNC 3 OEE | 80.4583 | % | weeks 41-45 | computed | A = (hours with a job - reported stops) / shift hours; P = standard hours of new parts / those hours; Q = right first time / first checks | cnc3_oee_w41_45
+479 | Target OEE | 65 | % | 2026 | Factory management/Tagesbericht_Mechanik_2026.xlsx [Regeln] |  | oee_target
+480 | Jobs on the three machines without a log-off in FLS | 8 | jobs | 5 Oct-19 Nov | FLS bookings | BAZ1 FA-204553, BAZ3 FA-205303, BAZ3 FA-205385, BAZ3 FA-205392, BAZ1 FA-204794, BAZ3 FA-205414, DZ2 FA-205400, BAZ3 FA-205432 | fls_no_logoff
+481 | Log-offs between 21:38 and 21:59 on the three machines | 48 | bookings | 5 Oct-19 Nov | FLS bookings | many are booked at the end of the shift, not when the job ended | fls_bulk
+482 | Log-offs on the three machines | 174 | bookings | 5 Oct-20 Nov | FLS bookings |  | fls_logoffs
+483 | Measuring protocols read | 128 | protocols | 5 Oct-20 Nov | Measuring room |  | prot_n
+484 | of these without an order number | 32 | protocols | 5 Oct-20 Nov | Measuring room |  | prot_no_fa
+485 | SAP confirmations of new parts CNC 1 | 7 | parts | posted in week 47 | SAP CO_Rueckmeldungen |  | sap_new_w47_BAZ1
+486 | SAP confirmations of new parts CNC 2 | 5 | parts | posted in week 47 | SAP CO_Rueckmeldungen |  | sap_new_w47_DZ2
+487 | SAP confirmations of new parts CNC 3 | 11 | parts | posted in week 47 | SAP CO_Rueckmeldungen |  | sap_new_w47_BAZ3
+488 | SAP confirmations of reworks CNC 3 | 10 | reworks | posted in week 47 | SAP CO_Rueckmeldungen |  | sap_na_w47
+489 | CNC 3 machine PC runs ahead since the change to winter time | 67 | min | since 26 Oct | CNC 3 log against FLS and the stop list | 7 min before the change | clock

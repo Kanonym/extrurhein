@@ -1,0 +1,60 @@
+files        | Files in the folder 'The lift' | 8 (7 logs, 1 PDF) | folder listing | every file in the folder
+no_maint     | Maintenance records, service reports, photos in the folder | 0 | folder listing | all 8 files listed; none is one of these
+window       | Time covered by the logs | 16 Nov 06:03:14 to 24 Nov 13:25:30 (lift clock) | all logs | first and last data line
+orders       | Orders in the logs | 1,317 (1,177 before the service stop, 140 after it) | all logs | AUFTRAG_EIN
+trips        | Trips in the logs | 1,316 (1,177 before, 139 after) | all logs | FAHRT_START
+trips_exact  | Trips that left in the very second the rule in manual 3.2 and 3.3 allows | 1,272 | replay of all trips | latest of: START, order arrived, tray there, target free, lift free, automatic on
+trips_home   | Trips that left 1 to 17 s later, because the lift was just driving home (manual 3.4) | 44 | replay of all trips | allowed moment 0 to 20 s after a GRUNDSTELLUNG line
+trips_odd    | Trips the rule does not explain | 0 | replay of all trips | all others
+trips_early  | Trips that left before their START on the lift clock | 0 | replay of all trips | FAHRT_START earlier than START
+target       | Trips that waited last for a free target station | 0 | replay of all trips | last condition met = target free
+step         | Clock difference since the service stop | 250 s = 4:10 | planned orders for ST01 | largest START minus arrival, minus the planned lead, after minus before (n=378 and 42)
+offset_b     | START minus arrival, minus planned lead, before | -3 to 0 s | planned orders for ST01 | n=378; 3 orders sent in a hurry at a start-up left out
+offset_a     | The same, after | 247 to 250 s | planned orders for ST01 | n=42
+six          | The same step, for each of the six kinds of orders | fetch ST01 4:10, fetch ST02 4:07, fetch ST03 4:08, bring ST01 4:10, bring ST02 4:08, bring ST03 4:08 | all orders | largest lead after minus largest lead before
+beat         | Second at which planned orders arrive in the lift's log, modulo 30 s | before 0 to 3, after 20 to 23 | planned orders for ST01 | arrival second mod 30
+half         | START times on a full or half minute | 1,317 of 1,317 | all orders | second of START is 00 or 30
+drift        | Drift between the two clocks before the stop | -0.02 s per day (95% range -0.06 to +0.03) over 7.4 days | planned orders for ST01 | straight line, n=378
+last_ok      | Last order before the stop | Mon 23 Nov 15:37:58 | log of 23 Nov | AUFTRAG_EIN
+first_off    | First order after the stop | Mon 23 Nov 17:01:32 | log of 23 Nov | AUFTRAG_EIN
+stop         | Service stop | service mode 15:49:10, program off 15:50:25, program on 16:48:10, automatic 17:00:20 | log of 23 Nov | BETRIEBSART, PROGRAMMENDE, PROGRAMMSTART
+manual       | Manual test drives before automatic was switched on again | 5 | log of 23 Nov | FAHRT_HAND
+restart      | Restart this morning | program off 07:10:10, on 07:12:55, automatic 07:13:03 | log of 24 Nov | PROGRAMMENDE, PROGRAMMSTART
+restart_eff  | Clock difference before and after that restart (median) | 248 s and 249 s | planned orders for ST01 | n=20 and 22
+wait_b       | Tray put down until the lift leaves to fetch it, before | median 0:58 (n=587) | all logs | PLATZ_BELEGT to FAHRT_START, same side of the stop
+wait_a       | The same, since the stop | median 5:05, 4:28 to 6:40 (n=67) | logs of 23 and 24 Nov | same; 3 trays that stood there during the stop are left out
+wait_st      | The same per station, median before and after | ST01 0:33 and 4:46; ST02 1:06 and 5:11; ST03 1:02 and 5:20 | all logs | as above
+over4        | Trays that waited longer than 4 minutes | before 2 of 587, since the stop 67 of 67 | all logs | as above; 2 of the 2 before fall into the red-lamp fault E-117 on 18 Nov
+fixed        | The waits since the stop, recalculated with the lift clock put right (median) | ST01 0:34; ST02 0:59; ST03 1:02 | logs of 23 and 24 Nov | START reached 250 s earlier
+stand_b      | Lift idle although a tray with an order is waiting, before | 525 times, median 0:47, longest 1:14, 3 minutes or more: 0 | all logs | idle intervals of 5 s and more, merged over the stations
+stand_a      | The same, since the stop | 66 times, median 4:37, longest 5:21, 3 minutes or more: 41 | logs of 23 and 24 Nov | as above
+exch         | Finished tray put down until the new tray is taken off, median | before 4:40 (n=577), since the stop 8:54 (n=64) | all logs | per station, pairs up to 20 minutes
+breaks_b     | Breaks in which somebody worked at the station, before | 0 of 33 | station lines made by people (n=1,178) | ST01 11:00 and 18:00, ST02 11:30 and 18:30, ST03 12:00 and 19:00, half an hour each
+breaks_a     | The same, since the stop | 4 of 6 by the lift clock, 0 of 6 with 4:10 added | station lines made by people (n=135) | as above
+range_a      | Lift clock behind the staff's clock, from the breaks alone | 3:18 to 9:25 | station lines made by people since the stop | shifts for which nobody works in a break
+range_b      | The same test, before the stop | -0:15 to 0:08 | station lines made by people before the stop | as above
+left         | Trays left standing over a break: taken off after the end of the break | before: 1:23, 0:21, 0:15, 1:01, 1:21, 0:48; today: -2:56 by the lift clock, 1:14 with 4:10 added | all logs | PLATZ_FREI after LHM_AB, 10 to 60 minutes
+normal_off   | A delivered tray is normally taken off after | median 17 s, longest 25 s (n=650) | all logs | PLATZ_FREI after LHM_AB, below 10 minutes
+lat          | Tray put down until the order arrives, ST02 and ST03 | before 1 to 4 s, since the stop 1 to 4 s | all logs | n=395 and 45
+lead23       | START minus arrival, orders to fetch from ST02 and ST03 | before 0:43 to 1:14, since the stop 4:55 to 5:22 | all orders | same day
+trip         | Trip times, median: to the pick-up, and from there to the set-down | before 28 s and 29 s, since the stop 27 s and 29 s | all logs | FAHRT_START, LHM_AUF, LHM_AB
+faults       | Fault lines since the stop | 0 | logs of 23 and 24 Nov | STOERUNG
+e131         | E-131 (no connection) and E-109 (light barrier) in all logs | 0 and 0 | all logs | text search
+e117         | Fault lines before the stop | 1 (E-117, 18 Nov 10:12:07, red lamp) | all logs | STOERUNG
+onhalf       | Starts out of a wait that fall exactly on a full or half minute of the lift clock, since the stop | 98 of 100 | logs of 23 and 24 Nov | last condition met = START
+copy         | When today's log was copied, by the lift clock | 13:25:30 to 13:26:07 | log of 24 Nov | the pick-up that follows 19 to 37 s after a departure is missing
+plan         | Planned lead of the orders for ST01 | 14:30 to fetch, 17:00 to bring | planned orders for ST01 | largest START minus arrival before the stop
+halfmin      | The step counted in half minutes | 8.33 | step | 250 s divided by 30 s
+example      | Example, order 49640, tray 0102 on ST02, lift clock | put down 13:11:40, order 13:11:43, START 13:17:00, left 13:17:00, picked up 13:17:25 | log of 24 Nov | lines 605 to 609
+example2     | The same with 4:10 added | put down 13:15:50, order 13:15:53, left 13:21:10, picked up 13:21:35; START minus order 1:07; wait 5:20 instead of 1:10 | log of 24 Nov | as above
+long_b       | The two longest waits before the stop | 24:12 (ST02) and 21:42 (ST03) | log of 18 Nov | during the red-lamp fault E-117
+auto_real    | Automatic on again on Monday, with 4:10 added | 17:04:30 | log of 23 Nov | BETRIEBSART Automatik
+left_today   | Tray 0110, brought to ST01 today and left there | brought 10:56:47, taken off 11:27:04 by the lift clock; with 4:10 added 11:00:57 and 11:31:14 | log of 24 Nov | LHM_AB, PLATZ_FREI
+copy2        | The same copy time with 4:10 added | 13:29:40 to 13:30:17 | log of 24 Nov | as above
+early        | How long before the end of a break somebody is at work again, since the stop | 1:44 (ST01), 2:59 (ST02), 2:56 (ST01), 3:18 (ST03) | station lines made by people since the stop | lift clock; before the stop this never happened
+events       | Work inside a quiet half hour since the stop, lift clock, and with 4:10 added | Mon 18:28:16 ST01 tray 0123 (18:00 to 18:30), 18:32:26; Mon 18:57:01 ST02 tray 0104 (18:30 to 19:00), 19:01:11; Tue 11:27:04 ST01 tray 0110 (11:00 to 11:30), 11:31:14; Tue 12:26:42 ST03 tray 0111 (12:00 to 12:30), 12:30:52 | station lines made by people since the stop | inside the half hours listed above
+
+long waits before the stop: [('2026-11-18 10:35:25', 'ST02', 1452.0), ('2026-11-18 10:37:23', 'ST03', 1302.0)]
+unexplained trips: []
+station lines inside a break since the stop: [('2026-11-23 18:28:16', 'ST01', 'PLATZ_BELEGT', '0123'), ('2026-11-23 18:57:01', 'ST02', 'PLATZ_BELEGT', '0104'), ('2026-11-24 11:27:04', 'ST01', 'PLATZ_FREI', '0110'), ('2026-11-24 12:26:42', 'ST03', 'PLATZ_BELEGT', '0111')]
+trays left over a break: [('2026-11-16 12:02:26', '2026-11-16 12:31:23', 'ST03', '0102'), ('2026-11-17 11:03:28', '2026-11-17 11:30:21', 'ST01', '0113'), ('2026-11-18 11:01:07', '2026-11-18 11:30:15', 'ST01', '0105'), ('2026-11-18 18:03:36', '2026-11-18 18:31:01', 'ST01', '0102'), ('2026-11-19 11:33:07', '2026-11-19 12:01:21', 'ST02', '0110'), ('2026-11-23 12:02:58', '2026-11-23 12:30:48', 'ST03', '0116'), ('2026-11-24 10:56:47', '2026-11-24 11:27:04', 'ST01', '0110')]

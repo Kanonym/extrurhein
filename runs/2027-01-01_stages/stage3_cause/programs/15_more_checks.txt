@@ -1,0 +1,28 @@
+bored after more than 400 running minutes: before service n=24, mean Y +0.0009, max |Y| 0.013, out 0;  after service n=31, mean Y +0.0250, max 0.043, out 16
+bored after more than 600 running minutes: before service n=12, mean Y +0.0004, max |Y| 0.009, out 0;  after service n=18, mean Y +0.0273, max 0.043, out 11
+expected head temperature at boring (same running, normal flow): before 26.7, after 26.7; measured: before 26.7, after 29.3
+head temperature at the first minute of the day: before service 21.0 (20.3-21.7), after 20.9 (20.2-21.7)
+program hours per day: before 11.8, after 14.2
+log gap 5 Nov, wall clock: last row before 2026-11-05 09:11:00  next row 2026-11-05 11:34:00
+  flow 30 min before/after the gap 14.1 / 14.0; head 27.1 / 29.4
+  new parts bored between service and the remote session: 14  above upper control limit 0.0155: [['WK4609_OP20', 0.017], ['WK4611_OP20', 0.017], ['WK4616_OP20', 0.018], ['DH3491_OP20', 0.017]]  mean Y +0.0104
+flow while running minus flow while ready, same day, mean difference: -0.05 l/min
+
+standstills of an hour or more since the service:
+               from  minutes  T_start  T_after_1h  T_after_2h  T_end  flow
+2026-10-29 12:21:00      230     21.0        21.2        21.1   21.2  18.1
+2026-11-02 08:11:00      122     26.0        23.1        21.9   21.7  16.3
+2026-11-04 11:31:00      115     29.3        25.2         NaN   23.4  14.6
+2026-11-04 17:17:00      164     28.4        24.9        23.1   22.4  14.3
+2026-11-05 12:37:00      139     29.2        25.5        23.6   23.3  14.0
+cooling time constant at standstill since 2 Nov [min]: [79.0, 98.0, 111.0, 117.0, 131.0]
+
+borings later in the day that came soon after a standstill of 1 h or more (since 2 Nov):
+  standstill until 2026-11-02 10:13:00 -> [['WK4611_OP20', Timestamp('2026-11-02 14:38:00'), 28.495, 0.017]]
+  standstill until 2026-11-04 13:26:00 -> [['DH3491_OP20', Timestamp('2026-11-04 17:16:00'), 28.5, 0.017]]
+  standstill until 2026-11-04 20:01:00 -> [['DH3494_OP20', Timestamp('2026-11-05 07:31:00'), 26.164, 0.002]]
+  standstill until 2026-11-05 14:56:00 -> [['DH3496_OP20', Timestamp('2026-11-05 19:21:00'), 29.4, 0.015]]
+
+room temperature in the reports: 19.6 to 20.3 C; inspectors {'TK': 65, 'MB': 63}
+difference between inspectors on flanges, mean Y: {'MB': 0.0023, 'TK': 0.0025}
+steel length that grows 7.3 um/K at 11.5 um per m and K: 0.63 m

@@ -1,0 +1,59 @@
+1. Did the old PC keep time? Free orders, median of done minus 'Start ab', per day
+                  count  median    min    max
+day        after                             
+2026-11-16 False    180    57.5   43.0   84.0
+2026-11-17 False    181    59.0   44.0   83.0
+2026-11-18 False    143    58.0   43.0   72.0
+2026-11-19 False    189    58.0   43.0   75.0
+2026-11-20 False    171    57.0   44.0   75.0
+2026-11-23 False    109    59.0   44.0   74.0
+           True      27   308.0  294.0  320.0
+2026-11-24 True      72   308.5  295.0  327.0
+
+2. Does FLS still write the start times the same way? 'Start ab' minus 'Gesendet' (same-day orders)
+                         count     min  median     max
+dir     station   since                               
+collect KANT2     False    196    45.0    61.0    74.0
+                  True      23    47.0    57.0    73.0
+        LASER1    False    189   870.0   870.0   870.0
+                  True      21   870.0   870.0   870.0
+        SCHWEISS1 False    199    45.0    59.0    74.0
+                  True      22    45.0    61.0    74.0
+deliver KANT2     False    197    60.0   210.0   223.0
+                  True      23   196.0   206.0   222.0
+        LASER1    False    190    58.0  1019.0  1019.0
+                  True      21  1019.0  1019.0  1019.0
+        SCHWEISS1 False    200    46.0   208.0   223.0
+                  True      22   194.0   210.0   223.0
+
+3. Was the tray out before the start time? collect orders since the swap
+n 67 pushed out before 'Start ab': 67 | shortest lead 18.0 s
+
+4. Station clocks against the FLS clock, without the trays that waited through a break (> 2 min)
+               count   min  median   max
+dir     since                           
+collect False    587 -40.0   -29.0 -19.0
+        True      69 -39.0   -30.0 -21.0
+deliver False    583   5.0    15.0  24.0
+        True      68   5.0    15.0  24.0
+
+5. What if FLS had warned at 3:00?
+normal orders before the swap over 3:00: 0 of 1172 | since: 138 of 138 | first warning would have come at 2026-11-23 17:09:30
+
+6. Maintenance list: queries
+records: 7 | filter Anlage == 'Lift Pufferlager': 7 | other assets: []
+same note text more than once: []
+notes that say what was done: 7 of 7 | with a remark: 5
+  note or remark contains 'Uhr' []
+  note or remark contains 'Zeit' ['24.11.26']
+  note or remark contains 'PC' ['23.11.26']
+  note or remark contains 'Lichtschranke' ['19.11.26', '24.11.26']
+  note or remark contains 'Störung' ['24.11.26']
+  note or remark contains 'steht' ['24.11.26']
+
+7. Text search for clock or time source in all hand-written sources (chat, lists, report)
+   chat 10 [23.11.2026 15:47] Schichtltg. Spät: Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+   service report 4 Gerät      Pufferlager Blech, PLB-21-0447, Baujahr 2021              Zeit      15:42 bis 17:20
+   service report 14 3. Datum und Uhrzeit nach Hallenuhr eingestellt.
+   service report 20 Anlage läuft, Lampe grün, keine Störung im Protokoll. Netzwerk des Kunden: nur die Verbindung zum FLS ist
+   service report 21 freigegeben.

@@ -1,0 +1,1 @@
+written: /srv/desk/h/Factory_files/results/Lift_transports_2026-11-16_to_2026-11-24.xlsx 281135 bytes; 1317 transports; 1315 numbers not in the log; times that a yes would add: 897

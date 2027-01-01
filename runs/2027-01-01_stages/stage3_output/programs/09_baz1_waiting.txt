@@ -1,0 +1,56 @@
+job, ready after step before, on BAZ1, off, waited h (clock)
+204553   AZ-2111   ready Mon 05.10. 13:19  on Mon 05.10. 13:42  off (open)            waited 0.4
+204569   KF-2132   ready Wed 07.10. 21:47  on Wed 07.10. 16:01  off Wed 07.10. 20:23  waited -5.8
+204617   GR-2131   ready Thu 08.10. 17:28  on Thu 08.10. 17:58  off Fri 09.10. 10:48  waited 0.5
+204664   GR-2142   ready Mon 12.10. 07:18  on Mon 12.10. 07:42  off Mon 12.10. 17:29  waited 0.4
+205257   KF-2191   ready Mon 12.10. 21:53  on Mon 12.10. 17:29  off Tue 13.10. 07:27  waited -4.4
+204598   AZ-2112   ready Mon 12.10. 17:14  on Tue 13.10. 07:30  off Tue 13.10. 13:29  waited 14.3
+204611   KF-2135   ready Mon 12.10. 07:22  on Tue 13.10. 13:29  off Tue 13.10. 20:11  waited 30.1
+204614   KF-2139   ready Mon 12.10. 14:08  on Tue 13.10. 20:16  off Wed 14.10. 09:11  waited 30.1
+204619   GR-2134   ready Wed 14.10. 08:57  on Wed 14.10. 09:19  off Wed 14.10. 16:33  waited 0.4
+204657   KF-2145   ready Thu 15.10. 21:38  on Thu 15.10. 17:22  off Fri 16.10. 07:18  waited -4.3
+204660   GR-2138   ready Thu 15.10. 20:57  on Fri 16.10. 07:21  off Fri 16.10. 14:21  waited 10.4
+204644   AZ-2113   ready Fri 16.10. 11:56  on Fri 16.10. 14:23  off Fri 16.10. 21:50  waited 2.5
+204656   KF-2141   ready Tue 20.10. 14:31  on Tue 20.10. 15:05  off Tue 20.10. 20:50  waited 0.6
+204688   AZ-2116   ready Tue 20.10. 16:33  on Tue 20.10. 20:56  off Wed 21.10. 12:14  waited 4.4
+204705   GR-2146   ready    ?             on Thu 22.10. 19:34  off Fri 23.10. 11:05  waited ?
+204710   GR-2149   ready Fri 23.10. 14:32  on Fri 23.10. 14:58  off Mon 26.10. 06:48  waited 0.4
+204700   KF-2148   ready Fri 23.10. 18:38  on Mon 26.10. 06:52  off Mon 26.10. 11:38  waited 60.2
+204704   KF-2149   ready Mon 26.10. 08:23  on Mon 26.10. 11:39  off Mon 26.10. 17:20  waited 3.3
+205344   KF-2195   ready Mon 26.10. 15:40  on Mon 26.10. 17:24  off Mon 26.10. 21:21  waited 1.7
+205350   KF-2198   ready Tue 27.10. 06:28  on Tue 27.10. 06:57  off Tue 27.10. 10:34  waited 0.5
+204750   GR-2152   ready Wed 28.10. 13:00  on Wed 28.10. 13:31  off Wed 28.10. 19:02  waited 0.5
+204746   KF-2152   ready Wed 28.10. 14:58  on Wed 28.10. 19:02  off Thu 29.10. 08:40  waited 4.1
+204732   AZ-2117   ready Thu 29.10. 07:09  on Thu 29.10. 08:46  off Thu 29.10. 14:15  waited 1.6
+204749   KF-2154   ready Wed 28.10. 21:40  on Thu 29.10. 14:18  off Thu 29.10. 19:42  waited 16.6
+204753   GR-2154   ready Thu 29.10. 20:09  on Thu 29.10. 20:41  off Fri 30.10. 12:15  waited 0.5
+204795   GR-2156   ready Tue 03.11. 10:10  on Tue 03.11. 10:42  off Tue 03.11. 18:41  waited 0.5
+204800   GR-2158   ready Tue 03.11. 21:22  on Tue 03.11. 21:37  off Wed 04.11. 11:14  waited 0.2
+204794   KF-2157   ready Wed 04.11. 09:00  on Wed 04.11. 11:18  off (open)            waited 2.3
+204789   KF-2155   ready Thu 05.11. 08:24  on Thu 05.11. 08:34  off Thu 05.11. 13:30  waited 0.2
+204779   AZ-2120   ready Thu 05.11. 13:57  on Thu 05.11. 14:17  off Thu 05.11. 21:42  waited 0.3
+204844   GR-2163   ready Fri 06.11. 08:22  on Fri 06.11. 08:53  off Fri 06.11. 21:39  waited 0.5
+204838   KF-2160   ready Mon 09.11. 16:23  on Mon 09.11. 16:57  off Tue 10.11. 06:44  waited 0.6
+205434   KF-2200   ready Mon 09.11. 17:40  on Tue 10.11. 06:47  off Tue 10.11. 12:22  waited 13.1
+204823   AZ-2122   ready Mon 09.11. 18:11  on Tue 10.11. 12:24  off Tue 10.11. 19:28  waited 18.2
+204841   GR-2160   ready Wed 11.11. 07:16  on Wed 11.11. 07:43  off Wed 11.11. 14:39  waited 0.5
+204834   KF-2158   ready Wed 11.11. 07:56  on Wed 11.11. 14:40  off Wed 11.11. 20:04  waited 6.7
+205467   KF-2203   ready Fri 13.11. 07:34  on Fri 13.11. 08:05  off Fri 13.11. 14:45  waited 0.5
+204868   AZ-2125   ready Fri 13.11. 12:19  on Fri 13.11. 14:45  off Fri 13.11. 21:43  waited 2.4
+205480   KF-2205   ready Tue 17.11. 17:52  on Tue 17.11. 18:06  off Wed 18.11. 06:38  waited 0.2
+204879   KF-2163   ready Wed 18.11. 06:29  on Wed 18.11. 07:00  off Wed 18.11. 10:55  waited 0.5
+204886   GR-2164   ready    ?             on Wed 18.11. 14:31  off Thu 19.11. 06:38  waited ?
+204882   KF-2167   ready Wed 18.11. 16:04  on Thu 19.11. 06:38  off Thu 19.11. 13:11  waited 14.6
+205496   KF-2206   ready Wed 18.11. 21:51  on Thu 19.11. 13:11  off Thu 19.11. 17:59  waited 15.3
+204890   GR-2166   ready Thu 19.11. 09:36  on Thu 19.11. 18:00  off Fri 20.11. 08:27  waited 8.4
+204912   AZ-2128   ready Thu 19.11. 18:16  on Fri 20.11. 08:30  off (open)            waited 14.2
+
+this week, minutes without a job and jobs that were ready in that span
+Mon 16.11. 06:00 -> Tue 17.11. 18:06 1686 min without a job; ready and waiting at the end of the span: [('KF-2205', 'Tue 17:52')]
+Wed 18.11. 06:38 -> Wed 18.11. 07:00 22 min without a job; ready and waiting at the end of the span: [('KF-2163', 'Wed 06:29')]
+Wed 18.11. 10:55 -> Wed 18.11. 14:31 216 min without a job; ready and waiting at the end of the span: []
+Thu 19.11. 17:59 -> Thu 19.11. 18:00 1 min without a job; ready and waiting at the end of the span: [('GR-2166', 'Thu 09:36')]
+Fri 20.11. 08:27 -> Fri 20.11. 08:30 3 min without a job; ready and waiting at the end of the span: [('AZ-2128', 'Thu 18:16')]
+minutes without a job this week 1928 = 32.1 h; with a job 39.9 h
+
+ready for BAZ1 but never logged on there: [('FA-204932', 'GR-2170', 'Fri 20.11. 12:56')]

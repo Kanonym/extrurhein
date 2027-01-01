@@ -1,0 +1,10 @@
+light first - rework {'normal': 33.1, 'protan': 25.2, 'deutan': 33.5}
+light rework - ready {'normal': 21.3, 'protan': 24.2, 'deutan': 19.5}
+light ready - service {'normal': 24.1, 'protan': 23.9, 'deutan': 24.2}
+light contrast of each fill against the surface {'first': 7.09, 'rework': 2.93, 'ready': 1.67, 'service': 4.07}
+dark first - rework {'normal': 22.1, 'protan': 18.5, 'deutan': 21.1}
+dark rework - ready {'normal': 34.2, 'protan': 29.2, 'deutan': 34.9}
+dark ready - service {'normal': 23.4, 'protan': 23.4, 'deutan': 23.4}
+dark contrast of each fill against the surface {'first': 6.3, 'rework': 6.93, 'ready': 2.04, 'service': 5.39}
+label contrast, light: white on first 7.1, ink on rework 5.8, ink on ready 10.1
+label contrast, dark: dark ink on first 6.9, dark ink on rework 7.6, light ink on ready 6.6

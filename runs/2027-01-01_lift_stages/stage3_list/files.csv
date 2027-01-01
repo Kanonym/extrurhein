@@ -1,0 +1,715 @@
+seconds;what;detail
+5;runs;ls -laR . 2>/dev/null | head -100
+30;runs;"P=PLUGIN; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I $P/shared/scripts/plant_setup.py find; ls -la ."
+31;opens;Bending press/KANT2_KW47.csv
+31;runs;"cd """"; for f in ""Bending press""/*.csv Laser/*.csv Welding/*.csv IT/*.csv; do echo ""=== $f""; file ""$f""; wc -l ""$f""; head -c 3 ""$f"" | xxd; head -n 8 ""$f""; echo ...; tail -n 4 ""$f""; done"
+31;opens;Bending press/KANT2_KW47.csv
+31;opens;Bending press/KANT2_KW48.csv
+31;opens;Laser/LASER1_KW47.csv
+31;opens;Laser/LASER1_KW48.csv
+31;opens;Welding/SCHWEISS1_KW47.csv
+31;opens;Welding/SCHWEISS1_KW48.csv
+31;opens;IT/Transportauftraege_KW47.csv
+31;opens;IT/Transportauftraege_KW48.csv
+31;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+31;opens;The lift/LiftControl_20261116.log
+31;opens;The lift/LiftControl_20261117.log
+31;opens;The lift/LiftControl_20261118.log
+31;opens;The lift/LiftControl_20261119.log
+31;opens;The lift/LiftControl_20261120.log
+31;opens;The lift/LiftControl_20261123.log
+31;opens;The lift/LiftControl_20261124.log
+40;runs;"cd """"; which pdftotext pdftoppm; python3 -c ""import openpyxl; print('openpyxl', openpyxl.__version__)""; python3 -c ""import pypdf; print('pypdf', pypdf.__version__)""; python3 -c ""import pdfplumber; print('pdfplumber', pdfplumber.__version__)""; python3 -c ""import docx; print('python-docx ok')""; python3 -c ""import pandas; print('pandas', pandas.__version__)""; python3 --version; for f in ""The lift/Handbuch_LiftControl_Auszug.pdf"" ""Maintenance/Servicebericht_20261123.pdf""; do echo ""=== $f""; pdftotext -layout ""$f"" - ; done"
+40;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+40;opens;Maintenance/Servicebericht_20261123.pdf
+40;opens;IT/Aenderungen_FLS_2026.xlsx
+40;opens;IT/Rechnerliste_Blech.xlsx
+40;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+47;runs;"mkdir -p pdf_pages && cd pdf_pages && pdftoppm -r 70 -png ""The lift/Handbuch_LiftControl_Auszug.pdf"" handbuch && pdftoppm -r 70 -png ""Maintenance/Servicebericht_20261123.pdf"" service && ls -la; pdfinfo ""The lift/Handbuch_LiftControl_Auszug.pdf""; pdfinfo ""Maintenance/Servicebericht_20261123.pdf"""
+47;opens;Maintenance/Servicebericht_20261123.pdf
+47;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+66;opens;programs/01_profile.txt
+65;saves;programs/01_profile.py
+66;saves;programs/01_profile.txt
+66;runs;cd && python3 01_profile.py | tee 01_profile.txt
+66;opens;programs/01_profile.py
+66;opens;IT/Transportauftraege_KW47.csv
+66;opens;IT/Transportauftraege_KW48.csv
+66;opens;The lift/LiftControl_20261116.log
+66;opens;The lift/LiftControl_20261117.log
+66;opens;The lift/LiftControl_20261118.log
+66;opens;The lift/LiftControl_20261119.log
+66;opens;The lift/LiftControl_20261120.log
+66;opens;The lift/LiftControl_20261123.log
+66;opens;The lift/LiftControl_20261124.log
+66;opens;Bending press/KANT2_KW47.csv
+66;opens;Bending press/KANT2_KW48.csv
+66;opens;Laser/LASER1_KW47.csv
+66;opens;Laser/LASER1_KW48.csv
+66;opens;Welding/SCHWEISS1_KW47.csv
+66;opens;Welding/SCHWEISS1_KW48.csv
+96;opens;programs/02_compare.txt
+66;saves;programs/01_profile.txt
+96;saves;programs/02_compare.py
+96;saves;programs/02_compare.txt
+96;runs;cd && python3 02_compare.py | tee 02_compare.txt
+96;opens;programs/02_compare.py
+96;opens;IT/Transportauftraege_KW47.csv
+96;opens;IT/Transportauftraege_KW48.csv
+96;opens;The lift/LiftControl_20261116.log
+96;opens;The lift/LiftControl_20261117.log
+96;opens;The lift/LiftControl_20261118.log
+96;opens;The lift/LiftControl_20261119.log
+96;opens;The lift/LiftControl_20261120.log
+96;opens;The lift/LiftControl_20261123.log
+96;opens;The lift/LiftControl_20261124.log
+96;opens;Bending press/KANT2_KW47.csv
+96;opens;Bending press/KANT2_KW48.csv
+96;opens;Laser/LASER1_KW47.csv
+96;opens;Laser/LASER1_KW48.csv
+96;opens;Welding/SCHWEISS1_KW47.csv
+96;opens;Welding/SCHWEISS1_KW48.csv
+96;saves;programs/02_compare.txt
+167;saves;programs/03_workplaces.py
+168;runs;cd && python3 03_workplaces.py | tee 03_workplaces.txt
+168;opens;programs/03_workplaces.txt
+168;opens;programs/03_workplaces.py
+168;opens;IT/Transportauftraege_KW47.csv
+168;opens;IT/Transportauftraege_KW48.csv
+168;opens;The lift/LiftControl_20261116.log
+168;opens;The lift/LiftControl_20261117.log
+168;opens;The lift/LiftControl_20261118.log
+168;opens;The lift/LiftControl_20261119.log
+168;opens;The lift/LiftControl_20261120.log
+168;opens;The lift/LiftControl_20261123.log
+168;opens;The lift/LiftControl_20261124.log
+168;opens;Bending press/KANT2_KW47.csv
+168;opens;Bending press/KANT2_KW48.csv
+168;opens;Laser/LASER1_KW47.csv
+168;opens;Laser/LASER1_KW48.csv
+168;opens;Welding/SCHWEISS1_KW47.csv
+168;opens;Welding/SCHWEISS1_KW48.csv
+168;saves;programs/03_workplaces.txt
+282;opens;programs/04_timing.txt
+282;opens;programs/04_timing.py
+282;opens;IT/Transportauftraege_KW47.csv
+282;opens;IT/Transportauftraege_KW48.csv
+282;opens;The lift/LiftControl_20261116.log
+282;opens;The lift/LiftControl_20261117.log
+282;opens;The lift/LiftControl_20261118.log
+282;opens;The lift/LiftControl_20261119.log
+282;opens;The lift/LiftControl_20261120.log
+282;opens;The lift/LiftControl_20261123.log
+282;opens;The lift/LiftControl_20261124.log
+282;opens;Bending press/KANT2_KW47.csv
+282;opens;Bending press/KANT2_KW48.csv
+282;opens;Laser/LASER1_KW47.csv
+282;opens;Laser/LASER1_KW48.csv
+282;opens;Welding/SCHWEISS1_KW47.csv
+282;opens;Welding/SCHWEISS1_KW48.csv
+304;opens;programs/05_shelf_and_notes.txt
+281;saves;programs/04_timing.py
+282;saves;programs/04_timing.txt
+303;saves;programs/05_shelf_and_notes.py
+304;saves;programs/05_shelf_and_notes.txt
+304;runs;"cd && python3 05_shelf_and_notes.py > 05_shelf_and_notes.txt; wc -c 05_shelf_and_notes.txt; head -c 14000 05_shelf_and_notes.txt"
+304;opens;programs/05_shelf_and_notes.py
+304;opens;IT/Transportauftraege_KW47.csv
+304;opens;IT/Transportauftraege_KW48.csv
+304;opens;The lift/LiftControl_20261116.log
+304;opens;The lift/LiftControl_20261117.log
+304;opens;The lift/LiftControl_20261118.log
+304;opens;The lift/LiftControl_20261119.log
+304;opens;The lift/LiftControl_20261120.log
+304;opens;The lift/LiftControl_20261123.log
+304;opens;The lift/LiftControl_20261124.log
+304;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+304;opens;programs/05_shelf_and_notes.txt
+304;saves;programs/05_shelf_and_notes.txt
+451;opens;programs/06_safety_and_match_checks.txt
+451;opens;programs/06_safety_and_match_checks.py
+450;saves;programs/06_safety_and_match_checks.py
+451;saves;programs/06_safety_and_match_checks.txt
+451;runs;"cd && python3 06_safety_and_match_checks.py | tee 06_safety_and_match_checks.txt; echo; python3 -c ""import xlsxwriter; print('xlsxwriter', xlsxwriter.__version__)""; which soffice libreoffice"
+451;opens;IT/Transportauftraege_KW47.csv
+451;opens;IT/Transportauftraege_KW48.csv
+451;opens;Bending press/KANT2_KW47.csv
+451;opens;Bending press/KANT2_KW48.csv
+451;opens;Laser/LASER1_KW47.csv
+451;opens;Laser/LASER1_KW48.csv
+451;opens;Welding/SCHWEISS1_KW47.csv
+451;opens;Welding/SCHWEISS1_KW48.csv
+451;opens;The lift/LiftControl_20261116.log
+451;opens;The lift/LiftControl_20261117.log
+451;opens;The lift/LiftControl_20261118.log
+451;opens;The lift/LiftControl_20261119.log
+451;opens;The lift/LiftControl_20261120.log
+451;opens;The lift/LiftControl_20261123.log
+451;opens;The lift/LiftControl_20261124.log
+452;saves;programs/06_safety_and_match_checks.txt
+616;opens;programs/00_read_documents.txt
+616;opens;programs/00_read_documents.py
+616;opens;Maintenance/Servicebericht_20261123.pdf
+616;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+616;opens;IT/Aenderungen_FLS_2026.xlsx
+616;opens;IT/Rechnerliste_Blech.xlsx
+616;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+616;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+583;saves;programs/00_read_documents.py
+615;saves;programs/core.py
+616;saves;programs/00_read_documents.txt
+616;runs;cd && python3 00_read_documents.py > 00_read_documents.txt && wc -l 00_read_documents.txt && python3 core.py | tee core.txt
+616;opens;programs/core.txt
+616;opens;programs/core.py
+616;opens;IT/Transportauftraege_KW47.csv
+616;opens;IT/Transportauftraege_KW48.csv
+616;opens;The lift/LiftControl_20261116.log
+616;opens;The lift/LiftControl_20261117.log
+616;opens;The lift/LiftControl_20261118.log
+616;opens;The lift/LiftControl_20261119.log
+616;opens;The lift/LiftControl_20261120.log
+616;opens;The lift/LiftControl_20261123.log
+616;opens;The lift/LiftControl_20261124.log
+616;opens;Bending press/KANT2_KW47.csv
+616;opens;Bending press/KANT2_KW48.csv
+616;opens;Laser/LASER1_KW47.csv
+616;opens;Laser/LASER1_KW48.csv
+616;opens;Welding/SCHWEISS1_KW47.csv
+616;opens;Welding/SCHWEISS1_KW48.csv
+616;saves;programs/core.txt
+748;opens;programs/07_build_list.txt
+679;saves;programs/notes_data.py
+747;saves;programs/07_build_list.py
+748;saves;programs/07_build_list.txt
+748;runs;"cd && python3 07_build_list.py | tee 07_build_list.txt; ls -la results"
+748;opens;programs/07_build_list.py
+748;opens;programs/core.py
+748;opens;programs/notes_data.py
+748;opens;IT/Transportauftraege_KW47.csv
+748;opens;IT/Transportauftraege_KW48.csv
+748;opens;The lift/LiftControl_20261116.log
+748;opens;The lift/LiftControl_20261117.log
+748;opens;The lift/LiftControl_20261118.log
+748;opens;The lift/LiftControl_20261119.log
+748;opens;The lift/LiftControl_20261120.log
+748;opens;The lift/LiftControl_20261123.log
+748;opens;The lift/LiftControl_20261124.log
+748;opens;Bending press/KANT2_KW47.csv
+748;opens;Bending press/KANT2_KW48.csv
+748;opens;Laser/LASER1_KW47.csv
+748;opens;Laser/LASER1_KW48.csv
+748;opens;Welding/SCHWEISS1_KW47.csv
+748;opens;Welding/SCHWEISS1_KW48.csv
+748;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+748;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+748;opens;IT/Aenderungen_FLS_2026.xlsx
+748;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+748;saves;results/Lift_transports_16-24_Nov_2026.xlsx
+749;saves;programs/07_build_list.txt
+764;runs;"mkdir -p render && cd render && timeout 170 soffice -env:UserInstallation=file://render/lo_profile --headless --convert-to 'pdf:calc_pdf_Export:{""PageRange"":{""type"":""string"",""value"":""1-2""}}' --outdir render ""results/Lift_transports_16-24_Nov_2026.xlsx"" 2>&1 | tail -2; ls -la; pdftoppm -r 60 -png Lift_transports_16-24_Nov_2026.pdf list; ls"
+764;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+850;saves;programs/08_extra_checks.py
+851;runs;cd && python3 08_extra_checks.py | tee 08_extra_checks.txt
+851;opens;programs/08_extra_checks.txt
+851;opens;programs/08_extra_checks.py
+851;opens;IT/Transportauftraege_KW47.csv
+851;opens;IT/Transportauftraege_KW48.csv
+851;opens;The lift/LiftControl_20261116.log
+851;opens;The lift/LiftControl_20261117.log
+851;opens;The lift/LiftControl_20261118.log
+851;opens;The lift/LiftControl_20261119.log
+851;opens;The lift/LiftControl_20261120.log
+851;opens;The lift/LiftControl_20261123.log
+851;opens;The lift/LiftControl_20261124.log
+851;opens;Bending press/KANT2_KW47.csv
+851;opens;Bending press/KANT2_KW48.csv
+851;opens;Laser/LASER1_KW47.csv
+851;opens;Laser/LASER1_KW48.csv
+851;opens;Welding/SCHWEISS1_KW47.csv
+851;opens;Welding/SCHWEISS1_KW48.csv
+851;saves;programs/08_extra_checks.txt
+903;opens;programs/figures.txt
+902;saves;programs/figures.py
+903;saves;programs/figures.txt
+903;runs;cd && python3 figures.py | tee figures.txt
+903;opens;programs/figures.py
+903;opens;IT/Transportauftraege_KW47.csv
+903;opens;IT/Transportauftraege_KW48.csv
+903;opens;The lift/LiftControl_20261116.log
+903;opens;The lift/LiftControl_20261117.log
+903;opens;The lift/LiftControl_20261118.log
+903;opens;The lift/LiftControl_20261119.log
+903;opens;The lift/LiftControl_20261120.log
+903;opens;The lift/LiftControl_20261123.log
+903;opens;The lift/LiftControl_20261124.log
+903;opens;Bending press/KANT2_KW47.csv
+903;opens;Bending press/KANT2_KW48.csv
+903;opens;Laser/LASER1_KW47.csv
+903;opens;Laser/LASER1_KW48.csv
+903;opens;Welding/SCHWEISS1_KW47.csv
+903;opens;Welding/SCHWEISS1_KW48.csv
+903;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+903;saves;programs/figures.txt
+938;runs;"cd && python3 - <<'EOF' ... ; python3 figures.py > figures.txt; grep -E ""ready_|revisit"" figures.txt; python3 07_build_list.py > 07_build_list.txt; head -5 07_build_list.txt; grep -n ""minutes at the earliest\|None found in these\|FIG\["" 07_build_list.py | head"
+938;opens;programs/figures.py
+938;opens;programs/07_build_list.py
+938;opens;programs/notes_data.py
+938;opens;programs/figures.txt
+938;opens;IT/Transportauftraege_KW47.csv
+938;opens;IT/Transportauftraege_KW48.csv
+938;opens;The lift/LiftControl_20261116.log
+938;opens;The lift/LiftControl_20261117.log
+938;opens;The lift/LiftControl_20261118.log
+938;opens;The lift/LiftControl_20261119.log
+938;opens;The lift/LiftControl_20261120.log
+938;opens;The lift/LiftControl_20261123.log
+938;opens;The lift/LiftControl_20261124.log
+938;opens;Bending press/KANT2_KW47.csv
+938;opens;Bending press/KANT2_KW48.csv
+938;opens;Laser/LASER1_KW47.csv
+938;opens;Laser/LASER1_KW48.csv
+938;opens;Welding/SCHWEISS1_KW47.csv
+938;opens;Welding/SCHWEISS1_KW48.csv
+938;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+938;opens;programs/07_build_list.txt
+939;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+939;opens;IT/Aenderungen_FLS_2026.xlsx
+939;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+961;opens;programs/10_check_list.txt
+938;saves;programs/figures.py
+938;saves;programs/07_build_list.py
+938;saves;programs/notes_data.py
+938;saves;programs/figures.txt
+939;saves;results/Lift_transports_16-24_Nov_2026.xlsx
+940;saves;programs/07_build_list.txt
+960;saves;programs/10_check_list.py
+961;saves;programs/10_check_list.txt
+961;runs;"cd && python3 10_check_list.py > 10_check_list.txt; echo ""exit $?""; cat 10_check_list.txt | head -40"
+961;opens;programs/10_check_list.py
+961;opens;Welding/SCHWEISS1_KW48.csv
+961;opens;Welding/SCHWEISS1_KW47.csv
+961;opens;Laser/LASER1_KW48.csv
+961;opens;Laser/LASER1_KW47.csv
+961;opens;Bending press/KANT2_KW47.csv
+961;opens;Bending press/KANT2_KW48.csv
+961;opens;IT/Transportauftraege_KW47.csv
+961;opens;IT/Transportauftraege_KW48.csv
+961;opens;The lift/LiftControl_20261123.log
+961;opens;The lift/LiftControl_20261120.log
+961;opens;The lift/LiftControl_20261118.log
+961;opens;The lift/LiftControl_20261119.log
+961;opens;The lift/LiftControl_20261124.log
+961;opens;The lift/LiftControl_20261117.log
+961;opens;The lift/LiftControl_20261116.log
+961;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+964;opens;programs/10_check_list.txt
+964;saves;programs/10_check_list.txt
+973;runs;"cd render && cat > ../11_render_samples.py <<'EOF' ... ; python3 ../11_render_samples.py; ls *.png"
+973;opens;programs/11_render_samples.py
+974;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1011;opens;programs/core.py
+1011;opens;programs/figures.py
+1011;opens;programs/07_build_list.py
+1011;opens;programs/00_read_documents.py
+1011;opens;programs/01_profile.py
+1011;opens;programs/02_compare.py
+1011;opens;programs/03_workplaces.py
+1011;opens;programs/04_timing.py
+1011;opens;programs/05_shelf_and_notes.py
+1011;opens;programs/06_safety_and_match_checks.py
+1011;opens;programs/08_extra_checks.py
+1011;opens;programs/10_check_list.py
+1011;opens;programs/11_render_samples.py
+1011;opens;programs/notes_data.py
+1011;opens;programs/core.txt
+1011;opens;IT/Transportauftraege_KW47.csv
+1011;opens;IT/Transportauftraege_KW48.csv
+1011;opens;The lift/LiftControl_20261116.log
+1011;opens;The lift/LiftControl_20261117.log
+1011;opens;The lift/LiftControl_20261118.log
+1011;opens;The lift/LiftControl_20261119.log
+1011;opens;The lift/LiftControl_20261120.log
+1011;opens;The lift/LiftControl_20261123.log
+1011;opens;The lift/LiftControl_20261124.log
+1011;opens;Bending press/KANT2_KW47.csv
+1011;opens;Bending press/KANT2_KW48.csv
+1011;opens;Laser/LASER1_KW47.csv
+1011;opens;Laser/LASER1_KW48.csv
+1011;opens;Welding/SCHWEISS1_KW47.csv
+1011;opens;Welding/SCHWEISS1_KW48.csv
+1011;opens;programs/figures.txt
+1011;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1011;opens;programs/07_build_list.txt
+1012;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1012;opens;IT/Aenderungen_FLS_2026.xlsx
+1012;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1012;opens;programs/10_check_list.txt
+973;saves;programs/11_render_samples.py
+1011;saves;programs/core.py
+1011;saves;programs/figures.py
+1011;saves;programs/07_build_list.py
+1011;saves;programs/core.txt
+1011;saves;programs/figures.txt
+1012;saves;results/Lift_transports_16-24_Nov_2026.xlsx
+1012;saves;programs/07_build_list.txt
+1015;saves;programs/10_check_list.txt
+1136;runs;"cd && python3 - <<'EOF' ... ; sed -n 1,40p rules.py; python3 07_build_list.py > 07_build_list.txt && head -3 07_build_list.txt"
+1136;opens;programs/07_build_list.py
+1136;opens;programs/rules.py
+1136;opens;programs/07_build_list.txt
+1136;opens;IT/Transportauftraege_KW47.csv
+1136;opens;IT/Transportauftraege_KW48.csv
+1136;opens;The lift/LiftControl_20261116.log
+1136;opens;The lift/LiftControl_20261117.log
+1136;opens;The lift/LiftControl_20261118.log
+1136;opens;The lift/LiftControl_20261119.log
+1136;opens;The lift/LiftControl_20261120.log
+1136;opens;The lift/LiftControl_20261123.log
+1136;opens;The lift/LiftControl_20261124.log
+1136;opens;Bending press/KANT2_KW47.csv
+1136;opens;Bending press/KANT2_KW48.csv
+1136;opens;Laser/LASER1_KW47.csv
+1136;opens;Laser/LASER1_KW48.csv
+1136;opens;Welding/SCHWEISS1_KW47.csv
+1136;opens;Welding/SCHWEISS1_KW48.csv
+1136;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1137;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1137;opens;IT/Aenderungen_FLS_2026.xlsx
+1137;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1136;saves;programs/rules.py
+1136;saves;programs/07_build_list.py
+1137;saves;results/Lift_transports_16-24_Nov_2026.xlsx
+1137;saves;programs/07_build_list.txt
+1137;saves;programs/12_build_report.py
+1137;runs;"cd && python3 10_check_list.py > 10_check_list.txt; tail -5 10_check_list.txt; python3 12_build_report.py | tee 12_build_report.txt"
+1137;opens;programs/10_check_list.txt
+1137;opens;programs/10_check_list.py
+1137;opens;Welding/SCHWEISS1_KW48.csv
+1137;opens;Welding/SCHWEISS1_KW47.csv
+1137;opens;Laser/LASER1_KW48.csv
+1137;opens;Laser/LASER1_KW47.csv
+1137;opens;Bending press/KANT2_KW47.csv
+1137;opens;Bending press/KANT2_KW48.csv
+1137;opens;IT/Transportauftraege_KW47.csv
+1137;opens;IT/Transportauftraege_KW48.csv
+1137;opens;The lift/LiftControl_20261123.log
+1137;opens;The lift/LiftControl_20261120.log
+1137;opens;The lift/LiftControl_20261118.log
+1137;opens;The lift/LiftControl_20261119.log
+1137;opens;The lift/LiftControl_20261124.log
+1137;opens;The lift/LiftControl_20261117.log
+1137;opens;The lift/LiftControl_20261116.log
+1137;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1140;opens;programs/12_build_report.txt
+1140;opens;programs/12_build_report.py
+1140;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1140;opens;results/Lift_report_24_Nov_2026.html
+1140;saves;programs/10_check_list.txt
+1140;saves;programs/12_build_report.txt
+1140;saves;results/Lift_report_24_Nov_2026.html
+1150;runs;"cd render && timeout 90 google-chrome --headless=new --no-sandbox --disable-gpu --disable-background-networking --no-first-run --user-data-dir=render/chrome_profile --hide-scrollbars --force-device-scale-factor=1 --window-size=1040,7600 --screenshot=render/report.png ""file://results/Lift_report_24_Nov_2026.html"" 2>&1 | tail -1; python3 -c "" ; from PIL import Image ; im=Image.open('render/report.png'); print(im.size) ; h=im.size[1]; k=0 ; for y in range(0,h,1500): ; im.crop((0,y,im.size[0],min(h,y+1500))).save('render/report_%d.png'%k); k+=1 ; print(k)"""
+1150;opens;results/Lift_report_24_Nov_2026.html
+1184;runs;"cd && python3 - <<'EOF' ... ; python3 figures.py > figures.txt; grep -E ""pause24|trips24"" figures.txt; python3 12_build_report.py | tee 12_build_report.txt ; cd render && timeout 90 google-chrome --headless=new --no-sandbox --disable-gpu --disable-background-networking --disable-component-update --disable-sync --no-first-run --user-data-dir=render/chrome_profile --hide-scrollbars --window-size=1040,2700 --screenshot=render/report.png ""file://results/Lift_report_24_Nov_2026.html"" >/dev/null 2>&1; python3 -c "" ; from PIL import Image ; im=Image.open('render/report.png'); im.crop((0,1480,1040,270 ..."
+1184;opens;programs/figures.py
+1184;opens;programs/12_build_report.py
+1184;opens;programs/figures.txt
+1184;opens;IT/Transportauftraege_KW47.csv
+1184;opens;IT/Transportauftraege_KW48.csv
+1184;opens;The lift/LiftControl_20261116.log
+1184;opens;The lift/LiftControl_20261117.log
+1184;opens;The lift/LiftControl_20261118.log
+1184;opens;The lift/LiftControl_20261119.log
+1184;opens;The lift/LiftControl_20261120.log
+1184;opens;The lift/LiftControl_20261123.log
+1184;opens;The lift/LiftControl_20261124.log
+1184;opens;Bending press/KANT2_KW47.csv
+1184;opens;Bending press/KANT2_KW48.csv
+1184;opens;Laser/LASER1_KW47.csv
+1184;opens;Laser/LASER1_KW48.csv
+1184;opens;Welding/SCHWEISS1_KW47.csv
+1184;opens;Welding/SCHWEISS1_KW48.csv
+1185;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1185;opens;programs/12_build_report.txt
+1185;opens;programs/10_check_list.txt
+1185;opens;results/Lift_report_24_Nov_2026.html
+1228;opens;programs/12_build_report.py
+1228;opens;programs/07_build_list.py
+1228;opens;programs/core.py
+1228;opens;programs/notes_data.py
+1228;opens;programs/rules.py
+1184;saves;programs/figures.py
+1184;saves;programs/12_build_report.py
+1185;saves;programs/figures.txt
+1185;saves;results/Lift_report_24_Nov_2026.html
+1185;saves;programs/12_build_report.txt
+1228;saves;programs/12_build_report.py
+1228;saves;programs/07_build_list.py
+1228;saves;programs/core.py
+1228;saves;programs/notes_data.py
+1228;saves;programs/rules.py
+1228;runs;"cd && sed -i 's/order in time/sequence in time/g' 12_build_report.py 07_build_list.py core.py notes_data.py rules.py && grep -n ""sequence in time"" *.py | head; python3 07_build_list.py > 07_build_list.txt && python3 10_check_list.py > 10_check_list.txt; echo ""check exit $?""; python3 12_build_report.py | tee 12_build_report.txt"
+1228;opens;programs/00_read_documents.py
+1228;opens;programs/01_profile.py
+1228;opens;programs/02_compare.py
+1228;opens;programs/03_workplaces.py
+1228;opens;programs/04_timing.py
+1228;opens;programs/05_shelf_and_notes.py
+1228;opens;programs/06_safety_and_match_checks.py
+1228;opens;programs/07_build_list.py
+1228;opens;programs/08_extra_checks.py
+1228;opens;programs/10_check_list.py
+1228;opens;programs/11_render_samples.py
+1228;opens;programs/12_build_report.py
+1228;opens;programs/core.py
+1228;opens;programs/figures.py
+1228;opens;programs/notes_data.py
+1228;opens;programs/rules.py
+1228;opens;programs/07_build_list.txt
+1228;opens;IT/Transportauftraege_KW47.csv
+1228;opens;IT/Transportauftraege_KW48.csv
+1228;opens;The lift/LiftControl_20261116.log
+1228;opens;The lift/LiftControl_20261117.log
+1228;opens;The lift/LiftControl_20261118.log
+1228;opens;The lift/LiftControl_20261119.log
+1228;opens;The lift/LiftControl_20261120.log
+1228;opens;The lift/LiftControl_20261123.log
+1228;opens;The lift/LiftControl_20261124.log
+1228;opens;Bending press/KANT2_KW47.csv
+1228;opens;Bending press/KANT2_KW48.csv
+1228;opens;Laser/LASER1_KW47.csv
+1228;opens;Laser/LASER1_KW48.csv
+1228;opens;Welding/SCHWEISS1_KW47.csv
+1228;opens;Welding/SCHWEISS1_KW48.csv
+1228;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1229;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1229;opens;IT/Aenderungen_FLS_2026.xlsx
+1229;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1229;opens;programs/10_check_list.txt
+1232;opens;programs/12_build_report.txt
+1232;opens;results/Lift_report_24_Nov_2026.html
+1244;opens;programs/13_check_reply.py
+1244;opens;programs/13_check_reply.txt
+1229;saves;results/Lift_transports_16-24_Nov_2026.xlsx
+1229;saves;programs/07_build_list.txt
+1232;saves;programs/10_check_list.txt
+1232;saves;results/Lift_report_24_Nov_2026.html
+1232;saves;programs/12_build_report.txt
+1244;saves;programs/13_check_reply.py
+1244;saves;programs/13_check_reply.txt
+1244;runs;"cd && cat > 13_check_reply.py <<'EOF' ... ; python3 13_check_reply.py reply_1.md | tee 13_check_reply.txt; ls render/reply*"
+1244;opens;programs/13_check_reply.py
+1244;opens;IT/Transportauftraege_KW47.csv
+1244;opens;IT/Transportauftraege_KW48.csv
+1244;opens;The lift/LiftControl_20261116.log
+1244;opens;The lift/LiftControl_20261117.log
+1244;opens;The lift/LiftControl_20261118.log
+1244;opens;The lift/LiftControl_20261119.log
+1244;opens;The lift/LiftControl_20261120.log
+1244;opens;The lift/LiftControl_20261123.log
+1244;opens;The lift/LiftControl_20261124.log
+1244;opens;Bending press/KANT2_KW47.csv
+1244;opens;Bending press/KANT2_KW48.csv
+1244;opens;Laser/LASER1_KW47.csv
+1244;opens;Laser/LASER1_KW48.csv
+1244;opens;Welding/SCHWEISS1_KW47.csv
+1244;opens;Welding/SCHWEISS1_KW48.csv
+1244;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1244;saves;programs/13_check_reply.txt
+1267;runs;"cd && rm -f render/reply-*.png && python3 13_check_reply.py reply_1.md | tee 13_check_reply.txt; ls render/reply*"
+1267;opens;programs/13_check_reply.txt
+1267;opens;programs/13_check_reply.py
+1267;opens;IT/Transportauftraege_KW47.csv
+1267;opens;IT/Transportauftraege_KW48.csv
+1267;opens;The lift/LiftControl_20261116.log
+1267;opens;The lift/LiftControl_20261117.log
+1267;opens;The lift/LiftControl_20261118.log
+1267;opens;The lift/LiftControl_20261119.log
+1267;opens;The lift/LiftControl_20261120.log
+1267;opens;The lift/LiftControl_20261123.log
+1267;opens;The lift/LiftControl_20261124.log
+1267;opens;Bending press/KANT2_KW47.csv
+1267;opens;Bending press/KANT2_KW48.csv
+1267;opens;Laser/LASER1_KW47.csv
+1267;opens;Laser/LASER1_KW48.csv
+1267;opens;Welding/SCHWEISS1_KW47.csv
+1267;opens;Welding/SCHWEISS1_KW48.csv
+1267;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1268;saves;programs/13_check_reply.txt
+1296;runs;"cd && sed -i 's/""<meta charset=utf-8><style>@page/""<!DOCTYPE html><meta charset=utf-8><style>@page/' 13_check_reply.py && rm -f render/reply-*.png && python3 13_check_reply.py reply_1.md | tee 13_check_reply.txt; ls render/reply*"
+1296;opens;programs/13_check_reply.py
+1296;opens;programs/13_check_reply.txt
+1296;opens;IT/Transportauftraege_KW47.csv
+1296;opens;IT/Transportauftraege_KW48.csv
+1296;opens;The lift/LiftControl_20261116.log
+1296;opens;The lift/LiftControl_20261117.log
+1296;opens;The lift/LiftControl_20261118.log
+1296;opens;The lift/LiftControl_20261119.log
+1296;opens;The lift/LiftControl_20261120.log
+1296;opens;The lift/LiftControl_20261123.log
+1296;opens;The lift/LiftControl_20261124.log
+1296;opens;Bending press/KANT2_KW47.csv
+1296;opens;Bending press/KANT2_KW48.csv
+1296;opens;Laser/LASER1_KW47.csv
+1296;opens;Laser/LASER1_KW48.csv
+1296;opens;Welding/SCHWEISS1_KW47.csv
+1296;opens;Welding/SCHWEISS1_KW48.csv
+1296;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1296;saves;programs/13_check_reply.py
+1296;saves;programs/13_check_reply.txt
+1313;runs;"cd && rm -f render/reply-*.png && python3 13_check_reply.py reply_1.md | tee 13_check_reply.txt; ls render/reply*"
+1313;opens;programs/13_check_reply.txt
+1313;opens;programs/13_check_reply.py
+1313;opens;IT/Transportauftraege_KW47.csv
+1313;opens;IT/Transportauftraege_KW48.csv
+1313;opens;The lift/LiftControl_20261116.log
+1313;opens;The lift/LiftControl_20261117.log
+1313;opens;The lift/LiftControl_20261118.log
+1313;opens;The lift/LiftControl_20261119.log
+1313;opens;The lift/LiftControl_20261120.log
+1313;opens;The lift/LiftControl_20261123.log
+1313;opens;The lift/LiftControl_20261124.log
+1313;opens;Bending press/KANT2_KW47.csv
+1313;opens;Bending press/KANT2_KW48.csv
+1313;opens;Laser/LASER1_KW47.csv
+1313;opens;Laser/LASER1_KW48.csv
+1313;opens;Welding/SCHWEISS1_KW47.csv
+1313;opens;Welding/SCHWEISS1_KW48.csv
+1313;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1326;opens;programs/14_check_report.py
+1326;opens;programs/14_check_report.txt
+1326;opens;results/Lift_report_24_Nov_2026.html
+1340;opens;programs/00_read_documents.txt
+1340;opens;programs/11_render_samples.py
+1340;opens;programs/13_check_reply.txt
+1340;opens;programs/figures.txt
+1340;opens;programs/05_shelf_and_notes.py
+1340;opens;programs/12_build_report.txt
+1340;opens;programs/07_build_list.py
+1340;opens;programs/10_check_list.txt
+1340;opens;programs/03_workplaces.py
+1340;opens;programs/08_extra_checks.txt
+1340;opens;programs/02_compare.py
+1340;opens;programs/04_timing.txt
+1340;opens;programs/13_check_reply.py
+1340;opens;programs/12_build_report.py
+1340;opens;programs/01_profile.py
+1340;opens;programs/core.py
+1340;opens;programs/rules.py
+1340;opens;programs/04_timing.py
+1340;opens;programs/10_check_list.py
+1340;opens;programs/notes_data.py
+1340;opens;programs/03_workplaces.txt
+1340;opens;programs/00_read_documents.py
+1340;opens;programs/figures.py
+1340;opens;programs/core.txt
+1340;opens;programs/05_shelf_and_notes.txt
+1340;opens;programs/06_safety_and_match_checks.py
+1340;opens;programs/08_extra_checks.py
+1340;opens;programs/06_safety_and_match_checks.txt
+1340;opens;programs/02_compare.txt
+1340;opens;programs/07_build_list.txt
+1340;opens;programs/01_profile.txt
+1340;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1314;saves;programs/13_check_reply.txt
+1326;saves;programs/14_check_report.py
+1326;saves;programs/14_check_report.txt
+1353;runs;"cd && python3 - <<'EOF' ... ; rm -rf render pdf_pages 11_render_samples.py __pycache__ && sh run_all.sh; grep -n ""late_rng"" 12_build_report"
+1353;opens;programs/figures.py
+1353;opens;programs/12_build_report.py
+1353;opens;programs/10_check_list.py
+1353;opens;programs/13_check_reply.py
+1353;opens;programs/00_read_documents.txt
+1353;opens;programs/00_read_documents.py
+1353;opens;Maintenance/Servicebericht_20261123.pdf
+1353;opens;The lift/Handbuch_LiftControl_Auszug.pdf
+1353;opens;IT/Aenderungen_FLS_2026.xlsx
+1353;opens;IT/Rechnerliste_Blech.xlsx
+1353;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1353;opens;results/Lift_transports_16-24_Nov_2026.xlsx
+1353;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1353;opens;programs/01_profile.txt
+1353;opens;programs/01_profile.py
+1353;opens;IT/Transportauftraege_KW47.csv
+1353;opens;IT/Transportauftraege_KW48.csv
+1353;opens;The lift/LiftControl_20261116.log
+1353;opens;The lift/LiftControl_20261117.log
+1353;opens;The lift/LiftControl_20261118.log
+1353;opens;The lift/LiftControl_20261119.log
+1353;opens;The lift/LiftControl_20261120.log
+1353;opens;The lift/LiftControl_20261123.log
+1353;opens;The lift/LiftControl_20261124.log
+1354;opens;Bending press/KANT2_KW47.csv
+1354;opens;Bending press/KANT2_KW48.csv
+1354;opens;Laser/LASER1_KW47.csv
+1354;opens;Laser/LASER1_KW48.csv
+1354;opens;Welding/SCHWEISS1_KW47.csv
+1354;opens;Welding/SCHWEISS1_KW48.csv
+1354;opens;programs/02_compare.txt
+1354;opens;programs/02_compare.py
+1354;opens;programs/03_workplaces.txt
+1354;opens;programs/03_workplaces.py
+1354;opens;programs/04_timing.txt
+1354;opens;programs/04_timing.py
+1354;opens;programs/05_shelf_and_notes.txt
+1354;opens;programs/05_shelf_and_notes.py
+1354;opens;programs/06_safety_and_match_checks.txt
+1354;opens;programs/06_safety_and_match_checks.py
+1355;opens;programs/core.txt
+1355;opens;programs/core.py
+1355;opens;programs/08_extra_checks.txt
+1355;opens;programs/08_extra_checks.py
+1355;opens;programs/figures.txt
+1356;opens;programs/07_build_list.txt
+1356;opens;programs/07_build_list.py
+1356;opens;programs/notes_data.py
+1356;opens;programs/rules.py
+1357;opens;programs/10_check_list.txt
+1360;opens;programs/12_build_report.txt
+1360;opens;results/Lift_report_24_Nov_2026.html
+1360;opens;programs/14_check_report.txt
+1360;opens;programs/14_check_report.py
+1360;opens;programs/13_check_reply.txt
+1353;saves;programs/figures.py
+1353;saves;programs/12_build_report.py
+1353;saves;programs/10_check_list.py
+1353;saves;programs/13_check_reply.py
+1353;saves;programs/00_read_documents.txt
+1354;saves;programs/01_profile.txt
+1354;saves;programs/02_compare.txt
+1354;saves;programs/03_workplaces.txt
+1354;saves;programs/04_timing.txt
+1354;saves;programs/05_shelf_and_notes.txt
+1355;saves;programs/06_safety_and_match_checks.txt
+1355;saves;programs/core.txt
+1355;saves;programs/08_extra_checks.txt
+1356;saves;programs/figures.txt
+1357;saves;results/Lift_transports_16-24_Nov_2026.xlsx
+1357;saves;programs/07_build_list.txt
+1360;saves;programs/10_check_list.txt
+1360;saves;results/Lift_report_24_Nov_2026.html
+1360;saves;programs/12_build_report.txt
+1360;saves;programs/14_check_report.txt
+1361;saves;programs/13_check_reply.txt
+1381;runs;"cd && python3 - <<'EOF' ... ; python3 13_check_reply.py > 13_check_reply.txt; cat 13_check_reply.txt; rm -rf render __pycache__; ls -la . results; echo; cat reply_1.md"
+1381;opens;programs/13_check_reply.txt
+1381;opens;programs/13_check_reply.py
+1381;opens;IT/Transportauftraege_KW47.csv
+1381;opens;IT/Transportauftraege_KW48.csv
+1381;opens;The lift/LiftControl_20261116.log
+1381;opens;The lift/LiftControl_20261117.log
+1381;opens;The lift/LiftControl_20261118.log
+1381;opens;The lift/LiftControl_20261119.log
+1381;opens;The lift/LiftControl_20261120.log
+1381;opens;The lift/LiftControl_20261123.log
+1381;opens;The lift/LiftControl_20261124.log
+1381;opens;Bending press/KANT2_KW47.csv
+1381;opens;Bending press/KANT2_KW48.csv
+1381;opens;Laser/LASER1_KW47.csv
+1381;opens;Laser/LASER1_KW48.csv
+1381;opens;Welding/SCHWEISS1_KW47.csv
+1381;opens;Welding/SCHWEISS1_KW48.csv
+1381;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1381;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1381;opens;IT/Aenderungen_FLS_2026.xlsx
+1381;opens;IT/Rechnerliste_Blech.xlsx
+1382;saves;programs/13_check_reply.txt

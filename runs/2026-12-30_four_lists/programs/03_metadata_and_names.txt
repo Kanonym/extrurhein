@@ -1,0 +1,8 @@
+xlsx parts: ['docProps/app.xml', 'docProps/core.xml', 'xl/theme/theme1.xml', 'xl/worksheets/sheet1.xml', 'xl/worksheets/sheet2.xml', 'xl/styles.xml', '_rels/.rels', 'xl/workbook.xml', 'xl/_rels/workbook.xml.rels', '[Content_Types].xml']
+docProps/core.xml ['ExtruRhein', '2026-11-27T07:10:00Z', '2026-11-27T07:10:00Z']
+docProps/app.xml ['Microsoft', 'Excel', 'Compatible', '/', 'Openpyxl', '3.1.5', '3.1']
+FLS_Kurzbeschreibung.pdf pages: 1 info: ['/Author (ExtruRhein GmbH)', "/CreationDate (D:20260914090000+00'00')", '/Creator (\\(unspecified\\)', '/Producer (ReportLab PDF Library - \\(opensource\\)', '/Title (FLS Kurzbeschreibung)']
+Handbuch_LiftControl_Kap9.pdf pages: 1 info: ['/Author (Ohlwein Lifttechnik)', "/CreationDate (D:20260504070000+00'00')", '/Creator (\\(unspecified\\)', '/Producer (ReportLab PDF Library - \\(opensource\\)', '/Title (LiftControl Kapitel 9)']
+Notizen_Jens.md | lines with a sender, a greeting or a signature: []
+20261126_Antwort_Ohlwein.eml | lines with a sender, a greeting or a signature: ['From: service@ohlwein-lift.example', 'To: it@extrurhein.example', 'Guten Tag,', 'Ohlwein Lifttechnik', 'Service']
+20261125_Antwort_Betriebsrat.eml | lines with a sender, a greeting or a signature: ['From: betriebsrat@extrurhein.example', 'To: it@extrurhein.example', 'Hallo Jens,', 'Gru=C3=9F', 'Betriebsrat']

@@ -1,0 +1,54 @@
+bookings: 1654 columns: ['Buchung', 'FA-Nr', 'Bezeichnung', 'Platz', 'Art', 'Terminal']
+first / last booking: 2026-10-05 06:06:00 / 2026-11-20 13:51:00
+sorted by time: True
+exact duplicate rows: 0
+Art: Counter({'AN': 841, 'AB': 813})
+Platz x Art:
+   ('BAZ1', 'AB') 43
+   ('BAZ1', 'AN') 46
+   ('BAZ3', 'AB') 100
+   ('BAZ3', 'AN') 105
+   ('DZ2', 'AB') 31
+   ('DZ2', 'AN') 32
+   ('ENDM', 'AB') 7
+   ('ENDM', 'AN') 7
+   ('KANT', 'AB') 72
+   ('KANT', 'AN') 72
+   ('LACK', 'AB') 69
+   ('LACK', 'AN') 69
+   ('LASER', 'AB') 68
+   ('LASER', 'AN') 73
+   ('MESSR', 'AB') 185
+   ('MESSR', 'AN') 190
+   ('PROBE', 'AB') 7
+   ('PROBE', 'AN') 7
+   ('ROBSW', 'AB') 37
+   ('ROBSW', 'AN') 40
+   ('VERS', 'AB') 7
+   ('VERS', 'AN') 7
+   ('VORM', 'AB') 7
+   ('VORM', 'AN') 6
+   ('WE', 'AB') 180
+   ('WE', 'AN') 187
+Platz x Terminal: [(('BAZ1', 'T07'), 87), (('BAZ1', 'T09'), 2), (('BAZ3', 'T09'), 205), (('DZ2', 'T08'), 63), (('ENDM', 'T13'), 14), (('KANT', 'T05'), 144), (('LACK', 'T11'), 138), (('LASER', 'T04'), 141), (('MESSR', 'T10'), 375), (('PROBE', 'T14'), 14), (('ROBSW', 'T06'), 77), (('VERS', 'T15'), 14), (('VORM', 'T12'), 13), (('WE', 'T03'), 367)]
+Bezeichnung: Counter({'Dornhalter': 323, 'Werkzeugkopf': 274, 'Grundrahmen': 204, 'Kalibriertank': 193, 'Schutzverkleidung': 188, 'Kopfflansch': 131, 'Abzugsrahmen': 98, 'Schnecke': 97, 'Zylinder': 91, 'Extrusionslinie': 55})
+empty cells per column: {'Buchung': 0, 'FA-Nr': 0, 'Bezeichnung': 0, 'Platz': 0, 'Art': 0, 'Terminal': 0}
+
+work packages: 620 columns: ['Auftrag', 'FA-Nr', 'Zeichnung', 'AG', 'Platz']
+orders: Counter({'26-107': 62, '26-108': 62, '26-109': 62, '26-110': 62, '26-111': 62, '26-112': 62, '26-113': 62, '26-114': 62, '26-115': 62, '26-116': 62})
+Platz: Counter({'WE': 120, 'MESSR': 110, 'LASER': 80, 'KANT': 80, 'LACK': 80, 'ROBSW': 50, 'BAZ1': 50, 'BAZ3': 30, 'DZ2': 20})
+AG: Counter({'0010': 150, '0020': 150, '0030': 150, '0040': 50, '0050': 50, '0060': 50, '0070': 20})
+duplicate FA+AG: []
+work orders in packages: 150 | booked: 242 | booked but no package: ['FA-204491', 'FA-204494', 'FA-204499', 'FA-204518', 'FA-204533', 'FA-204534', 'FA-204537', 'FA-204540', 'FA-204545', 'FA-204553', 'FA-204555', 'FA-204559', 'FA-204563', 'FA-204566', 'FA-204569', 'FA-205202', 'FA-205204', 'FA-205208', 'FA-205211', 'FA-205212', 'FA-205215', 'FA-205218', 'FA-205222', 'FA-205224', 'FA-205228', 'FA-205230', 'FA-205235', 'FA-205237', 'FA-205240', 'FA-205244', 'FA-205246', 'FA-205248', 'FA-205252', 'FA-205255', 'FA-205257', 'FA-205261', 'FA-205265', 'FA-205266', 'FA-205270', 'FA-205272', 'FA-205275', 'FA-205279', 'FA-205282', 'FA-205284', 'FA-205288', 'FA-205290', 'FA-205293', 'FA-205297', 'FA-205299', 'FA-205303', 'FA-205306', 'FA-205309', 'FA-205312', 'FA-205315', 'FA-205318', 'FA-205320', 'FA-205324', 'FA-205327', 'FA-205329', 'FA-205333', 'FA-205336', 'FA-205338', 'FA-205341', 'FA-205344', 'FA-205347', 'FA-205350', 'FA-205353', 'FA-205358', 'FA-205360', 'FA-205362', 'FA-205366', 'FA-205370', 'FA-205372', 'FA-205376', 'FA-205379', 'FA-205380', 'FA-205385', 'FA-205386', 'FA-205390', 'FA-205392', 'FA-205395', 'FA-205400', 'FA-205401', 'FA-205406', 'FA-205409', 'FA-205411', 'FA-205414', 'FA-205417', 'FA-205421', 'FA-205424', 'FA-205426', 'FA-205428', 'FA-205432', 'FA-205434', 'FA-205439', 'FA-205441', 'FA-205443', 'FA-205447', 'FA-205451', 'FA-205454', 'FA-205457', 'FA-205459', 'FA-205463', 'FA-205465', 'FA-205467', 'FA-205470', 'FA-205475', 'FA-205476', 'FA-205480', 'FA-205482', 'FA-205487', 'FA-205489', 'FA-205492', 'FA-205496', 'FA-205498', 'FA-205502', 'FA-205504', 'FA-205507', 'FA-205511', 'FA-208901', 'FA-208902', 'FA-208903', 'FA-208904', 'FA-208905', 'FA-208906', 'FA-208907', 'FA-208908', 'FA-208909', 'FA-208910'] | package but never booked: 37
+drawings per work order: Counter({1: 150})
+
+the routes (Platz sequence) per drawing prefix:
+   AZ {'WE > LASER > KANT > ROBSW > BAZ1 > LACK': 10}
+   DH {'WE > BAZ3 > MESSR': 20}
+   GR {'WE > LASER > KANT > ROBSW > BAZ1 > MESSR > LACK': 20}
+   KF {'WE > BAZ1 > MESSR': 20}
+   KT {'WE > LASER > KANT > ROBSW > MESSR > LACK': 20}
+   SN {'WE > DZ2 > MESSR': 10}
+   SV {'LASER > KANT > LACK': 30}
+   WK {'WE > BAZ3 > MESSR': 10}
+   ZY {'WE > DZ2 > MESSR': 10}

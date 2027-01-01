@@ -1,0 +1,296 @@
+seconds;what;detail
+34;runs;"cd . && if [ -n ""$CLAUDE_PLUGIN_DATA"" ]; then echo ""CLAUDE_PLUGIN_DATA is set""; else echo ""CLAUDE_PLUGIN_DATA is not set""; fi; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I PLUGIN/skills/breakdown-diagnosis/../../shared/scripts/plant_setup.py find; ls -la ."
+45;runs;"cd """"; file ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt""; cat ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"""
+45;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+45;runs;"cd ""Maintenance""; which pdftotext; pdftotext -layout Servicebericht_20261123.pdf - 2>/dev/null || python3 -c "" ; import pypdf ; r=pypdf.PdfReader('Servicebericht_20261123.pdf') ; for p in r.pages: print(p.extract_text()) ; ""; pdfinfo Servicebericht_20261123.pdf 2>/dev/null; pdfimages -list Servicebericht_20261123.pdf 2>/dev/null"
+45;opens;Maintenance/Servicebericht_20261123.pdf
+45;opens;programs/00_read_xlsx.py
+45;opens;programs/00_read_xlsx.txt
+45;saves;programs/00_read_xlsx.py
+45;saves;programs/00_read_xlsx.txt
+45;runs;"cat > 00_read_xlsx.py <<'EOF' ... ; cd && python3 00_read_xlsx.py | tee 00_read_xlsx.txt"
+45;opens;programs/00_read_xlsx.py
+45;opens;IT/Aenderungen_FLS_2026.xlsx
+45;opens;IT/Rechnerliste_Blech.xlsx
+45;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+51;opens;IT/Transportauftraege_KW47.csv
+45;saves;programs/00_read_xlsx.txt
+51;runs;"cd """"; for f in ""IT/Transportauftraege_KW47.csv"" ""IT/Transportauftraege_KW48.csv"" ""Laser/LASER1_KW47.csv"" ""Laser/LASER1_KW48.csv"" ""Bending press/KANT2_KW47.csv"" ""Bending press/KANT2_KW48.csv"" ""Welding/SCHWEISS1_KW47.csv"" ""Welding/SCHWEISS1_KW48.csv""; do echo ""=================== $f""; file ""$f""; wc -l ""$f""; head -25 ""$f"" | cat -A | cut -c1-260 | head -14; echo ...; tail -5 ""$f"" | cut -c1-260; done"
+51;opens;IT/Transportauftraege_KW47.csv
+51;opens;IT/Transportauftraege_KW48.csv
+51;opens;Laser/LASER1_KW47.csv
+51;opens;Laser/LASER1_KW48.csv
+51;opens;Bending press/KANT2_KW47.csv
+51;opens;Bending press/KANT2_KW48.csv
+51;opens;Welding/SCHWEISS1_KW47.csv
+51;opens;Welding/SCHWEISS1_KW48.csv
+100;opens;programs/common.py
+100;opens;programs/01_profile.py
+100;saves;programs/common.py
+100;saves;programs/01_profile.py
+100;runs;"cat > common.py <<'EOF' ... ; cat > 01_profile.py <<'EOF' ... ; cd && python3 01_profile.py | tee 01_profile.txt"
+100;opens;programs/01_profile.txt
+100;opens;programs/01_profile.py
+100;opens;programs/common.py
+101;opens;IT/Transportauftraege_KW47.csv
+101;opens;IT/Transportauftraege_KW48.csv
+101;opens;Laser/LASER1_KW47.csv
+101;opens;Laser/LASER1_KW48.csv
+101;opens;Bending press/KANT2_KW47.csv
+101;opens;Bending press/KANT2_KW48.csv
+101;opens;Welding/SCHWEISS1_KW47.csv
+101;opens;Welding/SCHWEISS1_KW48.csv
+115;opens;programs/02_clocks.py
+115;opens;programs/02_clocks.txt
+100;saves;programs/01_profile.txt
+115;saves;programs/02_clocks.py
+115;saves;programs/02_clocks.txt
+115;runs;"cat > 02_clocks.py <<'EOF' ... ; cd && python3 02_clocks.py | tee 02_clocks.txt"
+115;opens;programs/02_clocks.py
+115;opens;IT/Transportauftraege_KW47.csv
+115;opens;IT/Transportauftraege_KW48.csv
+115;opens;Laser/LASER1_KW47.csv
+115;opens;Laser/LASER1_KW48.csv
+115;opens;Bending press/KANT2_KW47.csv
+115;opens;Bending press/KANT2_KW48.csv
+115;opens;Welding/SCHWEISS1_KW47.csv
+115;opens;Welding/SCHWEISS1_KW48.csv
+116;saves;programs/02_clocks.txt
+128;runs;"cat > 03_delay.py <<'EOF' ... ; cd && python3 03_delay.py | tee 03_delay.txt"
+128;opens;programs/03_delay.py
+128;opens;programs/03_delay.txt
+128;saves;programs/03_delay.py
+128;saves;programs/03_delay.txt
+228;opens;programs/03_delay.txt
+229;opens;programs/04_offset.py
+229;opens;programs/04_offset.txt
+229;saves;programs/04_offset.py
+229;saves;programs/04_offset.txt
+229;runs;cat > 04_offset.py <<'EOF' ...
+229;opens;programs/04_offset.py
+270;opens;programs/05_rivals.py
+270;opens;programs/05_rivals.txt
+243;saves;programs/04_offset.txt
+270;saves;programs/05_rivals.py
+270;saves;programs/05_rivals.txt
+270;runs;cat > 05_rivals.py <<'EOF' ...
+270;opens;programs/05_rivals.py
+271;opens;Laser/LASER1_KW47.csv
+271;opens;Laser/LASER1_KW48.csv
+271;opens;Bending press/KANT2_KW47.csv
+271;opens;Bending press/KANT2_KW48.csv
+271;opens;Welding/SCHWEISS1_KW47.csv
+271;opens;Welding/SCHWEISS1_KW48.csv
+271;saves;programs/05_rivals.txt
+292;runs;"cat > 06_cost.py <<'EOF' ... ; cd && python3 06_cost.py | tee 06_cost.txt"
+292;opens;programs/06_cost.py
+292;opens;programs/06_cost.txt
+292;opens;Laser/LASER1_KW47.csv
+292;opens;Laser/LASER1_KW48.csv
+292;opens;Bending press/KANT2_KW47.csv
+292;opens;Bending press/KANT2_KW48.csv
+292;opens;Welding/SCHWEISS1_KW47.csv
+292;opens;Welding/SCHWEISS1_KW48.csv
+292;saves;programs/06_cost.py
+292;saves;programs/06_cost.txt
+430;runs;cat > 07_model.py <<'EOF' ...
+430;opens;programs/07_model.py
+430;opens;programs/07_model.txt
+430;saves;programs/07_model.py
+430;saves;programs/07_model.txt
+562;runs;"which chromium chromium-browser google-chrome wkhtmltoimage node 2>/dev/null; python3 -c ""import playwright; print('playwright', playwright.__version__)"" 2>&1 | tail -1; python3 -c ""import yaml; print('yaml ok')"" 2>&1 | tail -1 ; cat > 08_colours.py <<'EOF' ... ; cd && python3 08_colours.py | tee 08_colours.txt"
+562;opens;programs/08_colours.py
+562;opens;programs/08_colours.txt
+582;opens;programs/09_last_checks.py
+582;opens;programs/09_last_checks.txt
+562;saves;programs/08_colours.py
+562;saves;programs/08_colours.txt
+582;saves;programs/09_last_checks.py
+582;saves;programs/09_last_checks.txt
+582;runs;"cat > 09_last_checks.py <<'EOF' ... ; cd && python3 09_last_checks.py | tee 09_last_checks.txt"
+582;opens;programs/09_last_checks.py
+582;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+582;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+582;opens;Maintenance/Servicebericht_20261123.pdf
+582;saves;programs/09_last_checks.txt
+659;opens;programs/10_figures.py
+659;opens;programs/10_figures.txt
+659;saves;programs/10_figures.py
+659;saves;programs/10_figures.txt
+659;runs;cat > 10_figures.py <<'EOF' ...
+659;opens;programs/10_figures.py
+659;opens;Laser/LASER1_KW47.csv
+659;opens;Laser/LASER1_KW48.csv
+659;opens;Bending press/KANT2_KW47.csv
+659;opens;Bending press/KANT2_KW48.csv
+659;opens;Welding/SCHWEISS1_KW47.csv
+659;opens;Welding/SCHWEISS1_KW48.csv
+672;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+672;opens;programs/figures.json
+672;saves;programs/figures.json
+672;saves;programs/10_figures.txt
+807;runs;"cd && python3 - <<'EOF' ... ; python3 10_figures.py > 10_figures.txt; grep -E ""^(shift|lies|n_chg|loss)"" 10_figures.txt; tail -4 10_figures.txt"
+807;opens;programs/10_figures.py
+807;opens;programs/10_figures.txt
+807;opens;Laser/LASER1_KW47.csv
+807;opens;Laser/LASER1_KW48.csv
+807;opens;Bending press/KANT2_KW47.csv
+807;opens;Bending press/KANT2_KW48.csv
+807;opens;Welding/SCHWEISS1_KW47.csv
+807;opens;Welding/SCHWEISS1_KW48.csv
+820;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+820;opens;programs/figures.json
+807;saves;programs/10_figures.py
+820;saves;programs/figures.json
+820;saves;programs/10_figures.txt
+821;runs;cat > 11_report.py <<'EOF' ...
+821;opens;programs/11_report.py
+821;opens;programs/11_report.txt
+821;opens;programs/figures.json
+821;opens;results/Lift_report_2026-11-24.html
+821;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+821;saves;programs/11_report.py
+821;saves;programs/11_report.txt
+821;saves;results/Lift_report_2026-11-24.html
+821;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+832;runs;"cd && mkdir -p preview && cat > 12_render.sh <<'EOF' ... ; chmod +x 12_render.sh && timeout 110 ./12_render.sh; python3 -c "" ; from PIL import Image ; for n in ('wide','narrow','dark'): ; im=Image.open(f'preview/{n}.png'); print(n, im.size) ; ""; pdfinfo preview/print.pdf | grep Pages"
+832;opens;results/Lift_report_2026-11-24.html
+838;runs;"cd preview && python3 -c "" ; from PIL import Image ; im=Image.open('wide.png') ; for i,(a,b) in enumerate([(0,1250),(1200,2250),(2200,3500),(3400,4700),(4600,5900),(5800,7200)]): ; im.crop((0,a,1000,b)).save(f'w{i}.png') ; ""; ls"
+869;runs;"cd preview && python3 -c "" ; from PIL import Image ; im=Image.open('narrow.png'); ; im.crop((0,1500,500,3300)).save('n1.png') ; im.crop((0,3200,500,5000)).save('n2.png') ; d=Image.open('dark.png'); print('dark corner pixel', d.getpixel((5,5))) ; im=Image.open('wide.png'); im.crop((0,7000,1000,7200)).save('w6.png') ; ""; pdftoppm -r 50 -png print.pdf pr >/dev/null 2>&1; python3 -c "" ; from PIL import Image, glob ; "" 2>/dev/null; python3 - <<'EOF' ..."
+907;runs;cd && python3 - <<'EOF' ...
+907;opens;programs/11_report.py
+907;opens;programs/10_figures.py
+907;opens;programs/10_figures.txt
+907;opens;Laser/LASER1_KW47.csv
+907;opens;Laser/LASER1_KW48.csv
+907;opens;Bending press/KANT2_KW47.csv
+907;opens;Bending press/KANT2_KW48.csv
+907;opens;Welding/SCHWEISS1_KW47.csv
+907;opens;Welding/SCHWEISS1_KW48.csv
+921;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+921;opens;programs/figures.json
+921;opens;programs/11_report.txt
+921;opens;results/Lift_report_2026-11-24.html
+921;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+907;saves;programs/11_report.py
+907;saves;programs/10_figures.py
+921;saves;programs/figures.json
+921;saves;programs/10_figures.txt
+921;saves;results/Lift_report_2026-11-24.html
+921;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+922;saves;programs/11_report.txt
+924;runs;cd && python3 - <<'EOF' ...
+936;runs;"cd && python3 - <<'EOF' ... ; python3 11_report.py > 11_report.txt && timeout 110 ./12_render.sh >/dev/null; cd preview && rm -f pr-*.png && pdftoppm -r 75 -png print.pdf pr && python3 - <<'EOF' ..."
+936;opens;programs/11_report.py
+936;opens;programs/11_report.txt
+937;opens;programs/figures.json
+937;opens;results/Lift_report_2026-11-24.html
+937;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+936;saves;programs/11_report.py
+937;saves;results/Lift_report_2026-11-24.html
+937;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+937;saves;programs/11_report.txt
+981;runs;"cd && python3 - <<'EOF' ... ; python3 11_report.py > 11_report.txt ; cat > 13_check.py <<'EOF' ... ; python3 13_check.py | tee 13_check.txt"
+981;opens;programs/11_report.txt
+981;opens;programs/11_report.py
+981;opens;programs/figures.json
+981;opens;results/Lift_report_2026-11-24.html
+981;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+981;opens;programs/13_check.py
+981;opens;programs/13_check.txt
+981;opens;IT/Transportauftraege_KW47.csv
+981;opens;IT/Transportauftraege_KW48.csv
+981;opens;Welding/SCHWEISS1_KW48.csv
+981;opens;Welding/SCHWEISS1_KW47.csv
+981;opens;Laser/LASER1_KW48.csv
+981;opens;Laser/LASER1_KW47.csv
+981;opens;Bending press/KANT2_KW47.csv
+981;opens;Bending press/KANT2_KW48.csv
+981;saves;results/Lift_report_2026-11-24.html
+981;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+981;saves;programs/11_report.txt
+981;saves;programs/13_check.py
+981;saves;programs/13_check.txt
+992;runs;"ls -la . results 2>&1; cd && tail -3 13_check.txt && grep -c ""root cause is how the PC was swapped"" results/Lift_report_2026-11-24.html && cat results/downtime-record_PLB-21-0447_2026-11-23.yaml"
+992;opens;programs/13_check.txt
+992;opens;results/Lift_report_2026-11-24.html
+992;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+997;runs;cd && python3 - <<'EOF' ...
+997;opens;results/Lift_report_2026-11-24.html
+1037;runs;"cd && python3 - <<'EOF' ... ; python3 10_figures.py > 10_figures.txt && python3 11_report.py | tee 11_report.txt && python3 13_check.py > 13_check.txt && tail -1 13_check.txt ; cat > reply_1.md <<'EOF' ..."
+1037;opens;programs/10_figures.py
+1037;opens;programs/10_figures.txt
+1037;opens;Laser/LASER1_KW47.csv
+1037;opens;Laser/LASER1_KW48.csv
+1037;opens;Bending press/KANT2_KW47.csv
+1037;opens;Bending press/KANT2_KW48.csv
+1037;opens;Welding/SCHWEISS1_KW47.csv
+1037;opens;Welding/SCHWEISS1_KW48.csv
+1050;opens;IT/Aenderungen_FLS_2026.xlsx
+1050;opens;IT/Rechnerliste_Blech.xlsx
+1050;opens;IT/Transportauftraege_KW47.csv
+1050;opens;IT/Transportauftraege_KW48.csv
+1050;opens;Maintenance/Servicebericht_20261123.pdf
+1050;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1050;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1051;opens;programs/figures.json
+1051;opens;programs/11_report.txt
+1051;opens;programs/11_report.py
+1051;opens;results/Lift_report_2026-11-24.html
+1051;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+1051;opens;programs/13_check.txt
+1051;opens;programs/13_check.py
+1051;opens;programs/14_reply_page.py
+1051;opens;programs/14_reply_page.txt
+1037;saves;programs/10_figures.py
+1051;saves;programs/figures.json
+1051;saves;programs/10_figures.txt
+1051;saves;results/Lift_report_2026-11-24.html
+1051;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+1051;saves;programs/11_report.txt
+1051;saves;programs/13_check.txt
+1051;saves;programs/14_reply_page.py
+1051;saves;programs/14_reply_page.txt
+1072;saves;programs/14_reply_page.txt
+1072;runs;"cat > reply_1.md <<'EOF' ... ; cd && python3 14_reply_page.py | tee 14_reply_page.txt; rm -rf preview/profile preview/reply-*.png; pdftoppm -r 80 -png preview/reply.pdf preview/reply && ls preview | grep reply"
+1105;runs;"cd && python3 - <<'EOF' ... ; python3 10_figures.py > 10_figures.txt && grep n_before_all 10_figures.txt && python3 11_report.py | tee 11_report.txt && python3 13_check.py > 13_check.txt ; cat > reply_1.md <<'EOF' ... ; python3 14_reply_page.py | tee 14_reply_page.txt; rm -rf preview/profile preview/reply-*.png; pdftoppm -r 80 -png preview/reply.pdf preview/reply && ls preview | grep reply"
+1105;opens;programs/10_figures.py
+1105;opens;programs/10_figures.txt
+1105;opens;Laser/LASER1_KW47.csv
+1105;opens;Laser/LASER1_KW48.csv
+1105;opens;Bending press/KANT2_KW47.csv
+1105;opens;Bending press/KANT2_KW48.csv
+1105;opens;Welding/SCHWEISS1_KW47.csv
+1105;opens;Welding/SCHWEISS1_KW48.csv
+1119;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1119;opens;programs/figures.json
+1119;opens;programs/11_report.txt
+1119;opens;programs/11_report.py
+1119;opens;results/Lift_report_2026-11-24.html
+1119;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+1119;opens;programs/13_check.txt
+1119;opens;programs/13_check.py
+1119;opens;IT/Transportauftraege_KW47.csv
+1119;opens;IT/Transportauftraege_KW48.csv
+1119;opens;programs/14_reply_page.txt
+1119;opens;programs/14_reply_page.py
+1105;saves;programs/10_figures.py
+1119;saves;programs/figures.json
+1119;saves;programs/10_figures.txt
+1119;saves;results/Lift_report_2026-11-24.html
+1119;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+1119;saves;programs/11_report.txt
+1119;saves;programs/13_check.txt
+1120;saves;programs/14_reply_page.txt
+1120;runs;"cd && timeout 110 ./12_render.sh >/dev/null; cd preview && pdfinfo print.pdf | grep Pages; python3 - <<'EOF' ..."
+1120;opens;results/Lift_report_2026-11-24.html
+1127;runs;cd preview && rm -f pr-*.png && pdftoppm -r 60 -png print.pdf pr && python3 - <<'EOF' ...
+1141;runs;"cd && python3 - <<'EOF' ... ; python3 11_report.py > 11_report.txt && cat 11_report.txt && timeout 110 ./12_render.sh >/dev/null; pdfinfo preview/print.pdf | grep Pages ; python3 14_reply_page.py | tee 14_reply_page.txt ; # figures in the reply against the recount from the raw files ; python3 - <<'EOF' ... ; rm -rf preview __pycache__; echo; echo ""source files, newest change:""; find -type f -not -path ""*/results/*"" -printf ""%TY-%Tm-%Td %TH:%TM %p ; "" | sort | tail -3; echo; ls -la . results | grep -v ""^total"""
+1141;opens;programs/11_report.txt
+1141;opens;programs/11_report.py
+1141;opens;programs/figures.json
+1141;opens;results/Lift_report_2026-11-24.html
+1141;opens;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+1141;saves;results/Lift_report_2026-11-24.html
+1141;saves;results/downtime-record_PLB-21-0447_2026-11-23.yaml
+1141;saves;programs/11_report.txt

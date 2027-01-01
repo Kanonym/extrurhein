@@ -1,0 +1,61 @@
+bookings moved from BAZ1 to BAZ3: [(1241, '10.11.2026 15:30', 'FA-205432', 'Werkzeugkopf', 'AN', 'T09'), (1259, '10.11.2026 21:48', 'FA-205432', 'Werkzeugkopf', 'AB', 'T09')]
+CNC 1 log-offs without a log-on: []
+
+work orders finished per week (CNC 3: first runs only), full week and up to Friday 14:00
+CNC 1 full week [3, 9, 3, 10, 6, 7, 6] | up to Fri 14:00 [3, 7, 3, 10, 5, 5, 6] | average of weeks 41-46 up to Fri 14:00: 5.5 | full: 6.3
+      Abzugsrahmen   [1, 1, 1, 1, 1, 1, 0] full [1, 2, 1, 1, 1, 2, 0]
+      Grundrahmen    [1, 2, 1, 3, 2, 1, 2] full [1, 3, 1, 3, 3, 1, 2]
+      Kopfflansch    [1, 4, 1, 6, 2, 3, 4] full [1, 4, 1, 6, 2, 4, 4]
+CNC 2 full week [4, 5, 5, 4, 5, 4, 5] | up to Fri 14:00 [4, 4, 5, 4, 4, 4, 5] | average of weeks 41-46 up to Fri 14:00: 4.2 | full: 4.5
+      Schnecke       [2, 1, 3, 3, 2, 3, 1] full [2, 2, 3, 3, 3, 3, 1]
+      Zylinder       [2, 3, 2, 1, 2, 1, 4] full [2, 3, 2, 1, 2, 1, 4]
+CNC 3 full week [14, 12, 12, 13, 16, 13, 10] | up to Fri 14:00 [13, 11, 11, 12, 14, 11, 10] | average of weeks 41-46 up to Fri 14:00: 12.0 | full: 13.3
+      Dornhalter     [4, 9, 7, 7, 10, 6, 5] full [5, 9, 8, 7, 11, 7, 5]
+      Werkzeugkopf   [9, 2, 4, 5, 4, 5, 5] full [9, 3, 4, 6, 5, 6, 5]
+how the finish was found, CNC 1: Counter({'own log-off': 31, 'next station': 7, 'next job': 6, 'running': 1}) CNC 2: Counter({'own log-off': 18, 'next job': 13, 'before export start': 1, 'running': 1})
+
+returns to the machine after the measuring room: CNC 1 0 | CNC 2 0 | CNC 3 13
+measured more than once, by part: Counter({'Werkzeugkopf': 9, 'Dornhalter': 3})
+
+shift time 06:00-22:00 Mon-Fri without a booked job (finish as above)
+CNC 1 week 41 without a job 51.5 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Mon 05.10. 06:00', 'Mon 05.10. 13:42', '7.7 h'), ('Mon 05.10. 20:59', 'Wed 07.10. 16:01', '27.0 h'), ('Wed 07.10. 20:23', 'Thu 08.10. 17:58', '13.6 h'), ('Fri 09.10. 10:48', 'Mon 12.10. 07:42', '12.9 h')]
+CNC 1 week 42 without a job 22.1 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Fri 09.10. 10:48', 'Mon 12.10. 07:42', '12.9 h'), ('Mon 12.10. 21:53', 'Tue 13.10. 07:30', '1.6 h'), ('Wed 14.10. 16:33', 'Thu 15.10. 17:22', '16.8 h'), ('Thu 15.10. 21:38', 'Fri 16.10. 07:21', '1.7 h')]
+CNC 1 week 43 without a job 51.4 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Fri 16.10. 21:50', 'Tue 20.10. 15:05', '25.2 h'), ('Wed 21.10. 12:14', 'Thu 22.10. 19:34', '23.3 h'), ('Fri 23.10. 11:05', 'Fri 23.10. 14:58', '3.9 h')]
+CNC 1 week 44 without a job 23.6 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Mon 26.10. 21:21', 'Tue 27.10. 06:57', '1.6 h'), ('Tue 27.10. 10:34', 'Wed 28.10. 13:31', '18.9 h'), ('Fri 30.10. 12:15', 'Tue 03.11. 10:42', '30.4 h')]
+CNC 1 week 45 without a job 36.6 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Fri 30.10. 12:15', 'Tue 03.11. 10:42', '30.4 h'), ('Tue 03.11. 18:41', 'Tue 03.11. 21:37', '2.9 h'), ('Wed 04.11. 15:48', 'Thu 05.11. 08:34', '8.8 h'), ('Thu 05.11. 21:32', 'Fri 06.11. 08:53', '3.4 h')]
+CNC 1 week 46 without a job 35.3 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Fri 06.11. 18:03', 'Mon 09.11. 16:57', '14.9 h'), ('Tue 10.11. 19:28', 'Wed 11.11. 07:43', '4.2 h'), ('Wed 11.11. 20:04', 'Fri 13.11. 08:05', '20.0 h')]
+CNC 1 week 47 without a job 32.1 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: [('Fri 13.11. 20:37', 'Tue 17.11. 18:06', '29.5 h'), ('Wed 18.11. 10:55', 'Wed 18.11. 14:31', '3.6 h')]
+CNC 2 week 41 without a job 0.0 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+CNC 2 week 42 without a job 0.1 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+CNC 2 week 43 without a job 0.1 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+CNC 2 week 44 without a job 0.2 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+CNC 2 week 45 without a job 0.2 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+CNC 2 week 46 without a job 0.1 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+CNC 2 week 47 without a job 0.2 h of 72.0 h up to Fri 14:00 | gaps of 1 h or more: []
+
+work waiting in front of each machine: previous station finished, machine not started
+CNC 1 waiting now: 1 [('FA-204932', 'GR-2170', 'Grundrahmen', '26-115', 'ready Fri 20.11. 12:56')]
+    queue on Mondays 06:00: [0, 0, 0, 1, 0, 0, 0] | on Fridays 14:00: [0, 1, 0, 0, 0, 1, 1]
+CNC 2 waiting now: 3 [('FA-204893', 'ZY-2125', 'Zylinder', '26-114', 'ready Fri 13.11. 08:15'), ('FA-205498', '-', 'Zylinder', '-', 'ready Wed 18.11. 19:02'), ('FA-205502', '-', 'Zylinder', '-', 'ready Wed 18.11. 20:59')]
+    queue on Mondays 06:00: [0, 4, 4, 6, 4, 5, 5] | on Fridays 14:00: [4, 4, 6, 4, 6, 5, 3]
+CNC 3 waiting now: 3 [('FA-205504', '-', 'Dornhalter', '-', 'ready Thu 19.11. 10:27'), ('FA-205507', '-', 'Dornhalter', '-', 'ready Thu 19.11. 14:07'), ('FA-205511', '-', 'Werkzeugkopf', '-', 'ready Fri 20.11. 13:45')]
+    queue on Mondays 06:00: [0, 0, 0, 0, 0, 0, 2] | on Fridays 14:00: [0, 0, 1, 0, 1, 3, 3]
+
+what was waiting for CNC 1 while it had no job (gaps of 3 h or more)
+Mon 05.10. 06:00 to Mon 05.10. 13:42 7.7 h | waiting at the start: [] | became ready in the gap: ['Mon 05.10. 13:19']
+Mon 05.10. 20:59 to Wed 07.10. 16:01 27.0 h | waiting at the start: [] | became ready in the gap: []
+Wed 07.10. 20:23 to Thu 08.10. 17:58 13.6 h | waiting at the start: [] | became ready in the gap: ['Wed 07.10. 21:47', 'Thu 08.10. 17:28']
+Fri 09.10. 10:48 to Mon 12.10. 07:42 12.9 h | waiting at the start: [] | became ready in the gap: ['Mon 12.10. 07:18', 'Mon 12.10. 07:22']
+Wed 14.10. 16:33 to Thu 15.10. 17:22 16.8 h | waiting at the start: [] | became ready in the gap: []
+Fri 16.10. 21:50 to Tue 20.10. 15:05 25.2 h | waiting at the start: [] | became ready in the gap: ['Tue 20.10. 14:31']
+Wed 21.10. 12:14 to Thu 22.10. 19:34 23.3 h | waiting at the start: [] | became ready in the gap: []
+Fri 23.10. 11:05 to Fri 23.10. 14:58 3.9 h | waiting at the start: [] | became ready in the gap: ['Fri 23.10. 14:32']
+Tue 27.10. 10:34 to Wed 28.10. 13:31 18.9 h | waiting at the start: [] | became ready in the gap: ['Wed 28.10. 13:00']
+Fri 30.10. 12:15 to Tue 03.11. 10:42 30.4 h | waiting at the start: [] | became ready in the gap: ['Tue 03.11. 10:10']
+Wed 04.11. 15:48 to Thu 05.11. 08:34 8.8 h | waiting at the start: [] | became ready in the gap: ['Thu 05.11. 08:24']
+Thu 05.11. 21:32 to Fri 06.11. 08:53 3.4 h | waiting at the start: [] | became ready in the gap: ['Fri 06.11. 08:22']
+Fri 06.11. 18:03 to Mon 09.11. 16:57 14.9 h | waiting at the start: [] | became ready in the gap: ['Mon 09.11. 16:23']
+Tue 10.11. 19:28 to Wed 11.11. 07:43 4.2 h | waiting at the start: [] | became ready in the gap: ['Wed 11.11. 07:16']
+Wed 11.11. 20:04 to Fri 13.11. 08:05 20.0 h | waiting at the start: [] | became ready in the gap: ['Fri 13.11. 07:34']
+Fri 13.11. 20:37 to Tue 17.11. 18:06 29.5 h | waiting at the start: [] | became ready in the gap: ['Tue 17.11. 17:52']
+Wed 18.11. 10:55 to Wed 18.11. 14:31 3.6 h | waiting at the start: [] | became ready in the gap: []

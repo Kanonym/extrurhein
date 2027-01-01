@@ -1,0 +1,79 @@
+Figure | Value | How it is counted | Does it add up?
+How many transports |  |  | 
+Transports in the list | 1317 | one for each order number in the seven logs | 
+   finished | 1315 | has a line FERTIG | 
+   under way when the log was copied | 1 | trip started, not finished (49636) | 
+   waiting when the log was copied | 1 | trip not started (49637) | the three add up to: 1317
+   before the PC swap | 1177 | order arrived before 23.11. 15:50:25 | 
+   since the PC swap | 140 | order arrived after 23.11. 16:48:10 | the two add up to: 1317
+   picked up at a station | 657 | From is ST01, ST02 or ST03 | 
+   brought to a station | 660 | To is ST01, ST02 or ST03 | the two add up to: 1317
+What fits |  |  | 
+Result "Fits" | 1172 | column Result | 
+Result "Fits (red lamp 18 Nov)" | 5 | column Result | 
+Result "Does not fit: clock" | 138 | column Result | 
+Result "Open, and clock does not fit" | 2 | column Result | the four add up to: 1317
+The clock: how long before its planned start does an order arrive? (median) |  |  | 
+Pick-up at ST01, before the swap | 0:14:29 | planned start on the same day | 
+Pick-up at ST01, since the swap | 0:18:39 | planned start on the same day | 
+   difference | 0:04:10 | the step at the PC swap | 
+Pick-up at ST02 or ST03, before the swap | 0:00:59 | planned start on the same day | 
+Pick-up at ST02 or ST03, since the swap | 0:05:09 | planned start on the same day | 
+   difference | 0:04:10 | the step at the PC swap | 
+How long does a tray wait on a station until the lift picks it up? (median) |  |  | 
+ST01, before the swap | 0:00:58 | from PLATZ_BELEGT to LHM_AUF | 
+ST01, since the swap | 0:05:12 | from PLATZ_BELEGT to LHM_AUF | 
+ST02, before the swap | 0:01:30 | from PLATZ_BELEGT to LHM_AUF | 
+ST02, since the swap | 0:05:34 | from PLATZ_BELEGT to LHM_AUF | 
+ST03, before the swap | 0:01:32 | from PLATZ_BELEGT to LHM_AUF | 
+ST03, since the swap | 0:05:49 | from PLATZ_BELEGT to LHM_AUF | 
+The lift itself |  |  | 
+Time of one trip, before the swap (median, seconds) | 57 | from FAHRT_START to FERTIG | 
+Time of one trip, since the swap (median, seconds) | 57.5 | from FAHRT_START to FERTIG | 
+Trips started | 1316 | has a line FAHRT_START | 
+   at the planned start | 1033 | column Manual 3.2 | 
+   right after the trip before | 235 | column Manual 3.2 | 
+   1 to 17 s later, lift was on its way to its base position | 44 | column Manual 3.2 | 
+   after the red lamp was cleared | 4 | column Manual 3.2 | the four add up to: 1316
+The files |  |  | 
+Log lines read | 9523 | program lift_model.py; 7 files, header lines not counted | 
+Log lines that could not be read | 0 | program lift_model.py | 
+Light barrier lines in the logs | 1969 | program lift_model.py; PLATZ_BELEGT and PLATZ_FREI | 
+Light barrier lines that belong to a transport | 1969 | columns H and M of the list | 
+Order numbers between the lowest and the highest that are not in the logs | 1315 | nobody can say from these files what they are | 
+Lines of the other files | 46 | chat 20, maintenance list 7, service report 10, manual 9 | 
+What your yes to the clock would touch |  |  | 
+Transports | 140 | column Waiting for your yes | 
+Times | 897 | all times of the new PC without the planned start; minus 1: tray 0105 was put on ST02 by the old clock (49356) | 
+
+== Read first A1:E40
+   ['Lift in the sheet metal hall: one list of all transports']
+   ['16 to 24 November 2026, device PLB-21-0447. Made on 24 November 2026 from the files in the folder Factory_files.']
+   ['Nothing is corrected. All times are the times printed in the files.']
+   []
+   ['Look at this first', "The clock of the lift's control PC. Since the PC was swapped on 23 November it seems to be 4 min 10 s behind the order computer (FLS). The lift starts a trip only when its own clock reaches the planned start (manual 3.2). So each of the 140 transports since then starts about 4 minutes too late, with a green lamp. Read both clocks at the same moment."]
+   ['Safety', 'A lift that stands still with a green lamp is waiting, not switched off. It can start by itself at any moment. Before anyone reaches in: switch it off and lock it, as your safety rules say.']
+
+== Transports A1:Y1319
+   ['Transport', "Lift log: times as printed, by the lift's clock", 'Calculated from the log', 'What the other files say about it', 'Result', 'Source']
+   ['Order no.\n(ID)', 'Result', 'Tray\n(LHM)', 'From', 'To', 'Order arrived\n(AUFTRAG_EIN)', 'Planned start, set by the order computer\n(START)', 'Tray put on the station\n(PLATZ_BELEGT)', 'Trip started\n(FAHRT_START)', 'Picked up\n(LHM_AUF)', 'Put down\n(LHM_AB)', 'Finished\n(FERTIG)']
+   ['47011', 'Fits', '0109', '3-07', 'ST03', '2026-11-16 06:03:14', '2026-11-16 06:04:00', '–', '2026-11-16 06:04:00', '2026-11-16 06:04:31', '2026-11-16 06:04:59', '2026-11-16 06:05:00']
+   ['47014', 'Fits', '0111', '3-09', 'ST02', '2026-11-16 06:03:32', '2026-11-16 06:04:30', '–', '2026-11-16 06:05:02', '2026-11-16 06:05:31', '2026-11-16 06:05:56', '2026-11-16 06:05:57']
+   ['47015', 'Fits', '0124', '1-09', 'ST01', '2026-11-16 06:04:04', '2026-11-16 06:05:00', '–', '2026-11-16 06:05:59', '2026-11-16 06:06:25', '2026-11-16 06:06:58', '2026-11-16 06:06:59']
+   ['47018', 'Fits', '0124', 'ST01', '2-01', '2026-11-16 06:16:02', '2026-11-16 06:30:30', '2026-11-16 06:29:49', '2026-11-16 06:30:30', '2026-11-16 06:30:57', '2026-11-16 06:31:17', '2026-11-16 06:31:18']
+
+== Other files A1:I49
+   ['Every line of the chat, the maintenance list, the service report and the manual, and the transport it belongs to']
+   []
+   ['File', 'Where', 'When, as printed', 'Who', 'Text as written', 'In English', 'Belongs to order', 'What the lift log shows (times of the lift)', 'Result']
+   ['Chat (Teams export)', 'line 3', '16.11.2026 13:46', 'Schichtltg. Früh', 'Laser läuft, Tafeln für morgen liegen bereit', 'Laser is running, sheets for tomorrow are ready', '–', '–', 'not about the lift']
+   ['Chat (Teams export)', 'line 4', '17.11.2026 21:51', 'Schichtltg. Spät', 'kantbank 2 hat neues werkzeug drin, passt', 'Bending press 2 has its new tool in, fits', '–', '–', 'not about the lift']
+   ['Chat (Teams export)', 'line 5', '18.11.2026 10:14', 'Schichtltg. Früh', 'Lift rot!! Kassette hängt schief. Instandhaltung kommt', 'Lift red!! Tray hangs askew. Maintenance is coming', '47954', '10:12:07 fault E-117 (tray askew on the fork, lamp red), 9 s after tray 0113 was picked up at shelf place 2-11', 'fits']
+
+== Findings A1:I25
+   ['What fits together, what does not, and what cannot be matched']
+   []
+   ['Kind', 'What', 'Details', 'Transports', 'Seen in', 'Proposed fix', 'File that is missing', 'Who may have it', 'Needs your yes']
+   ['Does not fit', 'The clock of the lift and the clock of the order computer (FLS)', "Before the PC swap an order for ST01 arrived 14:28 to 14:30 before its planned start (189 orders). Since the swap it is 18:38 to 18:40 (21 orders): 4:10 more, always the same. ST02 and ST03 show the same step. The likely reason: the lift's clock fell 4:10 behind the order computer when it was set by hand. So each trip starts that much too late.", '140 (all since the PC swap)', 'lift logs, service report, manual', "Proposed: add 4:10 to the lift's times since 23.11. 16:48:10, in extra columns. Needs your yes.", '–', '–', 'yes']
+   ['Does not fit', 'The check by maintenance on 24 November', 'The maintenance list says that motor, chain, limit switches and light barriers were looked at (0.5 h). By the log the lift stayed in automatic all the time after 07:13:03, so it could have started by itself.', '–', 'maintenance list, lift logs, manual', 'No automatic fix. Ask maintenance how the lift was secured.', '–', '–', 'no']
+   ['Does not fit', 'The light barrier at the laser on 19 November', 'Chat and maintenance list say it was dirty or weak and was cleaned. The log shows no fault E-109 and no trip that had to wait for it.', '0', 'chat, maintenance list, lift logs', "No fix needed. It is not the cause of today's waiting.", '–', '–', 'no']

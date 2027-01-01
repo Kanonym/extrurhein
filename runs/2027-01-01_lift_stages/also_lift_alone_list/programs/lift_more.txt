@@ -1,0 +1,158 @@
+== 1. the two clocks, per day and half day: ST01 pick-up orders, planned start minus receipt
+   ('2026-11-16', 'am', '') n 12 values {868: 3, 869: 6, 870: 3}
+   ('2026-11-16', 'pm', '') n 22 values {868: 7, 869: 6, 870: 8, 29670: 1}
+   ('2026-11-17', 'am', '') n 12 values {868: 7, 869: 4, 870: 1}
+   ('2026-11-17', 'pm', '') n 21 values {868: 4, 869: 9, 870: 8}
+   ('2026-11-18', 'am', '') n 12 values {868: 1, 869: 4, 870: 7}
+   ('2026-11-18', 'pm', '') n 22 values {868: 6, 869: 10, 870: 5, 29669: 1}
+   ('2026-11-19', 'am', '') n 13 values {868: 3, 869: 2, 870: 8}
+   ('2026-11-19', 'pm', '') n 21 values {868: 10, 869: 2, 870: 9}
+   ('2026-11-20', 'am', '') n 14 values {868: 4, 869: 7, 870: 3}
+   ('2026-11-20', 'pm', '') n 22 values {868: 8, 869: 6, 870: 7, 202470: 1}
+   ('2026-11-23', 'am', '') n 13 values {868: 5, 869: 3, 870: 5}
+   ('2026-11-23', 'pm', '') n 8 values {868: 2, 869: 6}
+   ('2026-11-23', 'pm', 'after stop') n 10 values {323: 1, 1118: 2, 1119: 3, 1120: 3, 29920: 1}
+   ('2026-11-24', 'am', 'after stop') n 10 values {1118: 5, 1119: 4, 1120: 1}
+   ('2026-11-24', 'pm', 'after stop') n 3 values {1118: 1, 1119: 2}
+
+== 2. same minute grid: seconds part of the planned start, and of the receipt for ST01 pick-ups
+   planned start, seconds: {0: 659, 30: 658}
+   receipt ST01 pick-up, before {0: 66, 1: 66, 2: 60}
+   receipt ST01 pick-up, after {7: 1, 20: 5, 21: 9, 22: 8}
+
+== 3. last order with the old distance, first order with the new distance
+    2026-11-23 15:06:01 49343 ST01 -> 4-07 planned 15:20:30 distance 869
+    2026-11-23 15:06:03 49346 3-07 -> ST01 planned 15:23:00 distance 1017
+    2026-11-23 15:09:48 49347 ST03 -> 4-03 planned 15:11:00 distance 72
+    2026-11-23 15:09:48 49348 3-04 -> ST03 planned 15:13:30 distance 222
+    2026-11-23 15:23:11 49349 ST02 -> 4-11 planned 15:24:00 distance 49
+    2026-11-23 15:23:12 49350 4-07 -> ST02 planned 15:26:30 distance 198
+    2026-11-23 15:30:31 49351 ST01 -> 3-04 planned 15:45:00 distance 869
+    2026-11-23 15:30:32 49352 1-09 -> ST01 planned 15:47:30 distance 1018
+    2026-11-23 15:37:56 49354 ST03 -> 2-04 planned 15:39:00 distance 64
+    2026-11-23 15:37:58 49355 2-06 -> ST03 planned 15:41:30 distance 212
+    2026-11-23 17:01:32 49356 ST02 -> 2-10 planned 17:06:30 distance 298
+    2026-11-23 17:01:34 49357 1-05 -> ST02 planned 17:09:00 distance 446
+    2026-11-23 17:01:37 49360 ST01 -> 2-09 planned 17:07:00 distance 323
+    2026-11-23 17:01:38 49363 3-12 -> ST01 planned 17:09:30 distance 472
+    2026-11-23 17:01:39 49366 ST03 -> 3-08 planned 17:07:00 distance 321
+    2026-11-23 17:01:41 49367 3-01 -> ST03 planned 17:09:30 distance 469
+    2026-11-23 17:17:50 49368 ST01 -> 1-11 planned 17:36:30 distance 1120
+    2026-11-23 17:17:52 49369 4-05 -> ST01 planned 17:39:00 distance 1268
+
+== 4. trips started per day up to the same time of day (lift clock), and per hour
+   2026-11-16 whole day 207 | until 13:25:30 94 | until 13:29:40 96 | first 06:04:00 last 21:57:30
+   2026-11-17 whole day 210 | until 13:25:30 96 | until 13:29:40 97 | first 06:12:30 last 21:50:47
+   2026-11-18 whole day 206 | until 13:25:30 94 | until 13:29:40 94 | first 06:04:30 last 21:59:00
+   2026-11-19 whole day 212 | until 13:25:30 100 | until 13:29:40 100 | first 06:03:00 last 21:58:30
+   2026-11-20 whole day 210 | until 13:25:30 96 | until 13:29:40 98 | first 06:04:30 last 21:48:00
+   2026-11-23 whole day 186 | until 13:25:30 100 | until 13:29:40 100 | first 06:02:30 last 21:40:57
+   2026-11-24 whole day 85 | until 13:25:30 85 | until 13:29:40 85 | first 06:04:30 last 13:25:30
+   2026-11-16 per hour {6: 13, 7: 14, 8: 12, 9: 16, 10: 14, 11: 9, 12: 11, 13: 14, 14: 12, 15: 16, 16: 14, 17: 12, 18: 10, 19: 11, 20: 15, 21: 14}
+   2026-11-17 per hour {6: 12, 7: 12, 8: 18, 9: 12, 10: 15, 11: 11, 12: 10, 13: 16, 14: 13, 15: 15, 16: 14, 17: 12, 18: 10, 19: 13, 20: 14, 21: 13}
+   2026-11-18 per hour {6: 14, 7: 16, 8: 16, 9: 12, 10: 8, 11: 12, 12: 10, 13: 13, 14: 17, 15: 12, 16: 13, 17: 15, 18: 10, 19: 10, 20: 14, 21: 14}
+   2026-11-19 per hour {6: 16, 7: 12, 8: 13, 9: 16, 10: 13, 11: 10, 12: 13, 13: 13, 14: 16, 15: 14, 16: 14, 17: 12, 18: 10, 19: 14, 20: 12, 21: 14}
+   2026-11-20 per hour {6: 14, 7: 13, 8: 15, 9: 14, 10: 16, 11: 8, 12: 10, 13: 15, 14: 15, 15: 12, 16: 16, 17: 14, 18: 10, 19: 10, 20: 16, 21: 12}
+   2026-11-23 per hour {6: 14, 7: 16, 8: 13, 9: 16, 10: 13, 11: 9, 12: 12, 13: 13, 14: 13, 15: 13, 17: 12, 18: 8, 19: 10, 20: 12, 21: 12}
+   2026-11-24 per hour {6: 12, 7: 14, 8: 12, 9: 12, 10: 12, 11: 8, 12: 10, 13: 5}
+
+== 5. rhythm of the stations: from one 'tray ready' to the next at the same station
+   ST01 before: n 186 median min 26.8 | after: n 20 median min 32.1
+   ST02 before: n 191 median min 25.8 | after: n 21 median min 29.0
+   ST03 before: n 193 median min 25.6 | after: n 20 median min 31.0
+
+== 6. trip parts per day, seconds (drive to the tray, drive with the tray)
+   2026-11-16 median 27 29 max 37 37
+   2026-11-17 median 28.0 29.0 max 38 38
+   2026-11-18 median 28.0 28.0 max 37 1404
+   2026-11-19 median 27.0 29.0 max 37 38
+   2026-11-20 median 27.5 28.0 max 37 38
+   2026-11-23 median 27.0 28.0 max 37 37
+   2026-11-24 median 26.0 29.0 max 37 38
+
+== 7. silent stretches inside a day, longer than 12 minutes
+    2026-11-16 11:18:09 GRUNDSTELLUNG -> 11:32:29 PLATZ_BELEGT 14.3 min LiftControl_20261116.log 528
+    2026-11-16 11:38:01 AUFTRAG_EIN -> 11:51:56 PLATZ_BELEGT 13.9 min LiftControl_20261116.log 545
+    2026-11-16 13:31:53 GRUNDSTELLUNG -> 13:44:00 PLATZ_BELEGT 12.1 min LiftControl_20261116.log 709
+    2026-11-16 15:16:25 GRUNDSTELLUNG -> 15:28:29 PLATZ_BELEGT 12.1 min LiftControl_20261116.log 889
+    2026-11-16 15:42:13 GRUNDSTELLUNG -> 15:55:01 PLATZ_BELEGT 12.8 min LiftControl_20261116.log 933
+    2026-11-16 16:06:49 GRUNDSTELLUNG -> 16:20:32 PLATZ_BELEGT 13.7 min LiftControl_20261116.log 976
+    2026-11-16 16:32:33 AUFTRAG_EIN -> 16:46:23 PLATZ_BELEGT 13.8 min LiftControl_20261116.log 1018
+    2026-11-16 17:49:37 GRUNDSTELLUNG -> 18:04:46 PLATZ_BELEGT 15.2 min LiftControl_20261116.log 1145
+    2026-11-16 19:15:31 AUFTRAG_EIN -> 19:29:22 PLATZ_BELEGT 13.8 min LiftControl_20261116.log 1250
+    2026-11-17 06:26:33 AUFTRAG_EIN -> 06:40:42 PLATZ_BELEGT 14.2 min LiftControl_20261117.log 45
+    2026-11-17 07:18:03 AUFTRAG_EIN -> 07:32:00 PLATZ_BELEGT 13.9 min LiftControl_20261117.log 132
+    2026-11-17 11:04:01 GRUNDSTELLUNG -> 11:17:45 PLATZ_BELEGT 13.7 min LiftControl_20261117.log 513
+    2026-11-18 08:11:03 AUFTRAG_EIN -> 08:24:52 PLATZ_BELEGT 13.8 min LiftControl_20261118.log 253
+    2026-11-18 08:40:03 AUFTRAG_EIN -> 08:52:14 PLATZ_BELEGT 12.2 min LiftControl_20261118.log 293
+    2026-11-18 09:04:33 AUFTRAG_EIN -> 09:18:18 PLATZ_BELEGT 13.8 min LiftControl_20261118.log 333
+    2026-11-18 09:29:31 AUFTRAG_EIN -> 09:43:26 PLATZ_BELEGT 13.9 min LiftControl_20261118.log 376
+    2026-11-18 10:43:03 AUFTRAG_EIN -> 10:56:37 PLATZ_BELEGT 13.6 min LiftControl_20261118.log 465
+    2026-11-18 11:05:06 GRUNDSTELLUNG -> 11:20:00 PLATZ_BELEGT 14.9 min LiftControl_20261118.log 502
+    2026-11-18 11:35:01 AUFTRAG_EIN -> 11:48:47 PLATZ_BELEGT 13.8 min LiftControl_20261118.log 535
+    2026-11-18 12:04:31 AUFTRAG_EIN -> 12:18:17 PLATZ_BELEGT 13.8 min LiftControl_20261118.log 565
+    2026-11-18 12:32:03 AUFTRAG_EIN -> 12:45:43 PLATZ_BELEGT 13.7 min LiftControl_20261118.log 592
+    2026-11-18 12:55:33 AUFTRAG_EIN -> 13:09:25 PLATZ_BELEGT 13.9 min LiftControl_20261118.log 632
+    2026-11-18 13:18:33 AUFTRAG_EIN -> 13:31:22 PLATZ_BELEGT 12.8 min LiftControl_20261118.log 672
+    2026-11-18 14:10:03 AUFTRAG_EIN -> 14:24:06 PLATZ_BELEGT 14.1 min LiftControl_20261118.log 753
+    2026-11-18 15:29:32 AUFTRAG_EIN -> 15:41:56 PLATZ_BELEGT 12.4 min LiftControl_20261118.log 875
+    2026-11-18 15:57:01 AUFTRAG_EIN -> 16:10:04 PLATZ_BELEGT 13.1 min LiftControl_20261118.log 915
+    2026-11-18 19:07:02 AUFTRAG_EIN -> 19:20:21 PLATZ_BELEGT 13.3 min LiftControl_20261118.log 1188
+    2026-11-19 07:26:31 AUFTRAG_EIN -> 07:40:33 PLATZ_BELEGT 14.0 min LiftControl_20261119.log 162
+    2026-11-19 07:52:03 AUFTRAG_EIN -> 08:05:54 PLATZ_BELEGT 13.8 min LiftControl_20261119.log 204
+    2026-11-19 08:22:03 AUFTRAG_EIN -> 08:35:25 PLATZ_BELEGT 13.4 min LiftControl_20261119.log 247
+    2026-11-19 08:45:02 AUFTRAG_EIN -> 08:58:52 PLATZ_BELEGT 13.8 min LiftControl_20261119.log 288
+    2026-11-19 09:10:05 GRUNDSTELLUNG -> 09:22:53 PLATZ_BELEGT 12.8 min LiftControl_20261119.log 331
+    2026-11-19 10:27:28 GRUNDSTELLUNG -> 10:40:18 PLATZ_BELEGT 12.8 min LiftControl_20261119.log 465
+    2026-11-19 10:51:57 GRUNDSTELLUNG -> 11:06:15 PLATZ_BELEGT 14.3 min LiftControl_20261119.log 506
+    2026-11-19 13:04:02 AUFTRAG_EIN -> 13:16:43 PLATZ_BELEGT 12.7 min LiftControl_20261119.log 684
+    2026-11-20 10:09:33 AUFTRAG_EIN -> 10:21:41 PLATZ_BELEGT 12.1 min LiftControl_20261120.log 444
+    2026-11-20 10:37:02 AUFTRAG_EIN -> 10:49:25 PLATZ_BELEGT 12.4 min LiftControl_20261120.log 487
+    2026-11-20 10:58:13 GRUNDSTELLUNG -> 11:14:57 PLATZ_BELEGT 16.7 min LiftControl_20261120.log 525
+    2026-11-20 11:56:32 AUFTRAG_EIN -> 12:10:29 PLATZ_BELEGT 13.9 min LiftControl_20261120.log 586
+    2026-11-20 19:21:33 AUFTRAG_EIN -> 19:35:02 PLATZ_BELEGT 13.5 min LiftControl_20261120.log 1276
+    2026-11-23 10:48:41 GRUNDSTELLUNG -> 11:03:47 PLATZ_BELEGT 15.1 min LiftControl_20261123.log 520
+    2026-11-23 11:14:51 GRUNDSTELLUNG -> 11:29:02 AUFTRAG_EIN 14.2 min LiftControl_20261123.log 550
+    2026-11-23 15:50:25 PROGRAMMENDE -> 16:48:10 PROGRAMMSTART 57.8 min LiftControl_20261123.log 963
+    2026-11-23 17:40:56 GRUNDSTELLUNG -> 17:58:39 PLATZ_BELEGT 17.7 min LiftControl_20261123.log 1050
+    2026-11-23 18:14:22 AUFTRAG_EIN -> 18:28:16 PLATZ_BELEGT 13.9 min LiftControl_20261123.log 1082
+    2026-11-23 18:44:52 AUFTRAG_EIN -> 18:57:01 PLATZ_BELEGT 12.2 min LiftControl_20261123.log 1112
+    2026-11-23 19:14:52 AUFTRAG_EIN -> 19:28:40 PLATZ_BELEGT 13.8 min LiftControl_20261123.log 1141
+    2026-11-23 20:45:53 AUFTRAG_EIN -> 20:59:36 PLATZ_BELEGT 13.7 min LiftControl_20261123.log 1265
+    2026-11-24 06:13:21 AUFTRAG_EIN -> 06:27:13 PLATZ_BELEGT 13.9 min LiftControl_20261124.log 43
+    2026-11-24 11:38:23 AUFTRAG_EIN -> 11:52:32 PLATZ_BELEGT 14.2 min LiftControl_20261124.log 499
+
+== 8. late starts that the first check could not explain
+   (late by s, pause after the trip before in s): {(11, 45): 2, (12, 50): 1, (5, 45): 4, (13, 50): 1, (6, 40): 3, (4, 45): 2, (2, 38): 2, (11, 50): 2, (9, 50): 1, (3, 45): 1, (4, 38): 2, (1, 38): 2, (2, 45): 1, (7, 42): 1, (1, 2): 5, (2, 39): 1, (13, 47): 2, (6, 45): 2, (9, 45): 1, (3, 37): 1, (2, 2): 3, (8, 42): 2, (5, 38): 2, (14, 50): 1, (1, 45): 1, (7, 45): 1, (3, 50): 1, (9, 43): 1, (7, 47): 1, (2, 40): 1, (17, 50): 1}
+   not explained by the 2 s pause between two trips: [('47089', 11, 45, datetime.datetime(2026, 11, 16, 8, 38, 11)), ('47093', 12, 50, datetime.datetime(2026, 11, 16, 9, 5, 12)), ('47137', 5, 45, datetime.datetime(2026, 11, 16, 10, 22, 5)), ('47253', 5, 45, datetime.datetime(2026, 11, 16, 15, 12, 35)), ('47275', 13, 50, datetime.datetime(2026, 11, 16, 15, 58, 43)), ('47321', 6, 40, datetime.datetime(2026, 11, 16, 17, 21, 6)), ('47324', 4, 45, datetime.datetime(2026, 11, 16, 17, 45, 34)), ('47325', 2, 38, datetime.datetime(2026, 11, 16, 17, 48, 2)), ('47434', 11, 50, datetime.datetime(2026, 11, 17, 6, 17, 41)), ('47468', 9, 50, datetime.datetime(2026, 11, 17, 7, 37, 39)), ('47486', 3, 45, datetime.datetime(2026, 11, 17, 8, 25, 33)), ('47489', 4, 38, datetime.datetime(2026, 11, 17, 8, 28, 4)), ('47511', 2, 38, datetime.datetime(2026, 11, 17, 9, 20, 2)), ('47522', 1, 38, datetime.datetime(2026, 11, 17, 9, 46, 31)), ('47541', 2, 45, datetime.datetime(2026, 11, 17, 10, 12, 32)), ('47681', 7, 42, datetime.datetime(2026, 11, 17, 15, 55, 7)), ('47787', 2, 39, datetime.datetime(2026, 11, 17, 20, 30, 32)), ('47796', 11, 45, datetime.datetime(2026, 11, 17, 20, 59, 41)), ('47926', 13, 47, datetime.datetime(2026, 11, 18, 9, 21, 43)), ('48049', 6, 45, datetime.datetime(2026, 11, 18, 14, 26, 6)), ('48184', 9, 45, datetime.datetime(2026, 11, 18, 19, 50, 9)), ('48197', 3, 37, datetime.datetime(2026, 11, 18, 20, 18, 33)), ('48283', 8, 42, datetime.datetime(2026, 11, 19, 7, 17, 38)), ('48292', 6, 40, datetime.datetime(2026, 11, 19, 7, 45, 6)), ('48324', 4, 45, datetime.datetime(2026, 11, 19, 8, 42, 34)), ('48346', 5, 38, datetime.datetime(2026, 11, 19, 9, 32, 35)), ('48450', 4, 38, datetime.datetime(2026, 11, 19, 13, 45, 4)), ('48497', 5, 45, datetime.datetime(2026, 11, 19, 15, 20, 5)), ('48739', 14, 50, datetime.datetime(2026, 11, 20, 8, 50, 14)), ('48780', 1, 45, datetime.datetime(2026, 11, 20, 9, 39, 31)), ('48792', 6, 40, datetime.datetime(2026, 11, 20, 10, 4, 6)), ('48796', 7, 45, datetime.datetime(2026, 11, 20, 10, 24, 7)), ('48847', 5, 45, datetime.datetime(2026, 11, 20, 12, 41, 5)), ('48866', 3, 50, datetime.datetime(2026, 11, 20, 13, 3, 33)), ('48880', 9, 43, datetime.datetime(2026, 11, 20, 13, 31, 9)), ('48936', 6, 45, datetime.datetime(2026, 11, 20, 15, 14, 36)), ('49053', 8, 42, datetime.datetime(2026, 11, 20, 20, 4, 8)), ('49144', 7, 47, datetime.datetime(2026, 11, 23, 7, 28, 37)), ('49159', 2, 40, datetime.datetime(2026, 11, 23, 7, 49, 32)), ('49171', 5, 38, datetime.datetime(2026, 11, 23, 8, 15, 5)), ('49278', 11, 50, datetime.datetime(2026, 11, 23, 12, 38, 11)), ('49310', 13, 47, datetime.datetime(2026, 11, 23, 13, 53, 13)), ('49397', 1, 38, datetime.datetime(2026, 11, 23, 19, 6, 1)), ('49427', 17, 50, datetime.datetime(2026, 11, 23, 20, 3, 47))]
+
+== 9. trays that a station left standing longer than 5 minutes after the lift put them down
+    ST03 order 47168 tray 0102 put down 2026-11-16 12:02:26 taken 2026-11-16 12:31:23 28.9 min
+    ST01 order 47559 tray 0113 put down 2026-11-17 11:03:28 taken 2026-11-17 11:30:21 26.9 min
+    ST01 order 47969 tray 0105 put down 2026-11-18 11:01:07 taken 2026-11-18 11:30:15 29.1 min
+    ST01 order 48148 tray 0102 put down 2026-11-18 18:03:36 taken 2026-11-18 18:31:01 27.4 min
+    ST02 order 48248 tray 0103 put down 2026-11-18 21:59:58 taken 2026-11-19 06:00:15 480.3 min
+    ST02 order 48400 tray 0110 put down 2026-11-19 11:33:07 taken 2026-11-19 12:01:21 28.2 min
+    ST03 order 49271 tray 0116 put down 2026-11-23 12:02:58 taken 2026-11-23 12:30:48 27.8 min
+    ST01 order 49500 tray 0116 put down 2026-11-24 07:10:03 taken 2026-11-24 07:39:56 29.9 min
+    ST01 order 49589 tray 0110 put down 2026-11-24 10:56:47 taken 2026-11-24 11:27:04 30.3 min
+
+== 10. orders that are spread over two log files
+    47430 LiftControl_20261116.log 1510 -> trip in LiftControl_20261117.log planned 2026-11-17 06:12:30
+    47432 LiftControl_20261116.log 1511 -> trip in LiftControl_20261117.log planned 2026-11-17 06:15:00
+    48241 LiftControl_20261118.log 1446 -> trip in LiftControl_20261119.log planned 2026-11-19 06:03:00
+    48244 LiftControl_20261118.log 1447 -> trip in LiftControl_20261119.log planned 2026-11-19 06:05:30
+    49111 LiftControl_20261120.log 1520 -> trip in LiftControl_20261123.log planned 2026-11-23 06:14:00
+    49112 LiftControl_20261120.log 1521 -> trip in LiftControl_20261123.log planned 2026-11-23 06:16:30
+    49470 LiftControl_20261123.log 1345 -> trip in LiftControl_20261124.log planned 2026-11-24 06:04:30
+    49471 LiftControl_20261123.log 1346 -> trip in LiftControl_20261124.log planned 2026-11-24 06:07:00
+   count: 8
+
+== 11. first station signal of each day
+   2026-11-16 [('06:27:42', 'ST02'), ('06:29:49', 'ST01'), ('06:30:04', 'ST03')]
+   2026-11-17 [('06:11:55', 'ST01'), ('06:14:09', 'ST02'), ('06:20:11', 'ST03')]
+   2026-11-18 [('06:03:17', 'ST02'), ('06:09:13', 'ST03'), ('06:15:00', 'ST01')]
+   2026-11-19 [('06:02:33', 'ST01'), ('06:09:52', 'ST03'), ('06:22:20', 'ST02')]
+   2026-11-20 [('06:03:36', 'ST02'), ('06:14:52', 'ST01'), ('06:22:29', 'ST03')]
+   2026-11-23 [('06:01:35', 'ST02'), ('06:08:14', 'ST03'), ('06:13:23', 'ST01')]
+   2026-11-24 [('05:59:36', 'ST01'), ('06:01:27', 'ST02'), ('06:02:18', 'ST03')]

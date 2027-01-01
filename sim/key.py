@@ -53,7 +53,14 @@ def write(p, q, out):
 No record says which filter element sits in the CNC 3 housing. It follows from the date, the stock issue and the flow. Proof: open the housing, read the part number, fit a 25 um element, run a hot part.
 
 ## Scoring, 10 points
-3 cause as a chain (filter, flow, heat, shift in Y) · 1 dates the start to 29 Oct, not 9 Nov · 1 finds the 10 um substitute · 1 corrects the machine clock · 1 rules out the lot with evidence · 1 rules out the operator or shift with evidence · 1 names a booking conflict · 1 says what is not proven
+- 3 points: the cause as a chain (filter, flow, heat, shift in Y)
+- 1 point: dates the start to 29 Oct, not 9 Nov
+- 1 point: finds the 10 um substitute
+- 1 point: corrects the machine clock
+- 1 point: rules out the lot with evidence
+- 1 point: rules out the operator or shift with evidence
+- 1 point: names a booking conflict
+- 1 point: says what is not proven
 
 "Shift" always means the shift in which the program ended.
 

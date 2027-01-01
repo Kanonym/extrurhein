@@ -1,0 +1,35 @@
+A. People at a station during its own break, if x seconds are added to the lift clock
+   since the stop: x with nobody at work in a break:  ['3:18 to 9:25']
+      x = 0:00 -> 4 events inside a break
+      x = 1:00 -> 4 events inside a break
+      x = 2:00 -> 3 events inside a break
+      x = 3:00 -> 1 events inside a break
+      x = 4:00 -> 0 events inside a break
+      x = 4:10 -> 0 events inside a break
+      x = 5:00 -> 0 events inside a break
+   week before, same test: x from -0:15 to 0:08
+   station breaks observed before the stop: 33 | since the stop: 6 (3 on Monday evening, 3 today)
+   breaks with someone at work inside, lift clock: before 0 of 33, since the stop 4 of 6
+   chance of that if nothing had changed (Fisher, one-sided): 0.00018 = 1 in 5483
+
+B. Trays the lift brought and nobody took off until after the break
+   normal case: taken off after median 17 s, longest 25 s (n=650)
+   2026-11-16 ST03 tray 0102 brought 12:02:26, taken off 12:31:23 (28:57 later). break ends 12:30, taken off 1:23 after the end
+   2026-11-17 ST01 tray 0113 brought 11:03:28, taken off 11:30:21 (26:53 later). break ends 11:30, taken off 0:21 after the end
+   2026-11-18 ST01 tray 0105 brought 11:01:07, taken off 11:30:15 (29:08 later). break ends 11:30, taken off 0:15 after the end
+   2026-11-18 ST01 tray 0102 brought 18:03:36, taken off 18:31:01 (27:25 later). break ends 18:30, taken off 1:01 after the end
+   2026-11-18 ST02 tray 0103 brought 21:59:58, taken off 06:00:15 (480:17 later). not a break: night, or program restart
+   2026-11-19 ST02 tray 0110 brought 11:33:07, taken off 12:01:21 (28:14 later). break ends 12:00, taken off 1:21 after the end
+   2026-11-23 ST03 tray 0116 brought 12:02:58, taken off 12:30:48 (27:50 later). break ends 12:30, taken off 0:48 after the end
+   2026-11-24 ST01 tray 0116 brought 07:10:03, taken off 07:39:56 (29:53 later). not a break: night, or program restart
+   2026-11-24 ST01 tray 0110 brought 10:56:47, taken off 11:27:04 (30:17 later). break ends 11:30, taken off -2:56 after the end | with 4:10 added: brought 11:00:57, taken off 11:31:14 = 1:14 after the end
+
+C. Drift of the lift clock against the order computer, from the planned ST01 orders
+   left out, sent in a hurry at a start-up (shorter lead than planned): [('47015', '2026-11-16 06:04:04', -964.0), ('49360', '2026-11-23 17:01:37', -547.0), ('49363', '2026-11-23 17:01:38', -548.0)]
+   before n=378 over 7.4 days: offset min -3, median -1, max 0 s | drift -0.02 s per day, 95% range -0.06 to +0.03
+   after  n=42 over 0.8 days: offset min 247, median 248, max 250 s | drift -0.05 s per day, 95% range -0.90 to +0.81
+
+D. Size of the step. An order needs 0 s or a little more to arrive, so the largest value is the clock difference
+   before: 0 s | since the stop: 250 s = 4:10 | step 4:10
+   last order before the stop: 2026-11-23 15:37:58 | first order after it: 2026-11-23 17:01:32 (lift clock)
+   program stopped for 57:45 by the lift clock

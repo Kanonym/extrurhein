@@ -1,0 +1,48 @@
+1. Control chart for single values (I-MR), first measurement of each part, in the order of boring
+   Y basis: 47 parts bored 05.10. to 28.10., before the service | centre +0.0009  upper +0.0155  lower -0.0136 mm
+      before the service: beyond a limit 0, longest run on one side 5
+      after the service:  42 parts, beyond a limit 23 (first WK-4609, bored 30.10., +0.017), longest run on one side 16 (8 in a row complete with DH-3489, bored 03.11.)
+   X basis: 47 parts bored 05.10. to 28.10., before the service | centre +0.0016  upper +0.0134  lower -0.0102 mm
+      before the service: beyond a limit 0, longest run on one side 6
+      after the service:  42 parts, beyond a limit 1 (first WK-4634, bored 17.11., -0.011), longest run on one side 4
+   KF (not on CNC 3), Y: basis 12 parts, centre +0.0009 upper +0.0125 lower -0.0107 | after 29 Oct 11 parts, beyond a limit 0, highest +0.007
+
+2. Head temperature at the end of the run
+   before the service: 47 holes, head 22.9 to 28.1, Y -0.010 to +0.013
+   after: rejected holes 19, coolest of them 30.0 degrees
+   after, head 30.0 or more: 24 holes, 19 rejected | below: 33 holes, 0 rejected, highest Y +0.025
+   after, head not above the October maximum of 28.1: 14 holes, Y -0.006 to +0.011
+   correlation Y with head: before 0.09, after 0.89 | X with head after: -0.13
+
+3. Steel lot, against its base rate
+   S-2611: measured from 9 Nov 14 parts, 8 rejected (57 %), mean head 30.5 | before that 23 parts, 0 rejected | finish load mean 9.3
+   S-2588: measured from 9 Nov 9 parts, 5 rejected (56 %), mean head 29.6 | before that 41 parts, 0 rejected | finish load mean 9.5
+   spindle load while roughing (900 to 1750 1/min, above 35 %), S-2588: 6972 minutes, mean 54.4 %, spread 8.0
+   spindle load while roughing (900 to 1750 1/min, above 35 %), S-2611: 4914 minutes, mean 53.9 %, spread 7.9
+
+4. Shift (end of the run, clock put right), all holes after the service
+   early 28 holes, 4 rejected | of these warm (30.0 or more) 5, rejected 4 | mean head 28.2
+   late  29 holes, 15 rejected | of these warm (30.0 or more) 19, rejected 15 | mean head 30.3
+
+5. Tool T14: hours of spindle running since the last change
+   correlation Y with T14 hours after the service 0.22, with the head temperature held fixed 0.10 | Y with head, T14 hours held fixed 0.88
+   rejected holes with the newest T14: WK-4486 1.0 h, Y +0.029 | with the oldest: WK-4627 74.2 h, Y +0.032
+   holes in the first 14 h after a change: 10, rejected 3
+
+6. Service on 29 October: cooling flow and supply temperature
+   flow 5 Oct to the service: mean 20.8, daily means 20.1 to 21.5 l/min | last hour before 21.0 | first hour after 18.2 | today 11.2
+   flow is zero only from 29.10. 10:10 to 29.10. 12:19 (130 minutes)
+   supply temperature before 19.6 to 20.5, mean 20.00 | after 19.6 to 20.5, mean 20.00
+   first minute below 16 l/min: 02.11. 10:00 | first day with a daily mean below 16: 2026-11-03
+   gap in the log on 5 Nov (PC restarted): flow in the half hour before 14.1, after 14.0 l/min
+   note 7041: 96 times on 15 days, first on 20261102
+   note 7042 (stop at 8 l/min): 0 times
+
+7. Repairs: the same piece of steel bored again
+   good after repair 9, mean head 28.9 (26.2 to 31.4) | outside again 6, mean head 31.1 (30.5 to 31.7)
+
+8. The new colleague started on Monday 2 November. Parts bored after the service and before that day:
+   DH-3485 bored Thu 29.10. 19:52 head 27.5 Y +0.002
+   WK-4607 bored Fri 30.10. 08:54 head 27.6 Y +0.008
+   WK-4608 bored Fri 30.10. 13:45 head 28.6 Y +0.007
+   WK-4609 bored Fri 30.10. 20:01 head 28.9 Y +0.017

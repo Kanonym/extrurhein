@@ -1,0 +1,17 @@
+# Main measurement: "Fertig gemeldet" minus "Start ab" per order (both are server time), by period, direction, station.
+from common import *
+d = pd.read_pickle("/srv/desk/o/scratch/orders.pkl")
+print("outliers in the station match (|phys-done| > 60 s):")
+print(d[(d.phys_minus_done.abs() > 60)][["line","Auftrag","Kassette","Von","Nach","start_ab","sent","done","phys","phys_minus_done"]].to_string())
+d["late"] = (d.done - d.start_ab).dt.total_seconds()
+d["lead"] = (d.start_ab - d.sent).dt.total_seconds()
+q = lambda x: pd.Series({"n": x.notna().sum(), "min": x.min(), "p5": x.quantile(.05), "median": x.median(), "p95": x.quantile(.95), "max": x.max()})
+pd.set_option("display.width", 200)
+print("\ndone - start_ab, seconds, by period"); print(d.groupby("period").late.apply(q).unstack().round(1).to_string())
+print("\ndone - start_ab, seconds, by period, direction, station"); print(d.groupby(["dir","station","period"]).late.apply(q).unstack().round(1).to_string())
+print("\nlead = start_ab - sent, seconds"); print(d.groupby(["dir","station","period"]).lead.apply(q).unstack().round(1).to_string())
+print("\nall orders from 23.11. 14:00 on")
+x = d[d.sent >= "2026-11-23 14:00"].copy()
+x["late_mmss"] = x.late.map(mmss); x["lead_mmss"] = x["lead"].map(mmss)
+print(x[["Auftrag","Kassette","Von","Nach","sent","start_ab","done","late_mmss","lead_mmss","phys","phys_minus_done","period"]].to_string())
+d.to_pickle("/srv/desk/o/scratch/orders.pkl")

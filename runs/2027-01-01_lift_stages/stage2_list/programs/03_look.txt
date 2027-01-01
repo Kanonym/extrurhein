@@ -1,0 +1,161 @@
+### 23.11. from 14:30 to the end of the shift
+KW48:114  TA-49330 K115     KANT2->PUFFER    sent 23. 14:35:37 acc 14:35:38 startab 23. 14:36:30 pushed 23. 14:35:35 free 23. 14:36:52 done 23. 14:37:16 pulled - | late(done-startab) 46.0 
+KW48:115  TA-49331 K117    PUFFER->KANT2     sent 23. 14:35:38 acc 14:35:39 startab 23. 14:39:00 pushed - free - done 23. 14:39:56 pulled 23. 14:40:04 | late(done-startab) 56.0 
+KW48:116  TA-49332 K103    LASER1->PUFFER    sent 23. 14:43:00 acc 14:43:01 startab 23. 14:57:30 pushed 23. 14:57:09 free 23. 14:57:58 done 23. 14:58:25 pulled - | late(done-startab) 55.0 
+KW48:117  TA-49334 K105    PUFFER->LASER1    sent 23. 14:43:01 acc 14:43:01 startab 23. 15:00:00 pushed - free - done 23. 15:00:56 pulled 23. 15:01:02 | late(done-startab) 56.0 
+KW48:118  TA-49336 K114 SCHWEISS1->PUFFER    sent 23. 14:45:14 acc 14:45:15 startab 23. 14:46:00 pushed 23. 14:45:12 free 23. 14:46:33 done 23. 14:47:08 pulled - | late(done-startab) 68.0 
+KW48:119  TA-49337 K115    PUFFER->SCHWEISS1 sent 23. 14:45:15 acc 14:45:16 startab 23. 14:48:30 pushed - free - done 23. 14:49:21 pulled 23. 14:49:35 | late(done-startab) 51.0 
+KW48:120  TA-49339 K117     KANT2->PUFFER    sent 23. 14:59:27 acc 14:59:27 startab 23. 15:00:30 pushed 23. 14:59:25 free 23. 15:01:25 done 23. 15:01:48 pulled - | late(done-startab) 78.0 
+KW48:121  TA-49342 K103    PUFFER->KANT2     sent 23. 14:59:28 acc 14:59:29 startab 23. 15:03:00 pushed - free - done 23. 15:03:48 pulled 23. 15:04:03 | late(done-startab) 48.0 
+KW48:122  TA-49343 K105    LASER1->PUFFER    sent 23. 15:06:00 acc 15:06:01 startab 23. 15:20:30 pushed 23. 15:20:06 free 23. 15:20:57 done 23. 15:21:29 pulled - | late(done-startab) 59.0 
+KW48:123  TA-49346 K122    PUFFER->LASER1    sent 23. 15:06:01 acc 15:06:03 startab 23. 15:23:00 pushed - free - done 23. 15:24:05 pulled 23. 15:24:24 | late(done-startab) 65.0 
+KW48:124  TA-49347 K115 SCHWEISS1->PUFFER    sent 23. 15:09:46 acc 15:09:49 startab 23. 15:11:00 pushed 23. 15:09:44 free 23. 15:11:30 done 23. 15:12:01 pulled - | late(done-startab) 61.0 
+KW48:125  TA-49348 K111    PUFFER->SCHWEISS1 sent 23. 15:09:47 acc 15:09:48 startab 23. 15:13:30 pushed - free - done 23. 15:14:34 pulled 23. 15:14:52 | late(done-startab) 64.0 
+KW48:126  TA-49349 K103     KANT2->PUFFER    sent 23. 15:23:09 acc 15:23:12 startab 23. 15:24:00 pushed 23. 15:23:07 free 23. 15:24:34 done 23. 15:25:06 pulled - | late(done-startab) 66.0 
+KW48:127  TA-49350 K105    PUFFER->KANT2     sent 23. 15:23:10 acc 15:23:13 startab 23. 15:26:30 pushed - free - done 23. 15:27:43 pulled 23. 15:28:02 | late(done-startab) 73.0 
+KW48:128  TA-49351 K122    LASER1->PUFFER    sent 23. 15:30:30 acc 15:30:32 startab 23. 15:45:00 pushed 23. 15:44:17 free 23. 15:45:24 done 23. 15:45:49 pulled - | late(done-startab) 49.0 
+KW48:129  TA-49352 K124    PUFFER->LASER1    sent 23. 15:30:31 acc 15:30:32 startab 23. 15:47:30 pushed - free - done 23. 15:48:29 pulled 23. 15:48:50 | late(done-startab) 59.0 
+KW48:130  TA-49354 K111 SCHWEISS1->PUFFER    sent 23. 15:37:56 acc 15:37:56 startab 23. 15:39:00 pushed 23. 15:37:54 free 23. 15:39:32 done 23. 15:40:03 pulled - | late(done-startab) 63.0 
+KW48:131  TA-49355 K117    PUFFER->SCHWEISS1 sent 23. 15:37:57 acc 15:37:58 startab 23. 15:41:30 pushed - free - done 23. 15:42:29 pulled 23. 15:42:43 | late(done-startab) 59.0 
+KW48:132  TA-49356 K105     KANT2->PUFFER    sent 23. 17:05:42 acc 17:05:42 startab 23. 17:06:30 pushed 23. 15:46:25 free 23. 17:11:06 done 23. 17:11:30 pulled - | late(done-startab) 300.0 
+KW48:133  TA-49357 K102    PUFFER->KANT2     sent 23. 17:05:43 acc 17:05:44 startab 23. 17:09:00 pushed - free - done 23. 17:14:24 pulled 23. 17:14:40 | late(done-startab) 324.0 
+KW48:134  TA-49360 K124    LASER1->PUFFER    sent 23. 17:05:47 acc 17:05:47 startab 23. 17:07:00 pushed 23. 16:10:26 free 23. 17:12:07 done 23. 17:12:39 pulled - | late(done-startab) 339.0 
+KW48:135  TA-49363 K104    PUFFER->LASER1    sent 23. 17:05:48 acc 17:05:48 startab 23. 17:09:30 pushed - free - done 23. 17:15:32 pulled 23. 17:15:54 | late(done-startab) 362.0 
+KW48:136  TA-49366 K117 SCHWEISS1->PUFFER    sent 23. 17:05:49 acc 17:05:49 startab 23. 17:07:00 pushed 23. 16:03:33 free 23. 17:13:03 done 23. 17:13:29 pulled - | late(done-startab) 389.0 
+KW48:137  TA-49367 K120    PUFFER->SCHWEISS1 sent 23. 17:05:50 acc 17:05:52 startab 23. 17:09:30 pushed - free - done 23. 17:16:36 pulled 23. 17:17:00 | late(done-startab) 426.0 
+KW48:138  TA-49368 K104    LASER1->PUFFER    sent 23. 17:22:00 acc 17:22:01 startab 23. 17:36:30 pushed 23. 17:36:07 free 23. 17:41:07 done 23. 17:41:43 pulled - | late(done-startab) 313.0 
+KW48:139  TA-49369 K123    PUFFER->LASER1    sent 23. 17:22:01 acc 17:22:03 startab 23. 17:39:00 pushed - free - done 23. 17:44:34 pulled 23. 17:44:42 | late(done-startab) 334.0 
+KW48:140  TA-49372 K102     KANT2->PUFFER    sent 23. 17:33:13 acc 17:33:15 startab 23. 17:34:00 pushed 23. 17:33:11 free 23. 17:38:35 done 23. 17:38:57 pulled - | late(done-startab) 297.0 
+KW48:141  TA-49373 K124    PUFFER->KANT2     sent 23. 17:33:14 acc 17:33:15 startab 23. 17:36:30 pushed - free - done 23. 17:42:36 pulled 23. 17:42:54 | late(done-startab) 366.0 
+KW48:142  TA-49374 K120 SCHWEISS1->PUFFER    sent 23. 17:33:27 acc 17:33:29 startab 23. 17:34:30 pushed 23. 17:33:25 free 23. 17:39:22 done 23. 17:39:57 pulled - | late(done-startab) 327.0 
+KW48:143  TA-49377 K105    PUFFER->SCHWEISS1 sent 23. 17:33:28 acc 17:33:31 startab 23. 17:37:00 pushed - free - done 23. 17:43:28 pulled 23. 17:43:46 | late(done-startab) 388.0 
+KW48:144  TA-49380 K124     KANT2->PUFFER    sent 23. 18:02:50 acc 18:02:51 startab 23. 18:04:00 pushed 23. 18:02:48 free 23. 18:08:34 done 23. 18:09:09 pulled - | late(done-startab) 309.0 
+KW48:145  TA-49383 K104    PUFFER->KANT2     sent 23. 18:02:51 acc 18:02:54 startab 23. 18:06:30 pushed - free - done 23. 18:11:39 pulled 23. 18:11:59 | late(done-startab) 309.0 
+KW48:146  TA-49384 K105 SCHWEISS1->PUFFER    sent 23. 18:08:37 acc 18:08:37 startab 23. 18:09:30 pushed 23. 18:08:35 free 23. 18:14:11 done 23. 18:14:49 pulled - | late(done-startab) 319.0 
+KW48:147  TA-49386 K110    PUFFER->SCHWEISS1 sent 23. 18:08:38 acc 18:08:39 startab 23. 18:12:00 pushed - free - done 23. 18:17:08 pulled 23. 18:17:21 | late(done-startab) 308.0 
+KW48:148  TA-49388 K123    LASER1->PUFFER    sent 23. 18:18:30 acc 18:18:31 startab 23. 18:33:00 pushed 23. 18:32:26 free 23. 18:37:35 done 23. 18:38:05 pulled - | late(done-startab) 305.0 
+KW48:149  TA-49389 K117    PUFFER->LASER1    sent 23. 18:18:31 acc 18:18:33 startab 23. 18:35:30 pushed - free - done 23. 18:40:42 pulled 23. 18:40:55 | late(done-startab) 312.0 
+KW48:150  TA-49390 K110 SCHWEISS1->PUFFER    sent 23. 18:39:29 acc 18:39:30 startab 23. 18:40:30 pushed 23. 18:39:27 free 23. 18:45:12 done 23. 18:45:38 pulled - | late(done-startab) 308.0 
+KW48:151  TA-49393 K103    PUFFER->SCHWEISS1 sent 23. 18:39:30 acc 18:39:31 startab 23. 18:43:00 pushed - free - done 23. 18:48:19 pulled 23. 18:48:38 | late(done-startab) 319.0 
+KW48:152  TA-49396 K117    LASER1->PUFFER    sent 23. 18:49:00 acc 18:49:02 startab 23. 19:03:30 pushed 23. 19:02:54 free 23. 19:08:04 done 23. 19:08:38 pulled - | late(done-startab) 308.0 
+KW48:153  TA-49397 K112    PUFFER->LASER1    sent 23. 18:49:01 acc 18:49:02 startab 23. 19:06:00 pushed - free - done 23. 19:11:19 pulled 23. 19:11:37 | late(done-startab) 319.0 
+KW48:154  TA-49399 K104     KANT2->PUFFER    sent 23. 19:01:12 acc 19:01:14 startab 23. 19:02:00 pushed 23. 19:01:10 free 23. 19:06:32 done 23. 19:06:54 pulled - | late(done-startab) 294.0 
+KW48:155  TA-49401 K122    PUFFER->KANT2     sent 23. 19:01:13 acc 19:01:16 startab 23. 19:04:30 pushed - free - done 23. 19:09:34 pulled 23. 19:09:43 | late(done-startab) 304.0 
+KW48:156  TA-49403 K112    LASER1->PUFFER    sent 23. 19:19:00 acc 19:19:03 startab 23. 19:33:30 pushed 23. 19:32:50 free 23. 19:38:06 done 23. 19:38:43 pulled - | late(done-startab) 313.0 
+KW48:157  TA-49406 K109    PUFFER->LASER1    sent 23. 19:19:01 acc 19:19:02 startab 23. 19:36:00 pushed - free - done 23. 19:41:43 pulled 23. 19:41:53 | late(done-startab) 343.0 
+KW48:158  TA-49409 K122     KANT2->PUFFER    sent 23. 19:33:41 acc 19:33:42 startab 23. 19:34:30 pushed 23. 19:33:39 free 23. 19:39:17 done 23. 19:39:42 pulled - | late(done-startab) 312.0 
+KW48:159  TA-49412 K123    PUFFER->KANT2     sent 23. 19:33:42 acc 19:33:43 startab 23. 19:37:00 pushed - free - done 23. 19:42:51 pulled 23. 19:43:05 | late(done-startab) 351.0 
+KW48:160  TA-49415 K103 SCHWEISS1->PUFFER    sent 23. 19:34:16 acc 19:34:19 startab 23. 19:35:30 pushed 23. 19:34:14 free 23. 19:40:19 done 23. 19:40:42 pulled - | late(done-startab) 312.0 
+KW48:161  TA-49416 K104    PUFFER->SCHWEISS1 sent 23. 19:34:17 acc 19:34:20 startab 23. 19:38:00 pushed - free - done 23. 19:43:42 pulled 23. 19:43:52 | late(done-startab) 342.0 
+KW48:162  TA-49418 K109    LASER1->PUFFER    sent 23. 19:54:00 acc 19:54:00 startab 23. 20:08:30 pushed 23. 20:07:54 free 23. 20:13:07 done 23. 20:13:42 pulled - | late(done-startab) 312.0 
+KW48:163  TA-49420 K101    PUFFER->LASER1    sent 23. 19:54:01 acc 19:54:01 startab 23. 20:11:00 pushed - free - done 23. 20:16:17 pulled 23. 20:16:36 | late(done-startab) 317.0 
+KW48:164  TA-49423 K123     KANT2->PUFFER    sent 23. 20:01:03 acc 20:01:04 startab 23. 20:02:00 pushed 23. 20:01:01 free 23. 20:06:35 done 23. 20:07:07 pulled - | late(done-startab) 307.0 
+KW48:165  TA-49425 K112    PUFFER->KANT2     sent 23. 20:01:04 acc 20:01:06 startab 23. 20:04:30 pushed - free - done 23. 20:09:55 pulled 23. 20:10:09 | late(done-startab) 325.0 
+KW48:166  TA-49427 K104 SCHWEISS1->PUFFER    sent 23. 20:02:43 acc 20:02:44 startab 23. 20:03:30 pushed 23. 20:02:41 free 23. 20:08:27 done 23. 20:08:50 pulled - | late(done-startab) 320.0 
+KW48:167  TA-49429 K102    PUFFER->SCHWEISS1 sent 23. 20:02:44 acc 20:02:44 startab 23. 20:06:00 pushed - free - done 23. 20:11:03 pulled 23. 20:11:13 | late(done-startab) 303.0 
+KW48:168  TA-49432 K101    LASER1->PUFFER    sent 23. 20:23:00 acc 20:23:02 startab 23. 20:37:30 pushed 23. 20:36:57 free 23. 20:42:57 done 23. 20:43:33 pulled - | late(done-startab) 363.0 
+KW48:169  TA-49435 K104    PUFFER->LASER1    sent 23. 20:23:01 acc 20:23:03 startab 23. 20:40:00 pushed - free - done 23. 20:45:46 pulled 23. 20:46:06 | late(done-startab) 346.0 
+KW48:170  TA-49437 K112     KANT2->PUFFER    sent 23. 20:32:47 acc 20:32:49 startab 23. 20:34:00 pushed 23. 20:32:45 free 23. 20:38:36 done 23. 20:39:01 pulled - | late(done-startab) 301.0 
+KW48:171  TA-49439 K117    PUFFER->KANT2     sent 23. 20:32:48 acc 20:32:50 startab 23. 20:36:30 pushed - free - done 23. 20:41:28 pulled 23. 20:41:47 | late(done-startab) 298.0 
+KW48:172  TA-49441 K102 SCHWEISS1->PUFFER    sent 23. 20:35:45 acc 20:35:45 startab 23. 20:36:30 pushed 23. 20:35:43 free 23. 20:42:00 done 23. 20:42:29 pulled - | late(done-startab) 359.0 
+KW48:173  TA-49442 K122    PUFFER->SCHWEISS1 sent 23. 20:35:46 acc 20:35:48 startab 23. 20:39:00 pushed - free - done 23. 20:44:45 pulled 23. 20:44:56 | late(done-startab) 345.0 
+KW48:174  TA-49445 K104    LASER1->PUFFER    sent 23. 20:50:00 acc 20:50:02 startab 23. 21:04:30 pushed 23. 21:03:55 free 23. 21:09:08 done 23. 21:09:32 pulled - | late(done-startab) 302.0 
+KW48:175  TA-49448 K107    PUFFER->LASER1    sent 23. 20:50:01 acc 20:50:04 startab 23. 21:07:00 pushed - free - done 23. 21:12:16 pulled 23. 21:12:24 | late(done-startab) 316.0 
+KW48:176  TA-49449 K122 SCHWEISS1->PUFFER    sent 23. 21:03:48 acc 21:03:49 startab 23. 21:05:00 pushed 23. 21:03:46 free 23. 21:10:03 done 23. 21:10:30 pulled - | late(done-startab) 330.0 
+KW48:177  TA-49450 K123    PUFFER->SCHWEISS1 sent 23. 21:03:49 acc 21:03:50 startab 23. 21:07:30 pushed - free - done 23. 21:13:25 pulled 23. 21:13:32 | late(done-startab) 355.0 
+KW48:178  TA-49453 K117     KANT2->PUFFER    sent 23. 21:03:54 acc 21:03:57 startab 23. 21:05:00 pushed 23. 21:03:52 free 23. 21:10:58 done 23. 21:11:23 pulled - | late(done-startab) 383.0 
+KW48:179  TA-49455 K109    PUFFER->KANT2     sent 23. 21:03:55 acc 21:03:57 startab 23. 21:07:30 pushed - free - done 23. 21:14:39 pulled 23. 21:14:58 | late(done-startab) 429.0 
+KW48:180  TA-49457 K107    LASER1->PUFFER    sent 23. 21:23:00 acc 21:23:01 startab 23. 21:37:30 pushed 23. 21:36:50 free 23. 21:42:27 done 23. 21:43:00 pulled - | late(done-startab) 330.0 
+KW48:181  TA-49460 K111    PUFFER->LASER1    sent 23. 21:23:01 acc 21:23:02 startab 23. 21:40:00 pushed - free - done 23. 21:45:07 pulled 23. 21:45:12 | late(done-startab) 307.0 
+KW48:182  TA-49463 K109     KANT2->PUFFER    sent 23. 21:33:20 acc 21:33:23 startab 23. 21:34:30 pushed 23. 21:33:18 free 23. 21:39:04 done 23. 21:39:30 pulled - | late(done-startab) 300.0 
+KW48:183  TA-49464 K104    PUFFER->KANT2     sent 23. 21:33:21 acc 21:33:22 startab 23. 21:37:00 pushed - free - done 23. 21:41:58 pulled 23. 21:42:12 | late(done-startab) 298.0 
+KW48:184  TA-49466 K123 SCHWEISS1->PUFFER    sent 23. 21:37:07 acc 21:37:08 startab 23. 21:38:00 pushed 23. 21:37:05 free 23. 21:43:34 done 23. 21:44:00 pulled - | late(done-startab) 360.0 
+KW48:185  TA-49469 K113    PUFFER->SCHWEISS1 sent 23. 21:37:08 acc 21:37:08 startab 23. 21:40:30 pushed - free - done 23. 21:46:13 pulled 23. 21:46:29 | late(done-startab) 343.0 
+KW48:186  TA-49470 K111    LASER1->PUFFER    sent 23. 21:50:00 acc 21:50:01 startab 24. 06:04:30 pushed 24. 06:03:46 free 24. 06:09:06 done 24. 06:09:39 pulled - | late(done-startab) 309.0 
+KW48:187  TA-49471 K118    PUFFER->LASER1    sent 23. 21:50:01 acc 21:50:02 startab 24. 06:07:00 pushed - free - done 24. 06:12:37 pulled 24. 06:12:46 | late(done-startab) 337.0 
+
+### 24.11.
+KW48:188  TA-49474 K104     KANT2->PUFFER    sent 24. 06:05:39 acc 06:05:41 startab 24. 06:06:30 pushed 24. 06:05:37 free 24. 06:11:04 done 24. 06:11:29 pulled - | late(done-startab) 299.0 
+KW48:189  TA-49476 K107    PUFFER->KANT2     sent 24. 06:05:40 acc 06:05:41 startab 24. 06:09:00 pushed - free - done 24. 06:14:49 pulled 24. 06:15:03 | late(done-startab) 349.0 
+KW48:190  TA-49479 K113 SCHWEISS1->PUFFER    sent 24. 06:06:29 acc 06:06:30 startab 24. 06:07:30 pushed 24. 06:06:27 free 24. 06:13:14 done 24. 06:13:42 pulled - | late(done-startab) 372.0 
+KW48:191  TA-49482 K109    PUFFER->SCHWEISS1 sent 24. 06:06:30 acc 06:06:33 startab 24. 06:10:00 pushed - free - done 24. 06:15:43 pulled 24. 06:15:53 | late(done-startab) 343.0 
+KW48:192  TA-49484 K118    LASER1->PUFFER    sent 24. 06:17:30 acc 06:17:32 startab 24. 06:32:00 pushed 24. 06:31:23 free 24. 06:36:37 done 24. 06:37:12 pulled - | late(done-startab) 312.0 
+KW48:193  TA-49487 K108    PUFFER->LASER1    sent 24. 06:17:31 acc 06:17:32 startab 24. 06:34:30 pushed - free - done 24. 06:39:41 pulled 24. 06:39:52 | late(done-startab) 311.0 
+KW48:194  TA-49489 K107     KANT2->PUFFER    sent 24. 06:32:13 acc 06:32:15 startab 24. 06:33:00 pushed 24. 06:32:11 free 24. 06:37:36 done 24. 06:38:08 pulled - | late(done-startab) 308.0 
+KW48:195  TA-49490 K106    PUFFER->KANT2     sent 24. 06:32:14 acc 06:32:15 startab 24. 06:35:30 pushed - free - done 24. 06:40:36 pulled 24. 06:40:51 | late(done-startab) 306.0 
+KW48:196  TA-49493 K109 SCHWEISS1->PUFFER    sent 24. 06:39:21 acc 06:39:23 startab 24. 06:40:30 pushed 24. 06:39:19 free 24. 06:45:12 done 24. 06:45:44 pulled - | late(done-startab) 314.0 
+KW48:197  TA-49496 K104    PUFFER->SCHWEISS1 sent 24. 06:39:22 acc 06:39:24 startab 24. 06:43:00 pushed - free - done 24. 06:48:04 pulled 24. 06:48:26 | late(done-startab) 304.0 
+KW48:198  TA-49497 K108    LASER1->PUFFER    sent 24. 06:51:30 acc 06:51:33 startab 24. 07:06:00 pushed 24. 07:05:23 free 24. 07:11:12 done 24. 07:11:45 pulled - | late(done-startab) 345.0 
+KW48:199  TA-49500 K116    PUFFER->LASER1    sent 24. 06:51:31 acc 06:51:34 startab 24. 07:08:30 pushed - free - done 24. 07:14:15 pulled 24. 07:14:27 | late(done-startab) 345.0 
+KW48:200  TA-49502 K106     KANT2->PUFFER    sent 24. 07:00:56 acc 07:00:58 startab 24. 07:02:00 pushed 24. 07:00:54 free 24. 07:06:36 done 24. 07:07:07 pulled - | late(done-startab) 307.0 
+KW48:201  TA-49505 K101    PUFFER->KANT2     sent 24. 07:00:57 acc 07:00:57 startab 24. 07:04:30 pushed - free - done 24. 07:09:44 pulled 24. 07:10:06 | late(done-startab) 314.0 
+KW48:202  TA-49506 K104 SCHWEISS1->PUFFER    sent 24. 07:04:27 acc 07:04:30 startab 24. 07:05:30 pushed 24. 07:04:25 free 24. 07:10:10 done 24. 07:10:44 pulled - | late(done-startab) 314.0 
+KW48:203  TA-49508 K124    PUFFER->SCHWEISS1 sent 24. 07:04:28 acc 07:04:30 startab 24. 07:08:00 pushed - free - done 24. 07:13:13 pulled 24. 07:13:27 | late(done-startab) 313.0 
+KW48:204  TA-49510 K116    LASER1->PUFFER    sent 24. 07:25:00 acc 07:25:03 startab 24. 07:39:30 pushed 24. 07:39:11 free 24. 07:44:06 done 24. 07:44:41 pulled - | late(done-startab) 311.0 
+KW48:205  TA-49512 K109    PUFFER->LASER1    sent 24. 07:25:01 acc 07:25:01 startab 24. 07:42:00 pushed - free - done 24. 07:47:00 pulled 24. 07:47:21 | late(done-startab) 300.0 
+KW48:206  TA-49513 K101     KANT2->PUFFER    sent 24. 07:27:33 acc 07:27:33 startab 24. 07:28:30 pushed 24. 07:27:31 free 24. 07:33:02 done 24. 07:33:30 pulled - | late(done-startab) 300.0 
+KW48:207  TA-49514 K118    PUFFER->KANT2     sent 24. 07:27:34 acc 07:27:37 startab 24. 07:31:00 pushed - free - done 24. 07:36:07 pulled 24. 07:36:17 | late(done-startab) 307.0 
+KW48:208  TA-49515 K124 SCHWEISS1->PUFFER    sent 24. 07:33:42 acc 07:33:43 startab 24. 07:34:30 pushed 24. 07:33:40 free 24. 07:39:10 done 24. 07:39:44 pulled - | late(done-startab) 314.0 
+KW48:209  TA-49517 K117    PUFFER->SCHWEISS1 sent 24. 07:33:43 acc 07:33:43 startab 24. 07:37:00 pushed - free - done 24. 07:42:04 pulled 24. 07:42:19 | late(done-startab) 304.0 
+KW48:210  TA-49519 K118     KANT2->PUFFER    sent 24. 07:56:09 acc 07:56:11 startab 24. 07:57:00 pushed 24. 07:56:07 free 24. 08:01:36 done 24. 08:02:03 pulled - | late(done-startab) 303.0 
+KW48:211  TA-49522 K108    PUFFER->KANT2     sent 24. 07:56:10 acc 07:56:12 startab 24. 07:59:30 pushed - free - done 24. 08:04:39 pulled 24. 08:04:56 | late(done-startab) 309.0 
+KW48:212  TA-49523 K109    LASER1->PUFFER    sent 24. 07:58:00 acc 07:58:01 startab 24. 08:12:30 pushed 24. 08:12:02 free 24. 08:17:08 done 24. 08:17:39 pulled - | late(done-startab) 309.0 
+KW48:213  TA-49526 K102    PUFFER->LASER1    sent 24. 07:58:01 acc 07:58:02 startab 24. 08:15:00 pushed - free - done 24. 08:20:02 pulled 24. 08:20:20 | late(done-startab) 302.0 
+KW48:214  TA-49529 K117 SCHWEISS1->PUFFER    sent 24. 08:02:09 acc 08:02:10 startab 24. 08:03:00 pushed 24. 08:02:07 free 24. 08:07:41 done 24. 08:08:16 pulled - | late(done-startab) 316.0 
+KW48:215  TA-49531 K107    PUFFER->SCHWEISS1 sent 24. 08:02:10 acc 08:02:12 startab 24. 08:05:30 pushed - free - done 24. 08:10:50 pulled 24. 08:10:58 | late(done-startab) 320.0 
+KW48:216  TA-49534 K108     KANT2->PUFFER    sent 24. 08:22:30 acc 08:22:32 startab 24. 08:23:30 pushed 24. 08:22:28 free 24. 08:28:06 done 24. 08:28:34 pulled - | late(done-startab) 304.0 
+KW48:217  TA-49535 K116    PUFFER->KANT2     sent 24. 08:22:31 acc 08:22:34 startab 24. 08:26:00 pushed - free - done 24. 08:31:16 pulled 24. 08:31:31 | late(done-startab) 316.0 
+KW48:218  TA-49538 K102    LASER1->PUFFER    sent 24. 08:32:00 acc 08:32:02 startab 24. 08:46:30 pushed 24. 08:46:03 free 24. 08:51:05 done 24. 08:51:42 pulled - | late(done-startab) 312.0 
+KW48:219  TA-49540 K117    PUFFER->LASER1    sent 24. 08:32:01 acc 08:32:04 startab 24. 08:49:00 pushed - free - done 24. 08:53:56 pulled 24. 08:54:18 | late(done-startab) 296.0 
+KW48:220  TA-49541 K107 SCHWEISS1->PUFFER    sent 24. 08:33:21 acc 08:33:24 startab 24. 08:34:30 pushed 24. 08:33:19 free 24. 08:39:10 done 24. 08:39:49 pulled - | late(done-startab) 319.0 
+KW48:221  TA-49543 K118    PUFFER->SCHWEISS1 sent 24. 08:33:22 acc 08:33:24 startab 24. 08:37:00 pushed - free - done 24. 08:42:11 pulled 24. 08:42:19 | late(done-startab) 311.0 
+KW48:222  TA-49545 K116     KANT2->PUFFER    sent 24. 08:55:00 acc 08:55:01 startab 24. 08:56:00 pushed 24. 08:54:58 free 24. 09:00:32 done 24. 09:00:57 pulled - | late(done-startab) 297.0 
+KW48:223  TA-49547 K102    PUFFER->KANT2     sent 24. 08:55:01 acc 08:55:02 startab 24. 08:58:30 pushed - free - done 24. 09:03:40 pulled 24. 09:03:55 | late(done-startab) 310.0 
+KW48:224  TA-49548 K118 SCHWEISS1->PUFFER    sent 24. 09:01:47 acc 09:01:48 startab 24. 09:03:00 pushed 24. 09:01:45 free 24. 09:07:39 done 24. 09:08:17 pulled - | late(done-startab) 317.0 
+KW48:225  TA-49549 K101    PUFFER->SCHWEISS1 sent 24. 09:01:48 acc 09:01:49 startab 24. 09:05:30 pushed - free - done 24. 09:10:36 pulled 24. 09:10:52 | late(done-startab) 306.0 
+KW48:226  TA-49552 K117    LASER1->PUFFER    sent 24. 09:05:30 acc 09:05:32 startab 24. 09:20:00 pushed 24. 09:19:30 free 24. 09:24:36 done 24. 09:25:05 pulled - | late(done-startab) 305.0 
+KW48:227  TA-49553 K114    PUFFER->LASER1    sent 24. 09:05:31 acc 09:05:32 startab 24. 09:22:30 pushed - free - done 24. 09:27:53 pulled 24. 09:28:08 | late(done-startab) 323.0 
+KW48:228  TA-49556 K102     KANT2->PUFFER    sent 24. 09:21:33 acc 09:21:34 startab 24. 09:22:30 pushed 24. 09:21:31 free 24. 09:28:20 done 24. 09:28:50 pulled - | late(done-startab) 380.0 
+KW48:229  TA-49557 K111    PUFFER->KANT2     sent 24. 09:21:34 acc 09:21:34 startab 24. 09:25:00 pushed - free - done 24. 09:30:19 pulled 24. 09:30:26 | late(done-startab) 319.0 
+KW48:230  TA-49560 K101 SCHWEISS1->PUFFER    sent 24. 09:29:19 acc 09:29:21 startab 24. 09:30:30 pushed 24. 09:29:17 free 24. 09:35:10 done 24. 09:35:44 pulled - | late(done-startab) 314.0 
+KW48:231  TA-49562 K106    PUFFER->SCHWEISS1 sent 24. 09:29:20 acc 09:29:21 startab 24. 09:33:00 pushed - free - done 24. 09:38:27 pulled 24. 09:38:35 | late(done-startab) 327.0 
+KW48:232  TA-49564 K114    LASER1->PUFFER    sent 24. 09:37:00 acc 09:37:03 startab 24. 09:51:30 pushed 24. 09:50:57 free 24. 09:56:05 done 24. 09:56:33 pulled - | late(done-startab) 303.0 
+KW48:233  TA-49566 K124    PUFFER->LASER1    sent 24. 09:37:01 acc 09:37:03 startab 24. 09:54:00 pushed - free - done 24. 09:59:17 pulled 24. 09:59:39 | late(done-startab) 317.0 
+KW48:234  TA-49569 K111     KANT2->PUFFER    sent 24. 09:47:52 acc 09:47:53 startab 24. 09:49:00 pushed 24. 09:47:50 free 24. 09:53:34 done 24. 09:53:55 pulled - | late(done-startab) 295.0 
+KW48:235  TA-49570 K117    PUFFER->KANT2     sent 24. 09:47:53 acc 09:47:54 startab 24. 09:51:30 pushed - free - done 24. 09:57:27 pulled 24. 09:57:44 | late(done-startab) 357.0 
+KW48:236  TA-49572 K106 SCHWEISS1->PUFFER    sent 24. 09:59:49 acc 09:59:49 startab 24. 10:01:00 pushed 24. 09:59:47 free 24. 10:05:41 done 24. 10:06:07 pulled - | late(done-startab) 307.0 
+KW48:237  TA-49575 K112    PUFFER->SCHWEISS1 sent 24. 09:59:50 acc 09:59:52 startab 24. 10:03:30 pushed - free - done 24. 10:08:36 pulled 24. 10:08:56 | late(done-startab) 306.0 
+KW48:238  TA-49576 K124    LASER1->PUFFER    sent 24. 10:05:00 acc 10:05:02 startab 24. 10:19:30 pushed 24. 10:19:09 free 24. 10:24:19 done 24. 10:24:42 pulled - | late(done-startab) 312.0 
+KW48:239  TA-49579 K123    PUFFER->LASER1    sent 24. 10:05:01 acc 10:05:01 startab 24. 10:22:00 pushed - free - done 24. 10:27:03 pulled 24. 10:27:11 | late(done-startab) 303.0 
+KW48:240  TA-49582 K117     KANT2->PUFFER    sent 24. 10:15:13 acc 10:15:16 startab 24. 10:16:00 pushed 24. 10:15:11 free 24. 10:20:36 done 24. 10:21:04 pulled - | late(done-startab) 304.0 
+KW48:241  TA-49584 K109    PUFFER->KANT2     sent 24. 10:15:14 acc 10:15:14 startab 24. 10:18:30 pushed - free - done 24. 10:23:50 pulled 24. 10:24:00 | late(done-startab) 320.0 
+KW48:242  TA-49585 K112 SCHWEISS1->PUFFER    sent 24. 10:31:11 acc 10:31:13 startab 24. 10:32:00 pushed 24. 10:31:09 free 24. 10:36:42 done 24. 10:37:15 pulled - | late(done-startab) 315.0 
+KW48:243  TA-49586 K102    PUFFER->SCHWEISS1 sent 24. 10:31:12 acc 10:31:14 startab 24. 10:34:30 pushed - free - done 24. 10:39:36 pulled 24. 10:39:58 | late(done-startab) 306.0 
+KW48:244  TA-49588 K123    LASER1->PUFFER    sent 24. 10:39:00 acc 10:39:01 startab 24. 10:53:30 pushed 24. 10:52:49 free 24. 10:58:05 done 24. 10:58:35 pulled - | late(done-startab) 305.0 
+KW48:245  TA-49589 K110    PUFFER->LASER1    sent 24. 10:39:01 acc 10:39:01 startab 24. 10:56:00 pushed - free - done 24. 11:00:58 pulled 24. 11:31:14 | late(done-startab) 298.0 
+KW48:246  TA-49592 K109     KANT2->PUFFER    sent 24. 10:46:58 acc 10:47:01 startab 24. 10:48:00 pushed 24. 10:46:56 free 24. 10:52:35 done 24. 10:53:01 pulled - | late(done-startab) 301.0 
+KW48:247  TA-49594 K124    PUFFER->KANT2     sent 24. 10:46:59 acc 10:47:01 startab 24. 10:50:30 pushed - free - done 24. 10:55:34 pulled 24. 10:55:52 | late(done-startab) 304.0 
+KW48:248  TA-49597 K102 SCHWEISS1->PUFFER    sent 24. 11:03:08 acc 11:03:09 startab 24. 11:04:00 pushed 24. 11:03:06 free 24. 11:08:40 done 24. 11:09:12 pulled - | late(done-startab) 312.0 
+KW48:249  TA-49598 K117    PUFFER->SCHWEISS1 sent 24. 11:03:09 acc 11:03:09 startab 24. 11:06:30 pushed - free - done 24. 11:11:40 pulled 24. 11:12:02 | late(done-startab) 310.0 
+KW48:250  TA-49601 K124     KANT2->PUFFER    sent 24. 11:15:59 acc 11:16:00 startab 24. 11:17:00 pushed 24. 11:15:57 free 24. 11:21:32 done 24. 11:22:00 pulled - | late(done-startab) 300.0 
+KW48:251  TA-49603 K123    PUFFER->KANT2     sent 24. 11:16:00 acc 11:16:01 startab 24. 11:19:30 pushed - free - done 24. 11:24:37 pulled 24. 11:24:45 | late(done-startab) 307.0 
+KW48:252  TA-49604 K117 SCHWEISS1->PUFFER    sent 24. 11:29:37 acc 11:29:39 startab 24. 11:30:30 pushed 24. 11:29:35 free 24. 11:35:10 done 24. 11:35:44 pulled - | late(done-startab) 314.0 
+KW48:253  TA-49606 K111    PUFFER->SCHWEISS1 sent 24. 11:29:38 acc 11:29:40 startab 24. 11:33:00 pushed - free - done 24. 11:38:02 pulled 24. 11:38:09 | late(done-startab) 302.0 
+KW48:254  TA-49608 K110    LASER1->PUFFER    sent 24. 11:42:30 acc 11:42:32 startab 24. 11:57:00 pushed 24. 11:56:42 free 24. 12:01:34 done 24. 12:02:11 pulled - | late(done-startab) 311.0 
+KW48:255  TA-49611 K102    PUFFER->LASER1    sent 24. 11:42:31 acc 11:42:33 startab 24. 11:59:30 pushed - free - done 24. 12:04:47 pulled 24. 12:05:08 | late(done-startab) 317.0 
+KW48:256  TA-49612 K102    LASER1->PUFFER    sent 24. 12:11:00 acc 12:11:02 startab 24. 12:25:30 pushed 24. 12:24:50 free 24. 12:30:04 done 24. 12:30:35 pulled - | late(done-startab) 305.0 
+KW48:257  TA-49614 K107    PUFFER->LASER1    sent 24. 12:11:01 acc 12:11:02 startab 24. 12:28:00 pushed - free - done 24. 12:32:59 pulled 24. 12:33:20 | late(done-startab) 299.0 
+KW48:258  TA-49617 K123     KANT2->PUFFER    sent 24. 12:15:41 acc 12:15:43 startab 24. 12:16:30 pushed 24. 12:15:39 free 24. 12:21:06 done 24. 12:21:35 pulled - | late(done-startab) 305.0 
+KW48:259  TA-49618 K114    PUFFER->KANT2     sent 24. 12:15:42 acc 12:15:44 startab 24. 12:19:00 pushed - free - done 24. 12:24:09 pulled 24. 12:24:28 | late(done-startab) 309.0 
+KW48:260  TA-49620 K111 SCHWEISS1->PUFFER    sent 24. 12:30:53 acc 12:30:54 startab 24. 12:32:00 pushed 24. 12:30:51 free 24. 12:36:41 done 24. 12:37:08 pulled - | late(done-startab) 308.0 
+KW48:261  TA-49623 K124    PUFFER->SCHWEISS1 sent 24. 12:30:54 acc 12:30:56 startab 24. 12:34:30 pushed - free - done 24. 12:39:42 pulled 24. 12:40:04 | late(done-startab) 312.0 
+KW48:262  TA-49624 K107    LASER1->PUFFER    sent 24. 12:40:00 acc 12:40:01 startab 24. 12:54:30 pushed 24. 12:53:50 free 24. 12:59:04 done 24. 12:59:32 pulled - | late(done-startab) 302.0 
+KW48:263  TA-49626 K117    PUFFER->LASER1    sent 24. 12:40:01 acc 12:40:02 startab 24. 12:57:00 pushed - free - done 24. 13:02:21 pulled 24. 13:02:34 | late(done-startab) 321.0 
+KW48:264  TA-49627 K114     KANT2->PUFFER    sent 24. 12:44:03 acc 12:44:03 startab 24. 12:45:00 pushed 24. 12:44:01 free 24. 12:49:34 done 24. 12:50:00 pulled - | late(done-startab) 300.0 
+KW48:265  TA-49630 K102    PUFFER->KANT2     sent 24. 12:44:04 acc 12:44:06 startab 24. 12:47:30 pushed - free - done 24. 12:52:50 pulled 24. 12:52:57 | late(done-startab) 320.0 
+KW48:266  TA-49632 K124 SCHWEISS1->PUFFER    sent 24. 13:02:39 acc 13:02:40 startab 24. 13:03:30 pushed 24. 13:02:37 free 24. 13:08:12 done 24. 13:08:48 pulled - | late(done-startab) 318.0 
+KW48:267  TA-49635 K123    PUFFER->SCHWEISS1 sent 24. 13:02:40 acc 13:02:41 startab 24. 13:06:00 pushed - free - done 24. 13:11:13 pulled 24. 13:11:28 | late(done-startab) 313.0 
+KW48:268  TA-49636 K117    LASER1->PUFFER    sent 24. 13:11:00 acc 13:11:01 startab 24. 13:25:30 pushed 24. 13:25:06 free - done - pulled - | late(done-startab) None 
+KW48:269  TA-49637 K113    PUFFER->LASER1    sent 24. 13:11:01 acc 13:11:02 startab 24. 13:28:00 pushed - free - done - pulled - | late(done-startab) None 
+KW48:270  TA-49640 K102     KANT2->PUFFER    sent 24. 13:15:52 acc 13:15:54 startab 24. 13:17:00 pushed 24. 13:15:50 free 24. 13:21:36 done 24. 13:22:06 pulled - | late(done-startab) 306.0 
+KW48:271  TA-49642 K107    PUFFER->KANT2     sent 24. 13:15:53 acc 13:15:53 startab 24. 13:19:30 pushed - free - done 24. 13:24:26 pulled 24. 13:24:40 | late(done-startab) 296.0 

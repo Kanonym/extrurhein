@@ -1,0 +1,39 @@
+
+old PC: 1177 runs
+  Model 1 (rule with the lift's own clock): prediction right to the second in 1135 of 1177; largest miss 14s
+  of the misses, explained by the home run that was under way (manual 3.4): 42 (start 5 to 18 s after the home run began); unexplained: 0
+  What the lift was waiting for last: start time on the lift clock 977, lift free again 200
+  Started in the very second its own clock reached the start time: 935
+  Started before the start time on its own clock: 0
+  Model 2 (rule with the order system's clock), standstill left over: none in 1135, more than 0 in 42, 1 min or more in 0, sum 4:30, largest 0:14
+
+new PC: 139 runs
+  Model 1 (rule with the lift's own clock): prediction right to the second in 137 of 139; largest miss 17s
+  of the misses, explained by the home run that was under way (manual 3.4): 2 (start 6 to 18 s after the home run began); unexplained: 0
+  What the lift was waiting for last: start time on the lift clock 100, lift free again 39
+  Started in the very second its own clock reached the start time: 98
+  Started before the start time on its own clock: 0
+  Model 2 (rule with the order system's clock), standstill left over: none in 39, more than 0 in 100, 1 min or more in 88, sum 4:12:18, largest 4:10
+
+Runs where model 1 misses and no home run explains it:
+  number: 0
+
+Standstills after the swap (lift idle, tray at the source, target free, order due on the order system's clock),
+home runs of a few seconds not counted:
+  number 96, sum 4:11:33 h, median 1:41, longest 4:10 min
+    under 1 min     8
+    1 to 2 min      43
+    2 to 3 min      3
+    3 to 4 min      3
+    4 min and more  39
+  exactly 4:10 (250 s): 38
+  23.11.  24 standstills, sum 1:02:41 h
+  24.11.  72 standstills, sum 3:08:52 h
+  runs to or from the laser: 32 standstills, sum 1:16:56 h
+  runs to or from the bending press: 34 standstills, sum 1:42:43 h
+  runs to or from the welding place: 30 standstills, sum 1:11:54 h
+  the same count for the whole time before the swap (16.11. to 23.11. 15:50): 0
+  first one: TA-49356, due 23.11.2026 17:06:30, started 23.11.2026 17:10:40 (order system time)
+
+Start against 'Start ab', order system time, all runs after the swap: n=139, smallest 4:10, median 4:10, largest 6:03
+Same, all runs before the swap:                                        n=1177, smallest 0:00, median 0:00, largest 23:25

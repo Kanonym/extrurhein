@@ -1,0 +1,3 @@
+parts drawn: 89 | inside: 76 | outside: 13
+lowest (-0.01, 'DH-3454') highest (0.043, 'WK-4638')
+written: chart_y_position.png

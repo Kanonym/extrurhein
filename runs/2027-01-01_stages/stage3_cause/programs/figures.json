@@ -1,0 +1,350 @@
+[
+ {
+  "key": "Programs on BAZ3 5 Oct to 20 Nov",
+  "value": "107 (91 new parts, 16 reworks)",
+  "source": "BAZ3 log",
+  "how": "one block per program name"
+ },
+ {
+  "key": "of these measured",
+  "value": "104 (89 new, 15 reworks)",
+  "source": "BAZ3 log + measuring reports",
+  "how": "joined on drawing number and rework number"
+ },
+ {
+  "key": "New parts bored before / after the service of 29 Oct",
+  "value": "47 / 42",
+  "source": "BAZ3 log",
+  "how": "end of the seat hole step, wall clock"
+ },
+ {
+  "key": "New parts out of tolerance in Y",
+  "value": "13 (before the service 0, after 13)",
+  "source": "measuring reports",
+  "how": "|Y| > 0.025 mm"
+ },
+ {
+  "key": "Parts out of tolerance in X",
+  "value": "0 of 104",
+  "source": "measuring reports",
+  "how": "|X| > 0.025 mm"
+ },
+ {
+  "key": "Mean Y of new parts, before / after",
+  "value": "+0.0009 / +0.0183 mm",
+  "source": "measuring reports",
+  "how": "mean"
+ },
+ {
+  "key": "Largest Y, before / after",
+  "value": "+0.013 / +0.043 mm",
+  "source": "measuring reports",
+  "how": "maximum"
+ },
+ {
+  "key": "Mean X of new parts, before / after",
+  "value": "+0.0016 / +0.0016 mm",
+  "source": "measuring reports",
+  "how": "mean"
+ },
+ {
+  "key": "SPC centreline",
+  "value": "+0.0009 mm",
+  "source": "measuring reports",
+  "how": "mean of the baseline"
+ },
+ {
+  "key": "SPC upper control limit",
+  "value": "+0.0155 mm",
+  "source": "measuring reports",
+  "how": "centreline + 2.66 x mean moving range"
+ },
+ {
+  "key": "SPC lower control limit",
+  "value": "-0.0136 mm",
+  "source": "measuring reports",
+  "how": "centreline - 2.66 x mean moving range"
+ },
+ {
+  "key": "SPC basis",
+  "value": "individuals and moving range chart, n = 47 new parts bored 5 to 28 Oct",
+  "source": "measuring reports",
+  "how": "in boring order"
+ },
+ {
+  "key": "SPC rule 1, point beyond a limit",
+  "value": "23 of 42 after the service, 0 of 47 before; first WK4609 (+0.017), bored 30 Oct 20:01, measured 02 Nov 10:01",
+  "source": "measuring reports",
+  "how": "Y > upper control limit"
+ },
+ {
+  "key": "SPC rule 2, 8 in a row above the centreline",
+  "value": "longest run 16, complete on 03 Nov 13:26",
+  "source": "measuring reports",
+  "how": "consecutive new parts"
+ },
+ {
+  "key": "First reject",
+  "value": "WK-4623, measured 09 Nov 17:18, Y +0.026",
+  "source": "measuring reports",
+  "how": "first |Y| > 0.025"
+ },
+ {
+  "key": "Days from first point beyond the control limit to first reject",
+  "value": "7.3",
+  "source": "measuring reports",
+  "how": "difference of the two measuring times"
+ },
+ {
+  "key": "Coolant flow, 2 h before / 2 h after the service",
+  "value": "21.0 / 18.2 l/min (-14 %)",
+  "source": "BAZ3 log",
+  "how": "mean of AI_022"
+ },
+ {
+  "key": "Coolant flow, mean 5 to 28 Oct / today",
+  "value": "20.8 / 11.2 l/min",
+  "source": "BAZ3 log",
+  "how": "mean of AI_022"
+ },
+ {
+  "key": "Minutes at or above 20 l/min since the service",
+  "value": "0 of 15317",
+  "source": "BAZ3 log",
+  "how": "AI_022 >= 20"
+ },
+ {
+  "key": "First minute below 16 l/min",
+  "value": "02 Nov 10:00",
+  "source": "BAZ3 log",
+  "how": "AI_022 < 16"
+ },
+ {
+  "key": "Message 7041 (flow low)",
+  "value": "96 since 02 Nov 10:31; before the service 0; before the first reject 35",
+  "source": "BAZ3 messages",
+  "how": "number 7041"
+ },
+ {
+  "key": "Cooling supply temperature, before / after",
+  "value": "20.0 / 20.0 C",
+  "source": "BAZ3 log",
+  "how": "mean of AI_021"
+ },
+ {
+  "key": "Highest head temperature before / after the service",
+  "value": "28.6 / 33.3 C",
+  "source": "BAZ3 log",
+  "how": "maximum of AI_018"
+ },
+ {
+  "key": "Since the service, bored with the head at up to 30 C",
+  "value": "32 of 32 good",
+  "source": "BAZ3 log + measuring reports",
+  "how": "mean AI_018 in the seat hole step"
+ },
+ {
+  "key": "Since the service, bored with the head above 30 C",
+  "value": "19 of 25 out",
+  "source": "BAZ3 log + measuring reports",
+  "how": "same"
+ },
+ {
+  "key": "Since the service, bored in the first 2 1/4 running hours of a day",
+  "value": "11 of 11 good, largest +0.010 mm, latest at 08:10",
+  "source": "BAZ3 log + measuring reports",
+  "how": "running minutes since 06:00 <= 135"
+ },
+ {
+  "key": "Since 9 Nov, bored after more than 4 running hours",
+  "value": "19 of 26 out",
+  "source": "BAZ3 log + measuring reports",
+  "how": "running minutes since 06:00 > 240"
+ },
+ {
+  "key": "Y against measured head temperature, after the service",
+  "value": "4.9 um per K, R2 0.77",
+  "source": "BAZ3 log + measuring reports",
+  "how": "least squares, n = 57"
+ },
+ {
+  "key": "Y against excess head temperature, after the service",
+  "value": "7.3 um per K (95 % 6.4 to 8.3), R2 0.82",
+  "source": "BAZ3 log + measuring reports",
+  "how": "excess = measured minus October behaviour at the same running, delay 75 min"
+ },
+ {
+  "key": "Scatter left over / normal scatter in October",
+  "value": "5.0 / 4.9 um",
+  "source": "measuring reports",
+  "how": "residual SD / SD of the baseline"
+ },
+ {
+  "key": "Head temperature while boring, expected / measured since the service",
+  "value": "26.7 / 29.3 C",
+  "source": "BAZ3 log",
+  "how": "mean over the seat hole steps"
+ },
+ {
+  "key": "Batch S-2611, bored before the service",
+  "value": "4 of 4 good, largest 0.006 mm",
+  "source": "SAP stock movements + measuring reports",
+  "how": "forging batch by order"
+ },
+ {
+  "key": "Old batch S-2588, bored after the service",
+  "value": "5 of 9 out",
+  "source": "SAP stock movements + measuring reports",
+  "how": "same"
+ },
+ {
+  "key": "Batch S-2611, bored after the service",
+  "value": "8 of 33 out",
+  "source": "SAP stock movements + measuring reports",
+  "how": "same"
+ },
+ {
+  "key": "Flanges from BAZ1, same steel, same measuring machine, since the service",
+  "value": "11 of 11 good, largest |Y| 0.007 mm",
+  "source": "measuring reports",
+  "how": "drawing numbers KF-"
+ },
+ {
+  "key": "New parts bored after the service, before the new colleague's first day",
+  "value": "4; last one WK-4609 +0.017 mm",
+  "source": "BAZ3 log + shift chat",
+  "how": "bored 29 Oct 12:20 to 2 Nov 06:00"
+ },
+ {
+  "key": "Early shift, new parts since the service",
+  "value": "2 of 19 out; on average 3.7 running hours before the hole, head 27.6 C",
+  "source": "BAZ3 log + measuring reports",
+  "how": "06:00-14:00 early, 14:00-22:00 late"
+ },
+ {
+  "key": "Late shift, new parts since the service",
+  "value": "11 of 23 out; on average 10.8 running hours before the hole, head 30.3 C",
+  "source": "BAZ3 log + measuring reports",
+  "how": "06:00-14:00 early, 14:00-22:00 late"
+ },
+ {
+  "key": "Shift effect once head temperature is known",
+  "value": "+2.2 um (p = 0.17)",
+  "source": "BAZ3 log + measuring reports",
+  "how": "both in one model"
+ },
+ {
+  "key": "Reworks measured / out again",
+  "value": "15 / 6",
+  "source": "measuring reports",
+  "how": "file names _NA, _NA2"
+ },
+ {
+  "key": "Blocked after two reworks",
+  "value": "WK-4486, WK-4625, WK-4638",
+  "source": "measuring reports",
+  "how": "second rework out of tolerance"
+ },
+ {
+  "key": "October, bored after more than 6 running hours",
+  "value": "27 of 27 good, largest |Y| 0.013 mm",
+  "source": "BAZ3 log + measuring reports",
+  "how": "running minutes > 360"
+ },
+ {
+  "key": "Passed close to the limit (0.022 to 0.025 mm)",
+  "value": "6: WK-4619 0.024, DH-3365 0.025, DH-3508 0.022, DH-3512 0.024, WK-4631 (rework) 0.025, DH-3516 0.024",
+  "source": "measuring reports",
+  "how": "0.0215 <= Y <= 0.025"
+ },
+ {
+  "key": "Message 5204 (pallet not locked), before / after the service",
+  "value": "4 / 2, last 06 Nov",
+  "source": "BAZ3 messages",
+  "how": "number 5204"
+ },
+ {
+  "key": "Forecast DH-3370, bored today 08:32",
+  "value": "+0.012 mm (95 % +0.002 to +0.022), chance out 1 %",
+  "source": "model",
+  "how": "from excess temperature"
+ },
+ {
+  "key": "Forecast WK-4488 rework, bored today 10:35",
+  "value": "+0.024 mm (95 % +0.014 to +0.034), chance out 43 %",
+  "source": "model",
+  "how": "same"
+ },
+ {
+  "key": "Forecast WK-4639 if it runs on",
+  "value": "+0.038 mm (95 % +0.028 to +0.049), chance out 99 %",
+  "source": "model",
+  "how": "state of the last hour"
+ },
+ {
+  "key": "BAZ3 clock ahead of wall clock",
+  "value": "7 min until 25 Oct, 67 min since",
+  "source": "BAZ3 log + FLS bookings",
+  "how": "largest gap program start minus start booking (people book 0 to 6 min early); n = 38 and 65"
+ },
+ {
+  "key": "Same offset from the service window of 29 Oct",
+  "value": "67.2 and 67.5 min",
+  "source": "BAZ3 messages + downtime list",
+  "how": "service mode on / off against 10:10 and 12:20"
+ },
+ {
+  "key": "Shape of the flow fall since the service",
+  "value": "levels off at about 10.5 l/min (cut-out 8 l/min, message 7042: 0 times)",
+  "source": "BAZ3 log",
+  "how": "exponential fit on 2 h means, residual SD 0.19"
+ },
+ {
+  "key": "WK-4639, minutes from 14:00 to its seat hole",
+  "value": "about 64 (middle half of comparable die heads 50 to 77, shortest 3)",
+  "source": "BAZ3 log",
+  "how": "38 earlier die head programs at the same stage"
+ },
+ {
+  "key": "Largest single miss of the model",
+  "value": "WK-4623 rework: measured -0.006, model +0.006 mm",
+  "source": "model",
+  "how": "largest residual"
+ },
+ {
+  "key": "New parts good first time, week 45 / 46 / 47",
+  "value": "16 of 16 / 7 of 13 / 3 of 10",
+  "source": "measuring reports",
+  "how": "matches the yield list (100 %, 54 %, 30 %)"
+ },
+ {
+  "key": "Spindle load at 8,700 to 9,000 rpm in light cuts, before / after",
+  "value": "9.1 / 8.9 %",
+  "source": "BAZ3 log",
+  "how": "mean of AI_017; more would mean extra heat from the spindle itself"
+ },
+ {
+  "key": "Head minus coolant temperature in long runs, October / last week",
+  "value": "6.8 / 11.3 K",
+  "source": "BAZ3 log",
+  "how": "AI_018 minus AI_021 after more than 6 running hours"
+ },
+ {
+  "key": "New parts bored between the service and the remote session of 5 Nov",
+  "value": "14, of these above the upper control limit 4",
+  "source": "BAZ3 log + measuring reports",
+  "how": "remote session starts with the log gap at 09:11"
+ },
+ {
+  "key": "Power-on hours from the service to the first minute below 16 l/min",
+  "value": "30 (16 h = one working day)",
+  "source": "BAZ3 log",
+  "how": "count of log minutes"
+ },
+ {
+  "key": "Test on unseen parts",
+  "value": "trained on 43 holes known on 17 Nov, typical miss on the next 12: 6 um",
+  "source": "model",
+  "how": "root mean square error"
+ }
+]

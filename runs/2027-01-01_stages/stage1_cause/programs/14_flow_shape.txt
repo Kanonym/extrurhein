@@ -1,0 +1,19 @@
+2026-10-29 first hour 18.21 last hour 17.56 change in the day -0.64 
+2026-10-30 first hour 17.79 last hour 16.82 change in the day -0.97 jump from the evening before +0.23
+2026-11-02 first hour 16.55 last hour 15.68 change in the day -0.87 jump from the evening before -0.27
+2026-11-03 first hour 15.37 last hour 14.67 change in the day -0.69 jump from the evening before -0.31
+2026-11-04 first hour 14.76 last hour 14.21 change in the day -0.55 jump from the evening before +0.09
+2026-11-05 first hour 14.23 last hour 13.71 change in the day -0.52 jump from the evening before +0.02
+2026-11-06 first hour 13.30 last hour 12.84 change in the day -0.46 jump from the evening before -0.41
+2026-11-09 first hour 12.73 last hour 12.45 change in the day -0.28 jump from the evening before -0.11
+2026-11-10 first hour 12.77 last hour 12.45 change in the day -0.31 jump from the evening before +0.32
+2026-11-11 first hour 12.33 last hour 12.07 change in the day -0.26 jump from the evening before -0.12
+2026-11-12 first hour 11.94 last hour 11.75 change in the day -0.19 jump from the evening before -0.13
+2026-11-13 first hour 11.74 last hour 11.62 change in the day -0.12 jump from the evening before -0.01
+2026-11-16 first hour 11.59 last hour 11.43 change in the day -0.16 jump from the evening before -0.04
+2026-11-17 first hour 11.37 last hour 11.29 change in the day -0.08 jump from the evening before -0.05
+2026-11-18 first hour 10.76 last hour 10.57 change in the day -0.18 jump from the evening before -0.54
+2026-11-19 first hour 11.35 last hour 11.22 change in the day -0.13 jump from the evening before +0.77
+2026-11-20 first hour 11.12 last hour 11.19 change in the day +0.07 jump from the evening before -0.10
+sum of changes inside the days -6.3 | over nights -0.2 (13) | over weekends -0.4 (3)
+from 9 Nov: flow with program running 11.72 (n=8409), standing 11.62 (n=711)

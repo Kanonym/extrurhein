@@ -1,0 +1,88 @@
+flow in the last 2 h before the service: 21.0 l/min (n=120 min)   first 2 h after: 18.2 (n=120)   step -2.8 l/min = -14 %
+last value before service [Timestamp('2026-10-29 10:09:00'), np.float64(20.9)]  first after [Timestamp('2026-10-29 12:21:00'), np.float64(18.2)]
+5 Oct to service: mean 20.8, min 19.5, max 22.2; minutes below 20: 192 of 17530; minutes below 16: 0
+after service: max 18.8, minutes at or above 20: 0 of 15317; minutes below 16: 13154
+
+daily mean flow:
+day
+2026-10-05    21.1
+2026-10-06    21.5
+2026-10-07    21.2
+2026-10-08    20.8
+2026-10-09    21.5
+2026-10-12    20.8
+2026-10-13    20.7
+2026-10-14    20.9
+2026-10-15    21.4
+2026-10-16    20.9
+2026-10-19    20.1
+2026-10-20    20.5
+2026-10-21    20.4
+2026-10-22    20.4
+2026-10-23    20.7
+2026-10-26    20.7
+2026-10-27    20.8
+2026-10-28    20.6
+2026-10-29    18.8
+2026-10-30    17.3
+2026-11-02    16.1
+2026-11-03    15.0
+2026-11-04    14.5
+2026-11-05    13.9
+2026-11-06    13.1
+2026-11-09    12.6
+2026-11-10    12.6
+2026-11-11    12.2
+2026-11-12    11.8
+2026-11-13    11.7
+2026-11-16    11.5
+2026-11-17    11.3
+2026-11-18    10.7
+2026-11-19    11.3
+2026-11-20    11.2
+trend before the service: -0.044 l/min per working day
+first minute below 16 l/min: 2026-11-02 10:00:00 ; first hour with mean below 16: 2026-11-02 16:04:00 ; last minute at or above 16: 2026-11-02 21:59:00
+fit flow = 10.5 + 8.1*exp(-h/91 h of power-on time); residual SD 0.19
+mean flow in the last 5 days [11.5, 11.3, 10.7, 11.3, 11.2]  lowest minute 10.0  -> cut-out at 8 l/min (message 7042) not reached: 0 messages
+
+message 7041 (flow low): first 2026-11-02 10:31:33  last 2026-11-20 11:25:35  total 96  before the service 0
+per day: {datetime.date(2026, 11, 2): 6, datetime.date(2026, 11, 3): 6, datetime.date(2026, 11, 4): 5, datetime.date(2026, 11, 5): 5, datetime.date(2026, 11, 6): 8, datetime.date(2026, 11, 9): 6, datetime.date(2026, 11, 10): 6, datetime.date(2026, 11, 11): 6, datetime.date(2026, 11, 12): 8, datetime.date(2026, 11, 13): 9, datetime.date(2026, 11, 16): 6, datetime.date(2026, 11, 17): 8, datetime.date(2026, 11, 18): 7, datetime.date(2026, 11, 19): 8, datetime.date(2026, 11, 20): 2}
+7041 messages before the first rejected measurement (9 Nov 17:18): 35  lead time: 7 days 06:46:27
+supply temperature, mean/min/max before 20.00/19.6/20.5  after 20.00/19.6/20.5 (manual: 20 +-0.5)
+head temperature, daily maximum:
+day
+2026-10-05    28.0
+2026-10-06    27.9
+2026-10-07    27.9
+2026-10-08    28.3
+2026-10-09    28.4
+2026-10-12    27.0
+2026-10-13    28.2
+2026-10-14    27.7
+2026-10-15    27.1
+2026-10-16    28.5
+2026-10-19    21.8
+2026-10-20    28.1
+2026-10-21    27.8
+2026-10-22    28.2
+2026-10-23    27.8
+2026-10-26    28.3
+2026-10-27    28.0
+2026-10-28    28.6
+2026-10-29    28.6
+2026-10-30    29.4
+2026-11-02    28.7
+2026-11-03    30.4
+2026-11-04    29.7
+2026-11-05    29.8
+2026-11-06    31.1
+2026-11-09    30.7
+2026-11-10    31.2
+2026-11-11    30.6
+2026-11-12    31.9
+2026-11-13    31.4
+2026-11-16    32.4
+2026-11-17    32.4
+2026-11-18    33.3
+2026-11-19    32.6
+2026-11-20    32.7

@@ -1,0 +1,19 @@
+orders in the files                    1,317
+station messages                       3,288
+normal orders before                   1,172
+late before (over 4:00)                0
+slowest before                         2:30
+median before                          1:00
+finished since                         138
+late since (over 4:00)                 138
+fastest since                          4:54
+slowest since                          7:09
+late before the update                 54
+answer time s                          (0, 3)
+first order sent                       17:05
+trays ready                            67 of 67
+room at laser s                        (18.0, 44.0, 210)
+sent ahead, shortest s / longest h     (45.0, 8.3)
+difference of the fastest orders s     251.0
+
+in the report: {'1,317': True, '3,288': True, '1,172': True, '138 of 138': True, '4:54': True, '2:30': True, '7:09': True, '67 of 67': True, '18 to 44 seconds': True, '54 orders': True, '4:08 to 4:12': True, '17 seconds': True, '4.7 hours': True, '46 to 50': True}

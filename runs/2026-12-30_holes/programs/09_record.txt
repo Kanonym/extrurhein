@@ -1,0 +1,1 @@
+written: ncr_record.yaml | found 13 | in doubt 12 | measurements 28 | approval draft | escape possible True

@@ -1,0 +1,23 @@
+maintenance_wo,asset_id,opened_date,closed_date,status,type,close_out_note
+Wartungsliste row 2,Laser,2026-09-02,2026-09-02,closed,repair,Düse gewechselt
+Wartungsliste row 3,CNC 1 (BAZ1),2026-09-07,2026-09-07,closed,preventive,Führungen abgeschmiert
+Wartungsliste row 4,Kantbank 2,2026-09-10,2026-09-10,closed,repair,"Hydraulik undicht, Schlauch neu; Schlauch auf Lager"
+Wartungsliste row 5,CNC 3 (BAZ3),2026-09-16,2026-09-16,closed,repair,Späneförderer klemmt [jammed]
+Wartungsliste row 6,Robi-Zelle,2026-09-22,2026-09-22,closed,repair,Brenner getauscht
+Wartungsliste row 7,CNC 2 (DZ2),2026-09-28,2026-09-28,closed,repair,Spannzylinder verliert Druck; Dichtsatz bestellt
+Wartungsliste row 8,Laser,2026-10-05,2026-10-05,closed,preventive,Optik gereinigt
+Wartungsliste row 9,Schaltschränke Halle 2,2026-10-08,2026-10-08,closed,preventive,Filtermatten
+Wartungsliste row 10,CNC 2 (DZ2),2026-10-14,2026-10-14,closed,repair,Dichtsatz Spannzylinder eingebaut
+Wartungsliste row 11,CNC 1 (BAZ1),2026-10-19,2026-10-19,closed,preventive,"Jahreswartung Kühlaggregat, Filterelement gew.; i.O."
+Wartungsliste row 12,Lackierkabine,2026-10-22,2026-10-22,closed,preventive,Zuluft Filter
+Wartungsliste row 13,CNC 3 (BAZ3),2026-10-29,2026-10-29,closed,preventive,"Jahreswartung Kühlaggregat, Filterelement gew.; läuft"
+Wartungsliste row 14,Kran Halle 1,2026-10-30,2026-10-30,closed,preventive,UVV Prüfung; Plakette bis 10/27
+Wartungsliste row 15,Kantbank 1,2026-11-03,2026-11-03,closed,preventive,Öl nachgefüllt
+Wartungsliste row 16,CNC 3 (BAZ3),2026-11-05,2026-11-05,closed,preventive,"Log-PC hängt, Hersteller hat per Fernwartung neu gestartet; läuft wieder"
+Wartungsliste row 17,CNC 1 (BAZ1),2026-11-05,2026-11-05,closed,repair,"Spannung nicht bestätigt, Näherungsschalter gewechselt; läuft wieder"
+Wartungsliste row 18,Schaltschränke Halle 1,2026-11-10,2026-11-10,closed,preventive,Filtermatten
+Wartungsliste row 19,CNC 1 (BAZ1),2026-11-10,2026-11-10,closed,repair,"wieder Spannung, Druck und Kabel geprüft; nichts gefunden, läuft"
+Wartungsliste row 20,Robi-Zelle,2026-11-12,2026-11-12,closed,repair,Drahtvorschub
+Wartungsliste row 21,CNC 1 (BAZ1),2026-11-13,2026-11-13,closed,repair,"wieder Spannung, Schalter noch mal neu; läuft"
+Wartungsliste row 22,Laser,2026-11-17,2026-11-17,closed,repair,Düse gewechselt
+Wartungsliste row 23,CNC 1 (BAZ1),2026-11-19,,open,repair,"wieder Spannung, Hersteller angerufen; Techniker frühestens KW 50"

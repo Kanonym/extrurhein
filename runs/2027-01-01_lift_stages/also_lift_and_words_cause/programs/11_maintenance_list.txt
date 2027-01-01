@@ -1,0 +1,12 @@
+entries: 7 | machines: ['Lift Pufferlager'] | with text: 7 | with remark: 5
+same text used more than once: none
+column names: ['Datum', 'Anlage', 'Was gemacht', 'Wer', 'Std.', 'Bemerkung'] -> no work order numbers, no maintenance interval in the list
+search 'uhr': 0 []
+search 'zeit': 1 ['24.11.26: Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet']
+search 'clock': 0 []
+search 'ntp': 0 []
+search 'pc': 1 ['23.11.26: Steuerungs-PC getauscht']
+search 'netz': 0 []
+search 'motor': 1 ['24.11.26: Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung']
+search 'kette': 2 ['14.07.26: Kette nachgespannt, Führungen geschmiert', '24.11.26: Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung']
+search 'lichtschranke': 2 ['19.11.26: Lichtschranke am Laser schwach, Reflektor geputzt', '24.11.26: Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung']

@@ -1,0 +1,98 @@
+lines           Log lines read                                                              |            9,523 | 7 log files | every line except the two header lines of each file
+odd             Lines that do not fit the format                                            |                0 | 7 log files | not 5 fields, or an unreadable field
+lines_id        Lines with an order number                                                  |            6,578 | 7 log files | field Auftrag is filled
+signals         Station signals                                                             |            1,969 | 7 log files | PLATZ_BELEGT + PLATZ_FREI
+signals_linked  Station signals matched to one transport                                    |            1,969 | 7 log files | same tray, same station, between two trips of that tray
+base            Returns to the base position                                                |              959 | 7 log files | GRUNDSTELLUNG, no transport
+rest            Other lines without an order number                                         |               17 | 7 log files | mode, fault, program stop and start, hand trips
+n               Transports in the list (order numbers)                                      |            1,317 | 7 log files | different numbers in the field Auftrag
+fin             Finished                                                                    |            1,315 | list | state = finished
+way             On the way when the file ends                                               |                1 | list | state = on the way (order 49636)
+wait            Waiting when the file ends                                                  |                1 | list | state = waiting (order 49637)
+dup             Order numbers that appear twice                                             |                0 | 7 log files | same number and same kind of line more than once
+route           Finished trips: right tray, picked up and put down as ordered               |            1,315 | list | route and tray = fits
+trays           Trays                                                                       |               24 | list | different numbers in the field Ladungstraeger
+breaks          Trips where the tray did not start where it was put down last               |                0 | list | target of the trip before <> source of the next, tray by tray, over all 7 files
+bef             Transports received before Monday's stop                                    |            1,177 | list | received up to 23.11. 15:50:25
+aft             Transports received after Monday's stop                                     |              140 | list | received from 23.11. 17:01:32
+aft_go          of these, started                                                           |              139 | list | trip started is filled
+lead_b          ST01 pick-ups before the stop: order received before planned start, median  |            14:29 | list | 189 orders, all between 14:28 and 14:30; without 3 that came the evening before
+lead_a          ST01 pick-ups after the stop: order received before planned start, median   |            18:39 | list | 21 orders, all between 18:38 and 18:40; without 1 that came the evening before and 49360
+shift           Jump                                                                        |             4:10 | list | difference of the two medians above
+kinds           The same jump for each of the six kinds of order                            |     4:06 to 4:13 | list | difference of the medians of each kind (whole seconds); without overnight orders and the first 6 after the restart
+wait_b          Ready tray waits for the lift before the stop, median                       |             1:24 | list | 587 trays at ST01, ST02 and ST03: tray ready to picked up
+wait_a          Ready tray waits for the lift after the stop, median                        |             5:34 | list | 66 trays, without order 49356
+ontime          Trips started on the planned second, by the lift's own clock                |            1,033 | list | trip started = planned start
+late            Trips started later, each with a reason in the log                          |              283 | list | lift busy with the trip before 235, returning to base position 44, fault 4
+fault_wait      Transports that waited because of the fault                                 |                4 | list | 47956, 47959, 47961, 47963; started 19:22 to 23:25 late
+fault_trip      Trip with the fault, order 47954                                            |            23:53 | list | trip started to finished; the median trip takes 0:57
+fault_len       Fault E-117 on 18 November                                                  |            22:17 | LiftControl_20261118.log | STOERUNG 10:12:07 to QUITTIERT 10:34:24
+noauto          Monday without automatic mode                                               |          1:11:10 | LiftControl_20261123.log | Service 15:49:10 to Automatik 17:00:20, on the lift's clock
+off1            Monday: program off                                                         |            57:45 | LiftControl_20261123.log | PROGRAMMENDE 15:50:25 to PROGRAMMSTART 16:48:10, on the lift's clock
+off2            Today: program off                                                          |             2:45 | LiftControl_20261124.log | PROGRAMMENDE 07:10:10 to PROGRAMMSTART 07:12:55
+hand            Hand trips without order and tray number                                    |                5 | LiftControl_20261123.log | FAHRT_HAND, 16:51:47 to 16:56:27
+miss            Station signals that are missing                                            |                3 | list | orders 49360, 49366, 49500
+span            Order numbers from 47011 to 49642                                           |            2,632 | list | last number - first number + 1
+unseen          of these, not in the lift's log                                             |            1,315 | list | all numbers in that range minus the numbers in the list
+today           Trips started today until 13:25:30                                          |               85 | list | trip started on 24.11.
+earlier         Trips started until 13:25:30 on each of the six days before                 |        94 to 100 | list | 16.11. 94, 17.11. 96, 18.11. 94, 19.11. 100, 20.11. 96, 23.11. 100
+br_b            Hand signals inside the stations' quiet half hours, before the stop         |                0 | 7 log files | 1,178 hand signals; ST01 11:00 and 18:00, ST02 11:30 and 18:30, ST03 12:00 and 19:00, 30 min each
+br_a            the same after the stop, on the lift's clock                                |                4 | 7 log files | 135 hand signals: ST01 23.11. 18:28:16, ST02 23.11. 18:57:01, ST01 24.11. 11:27:04, ST03 24.11. 12:26:42
+br_c            the same after the stop, with 4:10 added                                    |                0 | 7 log files | same signals, 250 s later
+last_old        Last order before Monday's stop, first order after it                       | 15:37:58, 17:01:32 | list | order received; numbers 49355 and 49356, so no number was lost in between
+between         Log lines between the program stop and the first order after it             |               10 | LiftControl_20261123.log | 15:50:25 to before 17:01:32
+cells           Times that a yes would add to the list                                      |              897 | list | all times of the 140 transports that come from the lift's clock after the stop
+steps           Step from one order number in the log to the next                           |           1 to 3 | list | on every day; numbers in between never appear
+answer          Tray ready to order received at ST02 and ST03, seconds                      |           1 to 4 | list | 440 orders, without 49356
+hold            Trays that stood on a station place for about half an hour                  |                7 | list | put down to place free more than 5 minutes, without the night: 47168, 47559, 47969, 48148, 48400, 49271, 49589
+first           First station signal of the day: earliest of the six days before, and today | 06:00:15, 05:59:36 | 7 log files | on the lift's clock
+lastline        Last line of today's file                                                   |         13:25:30 | LiftControl_20261124.log | FAHRT_START of order 49636
+future          Log lines with a time after now (13:40)                                     |                0 | 7 log files | planned starts not counted
+
+states Counter({'finished': 1315, 'on the way': 1, 'waiting': 1}) | route Counter({'fits': 1315, 'open': 2}) | rules Counter({'kept': 1314, 'signal missing': 2, 'not due yet': 1}) | clock Counter({'fits': 1177, '4:10 apart': 140})
+late {'on time': 1033, 'lift busy with the trip before': 235, 'lift returning to base position': 44, 'fault E-117': 4, 'not started': 1}
+kinds of order: n before, median, n after, median, jump
+   ST01 to shelf (189, 869, 21, 1119, 250)
+   Shelf to ST01 (190, 1018, 21, 1268, 250)
+   ST02 to shelf (196, 61, 23, 307, 246)
+   Shelf to ST02 (197, 209, 23, 456, 247)
+   ST03 to shelf (199, 57, 22, 310, 253)
+   Shelf to ST03 (200, 206, 22, 458, 252)
+tray waits per station (before, after, n, n): {'ST01': (58.0, 312, 192, 21), 'ST02': (90.0, 334, 196, 23), 'ST03': (92, 349.0, 199, 22)}
+missing signals: [49360, 49366, 49500]
+other lines: Counter({'GRUNDSTELLUNG': 959, 'BETRIEBSART': 6, 'FAHRT_HAND': 5, 'PROGRAMMENDE': 2, 'PROGRAMMSTART': 2, 'STOERUNG': 1, 'QUITTIERT': 1})
+rows with a remark: 27
+   47168 0102 2-04 ST03 | Tray stood on the station place for 28:57 before the station took it (probably a break).
+   47430 0119 ST01 1-01 | Order came on the evening before: received in one file, driven in the next.
+   47432 0110 2-04 ST01 | Order came on the evening before: received in one file, driven in the next.
+   47559 0113 1-11 ST01 | Tray stood on the station place for 26:53 before the station took it (probably a break).
+   47954 0113 2-11 ST01 | Fault E-117 during this trip, 10:12:07 to 10:34:24: tray crooked on the fork. Then put down at the right place.
+   47956 0121 ST02 2-02 | Had to wait because of fault E-117.
+   47959 0124 2-09 ST02 | Had to wait because of fault E-117.
+   47961 0104 ST03 4-09 | Had to wait because of fault E-117.
+   47963 0107 1-08 ST03 | Had to wait because of fault E-117.
+   47969 0105 4-01 ST01 | Tray stood on the station place for 29:08 before the station took it (probably a break).
+   48148 0102 4-07 ST01 | Tray stood on the station place for 27:25 before the station took it (probably a break).
+   48241 0117 ST01 4-05 | Order came on the evening before: received in one file, driven in the next.
+   48244 0105 1-04 ST01 | Order came on the evening before: received in one file, driven in the next.
+   48248 0103 1-01 ST02 | Put down at the end of the day, taken by the station the next morning.
+   48400 0110 4-03 ST02 | Tray stood on the station place for 28:14 before the station took it (probably a break).
+   49111 0119 ST01 3-09 | Order came on the evening before: received in one file, driven in the next.
+   49112 0102 2-12 ST01 | Order came on the evening before: received in one file, driven in the next.
+   49271 0116 3-11 ST03 | Tray stood on the station place for 27:50 before the station took it (probably a break).
+   49356 0105 ST02 2-10 | Ready at 15:46:26, before the stop; its order came only after the restart. This wait mixes two clock settings.
+   49360 0124 ST01 2-09 | No signal 'tray ready'. The lift's program was off on Monday from 15:50 to 16:48.
+   49366 0117 ST03 3-08 | No signal 'tray ready'. The lift's program was off on Monday from 15:50 to 16:48.
+   49470 0111 ST01 4-11 | Order came on the evening before: received in one file, driven in the next.
+   49471 0118 4-08 ST01 | Order came on the evening before: received in one file, driven in the next.
+   49500 0116 2-12 ST01 | No signal 'place free'. The lift's program was restarted at that moment (07:10 to 07:12).
+   49589 0110 1-06 ST01 | Tray stood on the station place for 30:17 before the station took it (probably a break).
+   49636 0117 ST01 1-08 | Trip had just started when the file ends (13:25:30).
+   49637 0113 2-07 ST01 | Waits for its planned start at 13:28:00. The file ends before.
+{'name': 'LiftControl_20261116.log', 'first': datetime.datetime(2026, 11, 16, 6, 3, 14), 'last': datetime.datetime(2026, 11, 16, 21, 59, 1), 'lines': 1513, 'orders': 209, 'done': 207}
+{'name': 'LiftControl_20261117.log', 'first': datetime.datetime(2026, 11, 17, 6, 11, 55), 'last': datetime.datetime(2026, 11, 17, 21, 52, 15), 'lines': 1520, 'orders': 208, 'done': 210}
+{'name': 'LiftControl_20261118.log', 'first': datetime.datetime(2026, 11, 18, 6, 1), 'last': datetime.datetime(2026, 11, 18, 21, 59, 59), 'lines': 1463, 'orders': 208, 'done': 206}
+{'name': 'LiftControl_20261119.log', 'first': datetime.datetime(2026, 11, 19, 6, 0, 15), 'last': datetime.datetime(2026, 11, 19, 21, 59, 55), 'lines': 1545, 'orders': 210, 'done': 212}
+{'name': 'LiftControl_20261120.log', 'first': datetime.datetime(2026, 11, 20, 6, 1, 1), 'last': datetime.datetime(2026, 11, 20, 21, 59, 33), 'lines': 1519, 'orders': 212, 'done': 210}
+{'name': 'LiftControl_20261123.log', 'first': datetime.datetime(2026, 11, 23, 6, 1, 35), 'last': datetime.datetime(2026, 11, 23, 21, 45, 51), 'lines': 1344, 'orders': 186, 'done': 186}
+{'name': 'LiftControl_20261124.log', 'first': datetime.datetime(2026, 11, 24, 5, 59, 36), 'last': datetime.datetime(2026, 11, 24, 13, 25, 30), 'lines': 619, 'orders': 84, 'done': 84}

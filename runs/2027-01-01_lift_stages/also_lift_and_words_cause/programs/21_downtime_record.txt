@@ -1,0 +1,3 @@
+fields as in the contract, same order: True
+required filled: True
+start carries a time zone: True 2026-11-23T17:06:30+01:00 | still open, no duration: True

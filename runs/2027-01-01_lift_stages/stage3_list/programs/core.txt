@@ -1,0 +1,16 @@
+transports 1317 | lift lines 9523 on a transport 8547 without 976 | workplace lines 3288 on a transport 3288 without 0
+without a transport: Counter({'GRUNDSTELLUNG': 959, 'BETRIEBSART': 6, 'FAHRT_HAND': 5, 'PROGRAMMENDE': 2, 'PROGRAMMSTART': 2, 'STOERUNG': 1, 'QUITTIERT': 1})
+same tray / places / start / inside the lift log: [1317, 1317, 1317, 1317]
+results: Counter({'Fits': 1172, 'Lift clock 4:10 behind': 135, 'Fits, late after fault E-117': 5, 'Lift clock 4:10 behind, 1 line missing': 3, 'Lift clock 4:10 behind, still open': 2})
+   TA-49360 K124 LASER1 > PUFFER Lift clock 4:10 behind, 1 line missing | PLATZ_BELEGT None | PLATZ_FREI 23.11.2026 17:07:57 | workplace {'work': '23.11.2026 16:10:22', 'out': '23.11.2026 16:10:26', 'free': '23.11.2026 17:12:07'}
+   TA-49366 K117 SCHWEISS1 > PUFFER Lift clock 4:10 behind, 1 line missing | PLATZ_BELEGT None | PLATZ_FREI 23.11.2026 17:08:53 | workplace {'work': '23.11.2026 16:03:29', 'out': '23.11.2026 16:03:33', 'free': '23.11.2026 17:13:03'}
+   TA-49500 K116 PUFFER > LASER1 Lift clock 4:10 behind, 1 line missing | PLATZ_BELEGT None | PLATZ_FREI None | workplace {'in': '24.11.2026 07:14:27', 'work': '24.11.2026 07:15:00'}
+   TA-49636 K117 LASER1 > PUFFER Lift clock 4:10 behind, still open | PLATZ_BELEGT 24.11.2026 13:20:56 | PLATZ_FREI None | workplace {'work': '24.11.2026 13:25:02', 'out': '24.11.2026 13:25:06'}
+   TA-49637 K113 PUFFER > LASER1 Lift clock 4:10 behind, still open | PLATZ_BELEGT None | PLATZ_FREI None | workplace {}
+   accept old PC n 1177 min 0 max 1
+   accept new PC n 140 min 250 max 251
+   finish old PC n 1177 min 0 max 2
+   finish new PC n 138 min 250 max 252
+   place old PC n 1177 min 0 max 0
+   place new PC n 137 min 250 max 250
+   pushed out (workplace) - PLATZ_BELEGT (lift):  Counter({-1: 301, 0: 287, 250: 43, 249: 24})

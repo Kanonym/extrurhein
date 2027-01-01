@@ -1,0 +1,1038 @@
+{
+ "moved": {
+  "figure": "Bookings of one job booked to BAZ1 at the CNC 3 terminal",
+  "value": 2,
+  "unit": "bookings",
+  "source": "FLS bookings",
+  "filter": "Platz = BAZ1 and Terminal = T09 (FA-205432, 10 Nov 15:30 and 21:48)"
+ },
+ "n_bookings": {
+  "figure": "Bookings read",
+  "value": 1654,
+  "unit": "rows",
+  "source": "FLS bookings",
+  "filter": "all rows"
+ },
+ "last_booking": {
+  "figure": "Last booking",
+  "value": "Fri 20 Nov 13:51",
+  "unit": "",
+  "source": "FLS bookings",
+  "filter": "latest Buchung"
+ },
+ "booked_fa": {
+  "figure": "Work orders with a booking",
+  "value": 242,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "distinct FA-Nr"
+ },
+ "m3_fa": {
+  "figure": "Work orders booked at CNC 1, 2 or 3",
+  "value": 169,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "distinct FA-Nr with Platz BAZ1, DZ2 or BAZ3"
+ },
+ "m3_fa_noorder": {
+  "figure": "Work orders booked at CNC 1, 2 or 3 without an entry in the work package list",
+  "value": 101,
+  "unit": "work orders",
+  "source": "FLS bookings and FLS work packages",
+  "filter": "FA-Nr not in FLS_Arbeitspakete.csv"
+ },
+ "n_log": {
+  "figure": "Minutes in the CNC 3 log",
+  "value": 32978,
+  "unit": "rows",
+  "source": "CNC 3 machine log",
+  "filter": "all rows of the seven weekly files"
+ },
+ "log_last_raw": {
+  "figure": "Last log line, CNC 3's own clock",
+  "value": "Fri 20 Nov 15:06",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "last ZEIT"
+ },
+ "log_last": {
+  "figure": "Last log line, corrected to plant time",
+  "value": "Fri 20 Nov 13:59",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "last ZEIT minus 67 min"
+ },
+ "matched": {
+  "figure": "Program starts on CNC 3 matched one to one with a log-on",
+  "value": 106,
+  "unit": "pairs",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "n-th program start = n-th log-on at terminal T09; part name fits in every pair"
+ },
+ "matched_drawing": {
+  "figure": "Program starts on CNC 3 with the drawing confirmed by the work package list",
+  "value": 22,
+  "unit": "pairs",
+  "source": "CNC 3 machine log and FLS work packages",
+  "filter": "program WK4476_OP20 = drawing WK-4476 (hyphen differs)"
+ },
+ "clock0": {
+  "figure": "CNC 3 clock minus booking time before 25 Oct",
+  "value": "1 to 7",
+  "unit": "min",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "38 pairs"
+ },
+ "clock1": {
+  "figure": "CNC 3 clock minus booking time since 25 Oct",
+  "value": "61 to 67",
+  "unit": "min",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "68 pairs"
+ },
+ "clock": {
+  "figure": "CNC 3 clock runs ahead since 25 October",
+  "value": 67,
+  "unit": "min",
+  "source": "CNC 3 machine log",
+  "filter": "log days run 07:07 to 23:06 instead of 06:00 to 21:59; before 25 October 06:07 to 22:06 (7 min)"
+ },
+ "h_part": {
+  "figure": "Shift time Monday 06:00 to Friday 14:00",
+  "value": 72,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "two shifts, 06:00 to 22:00, as the log is written and as all bookings fall"
+ },
+ "out_cnc1": {
+  "figure": "CNC 1: work orders finished this week",
+  "value": 6,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "week 47 up to Friday 14:00; finish = earliest of own log-off, next log-on at the machine, first booking at the next station"
+ },
+ "avg_cnc1": {
+  "figure": "CNC 1: average of weeks 41 to 46, same stretch",
+  "value": 5.5,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "Monday 06:00 to Friday 14:00 of each week: 3, 7, 3, 10, 5, 5"
+ },
+ "out_cnc2": {
+  "figure": "CNC 2: work orders finished this week",
+  "value": 5,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "week 47 up to Friday 14:00; finish = earliest of own log-off, next log-on at the machine, first booking at the next station"
+ },
+ "avg_cnc2": {
+  "figure": "CNC 2: average of weeks 41 to 46, same stretch",
+  "value": 4.2,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "Monday 06:00 to Friday 14:00 of each week: 4, 4, 5, 4, 4, 4"
+ },
+ "out_cnc3": {
+  "figure": "CNC 3: work orders finished this week",
+  "value": 10,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "week 47 up to Friday 14:00; finish = end of the first program run in the log"
+ },
+ "avg_cnc3": {
+  "figure": "CNC 3: average of weeks 41 to 46, same stretch",
+  "value": 12,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "Monday 06:00 to Friday 14:00 of each week: 13, 11, 11, 12, 14, 11"
+ },
+ "rft5_ok": {
+  "figure": "CNC 3, weeks 41 to 45: right first time",
+  "value": 67,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft5_n": {
+  "figure": "CNC 3, weeks 41 to 45: first runs measured",
+  "value": 67,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft46_ok": {
+  "figure": "CNC 3, week 46: right first time",
+  "value": 6,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft46_n": {
+  "figure": "CNC 3, week 46: first runs measured",
+  "value": 13,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft47_ok": {
+  "figure": "CNC 3, week 47: right first time",
+  "value": 3,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft47_n": {
+  "figure": "CNC 3, week 47: first runs measured",
+  "value": 9,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft47_back": {
+  "figure": "CNC 3, week 47: first runs that came back",
+  "value": 6,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "first run ended in the week, measured, never logged on at CNC 3 again"
+ },
+ "rft47_open": {
+  "figure": "CNC 3, week 47: still in the measuring room",
+  "value": 1,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "measuring log-on today without a log-off: DH-3370 since 13:03"
+ },
+ "back_all": {
+  "figure": "Work orders that came back to CNC 3 since 9 November",
+  "value": 13,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "second log-on at T09 and a program ending in _NA"
+ },
+ "back_runs": {
+  "figure": "Rework runs started on CNC 3",
+  "value": 16,
+  "unit": "runs",
+  "source": "CNC 3 machine log",
+  "filter": "programs ending in _NA"
+ },
+ "na_after_measure": {
+  "figure": "Rework runs that started after a measurement of the same work order",
+  "value": 16,
+  "unit": "runs",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "measuring log-off between the end of the run before and the start of the rework run, checked for each"
+ },
+ "back_twice": {
+  "figure": "Work orders that came back twice",
+  "value": 3,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "WK-4625, WK-4486, WK-4638"
+ },
+ "back_first": {
+  "figure": "First rework run on CNC 3",
+  "value": "Tue 10 Nov 06:05",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "first program ending in _NA"
+ },
+ "th_n": {
+  "figure": "Tool heads finished and measured since 9 November",
+  "value": 11,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "program WK..., first run ended since 9 November"
+ },
+ "th_back": {
+  "figure": "Tool heads since 9 November that came back",
+  "value": 10,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "program WK..., first run ended since 9 November"
+ },
+ "mh_n": {
+  "figure": "Mandrel holders finished and measured since 9 November",
+  "value": 11,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "program DH..., first run ended since 9 November, without the one being measured"
+ },
+ "mh_back": {
+  "figure": "Mandrel holders since 9 November that came back",
+  "value": 3,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "program DH..., first run ended since 9 November, without the one being measured"
+ },
+ "back_cnc1": {
+  "figure": "Work orders logged on twice at CNC 1",
+  "value": 0,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "Terminal = T07"
+ },
+ "back_cnc2": {
+  "figure": "Work orders logged on twice at CNC 2",
+  "value": 0,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "Terminal = T08"
+ },
+ "back_noorder": {
+  "figure": "Returned work orders without an order number in the files",
+  "value": 10,
+  "unit": "work orders",
+  "source": "FLS work packages",
+  "filter": "FA-Nr not in the work package list"
+ },
+ "remeasured": {
+  "figure": "Repeat measurements this week",
+  "value": 9,
+  "unit": "log-ons",
+  "source": "FLS bookings",
+  "filter": "second or later log-on of a work order in the measuring room, week 47"
+ },
+ "others_n": {
+  "figure": "Other work orders measured since 9 November",
+  "value": 25,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "parts not made on CNC 3"
+ },
+ "others_twice": {
+  "figure": "Other work orders measured twice since 9 November",
+  "value": 0,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "parts not made on CNC 3"
+ },
+ "run47": {
+  "figure": "CNC 3: share of shift time with a program running, week 47",
+  "value": 91.9,
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 2, Monday 06:00 to Friday 14:00"
+ },
+ "run5": {
+  "figure": "CNC 3: share of shift time with a program running, weeks 41 to 45",
+  "value": "66 to 88",
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "lowest and highest week"
+ },
+ "rework47": {
+  "figure": "CNC 3: rework programs running, week 47",
+  "value": 17.7,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 2 and program ends in _NA, 1062 min"
+ },
+ "change47": {
+  "figure": "CNC 3: changeover before the rework runs, week 47",
+  "value": 2.4,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "ready minutes directly before each rework run started in week 47, 144 min"
+ },
+ "lost47": {
+  "figure": "CNC 3: time lost to rework, week 47",
+  "value": 20.1,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "rework plus changeover, 1206 min"
+ },
+ "lost47_share": {
+  "figure": "CNC 3: time lost to rework, week 47, share of 72 h",
+  "value": 28,
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "1206 of 4320 min"
+ },
+ "lost_all": {
+  "figure": "CNC 3: time lost to rework since 10 November",
+  "value": 37.7,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "all rework runs plus their changeovers, 2262 min"
+ },
+ "first_med": {
+  "figure": "CNC 3: usual program time of a first run",
+  "value": 4.4,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "median of 88 first runs (without the running one, the one already running on 5 October and the one with the recording gap)"
+ },
+ "lost47_wo": {
+  "figure": "Work orders that fit into the time lost this week",
+  "value": 4.2,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "lost time divided by a usual first run plus a usual changeover (266 + 19 min)"
+ },
+ "ready47": {
+  "figure": "CNC 3: ready without a program, week 47",
+  "value": 5.8,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 1, 348 min in 20 blocks, no reason recorded"
+ },
+ "ready5": {
+  "figure": "CNC 3: ready without a program, average of weeks 41 to 45",
+  "value": 17.2,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 1, Monday 06:00 to Friday 14:00"
+ },
+ "longest47": {
+  "figure": "CNC 3: longest time without a program, week 47",
+  "value": 41,
+  "unit": "min",
+  "source": "CNC 3 machine log",
+  "filter": "longest ready block"
+ },
+ "ready_blocks47": {
+  "figure": "CNC 3: ready blocks without a reason, week 47",
+  "value": 20,
+  "unit": "blocks",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 1"
+ },
+ "gap": {
+  "figure": "CNC 3: minutes missing in the log",
+  "value": 142,
+  "unit": "min",
+  "source": "CNC 3 machine log",
+  "filter": "one gap, Thu 5 Nov 09:12 to 11:34, while DH-3361 was running"
+ },
+ "svc": {
+  "figure": "CNC 3: service mode",
+  "value": "Thu 29 Oct 10:10 to 12:20",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 9, 130 min; same in the message list (9000, 9001)"
+ },
+ "svc_noflow": {
+  "figure": "CNC 3: minutes with zero cooling flow in the whole log",
+  "value": 130,
+  "unit": "min",
+  "source": "CNC 3 machine log",
+  "filter": "AI_022 = 0, all of them during the service: True"
+ },
+ "flow_b4": {
+  "figure": "Spindle cooling flow before the service",
+  "value": 20.8,
+  "unit": "l/min",
+  "source": "CNC 3 machine log",
+  "filter": "mean of AI_022, 5 October to the start of the service"
+ },
+ "flow_aft": {
+  "figure": "Spindle cooling flow in the first five hours after the service",
+  "value": 18.0,
+  "unit": "l/min",
+  "source": "CNC 3 machine log",
+  "filter": "mean of the first 300 minutes"
+ },
+ "flow_now": {
+  "figure": "Spindle cooling flow today",
+  "value": 11.2,
+  "unit": "l/min",
+  "source": "CNC 3 machine log",
+  "filter": "mean, 20 November 06:00 to 13:59"
+ },
+ "flow_share": {
+  "figure": "Spindle cooling flow today as a share of the old level",
+  "value": 54,
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "flow today divided by flow before the service"
+ },
+ "head_b4": {
+  "figure": "Highest spindle head temperature before the service",
+  "value": 28.6,
+  "unit": "°C",
+  "source": "CNC 3 machine log",
+  "filter": "maximum of AI_018, 5 October to the service"
+ },
+ "head47": {
+  "figure": "Highest spindle head temperature, week 47",
+  "value": 33.3,
+  "unit": "°C",
+  "source": "CNC 3 machine log",
+  "filter": "maximum of AI_018"
+ },
+ "lo_n": {
+  "figure": "First runs with the spindle head always below 30 °C",
+  "value": 68,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "highest AI_018 during the run below 30, measured"
+ },
+ "lo_back": {
+  "figure": "First runs below 30 °C that came back",
+  "value": 0,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "highest AI_018 during the run below 30, measured"
+ },
+ "hi_n": {
+  "figure": "First runs with the spindle head at 30 °C or more",
+  "value": 21,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "highest AI_018 during the run 30 or more, measured"
+ },
+ "hi_back": {
+  "figure": "First runs at 30 °C or more that came back",
+  "value": 13,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "highest AI_018 during the run 30 or more, measured"
+ },
+ "late_b4_n": {
+  "figure": "First runs ended in the late shift before 9 November",
+  "value": 30,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "end 14:00 to 22:00"
+ },
+ "late_b4_back": {
+  "figure": "Late shift before 9 November: came back",
+  "value": 0,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "end 14:00 to 22:00"
+ },
+ "late_n": {
+  "figure": "First runs ended in the late shift since 9 November",
+  "value": 14,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "end 14:00 to 22:00, measured"
+ },
+ "late_back": {
+  "figure": "Late shift since 9 November: came back",
+  "value": 11,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "end 14:00 to 22:00, measured"
+ },
+ "early_n": {
+  "figure": "First runs ended in the early shift since 9 November",
+  "value": 8,
+  "unit": "work orders",
+  "source": "CNC 3 machine log",
+  "filter": "end 06:00 to 14:00, measured"
+ },
+ "early_back": {
+  "figure": "Early shift since 9 November: came back",
+  "value": 2,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "end 06:00 to 14:00, measured"
+ },
+ "load_b4": {
+  "figure": "Spindle load in first runs, weeks 41 to 43",
+  "value": 38.8,
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "mean of AI_017 with the spindle turning"
+ },
+ "load47": {
+  "figure": "Spindle load in first runs, week 47",
+  "value": 38.5,
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "mean of AI_017 with the spindle turning"
+ },
+ "n_m1": {
+  "figure": "Messages of CNC 1",
+  "value": 62,
+  "unit": "lines",
+  "source": "CNC 1 message list",
+  "filter": "all lines"
+ },
+ "n_m3": {
+  "figure": "Messages of CNC 3",
+  "value": 133,
+  "unit": "lines",
+  "source": "CNC 3 message list",
+  "filter": "all lines"
+ },
+ "m1_last": {
+  "figure": "Last message of CNC 1",
+  "value": "Thu 19 Nov 20:15",
+  "unit": "",
+  "source": "CNC 1 message list",
+  "filter": "last line"
+ },
+ "m3_last_raw": {
+  "figure": "Last message of CNC 3, its own clock",
+  "value": "Fri 20 Nov 14:30",
+  "unit": "",
+  "source": "CNC 3 message list",
+  "filter": "last line, later than now"
+ },
+ "m3_last": {
+  "figure": "Last message of CNC 3, corrected",
+  "value": "Fri 20 Nov 13:23",
+  "unit": "",
+  "source": "CNC 3 message list",
+  "filter": "minus 67 min"
+ },
+ "low_all": {
+  "figure": "CNC 3 notes 'spindle cooling flow low'",
+  "value": 96,
+  "unit": "notes",
+  "source": "CNC 3 message list",
+  "filter": "code 7041 (Durchfluss Spindelkuehlung niedrig), class HINWEIS"
+ },
+ "low47": {
+  "figure": "CNC 3 notes 'spindle cooling flow low' this week",
+  "value": 31,
+  "unit": "notes",
+  "source": "CNC 3 message list",
+  "filter": "week 47"
+ },
+ "low_first": {
+  "figure": "First note 'spindle cooling flow low'",
+  "value": "Mon 2 Nov 10:31",
+  "unit": "",
+  "source": "CNC 3 message list",
+  "filter": "first 7041, corrected time"
+ },
+ "clamp_all": {
+  "figure": "CNC 1 clamping faults since 5 October",
+  "value": 12,
+  "unit": "stops",
+  "source": "CNC 1 message list",
+  "filter": "code 4417 (Werkstueckspannung nicht bestaetigt, Vorschub gesperrt)"
+ },
+ "clamp_allh": {
+  "figure": "CNC 1 clamping faults since 5 October, shift time lost",
+  "value": 8.5,
+  "unit": "h",
+  "source": "CNC 1 message list",
+  "filter": "minutes between 06:00 and 22:00 only"
+ },
+ "clamp47": {
+  "figure": "CNC 1 clamping faults this week",
+  "value": 1,
+  "unit": "stops",
+  "source": "CNC 1 message list",
+  "filter": "week 47"
+ },
+ "clamp47h": {
+  "figure": "CNC 1 clamping faults this week, shift time lost",
+  "value": 1.5,
+  "unit": "h",
+  "source": "CNC 1 message list",
+  "filter": "88.5 min"
+ },
+ "clamp_avg": {
+  "figure": "CNC 1 clamping faults, average shift time lost per week, weeks 41 to 46",
+  "value": 1.2,
+  "unit": "h",
+  "source": "CNC 1 message list",
+  "filter": "weeks 41 to 46"
+ },
+ "clamp5_n": {
+  "figure": "CNC 1 clamping faults since 5 November",
+  "value": 4,
+  "unit": "stops",
+  "source": "CNC 1 message list",
+  "filter": "start on or after 5 November"
+ },
+ "clamp5_h": {
+  "figure": "CNC 1 clamping faults since 5 November, shift time lost",
+  "value": 6.3,
+  "unit": "h",
+  "source": "CNC 1 message list",
+  "filter": "start on or after 5 November"
+ },
+ "clamp5_rng": {
+  "figure": "CNC 1 clamping faults since 5 November, length of each",
+  "value": "88 to 103",
+  "unit": "min",
+  "source": "CNC 1 message list",
+  "filter": "start on or after 5 November"
+ },
+ "clamp0_n": {
+  "figure": "CNC 1 clamping faults before 5 November",
+  "value": 8,
+  "unit": "stops",
+  "source": "CNC 1 message list",
+  "filter": "start before 5 November"
+ },
+ "clamp0_short": {
+  "figure": "CNC 1 clamping faults before 5 November cleared within three minutes",
+  "value": 7,
+  "unit": "stops",
+  "source": "CNC 1 message list",
+  "filter": "start before 5 November"
+ },
+ "clamp_night": {
+  "figure": "Clamping fault of 20 October: clock time and shift time",
+  "value": "9.9 and 1.9",
+  "unit": "h",
+  "source": "CNC 1 message list",
+  "filter": "21:07 to 07:03 next day, the plant was closed from 22:00 to 06:00"
+ },
+ "svc1": {
+  "figure": "CNC 1: service mode",
+  "value": "Mon 19 Oct 08:34 to 10:41",
+  "unit": "",
+  "source": "CNC 1 message list",
+  "filter": "9000, 9001, 128 min"
+ },
+ "nojob_cnc1": {
+  "figure": "CNC 1: shift time without a booked job, week 47",
+  "value": 32.1,
+  "unit": "h",
+  "source": "FLS bookings",
+  "filter": "Monday 06:00 to Friday 14:00, from the earliest sign of finish to the next log-on"
+ },
+ "nojobavg_cnc1": {
+  "figure": "CNC 1: shift time without a booked job, average of weeks 41 to 46",
+  "value": 36.8,
+  "unit": "h",
+  "source": "FLS bookings",
+  "filter": "51.5, 22.1, 51.4, 23.6, 36.6, 35.3"
+ },
+ "nojob_cnc2": {
+  "figure": "CNC 2: shift time without a booked job, week 47",
+  "value": 0.2,
+  "unit": "h",
+  "source": "FLS bookings",
+  "filter": "Monday 06:00 to Friday 14:00, from the earliest sign of finish to the next log-on"
+ },
+ "nojobavg_cnc2": {
+  "figure": "CNC 2: shift time without a booked job, average of weeks 41 to 46",
+  "value": 0.1,
+  "unit": "h",
+  "source": "FLS bookings",
+  "filter": "0.0, 0.1, 0.1, 0.2, 0.2, 0.1"
+ },
+ "queue_cnc1": {
+  "figure": "CNC 1: work orders waiting now",
+  "value": 1,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "previous station logged off, machine not logged on, 20 November 14:00"
+ },
+ "queue_cnc2": {
+  "figure": "CNC 2: work orders waiting now",
+  "value": 3,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "previous station logged off, machine not logged on, 20 November 14:00"
+ },
+ "queue_cnc3": {
+  "figure": "CNC 3: work orders waiting now",
+  "value": 3,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "previous station logged off, machine not logged on, 20 November 14:00"
+ },
+ "queue3_hist": {
+  "figure": "CNC 3: waiting on Fridays at 14:00, weeks 41 to 47",
+  "value": "0, 0, 1, 0, 1, 3, 3",
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "same rule at each Friday 14:00"
+ },
+ "gap1_h": {
+  "figure": "CNC 1: gap at the start of the week, hours inside week 47",
+  "value": 28.1,
+  "unit": "h",
+  "source": "FLS bookings",
+  "filter": "Monday 16 November 06:00 to Tuesday 18:06; no work order for CNC 1 was ready in front of it"
+ },
+ "gap1_ready": {
+  "figure": "CNC 1: work orders ready during that gap before Tuesday 17:52",
+  "value": 0,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "previous station logged off, CNC 1 not logged on"
+ },
+ "now3": {
+  "figure": "On CNC 3 now",
+  "value": "WK-4639 (FA-205492), since 10:58",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "last program in the log"
+ },
+ "now3_end": {
+  "figure": "On CNC 3 now: expected end",
+  "value": "16:10",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "start plus the median program time of 37 tool heads, 313 min, rounded to 10 min; estimate"
+ },
+ "now1": {
+  "figure": "On CNC 1 now",
+  "value": "AZ-2128 (FA-204912), since 08:30",
+  "unit": "",
+  "source": "FLS bookings",
+  "filter": "last log-on, no log-off"
+ },
+ "now2": {
+  "figure": "On CNC 2 now",
+  "value": "SN-2139 (FA-204851), since 07:12",
+  "unit": "",
+  "source": "FLS bookings",
+  "filter": "last log-on, no log-off"
+ },
+ "miss_off": {
+  "figure": "Jobs at the three machines without a log-off",
+  "value": 8,
+  "unit": "jobs",
+  "source": "FLS bookings",
+  "filter": "CNC 1: FA-204553, FA-204794; CNC 2: FA-205400; CNC 3: FA-205303, FA-205385, FA-205392, FA-205414, FA-205432"
+ },
+ "late_off_n": {
+  "figure": "Log-offs on CNC 3 that can be compared with the program end",
+  "value": 101,
+  "unit": "log-offs",
+  "source": "FLS bookings and CNC 3 machine log",
+  "filter": "every run with a log-off"
+ },
+ "late_off": {
+  "figure": "Log-offs on CNC 3 more than 30 minutes late",
+  "value": 34,
+  "unit": "log-offs",
+  "source": "FLS bookings and CNC 3 machine log",
+  "filter": "log-off minus program end"
+ },
+ "late_off_eve": {
+  "figure": "Late log-offs on CNC 3 booked between 21:30 and 22:00",
+  "value": 32,
+  "unit": "log-offs",
+  "source": "FLS bookings and CNC 3 machine log",
+  "filter": "log-off minus program end"
+ },
+ "hold": {
+  "figure": "Parts of the three machines logged on in the measuring room and never logged off",
+  "value": 4,
+  "unit": "work orders",
+  "source": "FLS bookings",
+  "filter": "FA-205358 Mandrel holder (Dornhalter)  since Wed 28 Oct 20:46; FA-205401 Screw (Schnecke)  since Tue 10 Nov 18:52; FA-204803 Barrel (Zylinder) ZY-2123 since Tue 17 Nov 10:08; FA-205496 Head flange (Kopfflansch)  since Thu 19 Nov 18:28"
+ },
+ "open113": {
+  "figure": "Order 26-113: parts for CNC 3 without any booking",
+  "value": 3,
+  "unit": "work orders",
+  "source": "FLS bookings and FLS work packages",
+  "filter": "FA-204853 WK-4492, FA-204856 DH-3372, FA-204860 DH-3373"
+ },
+ "weekend": {
+  "figure": "Bookings or log lines on a Saturday or Sunday",
+  "value": 0,
+  "unit": "rows",
+  "source": "FLS bookings and CNC 3 machine log",
+  "filter": "all seven weeks"
+ },
+ "rework47_share": {
+  "figure": "CNC 3: rework programs as a share of shift time, week 47",
+  "value": 24.6,
+  "unit": "%",
+  "source": "CNC 3 machine log",
+  "filter": "1062 of 4320 min"
+ },
+ "lost46": {
+  "figure": "CNC 3: time lost to rework, whole of week 46",
+  "value": 17.6,
+  "unit": "h",
+  "source": "CNC 3 machine log",
+  "filter": "rework plus changeover, Monday to Friday 22:00"
+ },
+ "unc_ev": {
+  "figure": "Stops and standstills this week without a reason code",
+  "value": 20,
+  "unit": "of 21 events",
+  "source": "CNC 3 machine log and CNC 1 message list",
+  "filter": "CNC 3 ready blocks against all events of CNC 1 and CNC 3"
+ },
+ "unc_min": {
+  "figure": "Standstills this week without a reason code, minutes",
+  "value": 348,
+  "unit": "of 436 min",
+  "source": "CNC 3 machine log and CNC 1 message list",
+  "filter": "CNC 3 ready blocks against all events of CNC 1 and CNC 3"
+ },
+ "unc_min_share": {
+  "figure": "Standstills this week without a reason code, share of minutes",
+  "value": 80,
+  "unit": "%",
+  "source": "CNC 3 machine log and CNC 1 message list",
+  "filter": "CNC 3 ready blocks against all events of CNC 1 and CNC 3"
+ },
+ "backs_since": {
+  "figure": "CNC 3: first runs measured since 9 November",
+  "value": 22,
+  "unit": "work orders",
+  "source": "CNC 3 machine log and FLS bookings",
+  "filter": "weeks 46 and 47"
+ },
+ "mv_cnc_1_work_orders_finished": {
+  "figure": "Mover, CNC 1: work orders finished",
+  "value": "5.6 | 5 | 6",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_2_work_orders_finished": {
+  "figure": "Mover, CNC 2: work orders finished",
+  "value": "4.2 | 4 | 5",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_3_work_orders_finished": {
+  "figure": "Mover, CNC 3: work orders finished",
+  "value": "12.2 | 11 | 10",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_3_right_first_time": {
+  "figure": "Mover, CNC 3: right first time",
+  "value": "100 % (67 of 67) | 46 % (6 of 13) | 33 % (3 of 9)",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_3_rework_programs_hours": {
+  "figure": "Mover, CNC 3: rework programs, hours",
+  "value": "0.0 | 11.6 | 17.7",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_3_ready_without_a_program_hours": {
+  "figure": "Mover, CNC 3: ready without a program, hours",
+  "value": "17.2 | 5.3 | 5.8",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_3_spindle_cooling_flow_l_min": {
+  "figure": "Mover, CNC 3: spindle cooling flow, l/min",
+  "value": "19.4 | 12.2 | 11.2",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_3_highest_spindle_head_temperature_c": {
+  "figure": "Mover, CNC 3: highest spindle head temperature, °C",
+  "value": "28.9 | 31.9 | 33.3",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_1_clamping_fault_hours": {
+  "figure": "Mover, CNC 1: clamping fault, hours",
+  "value": "0.8 | 3.3 | 1.5",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "mv_cnc_1_without_a_booked_job_hours": {
+  "figure": "Mover, CNC 1: without a booked job, hours",
+  "value": "37.0 | 35.3 | 32.1",
+  "unit": "weeks 41-45 | 46 | 47",
+  "source": "as the metric above",
+  "filter": "Monday 06:00 to Friday 14:00; right first time uses whole weeks; flow without the service minutes"
+ },
+ "svc3_min": {
+  "figure": "CNC 3 service, 29 October",
+  "value": 130,
+  "unit": "min",
+  "source": "CNC 3 machine log",
+  "filter": "ST = 9"
+ },
+ "svc1_min": {
+  "figure": "CNC 1 service, 19 October",
+  "value": 128,
+  "unit": "min",
+  "source": "CNC 1 message list",
+  "filter": "9000 to 9001"
+ },
+ "clamp_allmin": {
+  "figure": "CNC 1 clamping faults since 5 October, shift time",
+  "value": 508,
+  "unit": "min",
+  "source": "CNC 1 message list",
+  "filter": "06:00 to 22:00 only"
+ },
+ "import113": {
+  "figure": "Import of order 26-113 on 3 November",
+  "value": "failed 02:00, loaded by hand 07:42",
+  "unit": "",
+  "source": "FLS import log",
+  "filter": "FEHLER in line 14 of 26113.ORD, then 15 work orders created; 15 of them are in the work package list"
+ },
+ "shifts": {
+  "figure": "Shifts in week 47 so far",
+  "value": "9 of 10",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "two shifts a day, Monday early shift to Friday early shift"
+ },
+ "clock_old": {
+  "figure": "CNC 3 clock ran ahead before 25 October",
+  "value": 7,
+  "unit": "min",
+  "source": "CNC 3 machine log",
+  "filter": "log days ran 06:07 to 22:06 instead of 06:00 to 21:59"
+ },
+ "wk4488_end": {
+  "figure": "WK-4488: rework ended today",
+  "value": "10:36",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "end of the program WK4488_NA; last booking in the measuring room Fri 20 Nov 07:53, before the rework"
+ },
+ "dh3370_since": {
+  "figure": "DH-3370: being measured since",
+  "value": "13:03",
+  "unit": "",
+  "source": "FLS bookings",
+  "filter": "log-on without a log-off today"
+ },
+ "cover_m1": {
+  "figure": "Message list of CNC 1 covers",
+  "value": "Mon 5 Oct 14:26 to Thu 19 Nov 20:15",
+  "unit": "",
+  "source": "CNC 1 message list",
+  "filter": "first and last line"
+ },
+ "cover_m3": {
+  "figure": "Message list of CNC 3 covers, its own clock",
+  "value": "Tue 6 Oct 09:07 to Fri 20 Nov 14:30",
+  "unit": "",
+  "source": "CNC 3 message list",
+  "filter": "first and last line"
+ },
+ "gap_when": {
+  "figure": "CNC 3: gap in the log",
+  "value": "Thu 5 Nov 09:12 to 11:34",
+  "unit": "",
+  "source": "CNC 3 machine log",
+  "filter": "corrected time"
+ },
+ "fa204570": {
+  "figure": "Bookings of FA-204570 (GR-2128, order 26-107)",
+  "value": 0,
+  "unit": "bookings",
+  "source": "FLS bookings",
+  "filter": "FA-Nr = FA-204570; every other part of order 26-107 has bookings or was finished by 5 October: True"
+ },
+ "off2": {
+  "figure": "FA-205454: log-offs at CNC 3",
+  "value": 2,
+  "unit": "log-offs",
+  "source": "FLS bookings",
+  "filter": "13 Nov 21:56 for the first run, 16 Nov 07:35 for the rework"
+ }
+}

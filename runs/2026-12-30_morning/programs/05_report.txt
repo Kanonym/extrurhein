@@ -1,0 +1,47 @@
+saved /srv/cases/morning/Sheet_metal_Monday/results/Morning_report_sheet_metal_2026-11-23.pdf | pages 2
+jobs         93
+plan         105
+early        53
+early_plan   53
+late         40
+late_plan    52
+stop         520
+stops        35
+lock         229
+slow         241
+lift         470
+lock_extra   212.5
+slow_extra   109.0
+lift_jobs    12.65
+eur_all      903.27
+n_last       510
+n_before     65
+n_after      21
+mean_after   10.05
+mean_last    5.58
+fewer        16.06
+cap_normal   105.96
+cap_slow     89.91
+laser_last   21
+laser_early  20
+laser_late   21
+m19          5.47
+m20          5.6
+m23          5.63
+scrap        12
+scrap_eur    230.16
+bend         11
+w_jobs       104.2
+w_stop       46.2
+w_scrap      7.8
+w_eur        359.26
+d26          4
+d27          5
+welded_by    08:36
+back_weld    59.0
+back_bend    29.5
+LASER1 {'jobs': 31, 'good': 348, 'scrap': 0, 'stop': 155, 'A': 0.828, 'P': 0.874, 'Q': 1.0, 'OEE': 0.723, 'plan': 35, 'pieces': 401, 'last': 0.789}
+KANT2 {'jobs': 31, 'good': 340, 'scrap': 11, 'stop': 199, 'A': 0.779, 'P': 0.862, 'Q': 0.969, 'OEE': 0.651, 'plan': 35, 'pieces': 402, 'last': 0.748}
+SCHWEISS1 {'jobs': 31, 'good': 368, 'scrap': 1, 'stop': 166, 'A': 0.816, 'P': 0.824, 'Q': 0.997, 'OEE': 0.67, 'plan': 35, 'pieces': 417, 'last': 0.763}
+evidence rows 24
+evidence rows never referred to in the text: []

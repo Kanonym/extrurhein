@@ -1,0 +1,58 @@
+Programs on BAZ3 5 Oct to 20 Nov                                            | 107 (91 new parts, 16 reworks)
+of these measured                                                           | 104 (89 new, 15 reworks)
+New parts bored before / after the service of 29 Oct                        | 47 / 42
+New parts out of tolerance in Y                                             | 13 (before the service 0, after 13)
+Parts out of tolerance in X                                                 | 0 of 104
+Mean Y of new parts, before / after                                         | +0.0009 / +0.0183 mm
+Largest Y, before / after                                                   | +0.013 / +0.043 mm
+Mean X of new parts, before / after                                         | +0.0016 / +0.0016 mm
+SPC centreline                                                              | +0.0009 mm
+SPC upper control limit                                                     | +0.0155 mm
+SPC lower control limit                                                     | -0.0136 mm
+SPC basis                                                                   | individuals and moving range chart, n = 47 new parts bored 5 to 28 Oct
+SPC rule 1, point beyond a limit                                            | 23 of 42 after the service, 0 of 47 before; first WK4609 (+0.017), bored 30 Oct 20:01, measured 02 Nov 10:01
+SPC rule 2, 8 in a row above the centreline                                 | longest run 16, complete on 03 Nov 13:26
+First reject                                                                | WK-4623, measured 09 Nov 17:18, Y +0.026
+Days from first point beyond the control limit to first reject              | 7.3
+Coolant flow, 2 h before / 2 h after the service                            | 21.0 / 18.2 l/min (-14 %)
+Coolant flow, mean 5 to 28 Oct / today                                      | 20.8 / 11.2 l/min
+Minutes at or above 20 l/min since the service                              | 0 of 15317
+First minute below 16 l/min                                                 | 02 Nov 10:00
+Message 7041 (flow low)                                                     | 96 since 02 Nov 10:31; before the service 0; before the first reject 35
+Cooling supply temperature, before / after                                  | 20.0 / 20.0 C
+Highest head temperature before / after the service                         | 28.6 / 33.3 C
+Since the service, bored with the head at up to 30 C                        | 32 of 32 good
+Since the service, bored with the head above 30 C                           | 19 of 25 out
+Since the service, bored in the first 2 1/4 running hours of a day          | 11 of 11 good, largest +0.010 mm, latest at 08:10
+Since 9 Nov, bored after more than 4 running hours                          | 19 of 26 out
+Y against measured head temperature, after the service                      | 4.9 um per K, R2 0.77
+Y against excess head temperature, after the service                        | 7.3 um per K (95 % 6.4 to 8.3), R2 0.82
+Scatter left over / normal scatter in October                               | 5.0 / 4.9 um
+Head temperature while boring, expected / measured since the service        | 26.7 / 29.3 C
+Batch S-2611, bored before the service                                      | 4 of 4 good, largest 0.006 mm
+Old batch S-2588, bored after the service                                   | 5 of 9 out
+Batch S-2611, bored after the service                                       | 8 of 33 out
+Flanges from BAZ1, same steel, same measuring machine, since the service    | 11 of 11 good, largest |Y| 0.007 mm
+New parts bored after the service, before the new colleague's first day     | 4; last one WK-4609 +0.017 mm
+Early shift, new parts since the service                                    | 2 of 19 out; on average 3.7 running hours before the hole, head 27.6 C
+Late shift, new parts since the service                                     | 11 of 23 out; on average 10.8 running hours before the hole, head 30.3 C
+Shift effect once head temperature is known                                 | +2.2 um (p = 0.17)
+Reworks measured / out again                                                | 15 / 6
+Blocked after two reworks                                                   | WK-4486, WK-4625, WK-4638
+October, bored after more than 6 running hours                              | 27 of 27 good, largest |Y| 0.013 mm
+Passed close to the limit (0.022 to 0.025 mm)                               | 6: WK-4619 0.024, DH-3365 0.025, DH-3508 0.022, DH-3512 0.024, WK-4631 (rework) 0.025, DH-3516 0.024
+Message 5204 (pallet not locked), before / after the service                | 4 / 2, last 06 Nov
+Forecast DH-3370, bored today 08:32                                         | +0.012 mm (95 % +0.002 to +0.022), chance out 1 %
+Forecast WK-4488 rework, bored today 10:35                                  | +0.024 mm (95 % +0.014 to +0.034), chance out 43 %
+Forecast WK-4639 if it runs on                                              | +0.038 mm (95 % +0.028 to +0.049), chance out 99 %
+BAZ3 clock ahead of wall clock                                              | 7 min until 25 Oct, 67 min since
+Same offset from the service window of 29 Oct                               | 67.2 and 67.5 min
+Shape of the flow fall since the service                                    | levels off at about 10.5 l/min (cut-out 8 l/min, message 7042: 0 times)
+WK-4639, minutes from 14:00 to its seat hole                                | about 64 (middle half of comparable die heads 50 to 77, shortest 3)
+Largest single miss of the model                                            | WK-4623 rework: measured -0.006, model +0.006 mm
+New parts good first time, week 45 / 46 / 47                                | 16 of 16 / 7 of 13 / 3 of 10
+Spindle load at 8,700 to 9,000 rpm in light cuts, before / after            | 9.1 / 8.9 %
+Head minus coolant temperature in long runs, October / last week            | 6.8 / 11.3 K
+New parts bored between the service and the remote session of 5 Nov         | 14, of these above the upper control limit 4
+Power-on hours from the service to the first minute below 16 l/min          | 30 (16 h = one working day)
+Test on unseen parts                                                        | trained on 43 holes known on 17 Nov, typical miss on the next 12: 6 um

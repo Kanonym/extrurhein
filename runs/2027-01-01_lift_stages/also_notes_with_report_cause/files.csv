@@ -1,0 +1,253 @@
+seconds;what;detail
+39;runs;"P=PLUGIN; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I $P/shared/scripts/plant_setup.py find | tee 00_plant_setup_find.txt; echo; env | grep -c '^MFG_' ; ls -la ."
+39;opens;programs/00_plant_setup_find.txt
+40;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+40;opens;Maintenance/Servicebericht_20261123.pdf
+52;opens;programs/01_dump_files.txt
+39;saves;programs/00_plant_setup_find.txt
+52;saves;programs/01_dump_files.py
+52;saves;programs/01_dump_files.txt
+52;runs;cd && python3 -I 01_dump_files.py 2>&1 | tee 01_dump_files.txt
+52;opens;programs/01_dump_files.py
+52;opens;IT/Aenderungen_FLS_2026.xlsx
+52;opens;IT/Rechnerliste_Blech.xlsx
+52;opens;Maintenance/Servicebericht_20261123.pdf
+52;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+52;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+52;saves;programs/01_dump_files.txt
+319;runs;"python3 - <<'E' ... ; which chromium chromium-browser google-chrome wkhtmltopdf soffice libreoffice pdftotext pdftoppm 2>/dev/null; cd ; for f in ""IT/Aenderungen_FLS_2026.xlsx"" ""IT/Rechnerliste_Blech.xlsx"" ""Maintenance/Wartungsliste_2026_Lift.xlsx""; do echo ""== $f""; unzip -p ""$f"" docProps/core.xml | tr '>' '> ; ' | grep -i -A1 ""created\|modified"" | head -8; done"
+319;opens;IT/Aenderungen_FLS_2026.xlsx
+319;opens;IT/Rechnerliste_Blech.xlsx
+319;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+465;opens;programs/02_timeline.txt
+465;saves;programs/02_timeline.py
+465;saves;programs/02_timeline.txt
+465;runs;cd && python3 -I 02_timeline.py 2>&1 | tee 02_timeline.txt
+465;opens;programs/02_timeline.py
+466;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+466;opens;IT/Aenderungen_FLS_2026.xlsx
+466;opens;IT/Rechnerliste_Blech.xlsx
+466;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+466;opens;Maintenance/Servicebericht_20261123.pdf
+466;opens;programs/02_timeline.json
+466;saves;programs/02_timeline.json
+466;saves;programs/02_timeline.txt
+545;runs;"cd && python3 - <<'E' ... ; python3 -I 02_timeline.py > 02_timeline.txt 2>&1; grep -n ""program on the lift\|time straight\|New colleague\|written\|Error\|Traceback"" 02_timeline.txt"
+545;opens;programs/02_timeline.py
+545;opens;programs/02_timeline.txt
+545;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+545;opens;IT/Aenderungen_FLS_2026.xlsx
+545;opens;IT/Rechnerliste_Blech.xlsx
+545;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+545;opens;Maintenance/Servicebericht_20261123.pdf
+545;opens;programs/02_timeline.json
+545;saves;programs/02_timeline.py
+545;saves;programs/02_timeline.json
+545;saves;programs/02_timeline.txt
+545;saves;programs/03_clock_model.py
+545;runs;cd && python3 -I 03_clock_model.py | tee 03_clock_model.txt
+545;opens;programs/03_clock_model.txt
+545;opens;programs/03_clock_model.py
+545;saves;programs/03_clock_model.txt
+697;saves;programs/04_report.py
+697;runs;cd && python3 -I 04_report.py | tee 04_report.txt
+697;opens;programs/04_report.txt
+697;opens;programs/04_report.py
+697;opens;programs/02_timeline.json
+697;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+707;opens;programs/05_preview.py
+697;saves;programs/04_report.txt
+697;saves;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+707;saves;programs/05_preview.py
+707;runs;"mkdir -p preview && cd && cat > 05_preview.py <<'E' ... ; python3 05_preview.py 2>&1 | tee 05_preview.txt; python3 - <<'E' ..."
+707;opens;programs/05_preview.txt
+707;opens;programs/05_preview.py
+708;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+707;saves;programs/05_preview.txt
+802;opens;programs/rewrite_body.py
+802;saves;programs/rewrite_body.py
+802;runs;cd && cat > rewrite_body.py <<'PY' ...
+802;opens;programs/rewrite_body.py
+802;opens;programs/04_report.py
+802;opens;programs/04_report.txt
+802;opens;programs/02_timeline.json
+802;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+802;opens;programs/05_preview.txt
+802;opens;programs/05_preview.py
+802;saves;programs/rewrite_body.py
+802;saves;programs/04_report.py
+802;saves;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+802;saves;programs/04_report.txt
+804;saves;programs/05_preview.txt
+811;runs;cd preview && rm -f light_*.png pr-*.png && pdftoppm -r 60 -png print.pdf pr && python3 - <<'E' ...
+864;runs;"cd && cat > fix_text.py <<'PY' ... ; python3 fix_text.py && rm fix_text.py ; python3 -I 02_timeline.py > 02_timeline.txt 2>&1; tail -26 02_timeline.txt; python3 -I 04_report.py | tee 04_report.txt"
+864;opens;programs/fix_text.py
+864;opens;programs/02_timeline.py
+864;opens;programs/04_report.py
+864;opens;programs/02_timeline.txt
+864;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+864;opens;IT/Aenderungen_FLS_2026.xlsx
+864;opens;IT/Rechnerliste_Blech.xlsx
+864;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+864;opens;Maintenance/Servicebericht_20261123.pdf
+864;opens;programs/02_timeline.json
+864;opens;programs/04_report.txt
+864;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+864;saves;programs/fix_text.py
+864;saves;programs/02_timeline.py
+864;saves;programs/04_report.py
+864;saves;programs/02_timeline.json
+864;saves;programs/02_timeline.txt
+864;saves;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+864;saves;programs/04_report.txt
+864;saves;programs/06_downtime_record.py
+865;runs;cd && python3 -I 06_downtime_record.py | tee 06_downtime_record.txt && python3 05_preview.py 2>/dev/null | tee 05_preview.txt
+865;opens;programs/06_downtime_record.txt
+865;opens;programs/06_downtime_record.py
+865;opens;programs/02_timeline.json
+865;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+865;opens;programs/05_preview.txt
+865;opens;programs/05_preview.py
+865;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+881;opens;programs/04_report.py
+865;saves;programs/06_downtime_record.txt
+865;saves;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+866;saves;programs/05_preview.txt
+881;saves;programs/04_report.py
+881;saves;programs/05_preview.py
+881;runs;"cd && python3 - <<'PY' ... ; python3 -I 04_report.py | tee 04_report.txt; python3 05_preview.py 2>/dev/null | tee 05_preview.txt; cd preview && rm -f pr-*.png && pdftoppm -r 70 -png print.pdf pr && python3 - <<'E' ..."
+881;opens;programs/04_report.txt
+881;opens;programs/04_report.py
+881;opens;programs/02_timeline.json
+881;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+881;opens;programs/05_preview.txt
+881;opens;programs/05_preview.py
+881;saves;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+881;saves;programs/04_report.txt
+882;saves;programs/05_preview.txt
+891;runs;"cd && python3 - <<'PY' ... ; python3 -I 04_report.py > 04_report.txt; cat 04_report.txt; python3 05_preview.py 2>/dev/null | tee 05_preview.txt ; python3 - <<'E' ..."
+891;opens;programs/04_report.py
+891;opens;programs/04_report.txt
+891;opens;programs/02_timeline.json
+891;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+891;opens;programs/05_preview.txt
+891;opens;programs/05_preview.py
+891;saves;programs/04_report.py
+891;saves;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+891;saves;programs/04_report.txt
+894;saves;programs/05_preview.txt
+941;runs;"cd && python3 - <<'PY' ... ; python3 -I 04_report.py | tee 04_report.txt; python3 05_preview.py 2>/dev/null | tee 05_preview.txt"
+941;opens;programs/04_report.py
+941;opens;programs/05_preview.py
+941;opens;programs/04_report.txt
+941;opens;programs/02_timeline.json
+941;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+942;opens;programs/05_preview.txt
+964;opens;programs/07_check.py
+941;saves;programs/04_report.py
+941;saves;programs/05_preview.py
+941;saves;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+942;saves;programs/04_report.txt
+943;saves;programs/05_preview.txt
+964;saves;programs/07_check.py
+964;runs;cd && cat > 07_check.py <<'E' ...
+964;opens;programs/07_check.txt
+964;opens;programs/07_check.py
+964;opens;programs/01_dump_files.txt
+964;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+964;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+964;opens;Maintenance/Servicebericht_20261123.pdf
+964;opens;IT/Rechnerliste_Blech.xlsx
+964;opens;IT/Aenderungen_FLS_2026.xlsx
+964;opens;programs/02_timeline.json
+964;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+964;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+964;saves;programs/07_check.txt
+1010;runs;"cd && python3 - <<'PY' ... ; python3 07_check.py 2>/dev/null | tee 07_check.txt"
+1010;opens;programs/07_check.py
+1010;opens;programs/07_check.txt
+1011;opens;programs/01_dump_files.txt
+1011;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1011;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1011;opens;Maintenance/Servicebericht_20261123.pdf
+1011;opens;IT/Rechnerliste_Blech.xlsx
+1011;opens;IT/Aenderungen_FLS_2026.xlsx
+1011;opens;programs/02_timeline.json
+1011;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+1011;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+1010;saves;programs/07_check.py
+1011;saves;programs/07_check.txt
+1015;runs;cd preview && rm -f rp-*.png && pdftoppm -r 60 -png reply.pdf rp && python3 - <<'E' ...
+1025;runs;"cd . && python3 - <<'PY' ... ; cd scratch && python3 07_check.py 2>/dev/null | tee 07_check.txt; cd preview && rm -f rp-*.png && pdftoppm -r 75 -png reply.pdf rp && ls rp-*"
+1025;opens;programs/07_check.py
+1025;opens;programs/07_check.txt
+1025;opens;programs/01_dump_files.txt
+1025;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1025;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1025;opens;Maintenance/Servicebericht_20261123.pdf
+1025;opens;IT/Rechnerliste_Blech.xlsx
+1025;opens;IT/Aenderungen_FLS_2026.xlsx
+1025;opens;programs/02_timeline.json
+1025;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+1025;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+1025;saves;programs/07_check.py
+1026;saves;programs/07_check.txt
+1033;runs;"cd . && python3 - <<'PY' ... ; cd scratch && python3 07_check.py 2>/dev/null | tee 07_check.txt; cd preview && rm -f rp-*.png && pdftoppm -r 80 -png reply.pdf rp && ls rp-*"
+1033;opens;programs/07_check.txt
+1033;opens;programs/07_check.py
+1033;opens;programs/01_dump_files.txt
+1033;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1033;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1033;opens;Maintenance/Servicebericht_20261123.pdf
+1033;opens;IT/Rechnerliste_Blech.xlsx
+1033;opens;IT/Aenderungen_FLS_2026.xlsx
+1033;opens;programs/02_timeline.json
+1033;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+1033;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+1034;saves;programs/07_check.txt
+1037;runs;cd preview && python3 - <<'E' ...
+1050;opens;IT/Aenderungen_FLS_2026.xlsx
+1050;opens;IT/Rechnerliste_Blech.xlsx
+1050;opens;Maintenance/Servicebericht_20261123.pdf
+1050;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1050;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1060;runs;"cd . && python3 - <<'PY' ... ; cd scratch && python3 07_check.py 2>/dev/null | tee 07_check.txt; cd preview && rm -f rp-*.png && pdftoppm -r 80 -png reply.pdf rp && ls rp-*"
+1060;opens;programs/07_check.txt
+1060;opens;programs/07_check.py
+1060;opens;programs/01_dump_files.txt
+1060;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1060;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1060;opens;Maintenance/Servicebericht_20261123.pdf
+1060;opens;IT/Rechnerliste_Blech.xlsx
+1060;opens;IT/Aenderungen_FLS_2026.xlsx
+1060;opens;programs/02_timeline.json
+1060;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+1060;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+1061;saves;programs/07_check.txt
+1063;runs;cd preview && pdftotext -layout reply.pdf - | tail -32
+1071;runs;"cd . && python3 - <<'PY' ... ; cd scratch && python3 07_check.py 2>/dev/null | tee 07_check.txt; cd preview && pdftotext -layout reply.pdf - | head -60"
+1071;opens;programs/07_check.txt
+1071;opens;programs/07_check.py
+1071;opens;programs/01_dump_files.txt
+1071;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1071;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1071;opens;Maintenance/Servicebericht_20261123.pdf
+1071;opens;IT/Rechnerliste_Blech.xlsx
+1071;opens;IT/Aenderungen_FLS_2026.xlsx
+1071;opens;programs/02_timeline.json
+1071;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+1071;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+1071;saves;programs/07_check.txt
+1090;runs;"cd . && python3 - <<'PY' ... ; cd scratch && python3 07_check.py 2>/dev/null | tee 07_check.txt; cd preview && rm -f rp-*.png && pdftoppm -r 90 -png reply.pdf rp && ls rp-*"
+1090;opens;programs/07_check.txt
+1090;opens;programs/07_check.py
+1090;opens;programs/01_dump_files.txt
+1090;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+1090;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+1090;opens;Maintenance/Servicebericht_20261123.pdf
+1090;opens;IT/Rechnerliste_Blech.xlsx
+1090;opens;IT/Aenderungen_FLS_2026.xlsx
+1090;opens;programs/02_timeline.json
+1090;opens;results/Lift_PLB-21-0447_diagnosis_2026-11-24.html
+1090;opens;results/downtime-record_2026-11-23_PLB-21-0447.yaml
+1091;saves;programs/07_check.txt

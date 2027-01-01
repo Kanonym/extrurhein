@@ -1,0 +1,55 @@
+signals given by people: 1313 {('ST03', 'taken'): 223, ('ST02', 'taken'): 221, ('ST01', 'taken'): 214, ('ST02', 'ready'): 220, ('ST01', 'ready'): 214, ('ST03', 'ready'): 221}
+
+== 1. stretches of the day without any signal at a station, all days before the stop together (longer than 20 min)
+   ST01 signals 385 days 6 first 06:02:33 last 21:52:06
+       no signal between 10:59:31 and 11:30:15 = 30.7 min
+       no signal between 17:59:38 and 18:31:01 = 31.4 min
+   ST02 signals 394 days 6 first 06:00:15 last 21:55:39
+       no signal between 11:28:19 and 12:01:21 = 33.0 min
+       no signal between 18:27:27 and 19:04:00 = 36.5 min
+   ST03 signals 399 days 6 first 06:05:19 last 21:59:45
+       no signal between 11:58:35 and 12:30:48 = 32.2 min
+       no signal between 18:59:52 and 19:37:27 = 37.6 min
+
+== 2. signals after the stop that fall into these quiet stretches, on the lift's clock and 250 s later
+   ST01 ready 2026-11-23 18:28:16 tray 0123 | quiet stretch 17:59:38 - 18:31:01 | with +250 s: 18:32:26 -> outside LiftControl_20261123.log 1083
+   ST02 ready 2026-11-23 18:57:01 tray 0104 | quiet stretch 18:27:27 - 19:04:00 | with +250 s: 19:01:11 -> still inside LiftControl_20261123.log 1113
+   ST03 ready 2026-11-23 19:30:04 tray 0103 | quiet stretch 18:59:52 - 19:37:27 | with +250 s: 19:34:14 -> still inside LiftControl_20261123.log 1146
+   ST01 taken 2026-11-24 11:27:04 tray 0110 | quiet stretch 10:59:31 - 11:30:15 | with +250 s: 11:31:14 -> outside LiftControl_20261124.log 485
+   ST03 ready 2026-11-24 12:26:42 tray 0111 | quiet stretch 11:58:35 - 12:30:48 | with +250 s: 12:30:52 -> outside LiftControl_20261124.log 536
+
+== 3. the trays that waited through a break: put down, and taken afterwards
+   ST03 tray 0102 order 47168 put down 2026-11-16 12:02:26 taken 2026-11-16 12:31:23 | plus 250 s: 12:06:36 
+   ST01 tray 0113 order 47559 put down 2026-11-17 11:03:28 taken 2026-11-17 11:30:21 | plus 250 s: 11:07:38 
+   ST01 tray 0105 order 47969 put down 2026-11-18 11:01:07 taken 2026-11-18 11:30:15 | plus 250 s: 11:05:17 
+   ST01 tray 0102 order 48148 put down 2026-11-18 18:03:36 taken 2026-11-18 18:31:01 | plus 250 s: 18:07:46 
+   ST02 tray 0110 order 48400 put down 2026-11-19 11:33:07 taken 2026-11-19 12:01:21 | plus 250 s: 11:37:17 
+   ST03 tray 0116 order 49271 put down 2026-11-23 12:02:58 taken 2026-11-23 12:30:48 | plus 250 s: 12:07:08 
+   ST01 tray 0110 order 49589 put down 2026-11-24 10:56:47 taken 2026-11-24 11:27:04 | plus 250 s: 11:00:57 11:31:14
+
+== 4. what happens with trays that are put down shortly before a quiet stretch (before the stop)
+   ST01 stretch 10:59:31 - 11:30:15 | put down 2026-11-16 10:58:21 taken 10:58:34 after 13 s
+   ST01 stretch 10:59:31 - 11:30:15 | put down 2026-11-17 11:03:28 taken 11:30:21 after 1613 s
+   ST01 stretch 10:59:31 - 11:30:15 | put down 2026-11-18 11:01:07 taken 11:30:15 after 1748 s
+   ST01 stretch 10:59:31 - 11:30:15 | put down 2026-11-20 10:55:08 taken 10:55:21 after 13 s
+   ST01 stretch 17:59:38 - 18:31:01 | put down 2026-11-18 18:03:36 taken 18:31:01 after 1645 s
+   ST01 stretch 17:59:38 - 18:31:01 | put down 2026-11-20 17:54:04 taken 17:54:27 after 23 s
+   ST02 stretch 11:28:19 - 12:01:21 | put down 2026-11-17 11:22:14 taken 11:22:31 after 17 s
+   ST02 stretch 11:28:19 - 12:01:21 | put down 2026-11-18 11:24:37 taken 11:24:49 after 12 s
+   ST02 stretch 11:28:19 - 12:01:21 | put down 2026-11-19 11:33:07 taken 12:01:21 after 1694 s
+   ST02 stretch 18:27:27 - 19:04:00 | put down 2026-11-18 18:27:13 taken 18:27:27 after 14 s
+   ST03 stretch 11:58:35 - 12:30:48 | put down 2026-11-16 12:02:26 taken 12:31:23 after 1737 s
+   ST03 stretch 11:58:35 - 12:30:48 | put down 2026-11-18 11:57:17 taken 11:57:40 after 23 s
+   ST03 stretch 11:58:35 - 12:30:48 | put down 2026-11-23 12:02:58 taken 12:30:48 after 1670 s
+   ST03 stretch 18:59:52 - 19:37:27 | put down 2026-11-16 18:59:39 taken 18:59:52 after 13 s
+   ST03 stretch 18:59:52 - 19:37:27 | put down 2026-11-19 18:58:28 taken 18:58:50 after 22 s
+   ST03 stretch 18:59:52 - 19:37:27 | put down 2026-11-20 18:58:21 taken 18:58:39 after 18 s
+
+== 5. first and last signal of people per day (lift clock)
+   2026-11-16 first 06:05:19 ST03 taken | last 21:58:45 ST03 taken
+   2026-11-17 first 06:11:55 ST01 ready | last 21:52:06 ST01 taken
+   2026-11-18 first 06:03:17 ST02 ready | last 21:55:39 ST02 ready
+   2026-11-19 first 06:00:15 ST02 taken | last 21:59:45 ST03 taken
+   2026-11-20 first 06:03:36 ST02 ready | last 21:49:03 ST01 taken
+   2026-11-23 first 06:01:35 ST02 ready | last 21:42:19 ST03 taken
+   2026-11-24 first 05:59:36 ST01 ready | last 13:20:56 ST01 ready

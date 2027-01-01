@@ -1,0 +1,3 @@
+safety: May still be down or under repair, so lock out before anyone works on them: BAZ1 (a stop on 2026-11-19 records "Werkstückspannung nicht bestätigt").
+safety: A seized machine may be missing from this report: no maintenance export was read.
+safety: Follow your plant's lockout procedure before anyone works on a machine. This is not a safety assessment, and a machine this report does not name is not cleared.

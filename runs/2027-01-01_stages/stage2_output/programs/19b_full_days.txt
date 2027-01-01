@@ -1,0 +1,20 @@
+            lauf  run_min  flow  head_max
+day                                      
+2026-10-07  16.0      901  21.2      27.9
+2026-10-08  16.0      888  20.8      28.3
+2026-10-21  16.0      904  20.5      27.8
+2026-10-26  16.0      909  20.7      28.3
+2026-10-30  15.9      913  17.3      29.4
+2026-11-03  16.0      894  15.0      30.4
+2026-11-06  16.0      888  13.1      31.1
+2026-11-09  16.0      898  12.6      30.7
+2026-11-10  16.0      893  12.6      31.2
+2026-11-11  16.0      894  12.2      30.6
+2026-11-12  16.0      880  11.8      31.9
+2026-11-13  16.0      872  11.7      31.4
+2026-11-16  16.0      913  11.5      32.4
+2026-11-17  16.0      887  11.3      32.4
+2026-11-19  16.0      880  11.3      32.6
+full days before the service: 4 peak 27.8 to 28.3 | this week: 3 peak 32.4 to 32.6
+days with more than 10 h program time, correlation flow / peak temperature: -0.95 | run minutes / peak temperature: 0.47 | only after 29 Oct flow/peak: -0.89
+peak temperature = 34.6 -0.39 x flow +0.11 x program hours

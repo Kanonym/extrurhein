@@ -1,0 +1,34 @@
+event                 20261116  20261117  20261118  20261119  20261120  20261123  20261124
+AUFTRAG_EIN                209       208       208       210       212       186        84
+BETRIEBSART                  0         0         2         0         0         3         1
+FAHRT_HAND                   0         0         0         0         0         5         0
+FAHRT_START                207       210       206       212       210       186        85
+FERTIG                     207       210       206       212       210       186        84
+GRUNDSTELLUNG              167       157       119       168       152       127        69
+LHM_AB                     207       210       206       212       210       186        84
+LHM_AUF                    207       210       206       212       210       186        84
+PLATZ_BELEGT               102       105       103       106       105        91        43
+PLATZ_FREI                 207       210       205       213       210       186        83
+PROGRAMMENDE                 0         0         0         0         0         1         1
+PROGRAMMSTART                0         0         0         0         0         1         1
+QUITTIERT                    0         0         1         0         0         0         0
+STOERUNG                     0         0         1         0         0         0         0
+
+Lines whose event is not an ordinary trip event, with line numbers:
+LiftControl_20261118.log 433 18.11.2026 10:12:07;STOERUNG;;;E-117 Kassette schief auf Gabel, Lampe rot
+LiftControl_20261118.log 437 18.11.2026 10:27:32;BETRIEBSART;;;Hand
+LiftControl_20261118.log 438 18.11.2026 10:34:24;QUITTIERT;;;E-117
+LiftControl_20261118.log 439 18.11.2026 10:34:45;BETRIEBSART;;;Automatik
+LiftControl_20261123.log 962 23.11.2026 15:49:10;BETRIEBSART;;;Service
+LiftControl_20261123.log 963 23.11.2026 15:50:25;PROGRAMMENDE;;;
+LiftControl_20261123.log 964 23.11.2026 16:48:10;PROGRAMMSTART;;;LiftControl 3.2
+LiftControl_20261123.log 965 23.11.2026 16:48:18;BETRIEBSART;;;Hand
+LiftControl_20261123.log 966 23.11.2026 16:51:47;FAHRT_HAND;;;nach 1-01
+LiftControl_20261123.log 967 23.11.2026 16:52:57;FAHRT_HAND;;;nach 4-12
+LiftControl_20261123.log 968 23.11.2026 16:53:59;FAHRT_HAND;;;nach ST01
+LiftControl_20261123.log 969 23.11.2026 16:55:15;FAHRT_HAND;;;nach ST02
+LiftControl_20261123.log 970 23.11.2026 16:56:27;FAHRT_HAND;;;nach ST03
+LiftControl_20261123.log 971 23.11.2026 17:00:20;BETRIEBSART;;;Automatik
+LiftControl_20261124.log 123 24.11.2026 07:10:10;PROGRAMMENDE;;;
+LiftControl_20261124.log 124 24.11.2026 07:12:55;PROGRAMMSTART;;;LiftControl 3.2
+LiftControl_20261124.log 125 24.11.2026 07:13:03;BETRIEBSART;;;Automatik

@@ -84,6 +84,11 @@ def save(wb, path, when):
     z = zipfile.ZipFile(path); it = [(i.filename, z.read(i)) for i in z.infolist()]; z.close(); s = u.strftime("%Y-%m-%dT%H:%M:%SZ").encode()
     with zipfile.ZipFile(path, "w") as o:                     # same bytes at every build
         for n, b in it: o.writestr(zipfile.ZipInfo(n, when.timetuple()[:6]), re.sub(rb"(<dcterms:modified[^>]*>)[^<]*", rb"\g<1>" + s, b) if n.endswith("core.xml") else b, zipfile.ZIP_DEFLATED)
+def one_line_each(t):
+    """ "1. a  2. b" becomes a list with one line for each point"""
+    return re.sub(r"  (\d{1,2}\. )", r"\n\1", t)
+
+
 def text(path, s, enc="cp1252", nl="\r\n"):
     os.makedirs(os.path.dirname(path), exist_ok=True); open(path, "w", encoding=enc, newline="").write(s.replace("\n", nl))
 def word(path, title, paras, when):
@@ -356,7 +361,7 @@ class Company:
         ven = {"ROBSW", "BAZ3", "LACK"}; A = [("Nr", "Platz", "PC", "Station-App", "Holt sich", "Aus", "Uhr", "Wer kommt ran")]
         for c, n, a in apps:
             for i in range(n): A.append((len(A), c, f"PC-{c}-{i + 1}", a, "Auftragsdatei, Programm, Anleitung", "fs01, Ordner nach Auftragsnummer", "Hersteller" if c in ven and i == 0 else "Zeitserver", "nur Hersteller" if c in ven and i == 0 else "IT/OT"))
-        mach = [("Flachbettlaser", 2, 2019), ("Kantbank", 3, 2008), ("Tafelschere", 1, 1998), ("Schweißplatz", 8, 2011), ("Robi-Zelle", 1, 2018), ("Strahlkabine", 1, 2006), ("Grundierkabine", 1, 2006), ("Portalfräse BAZ1", 1, 2012), ("Drehmaschine", 5, 2004), ("Bearbeitungszentrum", 4, 2014), ("Tieflochbohrmaschine", 1, 2001), ("Rundschleifmaschine", 2, 1999), ("Säge", 3, 2009), ("Lackierkabine", 2, 2016), ("Trockner", 1, 2016), ("Messmaschine KMG", 1, 2017), ("Rollenbahn, Abschnitt 1 eigene Steuerung, Abschnitt 2 vom Hersteller", 1, 2021), ("Kran", 8, 2003), ("Montageplatz mit Hubtisch", 4, 2013), ("Teststand", 1, 2015), ("Kompressor", 2, 2010), ("Stapler", 3, 2020)]
+        mach = [("Flachbettlaser", 2, 2019), ("Kantbank", 3, 2008), ("Tafelschere", 1, 1998), ("Schweißplatz", 8, 2011), ("Robi-Zelle", 1, 2018), ("Strahlkabine", 1, 2006), ("Grundierkabine", 1, 2006), ("Portalfräse BAZ1", 1, 2012), ("Drehmaschine", 5, 2004), ("Bearbeitungszentrum", 4, 2014), ("Tieflochbohrmaschine", 1, 2001), ("Rundschleifmaschine", 2, 1999), ("Säge", 3, 2009), ("Lackierkabine", 2, 2016), ("Trockner", 1, 2016), ("Messmaschine KMG", 1, 2017), ("Lift mit Pufferlager Blech, Steuerung vom Hersteller", 1, 2021), ("Kran", 8, 2003), ("Montageplatz mit Hubtisch", 4, 2013), ("Teststand", 1, 2015), ("Kompressor", 2, 2010), ("Stapler", 3, 2020)]
         B = [("Nr", "Anlage", "Baujahr", "Daten")]; [B.append((len(B), f"{m} {i + 1}" if n > 1 else m, y + i, "Protokoll auf fs01" if m in ("Bearbeitungszentrum", "Messmaschine KMG") else "keine" if y < 2012 else "nur am Gerät")) for m, n, y in mach for i in range(n)]
         assert len(A) == 35 and len(B) == 57; book(f"{self.sp}/IT/Stationen_und_Anlagen_2026.xlsx", [("Stationen", A, (6, 11, 16, 20, 34, 34, 12, 16)), ("Anlagen", B, (6, 66, 10, 22))], at(date(2026, 11, 2), 9))
         for o in self.o.values():

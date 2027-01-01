@@ -1,0 +1,114 @@
+A. WARM-UP: minutes from 06:00 until the 5-minute mean first reaches 28 / 29 / 30 C
+   2026-11-09 [122, 157, 210]  share of running minutes at or above 30: 36 %
+   2026-11-10 [223, 302, 687]  share of running minutes at or above 30: 22 %
+   2026-11-11 [238, 292, 549]  share of running minutes at or above 30: 21 %
+   2026-11-12 [104, 132, 168]  share of running minutes at or above 30: 66 %
+   2026-11-13 [183, 298, 346]  share of running minutes at or above 30: 51 %
+   2026-11-16 [169, 196, 235]  share of running minutes at or above 30: 63 %
+   2026-11-17 [146, 170, 214]  share of running minutes at or above 30: 72 %
+   2026-11-18 [111, 171, 200]  share of running minutes at or above 30: 73 %
+   2026-11-19 [187, 283, 317]  share of running minutes at or above 30: 66 %
+   2026-11-20 [108, 152, 223]  share of running minutes at or above 30: 46 %
+before the service: running minutes at or above 30.0: 0 of 12760  highest single reading 28.6
+
+B. COOL-DOWN of the idle head, model with the cooling of this week
+k this week 0.0073 per min (before service 0.0122), head now 32.6 C
+   after 1.0 h idle: 28.8 C
+   after 1.5 h idle: 27.5 C
+   after 2.0 h idle: 26.4 C
+   after 2.5 h idle: 25.5 C
+   after 3.0 h idle: 24.8 C
+   after 4.0 h idle: 23.8 C
+   real idle stretches over 90 min that began warm (start, min, at 0, 60, 90 min):
+0  2026-10-05 15:15:00  243  27.2  23.6  22.7
+1  2026-10-09 17:23:00  255  27.3  24.0  23.2
+2  2026-10-12 16:45:00  315  26.4  23.2  22.3
+3  2026-10-13 14:06:00   92  27.6  24.0  23.1
+4  2026-10-14 18:07:00  233  26.6  23.2  22.6
+5  2026-10-15 18:16:00  106  26.7  23.6  22.6
+6  2026-10-16 18:47:00  193  27.8  24.1  23.5
+7  2026-10-20 09:32:00  270  26.2  22.9  22.4
+8  2026-10-23 18:17:00  153  26.7  23.6  22.7
+9  2026-10-27 12:33:00  381  27.6  23.6  22.7
+10 2026-11-02 08:11:00  122  26.0  23.1  22.4
+11 2026-11-04 11:31:00  115  29.3  25.1  23.9
+12 2026-11-04 17:17:00  164  28.4  24.9  23.9
+13 2026-11-05 12:37:00  139  29.2  25.6  24.4
+
+C. A COLD REWORK in the present state (model): head at the end of the last 30 min
+   typical rework: 124 min, load 37 %, 2642 1/min
+   start 20.5 C, 124 min: last 30 min at 27.1 C
+   start 20.5 C, 166 min: last 30 min at 28.5 C
+   start 22.0 C, 124 min: last 30 min at 27.8 C
+   start 22.0 C, 166 min: last 30 min at 29.0 C
+   start 24.0 C, 124 min: last 30 min at 28.7 C
+   start 24.0 C, 166 min: last 30 min at 29.7 C
+   start 25.0 C, 124 min: last 30 min at 29.1 C
+   start 25.0 C, 166 min: last 30 min at 30.0 C
+   start 26.0 C, 124 min: last 30 min at 29.6 C
+   start 26.0 C, 166 min: last 30 min at 30.4 C
+
+D. CONTROL CHART of the cooling flow: individuals, one point = median of a working day, limits from the 18 days before the service
+   centreline 20.84  UCL 21.73  LCL 19.95  (n=18 days, mean moving range 0.34)
+   points outside before the service: 0  after: 17 of 17  first: 2026-10-29 17.9
+   trend rule (6 falling in a row) fires on 2026-11-05
+   today 11.2 = 54 % of the centreline
+   29 Oct, last 4 h before the service: 20.99 (min 20.5) ; first 4 h after: 18.08 (max 18.8) ; machine idle in both
+   supply temperature: before 20.00, since the service 20.00
+
+E. CONTROL CHART of the head temperature (last 30 min of each run), limits from the 47 runs before the service
+   centreline 26.68 UCL 30.22 LCL 23.14 n=47 ; highest run before the service 28.18
+
+F. BANDS, all 104 runs with a result
+   0.0 to 28.5 C: 0 bad of 63
+   28.5 to 30.0 C: 0 bad of 17
+   30.0 to 31.5 C: 11 bad of 16
+   31.5 to 99.0 C: 8 bad of 8
+   window h_last10   >=30.0: 19 bad of 25 ; below: 0 bad of 79
+   window h_last30   >=30.0: 19 bad of 24 ; below: 0 bad of 80
+   window h_last60   >=30.0: 19 bad of 24 ; below: 0 bad of 80
+   window h_laststep >=30.0: 19 bad of 25 ; below: 0 bad of 79
+   AUC since first reject: level 0.94, rise during the run 0.62
+   first run ever at or above 30.0:           Z    op                   b   h_last30  res
+66  WK-4619  OP20 2026-11-06 21:25:00  30.663333   ok
+67  WK-4623  OP20 2026-11-09 11:22:00  30.400000  bad
+69  DH-3367  OP20 2026-11-09 21:41:00  30.050000  bad
+73  WK-4625  OP20 2026-11-10 20:37:00  30.800000  bad
+
+G. OPEN PARTS
+           Z    op                   a                   b  h_last30  h_max
+104  DH-3370  OP20 2026-11-19 20:46:00 2026-11-20 08:32:00     28.71  30.72
+105  WK-4488    NA 2026-11-20 08:47:00 2026-11-20 10:35:00     30.94  31.12
+106  WK-4639  OP20 2026-11-20 10:58:00 2026-11-20 13:59:00     32.45  32.60
+   measuring bookings today:
+               Buchung      FA-Nr Art
+1622  20.11.2026 06:39  FA-204808  AN
+1628  20.11.2026 07:53  FA-204808  AB
+1629  20.11.2026 07:57  FA-205487  AN
+1634  20.11.2026 08:47  FA-205487  AB
+1635  20.11.2026 08:52  FA-204890  AN
+1636  20.11.2026 09:49  FA-204890  AB
+1637  20.11.2026 09:52  FA-205489  AN
+1639  20.11.2026 10:31  FA-205489  AB
+1648  20.11.2026 13:03  FA-204814  AN
+
+H. REWORK on BAZ3: runs 16  hours 32.8  share of all running minutes since 9 Nov 23 %
+
+I. QUEUE: die heads and mandrel holders not yet started on BAZ3
+            FA Zeichnung Materialkurztext Kundenauftrag Eckstarttermin Eckendtermin Systemstatus            goods_in
+124  FA-204853   WK-4492     Werkzeugkopf        26-113     16.11.2026   24.11.2026         FREI                 NaT
+125  FA-204856   DH-3372       Dornhalter        26-113     13.11.2026   24.11.2026         FREI                 NaT
+126  FA-204860   DH-3373       Dornhalter        26-113     13.11.2026   24.11.2026         FREI                 NaT
+139  FA-204898   WK-4495     Werkzeugkopf        26-114     20.11.2026   30.11.2026         FREI                 NaT
+140  FA-204901   DH-3374       Dornhalter        26-114     19.11.2026   30.11.2026         FREI                 NaT
+141  FA-204903   DH-3376       Dornhalter        26-114     19.11.2026   30.11.2026         FREI                 NaT
+154  FA-204942   WK-4499     Werkzeugkopf        26-115     27.11.2026   07.12.2026         FREI                 NaT
+155  FA-204947   DH-3378       Dornhalter        26-115     26.11.2026   07.12.2026         FREI                 NaT
+156  FA-204949   DH-3381       Dornhalter        26-115     26.11.2026   07.12.2026         FREI                 NaT
+169  FA-204988   WK-4501     Werkzeugkopf        26-116     03.12.2026   11.12.2026         FREI                 NaT
+170  FA-204990   DH-3384       Dornhalter        26-116     02.12.2026   11.12.2026         FREI                 NaT
+171  FA-204994   DH-3386       Dornhalter        26-116     02.12.2026   11.12.2026         FREI                 NaT
+282  FA-205504   DH-3520       Dornhalter        E-3462     19.11.2026   09.12.2026    FREI TRÜC 2026-11-19 10:27:00
+283  FA-205507   DH-3524       Dornhalter        E-3463     19.11.2026   09.12.2026    FREI TRÜC 2026-11-19 14:07:00
+284  FA-205511   WK-4643     Werkzeugkopf        E-3464     20.11.2026   10.12.2026    FREI TRÜC 2026-11-20 13:45:00
+orders of line 26-113 that ran on BAZ3 so far: 0

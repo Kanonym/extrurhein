@@ -1,0 +1,25 @@
+written /srv/desk/l/Factory_files/results/Lift_transports_16-24_Nov_2026.xlsx
+rows 1317 columns 42
+results Counter({'Fits': 1172, 'Lift clock 4:10 behind': 135, 'Fits, late after fault E-117': 5, 'Lift clock 4:10 behind, 1 line missing': 3, 'Lift clock 4:10 behind, still open': 2})
+transports with a note beside them 39
+   2026-11-16 13:46:00 not about the lift | []
+   2026-11-17 21:51:00 not about the lift | []
+   2026-11-18 10:14:00 fits | ['TA-47953', 'TA-47954', 'TA-47956', 'TA-47959']
+   2026-11-18 10:35:00 fits | ['TA-47954', 'TA-47956', 'TA-47959', 'TA-47961', 'TA-47963']
+   2026-11-19 13:44:00 cannot be checked | ['TA-48449', 'TA-48453', 'TA-48456']
+   2026-11-20 13:50:00 not about the lift | []
+   2026-11-23 13:48:00 fits | []
+   2026-11-23 15:47:00 fits | ['TA-49351', 'TA-49352', 'TA-49355', 'TA-49356']
+   2026-11-23 17:22:00 fits | []
+   2026-11-23 19:42:00 fits | ['TA-49403', 'TA-49406', 'TA-49409', 'TA-49412', 'TA-49415', 'TA-49416']
+   2026-11-23 19:44:00 fits | ['TA-49406', 'TA-49409', 'TA-49412', 'TA-49415', 'TA-49416']
+   2026-11-23 19:44:00 fits | ['TA-49406', 'TA-49409', 'TA-49412', 'TA-49415', 'TA-49416']
+   2026-11-23 21:49:00 fits | ['TA-49460', 'TA-49466', 'TA-49469']
+   2026-11-24 06:38:00 fits | ['TA-49484', 'TA-49487', 'TA-49489', 'TA-49490']
+   2026-11-24 07:10:00 cannot be checked | ['TA-49497', 'TA-49500', 'TA-49502', 'TA-49505', 'TA-49506', 'TA-49508']
+   2026-11-24 07:19:00 fits | ['TA-49500']
+   2026-11-24 07:52:00 fits | ['TA-49512']
+   2026-11-24 08:41:00 fits, open question | ['TA-49541', 'TA-49543']
+   2026-11-24 08:43:00 does not fit | ['TA-49541', 'TA-49543']
+   2026-11-24 09:31:00 fits | ['TA-49553', 'TA-49556', 'TA-49557', 'TA-49560']
+files listed 21 notes 39 lift lines without transport 976

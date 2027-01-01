@@ -106,7 +106,7 @@ Then `3_Data/Old_case_2024`, a case that is solved. Then `3_Data/Open_case_2026`
 
 Answers go into `5_Answers`. What somebody checked at the machine goes into `5_Check.md`, the cause into `6_Cause.md`. Nothing in `3_Data` is changed. The files are copies.
 
-**Words.** BAZ3 = CNC 3. FA = job. Charge = steel lot. i.O. / n.i.O. = good / not good. Nacharbeit, _NA = repair. KMG 1 = the measuring machine. WK = die head, DH = mandrel holder (both from CNC 3), KF = head flange (from CNC 1, same steel).
+**Words.** BAZ3 = CNC 3. FA = job. Charge = steel lot. i.O. / n.i.O. = good / not good. Nacharbeit, _NA = repair. KMG 1 = the measuring machine. WK = die head, DH = mandrel holder (both from CNC 3), KF = head flange (from CNC 1, same steel). AI_016 to AI_022 in the machine log are analog inputs, not an AI: 016 speed, 017 load of the spindle in %, 018 temperature of the spindle head, 021 and 022 temperature and flow of its cooling water.
 **Shifts.** Early 6:00 to 14:00, late 14:00 to 22:00, Monday to Friday. Parts rest four hours before they are measured. Time zone Europe/Berlin.
 """
 DECISIONS = """# Six decisions and one question for IT, 18 November, before the first file was copied
@@ -197,8 +197,6 @@ BLANK = {"START.md": """# One type of fault, one folder
 
 This folder is about **one type of fault only: [say it in one sentence].**
 
-What to type stands in `MESSAGES.md`; that one is for you, not for the AI.
-
 Read in this order: `1_Decisions.md`, `2_Fault.md`, `4_People.md`, `3_Data/DATA_LOG.csv`. Then `3_Data/Old_case`, a case that is solved. Then `3_Data/Open_case`, which is not.
 
 Answers go into `5_Answers`. What somebody checked at the machine goes into `5_Check.md`, the cause into `6_Cause.md`. Nothing in `3_Data` is changed. The files are copies.
@@ -244,7 +242,7 @@ Ask: What did you notice? What has changed? Who else knows something?
 **[Place]:** "[What was said]"
 """, "MESSAGES.md": """# Three messages to Claude
 
-Claude Desktop: new chat, **+**, **Add folder**, choose this folder. In the browser: attach it as a zip. The plugin Claude for Manufacturing must be on. Fill the blanks and wait for each answer. Yours will read differently from the ones in our example. That is normal.
+Claude Desktop: new chat, **+**, **Add folder**, choose the folder `One_fault`. In the browser: attach that folder as a zip. Keep `For_you` out of it: message 2 names the old cause, and Claude must not read that before it has answered. The plugin Claude for Manufacturing must be on. Fill the blanks and wait for each answer. Yours will read differently from the ones in our example. That is normal.
 
 **1. The old case**
 
@@ -268,19 +266,42 @@ If the check says no:
 
 After two misses, stop. Either your files do not hold the answer, or this AI cannot find it.
 """}
+BLANK["ASK_FOR_FILES.md"] = """# What to write to the departments
+
+One mail to each, after IT and the works council have said yes. Fill the blanks.
+
+> We want to find the cause of one fault: [the fault in one sentence]. We look for causes, not for culprits. [Name] is in charge.
+>
+> We use an AI program for it, Claude by Anthropic. IT agreed on [date], the works council has seen the list of files on [date].
+>
+> From you we need [file], from [three weeks before the first bad part] to today. Excel, CSV or PDF, as it comes out of the system; a photo of a page is fine too. Please leave date, time and the job number or part number in it. Please delete columns with names or staff numbers, and change nothing else.
+>
+> Two questions: whose clock is the time from, the machine's or the office's? And do others use another number for the same part or job?
+>
+> You see what we write about your area before anybody else does. If you cannot save the file yourself, tell us. By [day], please.
+
+Which file from whom: the README in each folder of `One_fault/3_Data/Open_case`.
+
+**The job number is missing:** ask for part number and day.
+**The machine's log:** time, part or program, temperatures, flows, loads, messages. One line a minute is plenty. Save it today: many machines overwrite it after a while.
+**There is only a list of alarms:** take it.
+**There is no log at all:** ask the maker for an export. Or write down for two weeks by hand: time, part, temperature, every stop.
+**Somebody says no:** ask what has to change for a yes, and write it into `1_Decisions.md`.
+**How long did it take?** Write into `DATA_LOG.csv` when you asked and when it came. That is the real cost of the first case.
+"""
 NEEDS = [("Defect report", "Quality", "the list of faults, or the mail in which it was reported"), ("Inspection measurements", "Quality", "every value, not only the bad ones"), ("Machine history", "IT, or the maker of the machine", "log and messages of the machine, from three weeks before the first bad part"), ("Maintenance history", "Maintenance", "what was changed, and with which part"),
          ("Jobs", "Planning", "which part ran when, on which machine"), ("Lots and material receipts", "Logistics", "which lot went into which job, and what left the store"), ("Supplier of the lot", "Purchasing", "certificates, mails"), ("Process documents", "Engineering", "drawing, manual of the machine, measuring plan"), ("Shift notes", "Manufacturing", "chat, book, notes on the machine")]
 
 
 def template(out):
     """the empty folder for an own plant"""
-    shutil.rmtree(out, ignore_errors=True)
+    shutil.rmtree(out, ignore_errors=True); you, out = f"{out}/For_you", f"{out}/One_fault"; os.makedirs(you)
     for d in ("3_Data/Old_case", "3_Data/Open_case", "5_Answers"): os.makedirs(f"{out}/{d}")
-    w = lambda f, t: open(f"{out}/{f}", "w", encoding="utf-8", newline="").write(t)
+    w = lambda f, t: open(f"{you if f in ('MESSAGES.md', 'ASK_FOR_FILES.md') else out}/{f}", "w", encoding="utf-8", newline="").write(t)
     for f, t in BLANK.items(): w(f, t)
     w("5_Check.md", CHECK); w("6_Cause.md", CAUSE); w("5_Answers/README.md", "What the AI writes goes here, one file per answer, with the date.\n")
     w("3_Data/Old_case/README.md", "Files of a case that is solved, of the same kinds as in Open_case, as far as they still exist.\nKeep the report with the cause out of the folder until the AI has given its answer. The test that proved the cause, too.\n"); w("3_Data/Open_case/README.md", "Files of the open case, copies only. One folder for each kind.\n")
     for a, who, what in NEEDS: os.makedirs(f"{out}/3_Data/Open_case/{a}"); w(f"3_Data/Open_case/{a}/README.md", f"Ask: {who}\nFor: {what}\n\nCopies only. One line for each kind in DATA_LOG.csv.\n")
     with open(f"{out}/3_Data/DATA_LOG.csv", "w", encoding="utf-8-sig", newline="") as f:
-        c = csv.writer(f, delimiter=";", lineterminator="\r\n"); c.writerow(LOG)
-        for a, who, note in NEEDS: c.writerow([a, f"Open_case/{a}", "", "", f"[{who}]", "", "[Who sets it? Checked?]", "", f"[{note}]"])
+        c = csv.writer(f, delimiter=";", lineterminator="\r\n"); c.writerow([*LOG[:5], "Asked on", "Came on", LOG[6], "Which number stands for the part?", *LOG[7:]])
+        for a, who, note in NEEDS: c.writerow([a, f"Open_case/{a}", "", "", f"[{who}]", "", "", "[Who sets it? Checked?]", "[Job, part, drawing? Missing in some lines?]", "", f"[{note}]"])

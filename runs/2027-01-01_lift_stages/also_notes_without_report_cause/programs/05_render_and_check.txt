@@ -1,0 +1,25 @@
+REPLY
+  ok    opens with the lockout line
+  ok    every time of day is in the files  ['07:10', '09:31', '15:47', '17:22', '19:42', '22:15', '22:31']
+  ok    95 minutes is the calculated value  15:47 to 17:22 = 95 min
+  ok    only one of five computers  1 of 5 (LIFT, from srv-fls)
+  ok    no such trouble before the swap  0 of 7 messages, 0 of 4 entries
+  ok    files named in the reply exist  ['Lift_report_2026-11-24.html', 'downtime-record_LIFT_2026-11-23.yaml']
+  ok    ends with one line under three dashes
+REPORT
+  ok    lockout line comes before everything else
+  ok    times not from the files: now, a proposed deadline, the axis  ['00:00', '04:00', '08:00', '12:00', '13:40', '15:00', '16:00', '20:00']
+  ok    every duration was calculated  ['2 h 20 min', '2 h 33 min', '21 min', '33 min', '4 h 09 min', '50 min', '6 h 28 min', '95 min']
+  ok    every German quote is in the files  ['Fertigung Blech', 'Probelauf gut', 'Steuerungs-PC getauscht', 'Transportmodul', 'steht', 'träge', 'vorher getestet']
+  ok    four suspects, each with the same three headings
+  ok    nothing is loaded from outside, no scripts
+RECORD
+  ok    safety flag with its reason
+  ok    still open: no end and no minutes, not zero
+  ok    a draft until someone confirms it
+LENGTH ON A4
+  ok    reply: 1 page(s)
+  ok    report: 6 page(s)
+words in the reply: 564
+
+RESULT: all checks passed

@@ -1,0 +1,30 @@
+01     server name fs01
+1      in the figure list
+2      in the figure list
+3      in the figure list
+4      in the figure list
+5      in the figure list
+8      in the figure list
+9      in the figure list
+10:10  in the figure list
+11     in the figure list
+11:17  clock on the machine
+12:20  in the figure list
+13     in the figure list
+13:27  clock on the machine
+15:00  14:58 rounded
+16     in the figure list
+18     in the figure list
+20     in the figure list
+21     rounded from the figure list
+22     in the figure list
+28.5   my limit, see report section 5
+28.6   in the figure list
+29     in the figure list
+30     in the figure list
+32.7   in the figure list
+33.3   in the figure list
+71     in the figure list
+85     my judgement, said so
+96     in the figure list
+4639   in the figure list

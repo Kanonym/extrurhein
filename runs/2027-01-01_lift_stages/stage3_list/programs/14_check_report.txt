@@ -1,0 +1,34 @@
+figures in the block: 60 different values
+       4  5x  its clock runs 250 seconds (4 min 10 s) behind your || digit number of its own. 4 LASER1, KANT2, SCHWE || der, 270 orders. The gap of 4 min 10 s opens with t
+       8  2x  new PC and the full chapter 8 of the handbook (Ohlw || capitals (5), double keys (8) 0 Checked in c
+      10  2x  ock runs 250 seconds (4 min 10 s) behind your server || 70 orders. The gap of 4 min 10 s opens with the PC c
+      18  2x  thin 2 s. Fault E-117 on 18 Nov The same in lift || rver marked 5 transports on 18 Nov as ueberfaellig
+      21  1x  and in the log. Weekend 21 and 22 Nov No logs,
+      22  1x  the log. Weekend 21 and 22 Nov No logs, and no
+      23  10x  of the lift was changed on 23 November. Since then || 3 Clock 4:10 behind since 23 Nov Computer list || in Lift clock behind since 23 November Before the
+      27  3x  og Lift log, Tray 69 row 27, LiftControl_20261116 || rkplace file, Tray 68 row 27, SCHWEISS1_KW47.csv:2 || Server list, Tray 69 row 27, Transportauftraege_K
+     101  1x  ts, 24 trays All 24 trays (101 to 124) occur in ever
+     109  4x  2 K109 in the server list, 109 in the workplace file || LHM=0109 in the lift log, 109 elsewhere the same t || and ID=47011 ; K109 and 109 All 1,317 count as
+     113  2x  and maintenance list: tray 113 from shelf place 2-11 || ntrol_20261116.log:152 113 workplace file Wor
+     116  1x  24.11.2026 07:14 laser tray 116 (TA-49500). None. It
+     117  2x  26 16:03 welding place tray 117 (TA-49366); 23.11.202 || .11.2026 16:03:33;SCHWEISS1;117;Kassette ausgeschoben
+     118  1x  The laser pushes tray 118 out 06:31:23 06:27:
+     124  2x  trays All 24 trays (101 to 124) occur in every sourc || 23.11.2026 16:10 laser tray 124 (TA-49360); 24.11.202
+     3.2  2x  the server sends (handbook 3.2). So it waits a good || ll Handbook LiftControl 3.2 2021 2 pages Ex
+     479  1x  og Lift log, Order 1 row 479, LiftControl_20261118
+     8.4  1x  ld PC did. In the handbook (8.4) this is an option th
+    0101  1x  1,317 transports, 24 trays 0101 to 0124 have exactly
+    0109  2x  d in these files. 3 LHM=0109 in the lift log, 109 || transports, 24 trays LHM=0109 and 109 All 1,317
+    0113  1x  l_20261118.log:411 LHM=0113 lift log Lift log,
+    0124  1x  ansports, 24 trays 0101 to 0124 have exactly one part
+    2021  2x  Handbook LiftControl 3.2 2021 2 pages Extract on || t It names a lift PC from 2021 that takes its time f
+    2026  2x  orts from 16 to 24 November 2026 · lift PLB-21-0447 · || 447 · generated 24 November 2026, 13:40 · built from ex
+   02.11  1x  Computer list as of 02.11. 5 Older than the
+   06.10  1x  n full Change list FLS 06.10. 23.11. 22:31 3 R
+   14.07  1x  09:31 Maintenance list 14.07. 24.11. (no clock ti
+   16.11  6x  ate Lift log, 7 files 16.11. 06:03 24.11. 13:25 || Chat of the shift leaders 16.11. 13:46 24.11. 09:31 || Server list (FLS), 2 files 16.11. 06:03 24.11. 13:24
+   23.11  3x  Service report Ohlwein 23.11. 15:42 23.11. 17:20 || port Ohlwein 23.11. 15:42 23.11. 17:20 1 page Read || Change list FLS 06.10. 23.11. 22:31 3 Read in f
+   24.11  7x  log, 7 files 16.11. 06:03 24.11. 13:25 (lift clock) || hift leaders 16.11. 13:46 24.11. 09:31 20 Ends at || Maintenance list 14.07. 24.11. (no clock times) 7
+   47011  3x  7011 in the server list, ID=47011 in the lift log the || o file uses 1,315 Between 47011 and 49642. Server and || nsports TA-47011 and ID=47011 ; K109 and 109 A
+   47954  1x  n Hits First hit ID=47954 lift log Lift log,
+   49642  1x  s 1,315 Between 47011 and 49642. Server and lift leav

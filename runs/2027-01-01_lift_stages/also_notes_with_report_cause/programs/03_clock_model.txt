@@ -1,0 +1,24 @@
+gap = how far the lift clock is BEHIND srv-fls, in minutes (example values, nobody has measured it)
+
+  gap    orders |   longest    middle | share of orders that wait > 10 s
+  0.0     quiet |      0.00      0.00 |   0.0 %
+  0.0    normal |      0.00      0.00 |   0.0 %
+  0.0      busy |      0.00      0.00 |   0.0 %
+  1.0     quiet |      1.00      1.00 |  88.8 %
+  1.0    normal |      1.00      0.88 |  58.0 %
+  1.0      busy |      1.00      0.00 |  19.3 %
+  3.0     quiet |      3.00      3.00 |  88.8 %
+  3.0    normal |      3.00      0.88 |  58.0 %
+  3.0      busy |      3.00      0.00 |  19.3 %
+  5.0     quiet |      5.00      5.00 |  88.8 %
+  5.0    normal |      5.00      0.88 |  58.0 %
+  5.0      busy |      5.00      0.00 |  19.3 %
+  8.0     quiet |      8.00      8.00 |  88.8 %
+  8.0    normal |      8.00      0.88 |  58.0 %
+  8.0      busy |      8.00      0.00 |  19.3 %
+
+a) longest wait never above the gap: True
+b) busy hours, gap 5: shortest wait 0.00, longest 5.00 -> short waits happen when the order already stood in a queue
+c) lift clock 5 min AHEAD: longest wait 0.00 -> this explanation then does NOT produce any stop
+d) before / after a restart (the PC keeps its clock, gap unchanged): middle wait 1.00 / 0.88
+e) manual mode, no order time to compare: longest wait 0.00 -> the test on 23.11. could not show it

@@ -1,0 +1,8 @@
+asset_id,started_at,ended_at,duration_minutes,reason_code,reason_text
+DZ2,2026-10-14T09:30:00+02:00,2026-10-14T12:00:00+02:00,150,Wartung,Dichtsatz Spannzylinder
+BAZ1,2026-10-19T08:35:00+02:00,2026-10-19T10:40:00+02:00,125,Wartung,Jahreswartung Kühlaggregat
+BAZ3,2026-10-29T10:10:00+01:00,2026-10-29T12:20:00+01:00,130,Wartung,Jahreswartung Kühlaggregat
+BAZ1,2026-11-05T14:25:00+01:00,2026-11-05T15:55:00+01:00,90,Störung,Werkstückspannung nicht bestätigt
+BAZ1,2026-11-10T14:30:00+01:00,2026-11-10T16:05:00+01:00,95,Störung,Werkstückspannung nicht bestätigt
+BAZ1,2026-11-13T09:45:00+01:00,2026-11-13T11:30:00+01:00,105,Störung,Werkstückspannung nicht bestätigt
+BAZ1,2026-11-19T08:15:00+01:00,2026-11-19T09:40:00+01:00,85,Störung,Werkstückspannung nicht bestätigt

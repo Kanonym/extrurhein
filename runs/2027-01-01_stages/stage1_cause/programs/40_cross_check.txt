@@ -1,0 +1,10 @@
+A) log alone: parts 87 with a rework program 13
+   limit 29.95: below 71 parts, 0 reworked | at or above 16 parts, 13 reworked
+   limit 30.00: below 71 parts, 0 reworked | at or above 16 parts, 13 reworked
+   only from 9 Nov: below 30.0 7 parts, 0 reworked | above 15, 13
+   coolest reworked part 30.03, hottest not reworked: [['DH3516', 31.11], ['WK4619', 30.62], ['DH3512', 30.06], ['DH3365', 29.86]]
+B) MES alone: returns 16 parts 13 first 2026-11-10 06:10:00 | by part name {'Werkzeugkopf': 10, 'Dornhalter': 3}
+C) flow: before 20.83 | morning of 29 Oct 20.99 | first hour after 18.21 | today 11.18
+   head: hottest before 28.6, since 33.3 | inlet 20.00 / 20.00
+   7041: 96 first ['20261102', '113833']
+   rework minutes 1966 = 32.8 h

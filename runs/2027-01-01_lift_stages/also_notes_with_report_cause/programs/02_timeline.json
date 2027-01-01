@@ -1,0 +1,458 @@
+{
+ "now": "2026-11-24T13:40:00",
+ "robust_to_one_hour": true,
+ "swap_start": "2026-11-23T15:42:00",
+ "swap_end": "2026-11-23T17:20:00",
+ "first": "2026-11-23T19:42:00",
+ "backlog": "2026-11-23T21:49:00",
+ "update": "2026-11-23T22:15:00",
+ "update_restart": "2026-11-23T22:31:00",
+ "last": "2026-11-24T09:31:00",
+ "utc_offset_h": 1,
+ "first_stands": "2026-11-24T06:38:00",
+ "upd_to_first_stands": "8 h 23 min",
+ "figures": {
+  "swap_len": {
+   "label": "Length of the PC swap",
+   "value": "1 h 38 min",
+   "from": "Service report",
+   "query": "Zeit 15:42 bis 17:20"
+  },
+  "first_after_swap": {
+   "label": "End of swap to first report",
+   "value": "2 h 22 min",
+   "from": "Service report, chat line 12",
+   "query": "17:20 to first message after it that matches: träge|[Ll]ift steht|schon wieder"
+  },
+  "upd_after_first": {
+   "label": "First report to FLS update",
+   "value": "2 h 33 min",
+   "from": "Chat line 12, FLS changes row 4",
+   "query": "19:42 to 22:15"
+  },
+  "backlog_before_upd": {
+   "label": "Backlog message to FLS update",
+   "value": "26 min",
+   "from": "Chat line 15, FLS changes row 4",
+   "query": "21:49 to 22:15"
+  },
+  "stops_after": {
+   "label": "Messages about a slow or standing lift after the swap",
+   "value": "4 (late shift 1, early shift 3)",
+   "from": "Chat lines 12, 16, 19, 22",
+   "query": "träge|[Ll]ift steht|schon wieder"
+  },
+  "stops_before": {
+   "label": "The same search before the swap",
+   "value": "0",
+   "from": "Chat, 16.11. to 23.11. 15:42",
+   "query": "träge|[Ll]ift steht|schon wieder"
+  },
+  "sym_before": {
+   "label": "Maintenance entries with this symptom before the swap",
+   "value": "0",
+   "from": "Maintenance list, 14.07. to 23.11.",
+   "query": "[Ss]teht|keine Störung|Ursache nicht gefunden"
+  },
+  "power_to_next": {
+   "label": "Lift switched off and on, to next report",
+   "value": "33 min",
+   "from": "Chat lines 18, 19",
+   "query": "07:19 to 07:52"
+  },
+  "clean_to_next": {
+   "label": "Light barrier cleaned, to next report",
+   "value": "50 min",
+   "from": "Chat lines 20, 22",
+   "query": "08:41 to 09:31"
+  },
+  "gap_now": {
+   "label": "Last entry in the files to now",
+   "value": "4 h 09 min",
+   "from": "Chat line 22",
+   "query": "24.11. 09:31 to 13:40"
+  },
+  "wart_rows": {
+   "label": "Maintenance entries on this lift",
+   "value": "7 of 7",
+   "from": "Maintenance list",
+   "query": "Anlage == Lift Pufferlager"
+  },
+  "sib_rows": {
+   "label": "Entries on any other lift of this model",
+   "value": "0, none in this file",
+   "from": "Maintenance list",
+   "query": "Anlage != Lift Pufferlager"
+  },
+  "rem_rows": {
+   "label": "Entries that also carry a remark",
+   "value": "5 of 7",
+   "from": "Maintenance list",
+   "query": "Bemerkung not empty"
+  },
+  "sym_rows": {
+   "label": "Entries that describe this symptom",
+   "value": "2 of 7 (both 24.11.)",
+   "from": "Maintenance list, rows 7, 8",
+   "query": "[Ss]teht|keine Störung|Ursache nicht gefunden"
+  },
+  "templates": {
+   "label": "Template check: different texts among the entries",
+   "value": "7 of 7, so no stock phrases",
+   "from": "Maintenance list",
+   "query": "grouped by exact text"
+  },
+  "clock_readings": {
+   "label": "Readings of the lift's clock in the files",
+   "value": "0 (5 lines name a clock or the time server, none says what the lift shows)",
+   "from": "All 5 files",
+   "query": "Uhrzeit|Hallenuhr|Zeitserver|Zeitquelle|geht (vor|nach)|NTP"
+  },
+  "n_wart": {
+   "label": "",
+   "value": "7",
+   "from": "",
+   "query": ""
+  },
+  "n_after": {
+   "label": "",
+   "value": "4",
+   "from": "",
+   "query": ""
+  },
+  "n_late": {
+   "label": "",
+   "value": "1",
+   "from": "",
+   "query": ""
+  },
+  "n_early": {
+   "label": "",
+   "value": "3",
+   "from": "",
+   "query": ""
+  },
+  "files_clock": {
+   "label": "Chat against service report (same swap)",
+   "value": "+5 min at the start, +2 min at the end",
+   "from": "Chat lines 10, 11; service report",
+   "query": "15:42 / 15:47 and 17:20 / 17:22"
+  },
+  "timeserver": {
+   "label": "Computers that take the time straight from the time server",
+   "value": "4 of 5; the lift took it from srv-fls",
+   "from": "Computer list, 02.11.2026",
+   "query": "Zeit von == Zeitserver"
+  }
+ },
+ "chat": [
+  {
+   "line": 3,
+   "t": "2026-11-16T13:46:00",
+   "who": "Schichtltg. Früh",
+   "text": "Laser läuft, Tafeln für morgen liegen bereit"
+  },
+  {
+   "line": 4,
+   "t": "2026-11-17T21:51:00",
+   "who": "Schichtltg. Spät",
+   "text": "kantbank 2 hat neues werkzeug drin, passt"
+  },
+  {
+   "line": 5,
+   "t": "2026-11-18T10:14:00",
+   "who": "Schichtltg. Früh",
+   "text": "Lift rot!! Kassette hängt schief. Instandhaltung kommt"
+  },
+  {
+   "line": 6,
+   "t": "2026-11-18T10:35:00",
+   "who": "Schichtltg. Früh",
+   "text": "geht wieder"
+  },
+  {
+   "line": 7,
+   "t": "2026-11-19T13:44:00",
+   "who": "Schichtltg. Früh",
+   "text": "Lichtschranke am Laser war dreckig, ist geputzt"
+  },
+  {
+   "line": 8,
+   "t": "2026-11-20T13:50:00",
+   "who": "Schichtltg. Früh",
+   "text": "ab Montag neuer Kollege am Laser, wird noch eingewiesen"
+  },
+  {
+   "line": 9,
+   "t": "2026-11-23T13:48:00",
+   "who": "Schichtltg. Früh",
+   "text": "heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner"
+  },
+  {
+   "line": 10,
+   "t": "2026-11-23T15:47:00",
+   "who": "Schichtltg. Spät",
+   "text": "Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen"
+  },
+  {
+   "line": 11,
+   "t": "2026-11-23T17:22:00",
+   "who": "Schichtltg. Spät",
+   "text": "lift läuft wieder, Techniker ist weg"
+  },
+  {
+   "line": 12,
+   "t": "2026-11-23T19:42:00",
+   "who": "Schichtltg. Spät",
+   "text": "Lift ist heut irgendwie träge, kantbank wartet dauernd"
+  },
+  {
+   "line": 13,
+   "t": "2026-11-23T19:44:00",
+   "who": "Instandhaltung",
+   "text": "rote Lampe?"
+  },
+  {
+   "line": 14,
+   "t": "2026-11-23T19:44:00",
+   "who": "Schichtltg. Spät",
+   "text": "ne, grün"
+  },
+  {
+   "line": 15,
+   "t": "2026-11-23T21:49:00",
+   "who": "Schichtltg. Spät",
+   "text": "Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte"
+  },
+  {
+   "line": 16,
+   "t": "2026-11-24T06:38:00",
+   "who": "Schichtltg. Früh",
+   "text": "Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??"
+  },
+  {
+   "line": 17,
+   "t": "2026-11-24T07:10:00",
+   "who": "Schichtltg. Früh",
+   "text": "hersteller angerufen, keiner da. rufen zurück"
+  },
+  {
+   "line": 18,
+   "t": "2026-11-24T07:19:00",
+   "who": "Instandhaltung",
+   "text": "Lift mal aus und ein gemacht"
+  },
+  {
+   "line": 19,
+   "t": "2026-11-24T07:52:00",
+   "who": "Schichtltg. Früh",
+   "text": "hat nix gebracht, schon wieder"
+  },
+  {
+   "line": 20,
+   "t": "2026-11-24T08:41:00",
+   "who": "Schichtltg. Früh",
+   "text": "Instandhaltung findet nix. Lichtschranke noch mal geputzt"
+  },
+  {
+   "line": 21,
+   "t": "2026-11-24T08:43:00",
+   "who": "Schichtltg. Früh",
+   "text": "liegt das vielleicht am update von gestern abend?"
+  },
+  {
+   "line": 22,
+   "t": "2026-11-24T09:31:00",
+   "who": "Schichtltg. Früh",
+   "text": "Lift steht wieder, alle warten. IT angerufen, Jens kommt"
+  }
+ ],
+ "changes": [
+  {
+   "when": "12.11. 13:10",
+   "before_first": true,
+   "what": "FLS: new label format, goods receipt",
+   "src": "FLS changes, row 3"
+  },
+  {
+   "when": "17.11. 21:51",
+   "before_first": true,
+   "what": "New tool in bending press 2",
+   "src": "chat, line 4"
+  },
+  {
+   "when": "18.11. 10:14",
+   "before_first": true,
+   "what": "E-117, tray crooked on the fork, red lamp; stop at shelf place 2-11 straightened",
+   "src": "maintenance list, row 4; chat, lines 5 and 6"
+  },
+  {
+   "when": "19.11. 13:44",
+   "before_first": true,
+   "what": "Light barrier at the laser weak, reflector cleaned",
+   "src": "maintenance list, row 5; chat, line 7"
+  },
+  {
+   "when": "23.11.",
+   "before_first": true,
+   "what": "New colleague at the laser, still being trained (\"from Monday\", no time given)",
+   "src": "chat, line 8"
+  },
+  {
+   "when": "23.11. 15:42",
+   "before_first": true,
+   "what": "Control PC of the lift replaced, clock set by hand",
+   "src": "service report; maintenance list, row 6"
+  },
+  {
+   "when": "23.11. 22:15",
+   "before_first": false,
+   "what": "FLS 4.18.2, transport module",
+   "src": "FLS changes, row 4"
+  }
+ ],
+ "service": {
+  "saved": "Einstellungen und Protokolle gesichert.",
+  "restored": "PC getauscht, LiftControl 3.2 aufgespielt, Fächer, Fahrwege und Protokolle zurückgeladen.",
+  "clock": "Datum und Uhrzeit nach Hallenuhr eingestellt.",
+  "test": "Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund."
+ },
+ "pcs": [
+  {
+   "Platz": "Server",
+   "Rechner": "srv-fls",
+   "Programm": "FLS (Aufträge, Rückmeldungen)",
+   "Aufgestellt": "2023",
+   "Zeit von": "Zeitserver",
+   "Zugang": "IT/OT",
+   "_row": 2
+  },
+  {
+   "Platz": "LASER1",
+   "Rechner": "PC-LASER-1",
+   "Programm": "Laser laden",
+   "Aufgestellt": "2022",
+   "Zeit von": "Zeitserver",
+   "Zugang": "IT/OT",
+   "_row": 3
+  },
+  {
+   "Platz": "KANT2",
+   "Rechner": "PC-KANT-2",
+   "Programm": "Biegeplan",
+   "Aufgestellt": "2022",
+   "Zeit von": "Zeitserver",
+   "Zugang": "IT/OT",
+   "_row": 4
+  },
+  {
+   "Platz": "SCHWEISS1",
+   "Rechner": "PC-SCHWEISS-1",
+   "Programm": "Schweißplan",
+   "Aufgestellt": "2024",
+   "Zeit von": "Zeitserver",
+   "Zugang": "IT/OT",
+   "_row": 5
+  },
+  {
+   "Platz": "LIFT",
+   "Rechner": "PC des Herstellers",
+   "Programm": "LiftControl",
+   "Aufgestellt": "2021",
+   "Zeit von": "srv-fls",
+   "Zugang": "nur Hersteller",
+   "_row": 6
+  }
+ ],
+ "wart": [
+  {
+   "Datum": "14.07.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Kette nachgespannt, Führungen geschmiert",
+   "Wer": "Ha",
+   "Std.": "1,5",
+   "Bemerkung": "",
+   "_row": 2
+  },
+  {
+   "Datum": "02.10.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Schaltschrank: Filtermatte neu",
+   "Wer": "Ha",
+   "Std.": "0,5",
+   "Bemerkung": "",
+   "_row": 3
+  },
+  {
+   "Datum": "18.11.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet",
+   "Wer": "Kö",
+   "Std.": "0,5",
+   "Bemerkung": "Anschlag am Fach 2-11 gerichtet",
+   "_row": 4
+  },
+  {
+   "Datum": "19.11.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Lichtschranke am Laser schwach, Reflektor geputzt",
+   "Wer": "Ha",
+   "Std.": "0,5",
+   "Bemerkung": "Signal wieder gut",
+   "_row": 5
+  },
+  {
+   "Datum": "23.11.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Steuerungs-PC getauscht",
+   "Wer": "Fa. Ohlwein",
+   "Std.": "1,5",
+   "Bemerkung": "Probelauf gut, Bericht liegt bei",
+   "_row": 6
+  },
+  {
+   "Datum": "24.11.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet",
+   "Wer": "Kö",
+   "Std.": "0,1",
+   "Bemerkung": "keine Änderung",
+   "_row": 7
+  },
+  {
+   "Datum": "24.11.26",
+   "Anlage": "Lift Pufferlager",
+   "Was gemacht": "Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung",
+   "Wer": "Kö",
+   "Std.": "0,5",
+   "Bemerkung": "Ursache nicht gefunden",
+   "_row": 8
+  }
+ ],
+ "fls": [
+  {
+   "Datum": "06.10.26",
+   "Uhrzeit": "21:50",
+   "Was": "FLS 4.18.0, Rückmeldungen Lackierung",
+   "Neustart": "ja",
+   "Bemerkung": "",
+   "_row": 2
+  },
+  {
+   "Datum": "12.11.26",
+   "Uhrzeit": "13:10",
+   "Was": "Etiketten Wareneingang, neues Format",
+   "Neustart": "nein",
+   "Bemerkung": "",
+   "_row": 3
+  },
+  {
+   "Datum": "23.11.26",
+   "Uhrzeit": "22:15",
+   "Was": "FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig",
+   "Neustart": "ja, 22:31",
+   "Bemerkung": "vorher getestet",
+   "_row": 4
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+A. CNC 3 minutes per week up to Friday 14:00, straight count of log lines
+kind  first  ready  rework  service
+wk                                 
+41     3820    500       0        0
+42     2955   1365       0        0
+43     2869   1451       0        0
+44     3073   1117       0      130
+45     3436    742       0        0
+46     3304    318     698        0
+47     2910    348    1062        0
+
+B. rework from the bookings alone: a second or third log-on of the same work order at terminal T09
+n    1  2  3
+wk          
+41  14  0  0
+42  11  0  0
+43  13  0  0
+44  13  0  0
+45  16  0  0
+46  12  6  2
+47  11  7  1
+work orders that came back: 13 | repeat log-ons: 16 | same question for T07 (CNC 1): 0 | T08 (CNC 2): 0
+
+C. output from the bookings alone: work orders whose first measuring-room log-on falls in the week (up to Friday 14:00)
+mach  CNC 1  CNC 2  CNC 3
+wk                       
+41        2      4     13
+42        6      4     11
+43        2      5     10
+44        9      4     11
+45        4      4     14
+46        4      4     12
+47        6      5     11 
+(pull frames, Abzugsrahmen, are not measured, so CNC 1 is lower here than in script 06)
+
+D. first runs that ended in the early (before 14:00) or late shift, and came back, before and since 9 November
+                 count  sum
+since9Nov late             
+False     early     37    0
+          late      30    0
+True      early      9    2
+          late      14   11
+first runs: 90 | came back: 13 | highest head temperature below 30: 68 came back 0 | 30 or more: 22 came back 13 (one of them still in the measuring room)
+
+E. cooling flow: daily mean (running or ready, no service)
+t     2026-10-05  2026-10-06  2026-10-07  2026-10-08  2026-10-09  2026-10-12  2026-10-13  2026-10-14  2026-10-15  2026-10-16  2026-10-19  2026-10-20  2026-10-21  2026-10-22  2026-10-23  2026-10-26  2026-10-27  2026-10-28  2026-10-29  2026-10-30  2026-11-02  2026-11-03  2026-11-04  2026-11-05  2026-11-06  2026-11-09  2026-11-10  2026-11-11  2026-11-12  2026-11-13  2026-11-16  2026-11-17  2026-11-18  2026-11-19  2026-11-20
+flow        21.1        21.5        21.2        20.8        21.5        20.8        20.7        20.9        21.4        20.9        20.1        20.5        20.4        20.4        20.7        20.7        20.8        20.6        18.8        17.3        16.1        15.0        14.5        13.9        13.1        12.6        12.6        12.2        11.8        11.7        11.5        11.3        10.7        11.3        11.2
+head        28.0        27.9        27.9        28.3        28.4        27.0        28.2        27.7        27.1        28.5        21.8        28.1        27.8        28.2        27.8        28.3        28.0        28.6        28.6        29.4        28.7        30.4        29.7        29.8        31.1        30.7        31.2        30.6        31.9        31.4        32.4        32.4        33.3        32.6        32.7
+range of daily means before 29 Oct: 20.1 to 21.5 | 30 Oct 17.3 | 20 Nov 11.2 | share of the old level: 54 %
+
+F. does the clock of the welding cell (maker's PC, as CNC 3) disturb the CNC 1 queue? minutes from ROBSW log-off to CNC 1 log-on
+   before 25 Oct n 9 min 22 median 30
+   after n 12 min 15 median 32
+   ROBSW bookings, time of day after 25 Oct: 07:09:00 to 21:47:00
+
+G. work packages of the loaded orders at the three machines: finished, running, open
+state   finished before 5 October  no booking yet  started or finished  no booking yet  started or finished  no booking yet  started or finished
+order                                                                                                                                           
+26-107                          1               1                    3               0                    2               0                    3
+26-108                          0               0                    5               0                    2               0                    3
+26-109                          0               0                    5               0                    2               0                    3
+26-110                          0               0                    5               0                    2               0                    3
+26-111                          0               0                    5               0                    2               0                    3
+26-112                          0               0                    5               0                    2               0                    3
+26-113                          0               0                    5               0                    2               3                    0
+26-114                          0               2                    3               2                    0               3                    0
+26-115                          0               5                    0               2                    0               3                    0
+26-116                          0               5                    0               2                    0               3                    0
+
+H. machine messages of CNC 1 inside the gap without a job, Fri 13.11. 20:37 to Tue 17.11. 18:06
+   20261116 125201  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+   20261117 093547  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+
+I. ready blocks on CNC 3 (no reason is recorded for any of them), per week up to Friday 14:00
+    count   sum  max  median
+wk                          
+41     13   500  243    20.0
+42     13  1365  315    57.0
+43     12  1451  953    17.5
+44     14  1117  381    19.5
+45     14   742  164    22.5
+46     18   318   27    17.0
+47     20   348   41    16.0
+   days with a log entry or a booking on a Saturday or Sunday: 0 0

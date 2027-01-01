@@ -1,0 +1,69 @@
+=== 1. Files
+FLS_Transportauftraege_KW48.csv: 4395 bytes, utf-8, BOM=False, CRLF=True, non-ASCII bytes=0, ends with newline=True
+FLS_Rueckmeldungen_KW48.csv: 240 bytes, utf-8, BOM=False, CRLF=True, non-ASCII bytes=0, ends with newline=True
+LASER1_KW48.csv: 1949 bytes, utf-8, BOM=False, CRLF=True, non-ASCII bytes=0, ends with newline=True
+Lift_LiftControl_20261124.log: 2153 bytes, utf-8, BOM=False, CRLF=True, non-ASCII bytes=0, ends with newline=True
+first line of the lift file: # Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447
+
+=== 2. Columns, rows, first and last time
+FLS_Transportauftraege: columns=['Auftrag', 'Kassette', 'Von', 'Nach', 'Start ab', 'Gesendet', 'Angenommen', 'Fertig gemeldet', 'Meldung'] rows=39 from 2026-11-23 06:01:36 to 2026-11-23 08:35:57
+LASER1: columns=['Zeit', 'Platz', 'Kassette', 'Meldung'] rows=39 from 2026-11-23 06:13:19 to 2026-11-23 09:12:13
+Lift: columns=['Zeit', 'Ereignis', 'Auftrag', 'Ladungstraeger', 'Angaben'] rows=38 from 2026-11-24 05:59:36 to 2026-11-24 06:11:43
+FLS_Rueckmeldungen: columns=['Station', 'FA-Nr', 'Beginn', 'Ende', 'Gut', 'Ausschuss', 'Personal'] rows=3
+
+=== 3. Which list has a column for a person
+FLS_Transportauftraege: columns about a person=[], cells that look like a personnel number=0
+FLS_Rueckmeldungen: columns about a person=['Personal'], cells that look like a personnel number=3
+LASER1: columns about a person=[], cells that look like a personnel number=0
+Lift: columns about a person=[], cells that look like a personnel number=0
+
+=== 4. Names for a cassette and for a place
+FLS cassette all match K + 3 digits: True | example K103
+LASER1 cassette all match 3 digits: True | example 119
+Lift cassette all match LHM=0 + 3 digits: True | example LHM=0111 | rows without: 1
+FLS places: ['KANT2', 'LASER1', 'PUFFER', 'SCHWEISS1']
+LASER1 places: ['LASER1']
+Lift places: ['ST01', 'ST02', 'ST03']
+Lift shelf places: ['1-05', '1-11', '2-07', '4-06', '4-08', '4-11']
+FLS order numbers: TA-49114 to TA-49186
+Lift order numbers: ['ID=49470', 'ID=49471', 'ID=49474', 'ID=49476', 'ID=49479', 'ID=49482']
+order numbers found in both lists: none
+days covered by both the FLS list and the lift list: none
+days covered by both the FLS list and the LASER1 list: {'23.11.2026'}
+
+=== 5. Does K102 in the FLS list mean 102 in the LASER1 list? (same day, 23.11.)
+TA-49122 K102 LASER1 -> PUFFER FLS done 06:38:53 | LASER1 [('102', '06:38:24', 'Platz frei')] seconds apart [-29.0]
+TA-49124 K106 PUFFER -> LASER1 FLS done 06:41:21 | LASER1 [('106', '06:41:27', 'Kassette eingezogen')] seconds apart [6.0]
+TA-49132 K106 LASER1 -> PUFFER FLS done 07:02:33 | LASER1 [('106', '07:01:58', 'Platz frei')] seconds apart [-35.0]
+TA-49135 K124 PUFFER -> LASER1 FLS done 07:04:56 | LASER1 [('124', '07:05:02', 'Kassette eingezogen')] seconds apart [6.0]
+TA-49143 K124 LASER1 -> PUFFER FLS done 07:26:51 | LASER1 [('124', '07:26:25', 'Platz frei')] seconds apart [-26.0]
+TA-49144 K110 PUFFER -> LASER1 FLS done 07:29:33 | LASER1 [('110', '07:29:57', 'Kassette eingezogen')] seconds apart [24.0]
+TA-49154 K110 LASER1 -> PUFFER FLS done 07:54:30 | LASER1 [('110', '07:53:55', 'Platz frei')] seconds apart [-35.0]
+TA-49155 K114 PUFFER -> LASER1 FLS done 07:57:02 | LASER1 [('114', '07:57:20', 'Kassette eingezogen')] seconds apart [18.0]
+TA-49164 K114 LASER1 -> PUFFER FLS done 08:21:19 | LASER1 [('114', '08:20:58', 'Platz frei')] seconds apart [-21.0]
+TA-49167 K120 PUFFER -> LASER1 FLS done 08:24:09 | LASER1 [('120', '08:24:31', 'Kassette eingezogen')] seconds apart [22.0]
+TA-49175 K120 LASER1 -> PUFFER FLS done 08:44:22 | LASER1 [('120', '08:43:54', 'Platz frei')] seconds apart [-28.0]
+TA-49177 K123 PUFFER -> LASER1 FLS done 08:47:08 | LASER1 [('123', '08:47:26', 'Kassette eingezogen')] seconds apart [18.0]
+orders at LASER1 with exactly one matching entry: 12, without: 0
+seconds from 'done' to 'pulled in': [6.0, 6.0, 24.0, 18.0, 22.0, 18.0]
+seconds from 'done' to 'place free': [-29.0, -35.0, -26.0, -35.0, -21.0, -28.0]
+
+=== 6. Hint about the lift's clock: how long before its start time does an order arrive?
+FLS list, 23.11., clock of srv-fls: Start ab minus Gesendet
+   ('KANT2', 'PUFFER') n = 7 min 45.0 max 70.0 mean 60.0
+   ('LASER1', 'PUFFER') n = 6 min 870.0 max 870.0 mean 870.0
+   ('PUFFER', 'KANT2') n = 7 min 194.0 max 219.0 mean 209.0
+   ('PUFFER', 'LASER1') n = 6 min 1019.0 max 1019.0 mean 1019.0
+   ('PUFFER', 'SCHWEISS1') n = 6 min 214.0 max 223.0 mean 218.5
+   ('SCHWEISS1', 'PUFFER') n = 7 min 63.0 max 74.0 mean 68.6
+Lift list, 24.11., clock of the lift: START minus time of AUFTRAG_EIN
+   ID=49474 ST02 -> 1-05 300.0
+   ID=49476 4-06 -> ST02 449.0
+   ID=49479 ST03 -> 2-07 311.0
+   ID=49482 1-11 -> ST03 458.0
+Does the lift start exactly at START by its own clock?
+   ID=49474 START 06:06:30 FAHRT_START 06:06:30 seconds later 0.0
+   ID=49479 START 06:07:30 FAHRT_START 06:08:28 seconds later 58.0
+   ID=49476 START 06:09:00 FAHRT_START 06:09:33 seconds later 33.0
+   ID=49482 START 06:10:00 FAHRT_START 06:10:40 seconds later 40.0
+FLS list, 23.11.: Gesendet to Angenommen, seconds: [0.0, 1.0, 2.0, 3.0]

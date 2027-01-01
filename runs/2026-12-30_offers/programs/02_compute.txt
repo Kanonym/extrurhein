@@ -1,0 +1,83 @@
+Today (given): Wed 02 Dec 2026, 12:30. Transport days (assumed, in no file): 2
+
+FIGURES
+  shift_cost_eur                       1320                                         | Quality/20261125_Berger_Filter_BAZ3.eml | 8 x 165
+  need_date                            Fri 11 Dec 2026                              | Request/20261126_Anfrage_Filterelement.eml | read; weekday computed
+  asked_suppliers_in_one_to_line       3                                            | Request/20261126_Anfrage_Filterelement.eml | addresses in the To header
+  sheet_revision                       C                                            | Request/Kaufteilblatt_KT-0417_RevC.pdf | title block
+  sheet_date                           Thu 11 Jun 2026                              | Request/Kaufteilblatt_KT-0417_RevC.pdf | title block
+  sheet_issued_by                      Instandhaltung                               | Request/Kaufteilblatt_KT-0417_RevC.pdf | title block
+  sheet_change                         Länge 254 statt 250 mm (neues Filtergehäuse seit Umbau 06/2026), Kollapsdruck 10 statt 6 bar | Request/Kaufteilblatt_KT-0417_RevC.pdf | title block
+  sheet_requirements                   8                                            | Request/Kaufteilblatt_KT-0417_RevC.pdf | rows of the table: Filterfeinheit = 25 µm absolut, ISO 16889 (Beta 25 mindestens 200); Länge = 254 mm ± 0,5; Durchmesser außen / innen = 62 mm / 26 mm; Kollapsdruck = mindestens 10 bar; Durchfluss = 24 l/min bei höchstens 0,3 bar Druckverlust; Medium = Wasser-Glykol 70/30, 20 bis 40 °C; Dichtungen = EPDM; Nachweis = Werkszeugnis 2.2 mit jeder Lieferung
+  loh_unit_4                           46.8                                         | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | as written
+  loh_total_4                          187.2                                        | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | as written; 4 x 46.80 checked
+  loh_unit_10                          43.9                                         | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | as written
+  loh_total_10                         439.0                                        | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | as written; 10 x 43.90 checked
+  loh_freight_free_4                   True                                         | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | 187.20 >= 150
+  loh_week_from                        Mon 18 Jan 2027                              | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | ISO week 3 of 2027, Monday
+  loh_week_to                          Fri 22 Jan 2027                              | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | ISO week 3 of 2027, Friday
+  loh_days_late_at_least               38                                           | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf + Request/20261126_Anfrage_Filterelement.eml | 2027-01-18 minus 2026-12-11
+  loh_collapse_bar                     6                                            | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | as written
+  loh_valid_until                      Thu 31 Dec 2026                              | Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | as written
+  has_lot_4                            238                                          | Offers/20261201_Hasselbrink.eml | lot price as written: '4 Stück zusammen 238,-'; no currency written
+  has_lot_10                           520                                          | Offers/20261201_Hasselbrink.eml | lot price as written: 'Bei 10 Stück 520,-'
+  has_unit_4_derived                   59.5                                         | Offers/20261201_Hasselbrink.eml | 238 / 4, derived from a lot price, not quoted
+  has_unit_10_derived                  52.0                                         | Offers/20261201_Hasselbrink.eml | 520 / 10, derived from a lot price, not quoted
+  has_minus_loh_4                      50.8                                         | Offers/20261201_Hasselbrink.eml + Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf | 238 - 187.20
+  has_mail_date                        Tue 01 Dec 2026 09:47                        | Offers/20261201_Hasselbrink.eml | Date header
+  has_valid_until                      Fri 11 Dec 2026                              | Offers/20261201_Hasselbrink.eml | 'diese und nächste Woche' from ISO week 49: Friday of week 50
+  nor_unit_10                          41.5                                         | Offers/20261202_Norderau_Angebot.xlsx | B6 as written
+  nor_total_10_all_in                  445.9                                        | Offers/20261202_Norderau_Angebot.xlsx | 10 x 41.50 + 12.90 + 18.00
+  nor_minimum                          10                                           | Offers/20261202_Norderau_Angebot.xlsx | B5 as written
+  nor_if_ordered_today                 Thu 10 Dec 2026                              | Offers/20261202_Norderau_Angebot.xlsx | 2026-12-02 + 6 working days
+  nor_last_order_day                   Thu 03 Dec 2026                              | Offers/20261202_Norderau_Angebot.xlsx | 2026-12-11 - 6 working days
+  nor_valid_until                      Fri 18 Dec 2026                              | Offers/20261202_Norderau_Angebot.xlsx | B11 as written
+  list_saved                           Mon 02 Nov 2026                              | Purchasing/Freigegebene_Lieferanten_2026.xlsx | file property 'modified'
+  list_names                           ['Lohsiepen Filterbau GmbH', 'Norderau Filtertechnik GmbH', 'Hydraulik Tannweiler GmbH'] | Purchasing/Freigegebene_Lieferanten_2026.xlsx | column A
+  released_for_filter_elements_today   ['Lohsiepen Filterbau GmbH']                 | Purchasing/Freigegebene_Lieferanten_2026.xlsx | Warengruppe contains 'Filterelemente' and Gültig bis >= 2026-12-02
+  sap_revision                         B                                            | SAP/Materialstamm_FLT.csv | FLT-4711-25, column Revision
+  sap_text                             Filterelement 25 µm L=250                    | SAP/Materialstamm_FLT.csv | FLT-4711-25, column Kurztext
+  sap_changed                          Tue 14 Oct 2025                              | SAP/Materialstamm_FLT.csv | FLT-4711-25, column Geaendert am
+  revision_match                       False                                        | SAP/Materialstamm_FLT.csv + Request/Kaufteilblatt_KT-0417_RevC.pdf | SAP B, sheet C
+  stock_25                             0.0                                          | SAP/Materialstamm_FLT.csv | SAP writes 0,000
+  stock_10                             1.0                                          | SAP/Materialstamm_FLT.csv | SAP writes 1,000
+  orders_25                            [('09.10.2024', 1.0), ('14.10.2025', 1.0)]   | SAP/Bestellungen_FLT.csv | Material == FLT-4711-25
+  orders_10                            [('26.10.2026', 2.0)]                        | SAP/Bestellungen_FLT.csv | Material == FLT-4711-10
+  sap_newest_date                      Wed 28 Oct 2026                              | SAP/Bestellungen_FLT.csv | newest date in the undated export
+
+WORDS SEARCHED IN THE OFFERS (hits; [] = not stated)
+  Lohsiepen    Beta value                   []
+  Lohsiepen    diameters                    []
+  Lohsiepen    collapse pressure            ['Kollaps', 'bar']
+  Lohsiepen    pressure loss at 24 l/min    []
+  Lohsiepen    medium                       []
+  Lohsiepen    test report 2.2              ['zeugnis', '2.2']
+  Lohsiepen    deviations named             []
+  Lohsiepen    minimum quantity             []
+  Hasselbrink  Beta value                   ['Beta']
+  Hasselbrink  diameters                    []
+  Hasselbrink  collapse pressure            []
+  Hasselbrink  pressure loss at 24 l/min    []
+  Hasselbrink  medium                       []
+  Hasselbrink  test report 2.2              []
+  Hasselbrink  deviations named             []
+  Hasselbrink  minimum quantity             []
+  Norderau     Beta value                   []
+  Norderau     diameters                    ['62']
+  Norderau     collapse pressure            ['Kollaps', 'bar']
+  Norderau     pressure loss at 24 l/min    []
+  Norderau     medium                       []
+  Norderau     test report 2.2              ['zeugnis', '2.2']
+  Norderau     deviations named             []
+  Norderau     minimum quantity             ['Mindest']
+
+DATES FOR HASSELBRINK (one day release, leaves the day after the order, 2 days transport assumed)
+  papers with Quality    plan Thu 03 Dec 2026   latest Mon 07 Dec 2026
+  release and order      plan Fri 04 Dec 2026   latest Tue 08 Dec 2026
+  goods leave            plan Mon 07 Dec 2026   latest Wed 09 Dec 2026
+  filter here            plan Wed 09 Dec 2026   latest Fri 11 Dec 2026
+
+BID RECORDS
+  plant-setup/open-work/sourcing/SRC-2026-11-26-FLT-4711-25/lohsiepen.bid.txt  approval_status=approved_single_source  fields_missing=7
+  plant-setup/open-work/sourcing/SRC-2026-11-26-FLT-4711-25/hasselbrink.bid.txt  approval_status=not_confirmed_approved  fields_missing=10
+  plant-setup/open-work/sourcing/SRC-2026-11-26-FLT-4711-25/norderau.bid.txt  approval_status=not_confirmed_approved  fields_missing=4

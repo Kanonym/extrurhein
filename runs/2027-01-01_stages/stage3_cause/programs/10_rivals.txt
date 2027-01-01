@@ -1,0 +1,36 @@
+lag [min]  R2(all 104)  residual SD [um]  slope [um/K]
+     0     0.792        5.83             6.66
+    15     0.803        5.68             6.76
+    30     0.814        5.52             6.91
+    45     0.820        5.43             7.04
+    60     0.823        5.38             7.16
+    75     0.824        5.36             7.26
+    90     0.824        5.36             7.37
+   120     0.821        5.42             7.58
+   150     0.815        5.50             7.81
+   180     0.808        5.61             8.04
+   240     0.794        5.81             8.56
+best delay 75 min
+
+scatter of Y before the service (nothing wrong): SD 4.9 um; residual SD after the service with this one variable: 5.0 um
+after service: Y[um] = 1.4 + 7.35*excess, R2 0.821, 95% CI of slope [6.4, 8.3]
+all runs:      Y[um] = 1.2 + 7.26*excess, R2 0.824
+
+rival alone against the hole position, and what is left of it once the excess temperature is in the model (n=57, after service)
+rival                     R2 alone   p alone |  effect with excess       p  R2 both
+batch S-2588 vs S-2611       0.032   1.9e-01 |         +0.89 um       0.56    0.823
+late shift                   0.314   5.8e-06 |         +2.20 um       0.17    0.828
+new colleague alone          0.211   3.3e-04 |         -0.51 um       0.76    0.822
+after PC restart 5 Nov       0.157   2.3e-03 |         -1.31 um       0.45    0.823
+T14 tool age [h]             0.048   1.0e-01 |         +0.03 um       0.35    0.824
+roughing load [%]            0.004   6.4e-01 |         +0.11 um       0.62    0.822
+die head vs mandrel h.       0.094   2.0e-02 |         -0.62 um       0.67    0.822
+rework vs new part           0.000   9.6e-01 |         -2.70 um       0.08    0.832
+running hours in day         0.482   2.1e-09 |         +0.38 um       0.06    0.833
+days since service           0.199   5.0e-04 |         -0.17 um       0.19    0.827
+coolant flow alone           0.208   3.6e-04 |         +0.51 um       0.23    0.826
+measuring room temp          0.001   8.1e-01 |         -5.64 um       0.14    0.828
+inspector                    0.000   9.9e-01 |         -0.11 um       0.94    0.822
+
+excess temperature after all rivals together:
+  rivals only R2 0.608; plus excess R2 0.846; slope of excess 6.61 um/K, p 2.5e-11; F-test of the rivals given excess p = 0.38

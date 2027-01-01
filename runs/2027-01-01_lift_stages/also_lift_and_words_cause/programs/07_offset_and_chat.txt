@@ -1,0 +1,40 @@
+ruler: pick-ups at ST01, lead in s
+               count     min     max     mean
+ein    phase                                 
+16.11. old PC     33   868.0   870.0   869.03
+17.11. old PC     33   868.0   870.0   868.94
+18.11. old PC     33   868.0   870.0   869.15
+19.11. old PC     34   868.0   870.0   869.12
+20.11. old PC     35   868.0   870.0   868.94
+23.11. new PC      8  1118.0  1120.0  1119.12
+       old PC     21   868.0   870.0   868.90
+24.11. new PC     13  1118.0  1120.0  1118.62
+difference order computer minus lift clock: 249.8 s
+first and last on the new PC: 2026-11-23 17:17:50 1120.0 | 2026-11-24 13:06:51 1119.0 -> change in 19.8 h: -1 s
+24.11. restart 07:10, pick-ups at ST01 before: n=2 1118.0..1119.0 | after: n=11 1118.0..1120.0
+24.11. restart 07:10, pick-ups at ST02 before: n=3 296.0..312.0 | after: n=12 295.0..317.0
+24.11. restart 07:10, pick-ups at ST03 before: n=3 311.0..317.0 | after: n=11 297.0..322.0
+
+chat minute against the lift log
+
+ 18.11.2026 10:14 Lift rot!!
+   if the lift clock were right:   drives: 47954 2-11->ST01 10:11:30-10:35:23 | waiting: ST02 tray 0121 since 10:11:13, leaves 10:35:25
+
+ 18.11.2026 10:35 geht wieder
+   if the lift clock were right:   drives: 47954 2-11->ST01 10:11:30-10:35:23, 47956 ST02->2-02 10:35:25-10:36:20 | waiting: ST02 tray 0121 since 10:11:13, leaves 10:35:25; ST03 tray 0104 since 10:15:41, leaves 10:37:23
+
+ 24.11.2026 06:38 Lift steht, Kassette liegt am Laser ... faehrt er dann doch
+   if the lift clock were right:   stands | waiting: ST03 tray 0109 since 06:35:10, leaves 06:40:30
+   if the lift clock is 250 s behind (lift log 06:33:50-06:34:49): drives: 49489 ST02->4-09 06:33:02-06:33:58, 49487 3-10->ST01 06:34:30-06:35:29 | waiting: none
+
+ 24.11.2026 07:19 Lift mal aus und ein gemacht
+   if the lift clock were right:   stands | waiting: none
+   if the lift clock is 250 s behind (lift log 07:14:50-07:15:49): stands | waiting: none
+
+ 24.11.2026 07:52 hat nix gebracht, schon wieder
+   if the lift clock were right:   stands | waiting: ST02 tray 0118 since 07:51:57, leaves 07:57:00
+   if the lift clock is 250 s behind (lift log 07:47:50-07:48:49): stands | waiting: none
+
+ 24.11.2026 09:31 Lift steht wieder, alle warten
+   if the lift clock were right:   drives: 49560 ST03->4-09 09:30:30-09:31:32 | waiting: none
+   if the lift clock is 250 s behind (lift log 09:26:50-09:27:49): stands | waiting: ST03 tray 0101 since 09:25:07, leaves 09:30:30

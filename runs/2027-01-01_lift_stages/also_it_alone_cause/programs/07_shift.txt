@@ -1,0 +1,30 @@
+trips before the gap: 1172 free: 978 | trips after the gap: 138
+free trips BEFORE: done - ab  n 978 min 43.0 p5 47.0 median 58.0 mean 58.4 p95 71.0 max 84.0
+free trips AFTER : done - ab  n 99 min 294.0 p5 297.0 median 308.0 mean 308.4 p95 320.0 max 327.0
+SHIFT: difference of medians 250.0 s, 95% [248.0, 252.0] | difference of means 250.0 s, 95% [248.5, 251.5] | difference of minima 251 s
+
+by route (free trips): median before / after / difference
+       KANT2->PUFFER    n 155/20    52.0  300.5  diff of medians  248.5  diff of means  248.8
+      LASER1->PUFFER    n 167/17    56.0  309.0  diff of medians  253.0  diff of means  251.9
+      PUFFER->KANT2     n 152/16    58.0  309.0  diff of medians  251.0  diff of means  250.2
+      PUFFER->LASER1    n 170/15    62.0  311.0  diff of medians  249.0  diff of means  248.2
+      PUFFER->SCHWEISS1 n 169/16    60.0  309.0  diff of medians  249.0  diff of means  250.0
+   SCHWEISS1->PUFFER    n 165/15    61.0  314.0  diff of medians  253.0  diff of means  253.4
+
+by how early the order was sent (free trips after the gap)
+   sent <= 4 min ahead            n 641/67  median 58.0 / 307.0
+   sent 14-17 min ahead (laser)   n 331/31  median 59.0 / 309.0
+   sent the evening before        n 6/1  median 55.0 / 309.0
+
+before / after the software change of 23.11. 22:15 (both after the gap)
+   Monday 17:11 - 21:46: 54 trips, all later than 290 s: True; free n 27 median 308.0 mean 307.5
+   Tuesday 06:09 - 13:24: 84 trips, all later than 290 s: True; free n 72 median 308.5 mean 308.7 | difference of means 1.2 s, 95% [-2.0, 4.4]
+
+drift: straight line through the free trips, seconds per hour
+   before the gap: -0.004 s/h (+- 0.009) over 178 h
+   after the gap: +0.057 s/h (+- 0.215) over 20 h
+
+last normal trip: [('TA-49352', '2026-11-23 15:47:30', '2026-11-23 15:48:29', 59.0)] 
+first late trip : [('TA-49356', '2026-11-23 17:06:30', '2026-11-23 17:11:30', 300.0)]
+trips after the gap: 138 | later than 290 s: 138 | smallest 294.0 median 312.0 largest 429.0
+trips before the gap (without 18.11. stop): 1172 | later than 290 s: 0 | largest 150.0 median 60.0 p95 108.45000000000005

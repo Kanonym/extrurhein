@@ -1,0 +1,113 @@
+FILE IT/FLS_Kurzbeschreibung.pdf 2201 bytes
+FILE IT/Rechner_und_Netz_Blech.xlsx 6418 bytes
+FILE Notizen_Jens.md 718 bytes
+FILE Ohlwein/20261126_Antwort_Ohlwein.eml 752 bytes
+FILE Ohlwein/Handbuch_LiftControl_Kap9.pdf 2380 bytes
+FILE Samples/FLS_Rueckmeldungen_KW48.csv 240 bytes
+FILE Samples/FLS_Transportauftraege_KW48.csv 4395 bytes
+FILE Samples/LASER1_KW48.csv 1949 bytes
+FILE Samples/Lift_LiftControl_20261124.log 2153 bytes
+FILE Works council/20261125_Antwort_Betriebsrat.eml 555 bytes
+
+=== IT/Rechner_und_Netz_Blech.xlsx
+sheets: [('Rechner', 'visible', 'A1:F6'), ('Netz', 'visible', 'A1:C7')]
+defined names: []
+
+--- sheet: Rechner | state: visible | merged: set()
+hidden rows: [] hidden columns: []
+A1: 'Platz'
+B1: 'Rechner'
+C1: 'System'
+D1: 'Liste liegt in'
+E1: 'Zeit von'
+F1: 'Bemerkung'
+A2: 'Server'
+B2: 'srv-fls'
+C2: 'Windows Server 2022'
+D2: '\\\\srv-fls\\export'
+E2: 'Zeitserver'
+F2: 'Platz frei: 1,2 TB'
+A3: 'LASER1'
+B3: 'PC-LASER-1'
+C3: 'Windows 10 LTSC'
+D3: 'D:\\Listen, eine Datei je Woche'
+E3: 'srv-fls'
+F3: 'Garantie des Herstellers: keine fremde Software installieren'
+A4: 'KANT2'
+B4: 'PC-KANT-2'
+C4: 'Windows 10 LTSC'
+D4: 'D:\\Listen, eine Datei je Woche'
+E4: 'srv-fls'
+A5: 'SCHWEISS1'
+B5: 'PC-SCHWEISS-1'
+C5: 'Windows 11'
+D5: 'D:\\Listen, eine Datei je Woche'
+E5: 'srv-fls'
+A6: 'LIFT'
+B6: 'PC des Herstellers'
+C6: 'unbekannt'
+D6: 'C:\\LiftControl\\log'
+E6: 'von Hand gestellt'
+F6: 'Zugang nur Hersteller'
+
+--- sheet: Netz | state: visible | merged: set()
+hidden rows: [] hidden columns: []
+A1: 'Von'
+B1: 'Nach'
+C1: 'Erlaubt'
+A2: 'Lift'
+B2: 'srv-fls'
+C2: 'ja, Aufträge und Dateifreigabe'
+A3: 'Lift'
+B3: 'alles andere'
+C3: 'nein'
+A4: 'srv-fls'
+B4: 'PC-LASER-1, PC-KANT-2, PC-SCHWEISS-1'
+C4: 'ja, Dateifreigabe lesen'
+A5: 'Büro'
+B5: 'srv-fls'
+C5: 'ja, Dateifreigabe lesen'
+A6: 'Büro'
+B6: 'Rechner in der Halle'
+C6: 'nein'
+A7: 'Internet'
+B7: 'Halle'
+C7: 'nein'
+
+=== Ohlwein/20261126_Antwort_Ohlwein.eml
+From: service@ohlwein-lift.example
+To: it@extrurhein.example
+Date: Thu, 26 Nov 2026 13:18:00 +0100
+Subject: AW: Protokoll vom Lift automatisch
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+attachments: []
+Guten Tag,
+
+das Service-Passwort geben wir nicht heraus.
+
+Möglich ist die Option DataExport, 480 EUR einmalig, bei Ihnen läuft Version 3.2, das passt. Unser Techniker schaltet sie vor Ort frei, etwa eine Stunde, nächster Termin Donnerstag 3.12. Den Zeitserver stellt er dabei gleich ein.
+
+Fernzugang gibt es nur mit Wartungsvertrag, 1.900 EUR im Jahr. OPC UA erst mit Version 4, die braucht ein neues Bedienfeld, etwa 14.000 EUR.
+
+Ohlwein Lifttechnik
+Service
+
+
+=== Works council/20261125_Antwort_Betriebsrat.eml
+From: betriebsrat@extrurhein.example
+To: it@extrurhein.example
+Date: Wed, 25 Nov 2026 15:02:00 +0100
+Subject: AW: Listen aus der Halle in einem Ordner
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+attachments: []
+Hallo Jens,
+
+Listen mit Kassetten, Plätzen und Zeiten sind für uns in Ordnung. Personalnummern dürfen nicht hinein, auch nicht verschlüsselt. Bitte zeig uns den Ordner einmal, bevor er läuft, und lösch alles nach 90 Tagen.
+
+Gruß
+Betriebsrat
+

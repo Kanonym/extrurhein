@@ -1,0 +1,64 @@
+BAZ1 MELDEARCHIV   EXPORT 20.11.2026
+------------------------------------------------------------------------------
+20261005 142611  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261005 142801  4417  STOERUNG GEHT
+20261005 184858  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261006 140626  5110  HINWEIS         Tuer Beladeplatz offen
+20261008 191922  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261009 081740  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261009 081952  4417  STOERUNG GEHT
+20261009 092842  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261012 104105  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261012 104239  4417  STOERUNG GEHT
+20261013 153951  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261014 073004  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261014 174234  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261015 114141  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261016 113422  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261016 113704  4417  STOERUNG GEHT
+20261016 131432  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261016 153945  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261019 083410  9000  INFO            Servicemodus EIN
+20261019 104155  9001  INFO            Servicemodus AUS
+20261019 112043  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261020 193415  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261020 210716  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261021 070348  4417  STOERUNG GEHT
+20261022 140357  3204  HINWEIS         Spaenefoerderer Fuellstand
+20261023 091330  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261023 091537  4417  STOERUNG GEHT
+20261023 142925  3204  HINWEIS         Spaenefoerderer Fuellstand
+20261026 110316  5110  HINWEIS         Tuer Beladeplatz offen
+20261027 082209  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261027 082336  4417  STOERUNG GEHT
+20261027 160207  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261028 145624  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261028 210643  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261029 074318  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261030 080544  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261030 080738  4417  STOERUNG GEHT
+20261030 093016  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261102 180717  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261103 061251  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261104 110131  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261105 064957  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261105 142427  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261105 155613  4417  STOERUNG GEHT
+20261106 175131  5110  HINWEIS         Tuer Beladeplatz offen
+20261106 205113  3204  HINWEIS         Spaenefoerderer Fuellstand
+20261109 072202  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261110 143102  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261110 160620  4417  STOERUNG GEHT
+20261111 104254  3204  HINWEIS         Spaenefoerderer Fuellstand
+20261112 185018  3204  HINWEIS         Spaenefoerderer Fuellstand
+20261112 192337  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261113 094451  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261113 112730  4417  STOERUNG GEHT
+20261113 182313  3207  HINWEIS         Kuehlschmierstoff Fuellstand Haupttank
+20261116 125201  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261117 093547  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen
+20261118 162443  3204  HINWEIS         Spaenefoerderer Fuellstand
+20261118 193509  3310  HINWEIS         Schmierstoff Fuehrungen nachfuellen
+20261119 081236  4417  STOERUNG KOMMT  Werkstueckspannung nicht bestaetigt, Vorschub gesperrt
+20261119 094108  4417  STOERUNG GEHT
+20261119 201530  2108  HINWEIS         Werkzeugstandzeit T22 abgelaufen

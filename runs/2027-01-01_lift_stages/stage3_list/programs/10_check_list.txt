@@ -1,0 +1,5 @@
+rows in the list 1317 | different transports 1317
+values compared with the raw line: 34242 | differences: {}
+raw data lines 14128 | used 14128 | used twice 0 | not used 0 | unknown 0 | lines on no transport 976 | rest differs 0
+formulas 6585 | stored result differs from recalculation: 0 | error values: 0
+sheets ['Transports', 'Reading rules', 'Lift lines without transport', 'Notes by people', 'Files']

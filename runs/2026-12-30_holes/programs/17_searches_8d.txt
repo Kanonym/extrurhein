@@ -1,0 +1,54 @@
+files searched: 146
+
+filter elements in the bookings | 'FLT-' | hits 6 in {'Logistics/MB51_Materialbelege.csv': 6}
+    Logistics/MB51_Materialbelege.csv | 4900318433;08.10.2026;1000;0001;201;FLT-2200-05;Filtermatte Schaltschrank G4;;4,000-;ST;KST 4410
+    Logistics/MB51_Materialbelege.csv | 4900318499;19.10.2026;1000;0001;201;FLT-3105-25;Filterelement 25 µm;;1,000-;ST;KST 4410
+    Logistics/MB51_Materialbelege.csv | 4900318529;22.10.2026;1000;0001;201;FLT-2210-01;Zuluftfilter Lackierkabine;;6,000-;ST;KST 4410
+    Logistics/MB51_Materialbelege.csv | 5000071383;28.10.2026;1000;0001;101;FLT-4711-10;Filterelement 10 µm;;2,000;ST;
+    Logistics/MB51_Materialbelege.csv | 4900318598;29.10.2026;1000;0001;201;FLT-4711-10;Filterelement 10 µm;;1,000-;ST;KST 4410
+    Logistics/MB51_Materialbelege.csv | 4900318700;10.11.2026;1000;0001;201;FLT-2200-05;Filtermatte Schaltschrank G4;;2,000-;ST;KST 4410
+
+anything booked on 29 October | ';29\\.10\\.2026;' | hits 4 in {'Logistics/MB51_Materialbelege.csv': 4}
+    Logistics/MB51_Materialbelege.csv | 5000071395;29.10.2026;1000;0001;101;OEL-0068;Hydrauliköl HLP 68, 20 l;;6,000;ST;
+    Logistics/MB51_Materialbelege.csv | 4900318598;29.10.2026;1000;0001;201;FLT-4711-10;Filterelement 10 µm;;1,000-;ST;KST 4410
+    Logistics/MB51_Materialbelege.csv | 4900318601;29.10.2026;1000;0001;261;SMR-1180;Schmiederohling 1.2311 vergütet;S-2611;1,000-;ST;000000205362
+    Logistics/MB51_Materialbelege.csv | 4900318604;29.10.2026;1000;0001;261;SMR-1180;Schmiederohling 1.2311 vergütet;S-2611;1,000-;ST;000000205366
+
+everything done on 29 October in the maintenance list | '29\\.10' | hits 1 in {'Maintenance/Wartungsliste_2026.xlsx': 1}
+    Maintenance/Wartungsliste_2026.xlsx | 29.10.26 | BAZ3 | Jahreswartung Kühlaggregat, Filterelement gew. | 2 | läuft
+
+where 7041 stands (without the message lines) | '7041(?!\\s+HINWEIS)' | hits 18 in {'What_people_said.md': 1, 'Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt': 16, 'IT/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf': 1}
+    What_people_said.md | **CNC 3, late shift.** "Since the beginning of November note 7041 comes again and again. It goes away by itself, and the machine runs on."
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [03.11.2026 21:41] Schichtltg. Spät: BAZ3: 7041 3x in der Schicht
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [05.11.2026 21:50] Schichtltg. Spät: BAZ3: 7041 3x in der Schicht
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [06.11.2026 13:41] Schichtltg. Früh: BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [06.11.2026 21:49] Schichtltg. Spät: BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [09.11.2026 21:50] Schichtltg. Spät: Messraum: WK-4623 n.i.O., Bohrung Y 0,026. BAZ3: Hinweis 7041 kommt immer wieder (4x)
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [10.11.2026 13:54] Schichtltg. Früh: Messraum: DH-3367 n.i.O., Bohrung Y 0,029. WK-4623 nach Nacharbeit i.O. BAZ3: 7041 3x in der Schicht
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [10.11.2026 21:54] Schichtltg. Spät: DH-3367 nach Nacharbeit i.O. BAZ3: 7041 3x in der Schicht
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [11.11.2026 21:49] Schichtltg. Spät: BAZ3: Hinweis 7041 kommt immer wieder (3x)
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [12.11.2026 21:45] Schichtltg. Spät: Messraum: WK-4486 n.i.O., Bohrung Y 0,030. Messraum: WK-4625 nach Nacharbeit wieder n.i.O., Bohrung Y 0,027. BAZ3
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [13.11.2026 13:49] Schichtltg. Früh: Messraum: WK-4627 n.i.O., Bohrung Y 0,032. Messraum: WK-4486 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. BAZ3
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [13.11.2026 21:46] Schichtltg. Spät: WK-4627 nach Nacharbeit i.O. Messraum: WK-4630 n.i.O., Bohrung Y 0,035. BAZ3: Hinweis 7041 kommt immer wieder (4x
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [16.11.2026 13:43] Schichtltg. Früh: Messraum: WK-4486 nach Nacharbeit wieder n.i.O., Bohrung Y 0,034. Messraum: DH-3514 n.i.O., Bohrung Y 0,026. WK-4
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [17.11.2026 21:48] Schichtltg. Spät: WK-4631 nach Nacharbeit i.O. Messraum: WK-4634 n.i.O., Bohrung Y 0,036. BAZ3 bringt Hinweis 7041 (4x), quittiert 
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [18.11.2026 21:48] Schichtltg. Spät: WK-4634 nach Nacharbeit i.O. WK-4635 nach Nacharbeit i.O. Messraum: DH-3519 n.i.O., Bohrung Y 0,028. BAZ3: Hinwei
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [19.11.2026 13:46] Schichtltg. Früh: Messraum: WK-4638 n.i.O., Bohrung Y 0,043. BAZ3: 7041 4x in der Schicht
+    Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt | [19.11.2026 21:45] Schichtltg. Spät: DH-3519 nach Nacharbeit i.O. Messraum: WK-4638 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. BAZ3: 7041 4x in d
+    IT/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf | Kleinster Durchfluss für die Kompensation 16 l/min (darunter Meldung 7041)
+
+a rule, instruction or work plan | 'arbeitsanweisung|arbeitsplan|wartungsplan|checkliste|anweisung|reaktionsplan' | hits 0 in {}
+
+which element: type or fineness outside the bookings | 'µm' | hits 4 in {'Logistics/MB51_Materialbelege.csv': 3, 'IT/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf': 1}
+    Logistics/MB51_Materialbelege.csv | 4900318499;19.10.2026;1000;0001;201;FLT-3105-25;Filterelement 25 µm;;1,000-;ST;KST 4410
+    Logistics/MB51_Materialbelege.csv | 5000071383;28.10.2026;1000;0001;101;FLT-4711-10;Filterelement 10 µm;;2,000;ST;
+    Logistics/MB51_Materialbelege.csv | 4900318598;29.10.2026;1000;0001;201;FLT-4711-10;Filterelement 10 µm;;1,000-;ST;KST 4410
+    IT/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf | Filterelement 25 µm, Wechsel jährlich
+
+names of operators | 'bediener|operator|werker' | hits 0 in {}
+
+hall temperature | 'hallentemperatur|umgebungstemperatur' | hits 0 in {}
+
+spindle cooling, chiller, coolant in the maintenance list | 'kühl' | hits 2 in {'Maintenance/Wartungsliste_2026.xlsx': 2}
+    Maintenance/Wartungsliste_2026.xlsx | 19.10.26 | BAZ1 | Jahreswartung Kühlaggregat, Filterelement gew. | 2 | i.O.
+    Maintenance/Wartungsliste_2026.xlsx | 29.10.26 | BAZ3 | Jahreswartung Kühlaggregat, Filterelement gew. | 2 | läuft

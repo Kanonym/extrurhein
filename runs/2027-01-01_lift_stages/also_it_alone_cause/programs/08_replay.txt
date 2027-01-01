@@ -1,0 +1,39 @@
+median trip time, KW47 and Monday until 15:48: 58.0 s
+
+before the gap n 1172
+   X =   0 s: median error     0.0  mean abs error    6.0  within +-20 s: 1169/1172
+   X =  60 s: median error   -58.0  mean abs error   53.8  within +-20 s: 91/1172
+   X = 120 s: median error  -118.0  mean abs error  113.3  within +-20 s: 0/1172
+   X = 180 s: median error  -178.0  mean abs error  173.3  within +-20 s: 0/1172
+   X = 220 s: median error  -218.0  mean abs error  213.3  within +-20 s: 0/1172
+   X = 240 s: median error  -238.0  mean abs error  233.3  within +-20 s: 0/1172
+   X = 245 s: median error  -243.0  mean abs error  238.3  within +-20 s: 0/1172
+   X = 250 s: median error  -248.0  mean abs error  243.3  within +-20 s: 0/1172
+   X = 255 s: median error  -253.0  mean abs error  248.3  within +-20 s: 0/1172
+   X = 260 s: median error  -258.0  mean abs error  253.3  within +-20 s: 0/1172
+   X = 280 s: median error  -278.0  mean abs error  273.3  within +-20 s: 0/1172
+   X = 300 s: median error  -298.0  mean abs error  293.3  within +-20 s: 0/1172
+   best X = 0 s, mean abs error 6.0 s, worst -15/26, within +-30 s 1172/1172
+
+after the gap n 138
+   X =   0 s: median error    90.5  mean abs error  110.1  within +-20 s: 42/138
+   X =  60 s: median error    90.5  mean abs error   93.1  within +-20 s: 42/138
+   X = 120 s: median error    90.5  mean abs error   74.9  within +-20 s: 42/138
+   X = 180 s: median error    63.5  mean abs error   48.7  within +-20 s: 42/138
+   X = 220 s: median error    26.0  mean abs error   22.8  within +-20 s: 51/138
+   X = 240 s: median error     8.0  mean abs error    9.2  within +-20 s: 126/138
+   X = 245 s: median error     4.0  mean abs error    6.8  within +-20 s: 137/138
+   X = 250 s: median error     1.0  mean abs error    5.9  within +-20 s: 138/138
+   X = 255 s: median error    -3.5  mean abs error    6.8  within +-20 s: 138/138
+   X = 260 s: median error    -6.0  mean abs error    9.2  within +-20 s: 132/138
+   X = 280 s: median error   -26.0  mean abs error   24.1  within +-20 s: 45/138
+   X = 300 s: median error   -46.0  mean abs error   41.0  within +-20 s: 25/138
+   best X = 250 s, mean abs error 5.9 s, worst -14/19, within +-30 s 138/138
+
+back-to-back trips (next order already due when the trip before ended): seconds from 'done' to 'done'
+   before: n 198 min 44 median 60.0 max 77
+   after: n 39 min 50 median 61.0 max 74
+
+free trips after the gap: done = Start ab + 296 / 308 / 321 s (2.5 % / median / 97.5 %)
+   open: TA-49636 K117 LASER1 -> PUFFER start ab 2026-11-24 13:25:30 | lift starts about 13:29:40 | 'Fertig gemeldet' expected 13:30:26 - 13:30:50 | normal would be 13:26:13 - 13:26:45
+   open: TA-49637 K113 PUFFER -> LASER1 start ab 2026-11-24 13:28:00 | lift starts about 13:32:10 | 'Fertig gemeldet' expected 13:32:56 - 13:33:20 | normal would be 13:28:43 - 13:29:15

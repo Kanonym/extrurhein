@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lift in the sheet metal hall: what the files say</title><style>
+:root{--ink:#1A1D21;--muted:#5A636C;--paper:#F2F3F5;--paper-raised:#FFFFFF;--line:#D6D9DD;--accent:#1F5C8B;--accent-soft:#E4EDF4;
+--good:#2E7248;--good-soft:#E3EFE7;--warn:#A8641A;--warn-soft:#F7EBDA;--critical:#A93226;--critical-soft:#F9E9E7;
+--font-display:'IBM Plex Sans Condensed','Arial Narrow',sans-serif;--font-body:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-mono:'IBM Plex Mono','SF Mono',Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#E8EAEC;--muted:#A3ACB5;--paper:#15181B;--paper-raised:#1D2126;--line:#2E343A;--accent:#6BA8D4;--accent-soft:#1B2C39;--good:#6FBF88;--good-soft:#1B2E22;--warn:#D9A15C;--warn-soft:#33271A;--critical:#DE8378;--critical-soft:#35201E}}
+:root[data-theme="dark"]{--ink:#E8EAEC;--muted:#A3ACB5;--paper:#15181B;--paper-raised:#1D2126;--line:#2E343A;--accent:#6BA8D4;--accent-soft:#1B2C39;--good:#6FBF88;--good-soft:#1B2E22;--warn:#D9A15C;--warn-soft:#33271A;--critical:#DE8378;--critical-soft:#35201E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 var(--font-body)}
+.page{display:flex;flex-direction:column;gap:1.25rem;max-width:960px;margin:0 auto;padding:2rem 1.5rem}
+.panel{background:var(--paper-raised);border:1px solid var(--line);border-radius:4px;padding:1.5rem;min-width:0}
+.panel.safety{border-left:4px solid var(--critical);background:var(--critical-soft)}
+.panel.proposal{border-left:4px solid var(--warn)}
+h1{font:600 1.75rem/1.2 var(--font-display);margin:0}
+h2{font:600 1.375rem/1.25 var(--font-display);margin:0 0 .75rem}
+h3{font:600 1.05rem/1.3 var(--font-body);margin:1.5rem 0 .5rem}
+p{margin:0 0 .75rem;max-width:72ch}.meta{color:var(--muted);font-size:.875rem;margin:.35rem 0 0}
+.lead{font-size:1.125rem}
+ol,ul{margin:0 0 .75rem;padding-left:1.3rem;max-width:72ch}li{margin:.35rem 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.stat-figure{font:500 1.75rem/1.1 var(--font-mono);font-variant-numeric:tabular-nums}
+.stat-label{font-weight:600;margin-top:.35rem}.stat-context{color:var(--muted);font-size:.875rem;margin:.25rem 0 0}
+.table-scroll{overflow-x:auto;margin:.25rem 0 .75rem}
+table{border-collapse:collapse;width:100%;font-size:.875rem}
+th{text-align:left;color:var(--muted);font-weight:600;padding:.4rem .6rem .4rem 0;border-bottom:1px solid var(--line);vertical-align:bottom}
+td{padding:.5rem .6rem .5rem 0;border-bottom:1px solid var(--line);vertical-align:top;min-width:5rem}
+td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+code{font-family:var(--font-mono);font-size:.92em}
+.status{display:inline-block;padding:.15rem .55rem;border-radius:2px;font:600 .72rem var(--font-body);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+.status--good{background:var(--good-soft);color:var(--good)}.status--warn{background:var(--warn-soft);color:var(--warn)}.status--critical{background:var(--critical-soft);color:var(--critical)}
+figure{margin:0 0 1rem}figcaption{color:var(--muted);font-size:.875rem;margin-top:.35rem;max-width:80ch}
+svg{width:100%;height:auto;min-width:640px;display:block}
+.pane{fill:none;stroke:var(--line)}.grid{stroke:var(--line);stroke-width:1}.band{fill:var(--accent-soft)}
+.ax{fill:var(--muted);font:11px var(--font-body)}.axb{fill:var(--ink);font:600 12px var(--font-body)}.mk{fill:var(--accent);font:600 11.5px var(--font-body)}
+.lb{fill:var(--ink);font:600 13px var(--font-body)}.ev{stroke:var(--accent);stroke-width:1.5;stroke-dasharray:4 3}
+.ok{fill:var(--good);opacity:.75}.late{fill:var(--critical);opacity:.75}
+summary{cursor:pointer;font-weight:600}.page-footer{color:var(--muted);font-size:.75rem}
+@media print{body{background:#fff}.panel{break-inside:avoid-page;border-color:#bbb}.page{max-width:none;padding:0}}
+</style></head><body><div class="page">
+<header><h1>Lift in the sheet metal hall: what the files say</h1>
+<p class="meta">Transports from 16 to 24 November 2026 &middot; lift PLB-21-0447 &middot; generated 24 November 2026, 13:40 &middot; built from exported files, not live</p></header>
+
+<section class="panel"><h2>In short</h2>
+<p class="lead"><strong>Look first at the clock of the lift's new PC.</strong></p>
+<p>The PC of the lift was changed on 23 November. Since then its clock runs 250 seconds (4&nbsp;min&nbsp;10&nbsp;s) behind your server and the PCs at the laser, the bending press and the welding place. The lift begins a trip only when its own clock reaches the start time that the server sends (handbook 3.2). So it waits a good four minutes before every trip. The lamp stays green, because for the lift nothing is wrong.</p>
+<p>The list with all 1,317 transports is in <code>Lift_transports_16-24_Nov_2026.xlsx</code>, in the same folder. Nothing was corrected.</p></section>
+
+<section class="panel safety"><h2>Tell the hall now</h2>
+<p>A lift that stands still with a green lamp is waiting for its clock. <strong>It starts again by itself.</strong> Nobody should reach in or clean anything there unless the lift is secured.</p>
+<p>On 24 November, maintenance looked at motor, chain, limit switches and light barriers, and the light barrier was cleaned. The lift log shows no change to hand or service mode on that day. Between the restart and the chat line of 08:41 the lift made 16 trips, with no pause longer than 16 minutes. The files do not show how the lift was secured. Please ask.</p></section>
+
+<section class="panel proposal"><h2>DECISION REQUIRED: APPROVE OR REJECT</h2>
+<p>To put the files side by side, I had to read different spellings as the same thing. Each rule below waits for your yes. Until then the lines stand side by side in the list and are marked as proposed.</p>
+<div class="table-scroll"><table class=""><thead><tr><th>No.</th><th>As the files write it</th><th>Read as</th><th>Touches</th><th>Why I propose it</th><th>Limit</th></tr></thead><tbody><tr><td>1</td><td>TA-47011 in the server list, ID=47011 in the lift log</td><td>the digits are the same order</td><td>1,317 transports</td><td>Each number occurs once on each side. Tray, places and start time agree for every pair.</td><td>The lift log does not carry the letters TA.</td></tr><tr><td>2</td><td>K109 in the server list, 109 in the workplace files</td><td>the same tray</td><td>1,317 transports, 24 trays</td><td>All 24 trays (101 to 124) occur in every source, and no transport contradicts it.</td><td>None found in these files.</td></tr><tr><td>3</td><td>LHM=0109 in the lift log, 109 elsewhere</td><td>the same tray, four digits in the lift log</td><td>1,317 transports, 24 trays</td><td>0101 to 0124 have exactly one partner each.</td><td>Works as long as no tray has a four-digit number of its own.</td></tr><tr><td>4</td><td>LASER1, KANT2, SCHWEISS1, PUFFER in the server list; ST01, ST02, ST03, 1-01 to 4-12 in the lift log</td><td>LASER1 = ST01, KANT2 = ST02, SCHWEISS1 = ST03, PUFFER = shelf places 1-01 to 4-12</td><td>1,317 transports</td><td>No exception in any transport.</td><td>No file states this. The list of places in LiftControl is missing.</td></tr><tr><td>5</td><td>no transport number in these lines</td><td>the n-th visit of a tray at a place belongs to the n-th transport of this tray to or from this place</td><td>3,288 workplace lines, 1,969 lift lines</td><td>The same tray is back at the same place after 147 minutes at the earliest, so there is no second candidate. Every workplace line finds its transport.</td><td>The production order (FA) of a transport comes only from this rule. No file states it.</td></tr><tr><td>6</td><td>lift log times from 23.11.2026 16:48:10</td><td>time in the lift log + 250 s = server time</td><td>140 transports</td><td>Server and workplace files, compared line by line with the lift log, give 249 to 252 s everywhere after the change and -1 to 2 s before it.</td><td>This changes only the list. It does not set the clock of the lift.</td></tr></tbody></table></div>
+<p><strong>If you say yes</strong> to 1 to 5, the lines count as joined. Yes to 6 adds one more column with the lift time + 250 s. It changes only the list, not the clock of the lift. <strong>If you say no</strong>, everything stays as it is now. The original spelling and the original times stay in the list either way.</p>
+<p><strong>Please answer</strong> yes or no for each number, and tell me which name to record.</p></section>
+
+<section class="panel freshness"><h2>Sources</h2><div class="table-scroll"><table class=""><thead><tr><th>Source</th><th>First entry</th><th>Last entry</th><th>Lines</th><th>State</th></tr></thead><tbody><tr><td>Lift log, 7 files</td><td class="num">16.11. 06:03</td><td class="num">24.11. 13:25 (lift clock)</td><td class="num">9,523</td><td><span class="status status--critical">Clock 4:10 behind since 23 Nov</span></td></tr><tr><td>Computer list</td><td class="num"></td><td class="num">as of 02.11.</td><td class="num">5</td><td><span class="status status--warn">Older than the PC change</span></td></tr><tr><td>Chat of the shift leaders</td><td class="num">16.11. 13:46</td><td class="num">24.11. 09:31</td><td class="num">20</td><td><span class="status status--warn">Ends at 09:31</span></td></tr><tr><td>Maintenance list</td><td class="num">14.07.</td><td class="num">24.11. (no clock times)</td><td class="num">7</td><td><span class="status status--warn">Dates only</span></td></tr><tr><td>Server list (FLS), 2 files</td><td class="num">16.11. 06:03</td><td class="num">24.11. 13:24</td><td class="num">1,317</td><td><span class="status status--good">Covers the period</span></td></tr><tr><td>Laser, 2 files</td><td class="num">16.11. 06:07</td><td class="num">24.11. 13:25</td><td class="num">1,074</td><td><span class="status status--good">Covers the period</span></td></tr><tr><td>Bending press, 2 files</td><td class="num">16.11. 06:06</td><td class="num">24.11. 13:25</td><td class="num">1,102</td><td><span class="status status--good">Covers the period</span></td></tr><tr><td>Welding place, 2 files</td><td class="num">16.11. 06:05</td><td class="num">24.11. 13:12</td><td class="num">1,112</td><td><span class="status status--good">Covers the period</span></td></tr><tr><td>Service report Ohlwein</td><td class="num">23.11. 15:42</td><td class="num">23.11. 17:20</td><td class="num">1 page</td><td><span class="status status--good">Read in full</span></td></tr><tr><td>Change list FLS</td><td class="num">06.10.</td><td class="num">23.11. 22:31</td><td class="num">3</td><td><span class="status status--good">Read in full</span></td></tr><tr><td>Handbook LiftControl 3.2</td><td class="num"></td><td class="num">2021</td><td class="num">2 pages</td><td><span class="status status--warn">Extract only</span></td></tr></tbody></table></div>
+<p>The machine files cover the same period, so they can be compared. No file names a time zone.</p></section>
+
+<section class="tiles">
+<div class="panel"><div class="stat-figure">1,317</div><div class="stat-label">Transports, one line each</div><p class="stat-context">All 1,317 are in the server list and in the lift log.</p></div>
+<div class="panel"><div class="stat-figure">4:10 min</div><div class="stat-label">Lift clock behind since 23 November</div><p class="stat-context">Before the PC change: at most 2 seconds apart.</p></div>
+<div class="panel"><div class="stat-figure">138 / 138</div><div class="stat-label">Trips since then that came late</div><p class="stat-context">Finished 4.9 to 7.2 minutes after the start time. Before, the median was 1 minute.</p></div>
+<div class="panel"><div class="stat-figure">3</div><div class="stat-label">Workplace lines the lift log does not have</div><p class="stat-context">The lift's program was off at these moments.</p></div>
+</section>
+
+<section class="panel"><h2>1 What to look at first: the clock of the lift</h2>
+<figure><div class="table-scroll"><svg viewBox="0 0 845 280" role="img" aria-label="Clock difference between server and lift for each order on 23 and 24 November. It is 0 to 1 second until the PC change on 23 November and 250 to 251 seconds from the first order afterwards.">
+<rect x="50.0" y="46" width="510.0" height="190" class="pane"/>
+<line x1="50.0" x2="560.0" y1="236.0" y2="236.0" class="grid"/>
+<line x1="50.0" x2="560.0" y1="198.0" y2="198.0" class="grid"/>
+<line x1="50.0" x2="560.0" y1="160.0" y2="160.0" class="grid"/>
+<line x1="50.0" x2="560.0" y1="122.0" y2="122.0" class="grid"/>
+<line x1="50.0" x2="560.0" y1="84.0" y2="84.0" class="grid"/>
+<line x1="50.0" x2="560.0" y1="46.0" y2="46.0" class="grid"/>
+<rect x="586.0" y="46" width="247.5" height="190" class="pane"/>
+<line x1="586.0" x2="833.5" y1="236.0" y2="236.0" class="grid"/>
+<line x1="586.0" x2="833.5" y1="198.0" y2="198.0" class="grid"/>
+<line x1="586.0" x2="833.5" y1="160.0" y2="160.0" class="grid"/>
+<line x1="586.0" x2="833.5" y1="122.0" y2="122.0" class="grid"/>
+<line x1="586.0" x2="833.5" y1="84.0" y2="84.0" class="grid"/>
+<line x1="586.0" x2="833.5" y1="46.0" y2="46.0" class="grid"/>
+<text x="44" y="240.0" class="ax" text-anchor="end">0 min</text>
+<text x="44" y="202.0" class="ax" text-anchor="end">1 min</text>
+<text x="44" y="164.0" class="ax" text-anchor="end">2 min</text>
+<text x="44" y="126.0" class="ax" text-anchor="end">3 min</text>
+<text x="44" y="88.0" class="ax" text-anchor="end">4 min</text>
+<text x="44" y="50.0" class="ax" text-anchor="end">5 min</text>
+<text x="57.5" y="252" class="ax" text-anchor="middle">06:00</text>
+<text x="117.5" y="252" class="ax" text-anchor="middle">08:00</text>
+<text x="177.5" y="252" class="ax" text-anchor="middle">10:00</text>
+<text x="237.5" y="252" class="ax" text-anchor="middle">12:00</text>
+<text x="297.5" y="252" class="ax" text-anchor="middle">14:00</text>
+<text x="357.5" y="252" class="ax" text-anchor="middle">16:00</text>
+<text x="417.5" y="252" class="ax" text-anchor="middle">18:00</text>
+<text x="477.5" y="252" class="ax" text-anchor="middle">20:00</text>
+<text x="537.5" y="252" class="ax" text-anchor="middle">22:00</text>
+<text x="593.5" y="252" class="ax" text-anchor="middle">06:00</text>
+<text x="653.5" y="252" class="ax" text-anchor="middle">08:00</text>
+<text x="713.5" y="252" class="ax" text-anchor="middle">10:00</text>
+<text x="773.5" y="252" class="ax" text-anchor="middle">12:00</text>
+<text x="305.0" y="272" class="axb" text-anchor="middle">Monday 23 November</text>
+<text x="709.8" y="272" class="axb" text-anchor="middle">Tuesday 24 November</text>
+<rect x="352.7" y="46" width="37.6" height="190" class="band"/>
+<text x="371.5" y="26" class="mk" text-anchor="middle">PC of the lift</text><text x="371.5" y="39" class="mk" text-anchor="middle">changed</text>
+<line x1="553.0" x2="553.0" y1="46" y2="236" class="ev"/><text x="560.0" y="26" class="mk" text-anchor="end">Server update,</text><text x="560.0" y="39" class="mk" text-anchor="end">restart 22:31</text>
+<line x1="631.3" x2="631.3" y1="46" y2="236" class="ev"/><text x="623.3" y="26" class="mk">Lift switched</text><text x="623.3" y="39" class="mk">off and on</text>
+<circle cx="58.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="58.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="61.7" cy="235.4" r="2.7" class="ok"/>
+<circle cx="61.6" cy="236.0" r="2.7" class="ok"/>
+<circle cx="69.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="69.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="71.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="71.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="73.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="73.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="81.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="81.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="83.2" cy="235.4" r="2.7" class="ok"/>
+<circle cx="83.2" cy="235.4" r="2.7" class="ok"/>
+<circle cx="87.7" cy="235.4" r="2.7" class="ok"/>
+<circle cx="87.7" cy="235.4" r="2.7" class="ok"/>
+<circle cx="93.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="93.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="96.2" cy="235.4" r="2.7" class="ok"/>
+<circle cx="96.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="99.9" cy="235.4" r="2.7" class="ok"/>
+<circle cx="99.9" cy="236.0" r="2.7" class="ok"/>
+<circle cx="107.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="107.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="110.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="110.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="111.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="111.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="120.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="120.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="122.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="122.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="124.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="124.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="132.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="132.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="135.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="135.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="135.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="135.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="144.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="144.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="146.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="146.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="149.2" cy="235.4" r="2.7" class="ok"/>
+<circle cx="149.1" cy="235.4" r="2.7" class="ok"/>
+<circle cx="156.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="156.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="157.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="157.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="160.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="160.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="169.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="169.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="170.7" cy="235.4" r="2.7" class="ok"/>
+<circle cx="170.7" cy="236.0" r="2.7" class="ok"/>
+<circle cx="172.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="172.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="181.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="181.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="184.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="184.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="186.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="186.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="192.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="192.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="198.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="198.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="198.6" cy="236.0" r="2.7" class="ok"/>
+<circle cx="198.7" cy="236.0" r="2.7" class="ok"/>
+<circle cx="209.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="209.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="212.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="212.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="222.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="222.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="223.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="223.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="235.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="235.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="236.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="236.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="240.9" cy="235.4" r="2.7" class="ok"/>
+<circle cx="240.9" cy="235.4" r="2.7" class="ok"/>
+<circle cx="248.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="248.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="255.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="255.0" cy="235.4" r="2.7" class="ok"/>
+<circle cx="262.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="262.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="264.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="264.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="266.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="266.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="277.1" cy="236.0" r="2.7" class="ok"/>
+<circle cx="277.2" cy="235.4" r="2.7" class="ok"/>
+<circle cx="277.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="277.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="277.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="277.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="291.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="291.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="292.2" cy="235.4" r="2.7" class="ok"/>
+<circle cx="292.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="292.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="292.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="303.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="303.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="304.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="304.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="305.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="305.5" cy="235.4" r="2.7" class="ok"/>
+<circle cx="315.3" cy="235.4" r="2.7" class="ok"/>
+<circle cx="315.3" cy="236.0" r="2.7" class="ok"/>
+<circle cx="319.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="319.0" cy="236.0" r="2.7" class="ok"/>
+<circle cx="320.1" cy="235.4" r="2.7" class="ok"/>
+<circle cx="320.1" cy="235.4" r="2.7" class="ok"/>
+<circle cx="327.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="327.2" cy="236.0" r="2.7" class="ok"/>
+<circle cx="330.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="330.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="332.4" cy="235.4" r="2.7" class="ok"/>
+<circle cx="332.4" cy="236.0" r="2.7" class="ok"/>
+<circle cx="339.1" cy="235.4" r="2.7" class="ok"/>
+<circle cx="339.1" cy="235.4" r="2.7" class="ok"/>
+<circle cx="342.8" cy="235.4" r="2.7" class="ok"/>
+<circle cx="342.8" cy="236.0" r="2.7" class="ok"/>
+<circle cx="346.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="346.5" cy="236.0" r="2.7" class="ok"/>
+<circle cx="390.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="390.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="390.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="390.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="390.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="390.4" cy="77.0" r="2.7" class="late"/>
+<circle cx="398.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="398.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="404.1" cy="77.0" r="2.7" class="late"/>
+<circle cx="404.1" cy="77.0" r="2.7" class="late"/>
+<circle cx="404.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="404.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="418.9" cy="77.0" r="2.7" class="late"/>
+<circle cx="418.9" cy="77.0" r="2.7" class="late"/>
+<circle cx="421.8" cy="77.7" r="2.7" class="late"/>
+<circle cx="421.8" cy="77.7" r="2.7" class="late"/>
+<circle cx="426.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="426.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="437.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="437.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="442.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="442.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="448.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="448.1" cy="77.0" r="2.7" class="late"/>
+<circle cx="457.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="457.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="464.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="464.4" cy="77.0" r="2.7" class="late"/>
+<circle cx="464.7" cy="77.0" r="2.7" class="late"/>
+<circle cx="464.7" cy="77.0" r="2.7" class="late"/>
+<circle cx="474.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="474.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="478.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="478.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="478.9" cy="77.7" r="2.7" class="late"/>
+<circle cx="478.9" cy="77.7" r="2.7" class="late"/>
+<circle cx="489.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="489.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="493.9" cy="77.7" r="2.7" class="late"/>
+<circle cx="493.9" cy="77.0" r="2.7" class="late"/>
+<circle cx="495.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="495.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="502.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="502.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="509.4" cy="77.0" r="2.7" class="late"/>
+<circle cx="509.4" cy="77.0" r="2.7" class="late"/>
+<circle cx="509.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="509.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="519.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="519.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="524.2" cy="77.0" r="2.7" class="late"/>
+<circle cx="524.2" cy="77.0" r="2.7" class="late"/>
+<circle cx="526.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="526.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="532.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="532.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="596.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="596.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="596.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="596.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="602.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="602.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="609.6" cy="77.0" r="2.7" class="late"/>
+<circle cx="609.6" cy="77.0" r="2.7" class="late"/>
+<circle cx="613.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="613.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="619.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="619.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="624.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="624.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="625.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="625.8" cy="77.7" r="2.7" class="late"/>
+<circle cx="636.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="636.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="637.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="637.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="640.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="640.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="651.6" cy="77.7" r="2.7" class="late"/>
+<circle cx="651.6" cy="77.7" r="2.7" class="late"/>
+<circle cx="652.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="652.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="654.6" cy="77.7" r="2.7" class="late"/>
+<circle cx="654.6" cy="77.7" r="2.7" class="late"/>
+<circle cx="664.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="664.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="669.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="669.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="670.2" cy="77.0" r="2.7" class="late"/>
+<circle cx="670.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="681.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="681.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="684.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="684.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="686.3" cy="77.0" r="2.7" class="late"/>
+<circle cx="686.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="694.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="694.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="698.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="698.2" cy="77.7" r="2.7" class="late"/>
+<circle cx="702.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="702.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="707.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="707.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="713.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="713.4" cy="77.0" r="2.7" class="late"/>
+<circle cx="716.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="716.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="721.1" cy="77.0" r="2.7" class="late"/>
+<circle cx="721.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="729.1" cy="77.0" r="2.7" class="late"/>
+<circle cx="729.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="733.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="733.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="737.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="737.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="745.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="745.1" cy="77.7" r="2.7" class="late"/>
+<circle cx="751.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="751.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="758.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="758.3" cy="77.7" r="2.7" class="late"/>
+<circle cx="764.8" cy="77.7" r="2.7" class="late"/>
+<circle cx="764.8" cy="77.7" r="2.7" class="late"/>
+<circle cx="779.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="779.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="781.4" cy="77.7" r="2.7" class="late"/>
+<circle cx="781.4" cy="77.0" r="2.7" class="late"/>
+<circle cx="789.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="789.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="793.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="793.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="795.5" cy="77.7" r="2.7" class="late"/>
+<circle cx="795.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="804.8" cy="77.7" r="2.7" class="late"/>
+<circle cx="804.8" cy="77.0" r="2.7" class="late"/>
+<circle cx="809.0" cy="77.7" r="2.7" class="late"/>
+<circle cx="809.0" cy="77.0" r="2.7" class="late"/>
+<circle cx="811.5" cy="77.0" r="2.7" class="late"/>
+<circle cx="811.4" cy="77.7" r="2.7" class="late"/>
+<text x="162.5" y="227.0" class="lb">0 to 1 s</text>
+<text x="432.5" y="97.7" class="lb">250 to 251 s</text>
+</svg></div>
+<figcaption>Server time minus lift time when the lift accepts an order, one point per order, 270 orders. The gap of 4&nbsp;min&nbsp;10&nbsp;s opens with the PC change, hours before the server update. It stays the same after the lift was switched off and on.</figcaption></figure>
+<h3>One trip as an example</h3>
+<p>TA-49484 on 24 November. This is the trip behind the chat line of 06:38: "Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??"</p>
+<div class="table-scroll"><table class=""><thead><tr><th>What happens</th><th>Server and laser clock</th><th>Lift clock</th></tr></thead><tbody><tr><td>The laser pushes tray 118 out</td><td class="num">06:31:23</td><td class="num">06:27:13</td></tr><tr><td>Start time that the server has set</td><td class="num">06:32:00</td><td class="num"></td></tr><tr><td>The lift's clock reaches the start time, the trip begins</td><td class="num">06:36:10 *</td><td class="num">06:32:00</td></tr><tr><td>The tray is taken away</td><td class="num">06:36:37</td><td class="num">06:32:27</td></tr><tr><td>Trip finished</td><td class="num">06:37:12</td><td class="num">06:33:00</td></tr></tbody></table></div>
+<p class="meta">* Calculated: lift time + 250 s. All other times are as the files write them. On its own clock the lift began this trip to the second on time.</p>
+<h3>What it costs</h3>
+<p>A tray change (old tray out until next tray in) now takes 8.6 minutes at the laser, 8.9 at the bending press and 9.1 at the welding place. Before it was 4.3, 4.8 and 4.8 (medians). Since 17:04 on 23 November that makes 66 tray changes, each 250 s longer: about 4.6 hours of extra waiting at the three places together.</p>
+<h3>Other suspects</h3>
+<div class="table-scroll"><table class=""><thead><tr><th>Suspect</th><th>What the files show</th><th>Result</th></tr></thead><tbody><tr><td>Server update FLS 4.18.2, 23 Nov 22:15, restart 22:31</td><td>54 trips were already late before the restart. The server sends its orders with the same lead time as before, in 6 of 6 directions.</td><td><span class="status status--good">Not the cause</span></td></tr><tr><td>Switching the lift off and on, 24 Nov</td><td>Clock difference 250 to 251 s before and 250 to 251 s after.</td><td><span class="status status--good">Changed nothing</span></td></tr><tr><td>Motor, chain, guides</td><td>One trip takes 57 s on the old PC and 57.5 s on the new PC (median). No fault E-124.</td><td><span class="status status--good">No sign</span></td></tr><tr><td>Light barriers</td><td>No fault E-109 in any log.</td><td><span class="status status--good">No sign</span></td></tr><tr><td>Connection between server and lift</td><td>Every order is accepted within 3 s. No fault E-131.</td><td><span class="status status--good">No sign</span></td></tr><tr><td>New colleague at the laser</td><td>The bending press and the welding place wait just as much longer as the laser.</td><td><span class="status status--good">Not the cause</span></td></tr></tbody></table></div>
+<h3>What to do, in this order</h3>
+<ol>
+<li><strong>Compare the hall clock with your server time and with a phone.</strong> It takes a minute and needs no access. The technician set the new PC by the hall clock (service report, step 3). If the hall clock is about four minutes slow, the source is found.</li>
+<li><strong>Check whether the lift PC can get its time from srv-fls.</strong> Your computer list says the old PC did. In the handbook (8.4) this is an option that is off from the factory. The service report does not name it among the things loaded back. It also says that only the connection to the FLS is open in your network.</li>
+<li><strong>Ask Ohlwein to set the clock and to switch on the time sync with srv-fls.</strong> Only Ohlwein has access to this PC. Nobody answered at 07:10 on 24 November. Nobody should be at the lift when the clock is set forward: trips that are waiting are then due and can start at once.</li>
+<li><strong>Check the result.</strong> Export the server list and the lift log again. For the next orders, <code>Angenommen</code> and <code>AUFTRAG_EIN</code> must be 0 to 1 second apart, as they were until the PC change.</li>
+<li><strong>Update the computer list:</strong> new PC, date, and where it gets its time.</li>
+</ol>
+<p>That the hall clock is wrong and that the time sync is off are my conclusions from the files. No file says so directly. Steps 1 to 3 settle it.</p></section>
+
+<section class="panel"><h2>2 What fits together</h2><div class="table-scroll"><table class=""><thead><tr><th>What</th><th>Result</th></tr></thead><tbody><tr><td>Order number, server list and lift log</td><td>1,317 of 1,317. None is missing on either side, none is used twice.</td></tr><tr><td>Tray, from, to, start time</td><td>The same in both files for all 1,317 transports.</td></tr><tr><td>Shelf place</td><td>All 1,291 pick-ups happen where the lift had last put the tray down.</td></tr><tr><td>Laser, bending press, welding place</td><td>All 3,288 lines find their transport.</td></tr><tr><td>Clocks until the PC change</td><td>Server, lift and workplaces agree within 2 s.</td></tr><tr><td>Fault E-117 on 18 Nov</td><td>The same in lift log, server list, chat and maintenance list: tray 113 from shelf place 2-11. 5 transports came late.</td></tr><tr><td>PC change on 23 Nov</td><td>Chat, service report, maintenance list and lift log agree. The five test trips are in the report and in the log.</td></tr><tr><td>Weekend 21 and 22 Nov</td><td>No logs, and no orders either.</td></tr></tbody></table></div></section>
+<section class="panel"><h2>3 What does not fit</h2><div class="table-scroll"><table class=""><thead><tr><th>What</th><th>What the files say</th><th>What it means</th></tr></thead><tbody><tr><td><strong>Clock of the lift</strong></td><td>From the start of the new PC on 23 Nov (16:48:10 in the lift log) 250 s behind the server and all three workplaces. It touches 140 transports.</td><td>See section 1.</td></tr><tr><td><strong>Computer list</strong></td><td>It names a lift PC from 2021 that takes its time from srv-fls.</td><td>Out of date since 23 Nov: new PC, clock set by hand.</td></tr><tr><td><strong>Mark for late transports</strong></td><td>The server marked 5 transports on 18 Nov as <code>ueberfaellig</code> (20 to 24 minutes late). It marked none of the 138 late ones since the PC change (4.9 to 7.2 minutes).</td><td>The server list gives no sign of this delay. The limit for the mark is not in the files.</td></tr><tr><td><strong>Work at the lift on 24 Nov</strong></td><td>Chat and maintenance list: motor, chain, switches and light barriers checked, light barrier cleaned. Lift log: no change to hand or service mode on that day.</td><td>Please ask how the lift was secured.</td></tr><tr><td><strong>"Is it the update?"</strong> (chat, 24 Nov 08:43)</td><td>The delay began with the first order at 17:05 on 23 Nov, the server was restarted at 22:31.</td><td>The files do not support it.</td></tr><tr><td><strong>"Test run without finding"</strong> (service report)</td><td>The five test trips ran in hand mode, without order and start time.</td><td>The test could not show the delay.</td></tr></tbody></table></div></section>
+<section class="panel"><h2>4 What I cannot match, and which file is missing</h2><div class="table-scroll"><table class=""><thead><tr><th>What</th><th>How many</th><th>Why</th><th>Missing file, and who should have it</th></tr></thead><tbody><tr><td>Production order of a transport</td><td class="num">1,316 transports</td><td>No file names it. In the list it is derived by place, tray and sequence in time (rule 5).</td><td><strong>List of production orders per tray or transport</strong> from the FLS (IT)</td></tr><tr><td>Parts and quantity on a tray</td><td class="num">231 production orders</td><td>The workplace files hold only the number.</td><td><strong>Production order list</strong> from the FLS (IT)</td></tr><tr><td>Where the old lift PC got its time, and what is set on the new one</td><td class="num"></td><td>The settings are not in the folder.</td><td><strong>Settings backup of 23 Nov</strong>, time settings of the new PC and the full chapter 8 of the handbook (Ohlwein); open connections of the lift PC (IT)</td></tr><tr><td>Error of the hall clock</td><td class="num"></td><td>No file shows it.</td><td>No file. Compare it with your server time.</td></tr><tr><td>Transports not finished: TA-49636, TA-49637</td><td class="num">2</td><td>The files end before these trips do.</td><td><strong>New export</strong> of server list and lift log</td></tr><tr><td>Workplace lines without a line in the lift log</td><td class="num">3</td><td>The lift's program was off. 23.11.2026 16:03 welding place tray 117 (TA-49366); 23.11.2026 16:10 laser tray 124 (TA-49360); 24.11.2026 07:14 laser tray 116 (TA-49500).</td><td>None. It was not recorded.</td></tr><tr><td>Trips by hand</td><td class="num">5</td><td>The log names no order and no tray.</td><td>None needed: the service report explains them.</td></tr><tr><td>Stock of the shelf on 16 Nov</td><td class="num">24 trays</td><td>For the first pick-up of each tray there is no earlier line.</td><td><strong>Stock list of the shelf</strong>, 16 Nov 06:00</td></tr><tr><td>Order numbers that no file uses</td><td class="num">1,315</td><td>Between 47011 and 49642. Server and lift leave out the same numbers, so nothing was lost between them.</td><td><strong>Full order list</strong> of the FLS: other areas, or deleted orders?</td></tr><tr><td>Everything after 09:31 on 24 Nov</td><td class="num"></td><td>No chat line, no ticket, no answer from Ohlwein.</td><td><strong>Newer chat export, IT ticket</strong></td></tr></tbody></table></div></section>
+<section class="panel"><h2>5 Findings by type</h2><div class="table-scroll"><table class=""><thead><tr><th>Type</th><th>How many</th><th>Example</th><th>With your yes</th><th>Meaning</th></tr></thead><tbody><tr><td>Different periods (class 7), checked first</td><td>0</td><td>All machine files run from 16 Nov 06:03 to 24 Nov, 13:12 to 13:25.</td><td>No fix needed.</td><td>No transport is missing because of a file that ends early. 2 are only not finished yet.</td></tr><tr><td>Different spelling (class 2)</td><td>1,317 transports</td><td><code>TA-47011</code> and <code>ID=47011</code>; <code>K109</code> and <code>109</code></td><td>All 1,317 count as joined (rules 1 and 2).</td><td>Two programs write the same number differently.</td></tr><tr><td>Leading zero (class 3)</td><td>1,317 transports, 24 trays</td><td><code>LHM=0109</code> and <code>109</code></td><td>All 1,317 count as joined (rule 3).</td><td>The lift writes tray numbers with four digits.</td></tr><tr><td>Record without a partner (class 1)</td><td>5 trips by hand</td><td><code>23.11.2026 16:51:47;FAHRT_HAND;;;nach 1-01</code></td><td>No automatic fix. It is a question, not a spelling.</td><td>Test trips of the technician.</td></tr><tr><td>One-sided, but another file shows that it happened (class 6)</td><td>3 lines</td><td>23.11.2026 16:03:33;SCHWEISS1;117;Kassette ausgeschoben</td><td>No automatic fix.</td><td>The lift log has holes while its program is off.</td></tr><tr><td>Revision suffix (4), spaces and capitals (5), double keys (8)</td><td>0</td><td></td><td></td><td>Checked in code, none found.</td></tr><tr><td>Outside these types: clock difference</td><td>140 transports</td><td><code>24.11.2026 06:13:21</code> in the lift log, <code>24.11.2026 06:17:32</code> in the server list</td><td>One more column with lift time + 250 s (rule 6).</td><td>See section 1.</td></tr></tbody></table></div></section>
+<section class="panel"><h2>6 Find a line by the number in your file</h2>
+<p>The list keeps every number as its file writes it. So you can search with the spelling you have in front of you.</p><div class="table-scroll"><table class=""><thead><tr><th>You have</th><th>From</th><th>Search in column</th><th>Hits</th><th>First hit</th></tr></thead><tbody><tr><td><code>ID=47954</code></td><td>lift log</td><td>Lift log, Order</td><td class="num">1</td><td>row 479, <code>LiftControl_20261118.log:411</code></td></tr><tr><td><code>LHM=0113</code></td><td>lift log</td><td>Lift log, Tray</td><td class="num">69</td><td>row 27, <code>LiftControl_20261116.log:152</code></td></tr><tr><td><code>113</code></td><td>workplace file</td><td>Workplace file, Tray</td><td class="num">68</td><td>row 27, <code>SCHWEISS1_KW47.csv:22</code></td></tr><tr><td><code>K113</code></td><td>server list</td><td>Server list, Tray</td><td class="num">69</td><td>row 27, <code>Transportauftraege_KW47.csv:26</code></td></tr></tbody></table></div></section>
+<section class="panel"><h2>7 How this was made</h2>
+<p>Nothing was changed: not in your files, not at the lift, not on the server. 34,242 values of the list were compared with their raw line, with no difference. All 14,128 data lines are in the Excel file exactly once: on a transport, or in the sheet with lift lines that belong to none.</p>
+<p>The chat and the maintenance list name no transport numbers. Their lines stand beside a transport by time only. What people wrote is in the sheet "Notes by people", with what the machine files show at that time.</p>
+<p>The programs and what they printed are in the folder <code>scratch</code>, so others can run them again. No plant setup was on file, so all names and spellings come from your files. The folder holds no ERP, stock, quality or planning files. The plugin's standard dataset was therefore not built, and the list has its own layout with one line per transport.</p>
+<details><summary>All figures, with source and filter (91)</summary><div class="table-scroll"><table class=""><thead><tr><th>Figure</th><th>Value</th><th>Computed from</th><th>Filter</th></tr></thead><tbody><tr><td>Transports in the server list</td><td class="num">1,317</td><td>server list</td><td>all data lines, KW47 1047 + KW48 270</td></tr><tr><td>Orders in the lift log</td><td class="num">1,317</td><td>lift log</td><td>lines AUFTRAG_EIN</td></tr><tr><td>Same order number on both sides, exactly as written</td><td class="num">0</td><td>server list, lift log</td><td>no reading rule</td></tr><tr><td>Same order number on both sides with rule 1</td><td class="num">1,317</td><td>server list, lift log</td><td>digits after &#x27;TA-&#x27; and &#x27;ID=&#x27;</td></tr><tr><td>Order numbers on one side only</td><td class="num">0</td><td>server list, lift log</td><td>same rule</td></tr><tr><td>Order numbers used twice</td><td class="num">0</td><td>server list</td><td>count of repeated numbers; the lift log has none either</td></tr><tr><td>Different trays</td><td class="num">24</td><td>all machine files</td><td>101 to 124</td></tr><tr><td>Transports with the same tray in both</td><td class="num">1,317</td><td>server list, lift log</td><td>rules 1 to 4</td></tr><tr><td>Transports with the same two places in both</td><td class="num">1,317</td><td>server list, lift log</td><td>rules 1 to 4</td></tr><tr><td>Transports with the same start time in both</td><td class="num">1,317</td><td>server list, lift log</td><td>rules 1 to 4</td></tr><tr><td>Transports where the lift log agrees with itself (order, pick up, put down)</td><td class="num">1,317</td><td>server list, lift log</td><td>rules 1 to 4</td></tr><tr><td>Transports accepted by the old PC</td><td class="num">1,177</td><td>lift log</td><td>AUFTRAG_EIN before the program start of 23.11.2026 16:48:10</td></tr><tr><td>Transports accepted by the new PC</td><td class="num">140</td><td>lift log</td><td>AUFTRAG_EIN after it</td></tr><tr><td>... of these started</td><td class="num">139</td><td>lift log</td><td>FAHRT_START present</td></tr><tr><td>... of these finished</td><td class="num">138</td><td>lift log</td><td>FERTIG present</td></tr><tr><td>Result &#x27;Fits&#x27;</td><td class="num">1,172</td><td>Excel list</td><td>column Result</td></tr><tr><td>Result &#x27;Fits, late after fault E-117&#x27;</td><td class="num">5</td><td>Excel list</td><td>column Result</td></tr><tr><td>Result &#x27;Lift clock 4:10 behind&#x27;</td><td class="num">135</td><td>Excel list</td><td>column Result</td></tr><tr><td>Result &#x27;Lift clock 4:10 behind, 1 line missing&#x27;</td><td class="num">3</td><td>Excel list</td><td>column Result</td></tr><tr><td>Result &#x27;Lift clock 4:10 behind, still open&#x27;</td><td class="num">2</td><td>Excel list</td><td>column Result</td></tr><tr><td>Lines in the lift log</td><td class="num">9,523</td><td>lift log</td><td>without the two header lines of each file</td></tr><tr><td>... on a transport</td><td class="num">8,547</td><td>lift log</td><td>rules 1 and 5</td></tr><tr><td>... on no transport</td><td class="num">976</td><td>lift log</td><td>all others</td></tr><tr><td>... of these returns to the home place</td><td class="num">959</td><td>lift log</td><td>GRUNDSTELLUNG</td></tr><tr><td>... of these trips by hand</td><td class="num">5</td><td>lift log</td><td>FAHRT_HAND</td></tr><tr><td>... of these modes, program stops, fault</td><td class="num">12</td><td>lift log</td><td>BETRIEBSART, PROGRAMMENDE, PROGRAMMSTART, STOERUNG, QUITTIERT</td></tr><tr><td>Lines in the workplace files</td><td class="num">3,288</td><td>workplace files</td><td>three places, two weeks, without headers</td></tr><tr><td>... of these from the laser</td><td class="num">1,074</td><td>workplace files</td><td>LASER1</td></tr><tr><td>... of these from the bending press</td><td class="num">1,102</td><td>workplace files</td><td>KANT2</td></tr><tr><td>... of these from the welding place</td><td class="num">1,112</td><td>workplace files</td><td>SCHWEISS1</td></tr><tr><td>... on a transport</td><td class="num">3,288</td><td>workplace files</td><td>rule 5</td></tr><tr><td>Lift lines without an order number, placed by rule 5</td><td class="num">1,969</td><td>lift log</td><td>PLATZ_BELEGT, PLATZ_FREI</td></tr><tr><td>Workplace lines without the matching lift line</td><td class="num">3</td><td>workplace files, lift log</td><td>lift program off: 23.11. 15:50:25 to 16:48:10, 24.11. 07:10:10 to 07:12:55 (lift log times)</td></tr><tr><td>Transports with a production order (FA)</td><td class="num">1,316</td><td>workplace files</td><td>rule 5; the one without is not delivered yet</td></tr><tr><td>Different production orders</td><td class="num">231</td><td>workplace files</td><td>FA numbers</td></tr><tr><td>Shortest time until a tray is back at the same place, minutes</td><td class="num">147</td><td>workplace files</td><td>&#x27;Kassette eingezogen&#x27;, same place and tray</td></tr><tr><td>Pick-ups where the last put-down is known</td><td class="num">1,291</td><td>lift log</td><td>LHM_AUF after an earlier LHM_AB of the same tray</td></tr><tr><td>... picked up at another place than put down</td><td class="num">0</td><td>lift log</td><td>same</td></tr><tr><td>First pick-ups without an earlier line</td><td class="num">24</td><td>lift log</td><td>one per tray, stock of 16 Nov is in no file</td></tr><tr><td>Accepted: server minus lift, s, old PC</td><td class="num">0 to 1</td><td>server list, lift log</td><td>1177 pairs</td></tr><tr><td>Accepted: server minus lift, s, new PC</td><td class="num">250 to 251</td><td>server list, lift log</td><td>140 pairs</td></tr><tr><td>Finished: server minus lift, s, old PC</td><td class="num">0 to 2</td><td>server list, lift log</td><td>1177 pairs</td></tr><tr><td>Finished: server minus lift, s, new PC</td><td class="num">250 to 252</td><td>server list, lift log</td><td>138 pairs</td></tr><tr><td>Workplace free: workplace minus lift, s, old PC</td><td class="num">0</td><td>workplace files, lift log</td><td>1177 pairs</td></tr><tr><td>Workplace free: workplace minus lift, s, new PC</td><td class="num">250</td><td>workplace files, lift log</td><td>137 pairs</td></tr><tr><td>Tray ready: workplace minus lift, s, old PC</td><td class="num">-1 to 0</td><td>workplace files, lift log</td><td>588 pairs</td></tr><tr><td>Tray ready: workplace minus lift, s, new PC</td><td class="num">249 to 250</td><td>workplace files, lift log</td><td>67 pairs</td></tr><tr><td>Clock difference, s</td><td class="num">250</td><td>lift log</td><td>smallest difference accept and finish after the change, 0 before; = 4 min 10 s</td></tr><tr><td>Finished after the start time, median s, old PC</td><td class="num">60</td><td>server list</td><td>server clock only, 1177 transports</td></tr><tr><td>Finished after the start time, median s, new PC</td><td class="num">312</td><td>server list</td><td>server clock only, 138 transports</td></tr><tr><td>... range, new PC</td><td class="num">294 to 429</td><td>server list</td><td>same</td></tr><tr><td>... the same in minutes, new PC</td><td class="num">4.9 to 7.2</td><td>server list</td><td>same</td></tr><tr><td>... 250 s or more late, old PC</td><td class="num">5</td><td>server list</td><td>all five after fault E-117 on 18 Nov</td></tr><tr><td>... 250 s or more late, new PC</td><td class="num">138</td><td>server list</td><td>all of them</td></tr><tr><td>Trip begins after the start time, median s, old PC</td><td class="num">0</td><td>lift log</td><td>lift clock only, 1177 trips</td></tr><tr><td>Trip begins after the start time, median s, new PC</td><td class="num">0</td><td>lift log</td><td>lift clock only, 139 trips</td></tr><tr><td>Trips that began before the start time</td><td class="num">0</td><td>lift log</td><td>lift clock only, 1316 trips</td></tr><tr><td>Time of a trip, median s, old PC</td><td class="num">57</td><td>lift log</td><td>FAHRT_START to FERTIG, 1177 trips</td></tr><tr><td>Time of a trip, median s, new PC</td><td class="num">57.5</td><td>lift log</td><td>FAHRT_START to FERTIG, 138 trips</td></tr><tr><td>Late trips between PC change and server restart</td><td class="num">54</td><td>server list</td><td>finished before 23.11.2026 22:31, new PC</td></tr><tr><td>Late trips after the server restart</td><td class="num">84</td><td>server list</td><td>finished after it</td></tr><tr><td>Directions where the lead time of the orders did not change with the server update</td><td class="num">6 of 6</td><td>server list</td><td>&#x27;Start ab&#x27; minus &#x27;Gesendet&#x27;: range after lies inside range before</td></tr><tr><td>Time from sent to accepted, s</td><td class="num">0 to 3</td><td>server list</td><td>all transports</td></tr><tr><td>Clock difference before the lift was switched off and on, s</td><td class="num">250 to 251</td><td>server list, lift log</td><td>new PC, 72 orders</td></tr><tr><td>Clock difference after it, s</td><td class="num">250 to 251</td><td>server list, lift log</td><td>68 orders</td></tr><tr><td>Transports marked &#x27;ueberfaellig&#x27; on 18 Nov</td><td class="num">5</td><td>server list</td><td>column Meldung; 1228 to 1460 s late</td></tr><tr><td>Transports marked &#x27;ueberfaellig&#x27; since the PC change</td><td class="num">0</td><td>server list</td><td>column Meldung</td></tr><tr><td>Tray change at LASER1, median min, before the PC change</td><td class="num">4.3</td><td>workplace files</td><td>pushed out until next tray drawn in, same day, 191 changes</td></tr><tr><td>Tray change at LASER1, median min, since the PC change</td><td class="num">8.6</td><td>workplace files</td><td>21 changes</td></tr><tr><td>Tray change at KANT2, median min, before the PC change</td><td class="num">4.8</td><td>workplace files</td><td>pushed out until next tray drawn in, same day, 195 changes</td></tr><tr><td>Tray change at KANT2, median min, since the PC change</td><td class="num">8.9</td><td>workplace files</td><td>23 changes</td></tr><tr><td>Tray change at SCHWEISS1, median min, before the PC change</td><td class="num">4.8</td><td>workplace files</td><td>pushed out until next tray drawn in, same day, 199 changes</td></tr><tr><td>Tray change at SCHWEISS1, median min, since the PC change</td><td class="num">9.1</td><td>workplace files</td><td>22 changes</td></tr><tr><td>Tray changes since the PC change, all three places</td><td class="num">66</td><td>workplace files</td><td>pushed out from 23.11.2026 17:04 on, same day</td></tr><tr><td>Extra waiting, hours, all three places together</td><td class="num">4.6</td><td>calculated</td><td>66 changes x 250 s</td></tr><tr><td>Changes to hand or service mode on 24 Nov</td><td class="num">0</td><td>lift log</td><td>BETRIEBSART; only entry of the day: Automatik 07:13:03</td></tr><tr><td>Trips between the restart and the chat line of 08:41 on 24 Nov</td><td class="num">16</td><td>lift log</td><td>FERTIG 07:13 to 08:38 on the lift clock</td></tr><tr><td>Longest pause between two of these trips, minutes</td><td class="num">16</td><td>lift log</td><td>FERTIG to FERTIG, 901 s, rounded up; the maintenance list has 0,5 hours for the check</td></tr><tr><td>Numbers between the first and last order that neither file uses</td><td class="num">1,315</td><td>server list, lift log</td><td>47011 to 49642</td></tr><tr><td>Chat lines</td><td class="num">20</td><td>Teams export</td><td>all lines with a time</td></tr><tr><td>Entries in the maintenance list</td><td class="num">7</td><td>Maintenance/Wartungsliste_2026_Lift.xlsx</td><td>rows below the header</td></tr><tr><td>Entries in the change list of the FLS</td><td class="num">3</td><td>IT/Aenderungen_FLS_2026.xlsx</td><td>rows below the header</td></tr><tr><td>Computers in the computer list</td><td class="num">5</td><td>IT/Rechnerliste_Blech.xlsx</td><td>rows with a computer name</td></tr><tr><td>Log files of the lift</td><td class="num">7</td><td>lift log</td><td>one per working day</td></tr><tr><td>Hits for &#x27;ID=47954&#x27; in the list</td><td class="num">1</td><td>Excel list</td><td>column Lift log, Order</td></tr><tr><td>Hits for &#x27;LHM=0113&#x27; in the list</td><td class="num">69</td><td>Excel list</td><td>column Lift log, Tray</td></tr><tr><td>Hits for tray &#x27;113&#x27; in the workplace columns</td><td class="num">68</td><td>Excel list</td><td>column Workplace file, Tray</td></tr><tr><td>Hits for &#x27;K113&#x27; in the server columns</td><td class="num">69</td><td>Excel list</td><td>column Server list, Tray</td></tr><tr><td>Values of the list compared with their raw line</td><td class="num">34,242</td><td>Excel list, raw files</td><td>10_check_list.py, no difference</td></tr><tr><td>Raw data lines, each used exactly once in the Excel file</td><td class="num">14,128</td><td>Excel list, raw files</td><td>server list + lift log + workplace files</td></tr><tr><td>Orders drawn in the chart</td><td class="num">270</td><td>server list, lift log</td><td>accepted on 23 and 24 Nov</td></tr></tbody></table></div></details></section>
+<footer class="page-footer">Generated by <strong>data-consolidate</strong>, Claude for Manufacturing</footer>
+</div></body></html>

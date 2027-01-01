@@ -1,0 +1,89 @@
+n                  | Transports in the server list                                               | 1317         | server list | all data lines, KW47 1047 + KW48 270
+n_lift             | Orders in the lift log                                                      | 1317         | lift log | lines AUFTRAG_EIN
+raw                | Same order number on both sides, exactly as written                         | 0            | server list, lift log | no reading rule
+both               | Same order number on both sides with rule 1                                 | 1317         | server list, lift log | digits after 'TA-' and 'ID='
+only               | Order numbers on one side only                                              | 0            | server list, lift log | same rule
+dup                | Order numbers used twice                                                    | 0            | server list | count of repeated numbers; the lift log has none either
+trays              | Different trays                                                             | 24           | all machine files | 101 to 124
+same_tray          | Transports with the same tray in both                                       | 1317         | server list, lift log | rules 1 to 4
+same_places        | Transports with the same two places in both                                 | 1317         | server list, lift log | rules 1 to 4
+same_start         | Transports with the same start time in both                                 | 1317         | server list, lift log | rules 1 to 4
+same_lift_inside   | Transports where the lift log agrees with itself (order, pick up, put down) | 1317         | server list, lift log | rules 1 to 4
+old                | Transports accepted by the old PC                                           | 1177         | lift log | AUFTRAG_EIN before the program start of 23.11.2026 16:48:10
+new                | Transports accepted by the new PC                                           | 140          | lift log | AUFTRAG_EIN after it
+new_started        | ... of these started                                                        | 139          | lift log | FAHRT_START present
+new_done           | ... of these finished                                                       | 138          | lift log | FERTIG present
+res:Fits           | Result 'Fits'                                                               | 1172         | Excel list | column Result
+res:Fits, late after fault E-117 | Result 'Fits, late after fault E-117'                                       | 5            | Excel list | column Result
+res:Lift clock 4:10 behind | Result 'Lift clock 4:10 behind'                                             | 135          | Excel list | column Result
+res:Lift clock 4:10 behind, 1 line missing | Result 'Lift clock 4:10 behind, 1 line missing'                             | 3            | Excel list | column Result
+res:Lift clock 4:10 behind, still open | Result 'Lift clock 4:10 behind, still open'                                 | 2            | Excel list | column Result
+lift_lines         | Lines in the lift log                                                       | 9523         | lift log | without the two header lines of each file
+lift_used          | ... on a transport                                                          | 8547         | lift log | rules 1 and 5
+lift_rest          | ... on no transport                                                         | 976          | lift log | all others
+home               | ... of these returns to the home place                                      | 959          | lift log | GRUNDSTELLUNG
+hand               | ... of these trips by hand                                                  | 5            | lift log | FAHRT_HAND
+rest_other         | ... of these modes, program stops, fault                                    | 12           | lift log | BETRIEBSART, PROGRAMMENDE, PROGRAMMSTART, STOERUNG, QUITTIERT
+wp_lines           | Lines in the workplace files                                                | 3288         | workplace files | three places, two weeks, without headers
+wp_LASER1          | ... of these from the laser                                                 | 1074         | workplace files | LASER1
+wp_KANT2           | ... of these from the bending press                                         | 1102         | workplace files | KANT2
+wp_SCHWEISS1       | ... of these from the welding place                                         | 1112         | workplace files | SCHWEISS1
+wp_used            | ... on a transport                                                          | 3288         | workplace files | rule 5
+lift_noid          | Lift lines without an order number, placed by rule 5                        | 1969         | lift log | PLATZ_BELEGT, PLATZ_FREI
+miss               | Workplace lines without the matching lift line                              | 3            | workplace files, lift log | lift program off: 23.11. 15:50:25 to 16:48:10, 24.11. 07:10:10 to 07:12:55 (lift log times)
+fa                 | Transports with a production order (FA)                                     | 1316         | workplace files | rule 5; the one without is not delivered yet
+fa_distinct        | Different production orders                                                 | 231          | workplace files | FA numbers
+revisit            | Shortest time until a tray is back at the same place, minutes               | 147          | workplace files | 'Kassette eingezogen', same place and tray
+picks              | Pick-ups where the last put-down is known                                   | 1291         | lift log | LHM_AUF after an earlier LHM_AB of the same tray
+breaks             | ... picked up at another place than put down                                | 0            | lift log | same
+firsts             | First pick-ups without an earlier line                                      | 24           | lift log | one per tray, stock of 16 Nov is in no file
+accept_old         | Accepted: server minus lift, s, old PC                                      | 0 to 1       | server list, lift log | 1177 pairs
+accept_new         | Accepted: server minus lift, s, new PC                                      | 250 to 251   | server list, lift log | 140 pairs
+finish_old         | Finished: server minus lift, s, old PC                                      | 0 to 2       | server list, lift log | 1177 pairs
+finish_new         | Finished: server minus lift, s, new PC                                      | 250 to 252   | server list, lift log | 138 pairs
+place_old          | Workplace free: workplace minus lift, s, old PC                             | 0            | workplace files, lift log | 1177 pairs
+place_new          | Workplace free: workplace minus lift, s, new PC                             | 250          | workplace files, lift log | 137 pairs
+ready_old          | Tray ready: workplace minus lift, s, old PC                                 | -1 to 0      | workplace files, lift log | 588 pairs
+ready_new          | Tray ready: workplace minus lift, s, new PC                                 | 249 to 250   | workplace files, lift log | 67 pairs
+offset             | Clock difference, s                                                         | 250          | lift log | smallest difference accept and finish after the change, 0 before; = 4 min 10 s
+late_old           | Finished after the start time, median s, old PC                             | 60           | server list | server clock only, 1177 transports
+late_new           | Finished after the start time, median s, new PC                             | 312          | server list | server clock only, 138 transports
+late_new_rng       | ... range, new PC                                                           | 294 to 429   | server list | same
+late_new_min       | ... the same in minutes, new PC                                             | 4.9 to 7.2   | server list | same
+late_old_250       | ... 250 s or more late, old PC                                              | 5            | server list | all five after fault E-117 on 18 Nov
+late_new_250       | ... 250 s or more late, new PC                                              | 138          | server list | all of them
+ll_old             | Trip begins after the start time, median s, old PC                          | 0            | lift log | lift clock only, 1177 trips
+ll_new             | Trip begins after the start time, median s, new PC                          | 0            | lift log | lift clock only, 139 trips
+early              | Trips that began before the start time                                      | 0            | lift log | lift clock only, 1316 trips
+trip_old           | Time of a trip, median s, old PC                                            | 57           | lift log | FAHRT_START to FERTIG, 1177 trips
+trip_new           | Time of a trip, median s, new PC                                            | 57.5         | lift log | FAHRT_START to FERTIG, 138 trips
+late_before_upd    | Late trips between PC change and server restart                             | 54           | server list | finished before 23.11.2026 22:31, new PC
+late_after_upd     | Late trips after the server restart                                         | 84           | server list | finished after it
+lead               | Directions where the lead time of the orders did not change with the server update | 6 of 6       | server list | 'Start ab' minus 'Gesendet': range after lies inside range before
+acc                | Time from sent to accepted, s                                               | 0 to 3       | server list | all transports
+re_before          | Clock difference before the lift was switched off and on, s                 | 250 to 251   | server list, lift log | new PC, 72 orders
+re_after           | Clock difference after it, s                                                | 250 to 251   | server list, lift log | 68 orders
+overdue_old        | Transports marked 'ueberfaellig' on 18 Nov                                  | 5            | server list | column Meldung; 1228 to 1460 s late
+overdue_new        | Transports marked 'ueberfaellig' since the PC change                        | 0            | server list | column Meldung
+chg_old_LASER1     | Tray change at LASER1, median min, before the PC change                     | 4.3          | workplace files | pushed out until next tray drawn in, same day, 191 changes
+chg_new_LASER1     | Tray change at LASER1, median min, since the PC change                      | 8.6          | workplace files | 21 changes
+chg_old_KANT2      | Tray change at KANT2, median min, before the PC change                      | 4.8          | workplace files | pushed out until next tray drawn in, same day, 195 changes
+chg_new_KANT2      | Tray change at KANT2, median min, since the PC change                       | 8.9          | workplace files | 23 changes
+chg_old_SCHWEISS1  | Tray change at SCHWEISS1, median min, before the PC change                  | 4.8          | workplace files | pushed out until next tray drawn in, same day, 199 changes
+chg_new_SCHWEISS1  | Tray change at SCHWEISS1, median min, since the PC change                   | 9.1          | workplace files | 22 changes
+chg_n              | Tray changes since the PC change, all three places                          | 66           | workplace files | pushed out from 23.11.2026 17:04 on, same day
+chg_h              | Extra waiting, hours, all three places together                             | 4.6          | calculated | 66 changes x 250 s
+mode24             | Changes to hand or service mode on 24 Nov                                   | 0            | lift log | BETRIEBSART; only entry of the day: Automatik 07:13:03
+trips24            | Trips between the restart and the chat line of 08:41 on 24 Nov              | 16           | lift log | FERTIG 07:13 to 08:38 on the lift clock
+pause24            | Longest pause between two of these trips, minutes                           | 16           | lift log | FERTIG to FERTIG, 901 s, rounded up; the maintenance list has 0,5 hours for the check
+gaps               | Numbers between the first and last order that neither file uses             | 1315         | server list, lift log | 47011 to 49642
+chat               | Chat lines                                                                  | 20           | Teams export | all lines with a time
+maint              | Entries in the maintenance list                                             | 7            | Maintenance/Wartungsliste_2026_Lift.xlsx | rows below the header
+flschg             | Entries in the change list of the FLS                                       | 3            | IT/Aenderungen_FLS_2026.xlsx | rows below the header
+pcs                | Computers in the computer list                                              | 5            | IT/Rechnerliste_Blech.xlsx | rows with a computer name
+logs               | Log files of the lift                                                       | 7            | lift log | one per working day
+look1              | Hits for 'ID=47954' in the list                                             | 1            | Excel list | column Lift log, Order
+look2              | Hits for 'LHM=0113' in the list                                             | 69           | Excel list | column Lift log, Tray
+look3              | Hits for tray '113' in the workplace columns                                | 68           | Excel list | column Workplace file, Tray
+look4              | Hits for 'K113' in the server columns                                       | 69           | Excel list | column Server list, Tray
+missing lift lines: [('23.11.2026 16:10:26', 'LASER1', '124', 'Kassette ausgeschoben', 'TA-49360', 'PLATZ_BELEGT'), ('23.11.2026 16:03:33', 'SCHWEISS1', '117', 'Kassette ausgeschoben', 'TA-49366', 'PLATZ_BELEGT'), ('24.11.2026 07:14:27', 'LASER1', '116', 'Kassette eingezogen', 'TA-49500', 'PLATZ_FREI')]

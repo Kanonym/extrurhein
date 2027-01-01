@@ -1,0 +1,37 @@
+ST01 no worker event on ANY of the old-PC days (6 days; Mon 23.11. only to 15:49): [('10:59:31', '11:30:15', '31 min'), ('17:59:38', '18:31:01', '31 min')]
+ST02 no worker event on ANY of the old-PC days (6 days; Mon 23.11. only to 15:49): [('11:28:19', '12:01:21', '33 min'), ('18:27:27', '19:04:00', '37 min')]
+ST03 no worker event on ANY of the old-PC days (6 days; Mon 23.11. only to 15:49): [('11:58:35', '12:30:48', '32 min'), ('18:59:52', '19:37:27', '38 min')]
+
+plausible break windows: ST01 11:00-11:30 and 18:00-18:30, ST02 11:30-12:00 and 18:30-19:00, ST03 12:00-12:30 and 19:00-19:30
+
+worker events inside these windows, old PC:
+  ST01 11:00:00 11:30:00 0 []
+  ST01 18:00:00 18:30:00 0 []
+  ST02 11:30:00 12:00:00 0 []
+  ST02 18:30:00 19:00:00 0 []
+  ST03 12:00:00 12:30:00 0 []
+  ST03 19:00:00 19:30:00 0 []
+
+new PC, same windows: events if its clock is taken as right, and if 250 s are added
+  ST01 11:00:00 11:30:00 | as logged: ['2026-11-24 11:27:04'] | plus 250 s: []
+  ST01 18:00:00 18:30:00 | as logged: ['2026-11-23 18:28:16'] | plus 250 s: []
+  ST02 11:30:00 12:00:00 | as logged: [] | plus 250 s: []
+  ST02 18:30:00 19:00:00 | as logged: ['2026-11-23 18:57:01'] | plus 250 s: []
+  ST03 12:00:00 12:30:00 | as logged: ['2026-11-24 12:26:42'] | plus 250 s: []
+  ST03 19:00:00 19:30:00 | as logged: [] | plus 250 s: []
+
+new PC, last worker event before and first after each window (lift clock, and plus 250 s)
+  2026-11-24 ST01 window 11:00:00 11:30:00 | last before 10:48:39 -> 10:52:49 | first after 11:27:04 -> 11:31:14
+  2026-11-23 ST01 window 18:00:00 18:30:00 | last before 17:40:32 -> 17:44:42 | first after 18:28:16 -> 18:32:26
+  2026-11-24 ST02 window 11:30:00 12:00:00 | last before 11:20:35 -> 11:24:45 | first after 12:11:29 -> 12:15:39
+  2026-11-23 ST02 window 18:30:00 19:00:00 | last before 18:07:49 -> 18:11:59 | first after 18:57:01 -> 19:01:11
+  2026-11-24 ST03 window 12:00:00 12:30:00 | last before 11:33:59 -> 11:38:09 | first after 12:26:42 -> 12:30:52
+  2026-11-23 ST03 window 19:00:00 19:30:00 | last before 18:44:28 -> 18:48:38 | first after 19:30:04 -> 19:34:14
+
+old PC: first worker event after each window end, seconds after the half hour
+  ST01 11:30:00 [15, 21, 298, 771, 820, 1316]
+  ST01 18:30:00 [61, 346, 415, 459, 815]
+  ST02 12:00:00 [81, 399, 629, 653, 719, 1109]
+  ST02 19:00:00 [240, 267, 457, 523, 1221]
+  ST03 12:30:00 [48, 83, 114, 300, 534, 1039]
+  ST03 19:30:00 [447, 517, 1048, 1115, 1180]

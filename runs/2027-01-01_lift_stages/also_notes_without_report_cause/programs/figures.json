@@ -1,0 +1,261 @@
+{
+ "figures": {
+  "n_files": 4,
+  "n_report": "0 (folder listed completely)",
+  "data_gap": "09:31 to 13:40 = 4 h 09 min",
+  "list_age": "21 days",
+  "n_chat": 20,
+  "chat_from": "16 Nov 2026, 13:46",
+  "lock_min": "15:47 to 17:22 = 95 min",
+  "lock_list": "1.5 h = 90 min",
+  "swap_to_first": "17:22 to 19:42 = 2 h 20 min",
+  "first_to_update": "19:42 to 22:15 = 2 h 33 min",
+  "first_to_restart": "19:42 to 22:31 = 2 h 49 min",
+  "two_changes": "15:47 to 22:15 = 6 h 28 min",
+  "red_min": "10:14 to 10:35 = 21 min",
+  "n_between": "2 (19:42, 21:49)",
+  "n_after": "3 (06:38, 07:52, 09:31)",
+  "sym_before": "0 of 7 messages",
+  "sym_before_mnt": "0 of 4 entries",
+  "n_mnt": "7 (14.07.26 to 24.11.26)",
+  "n_template": 0,
+  "n_remark": "7 of 7; 5 also have a remark",
+  "n_sister": 0,
+  "off_again": "07:19 to 07:52 = 33 min",
+  "clean_again": "08:41 to 09:31 = 50 min",
+  "n_length": "0 (only 'nach paar Minuten', 06:38)",
+  "first_stand": "24 Nov, 06:38",
+  "n_place": "1 (laser, 06:38)",
+  "n_time_other": "1 of 5 (LIFT, from srv-fls)",
+  "n_access": "1 of 5 (LIFT, 'nur Hersteller')",
+  "years": "2021, 2023",
+  "call": "07:10 to 13:40 = 6 h 30 min",
+  "call_back": "0 (files end 09:31)",
+  "handover": "13:44 to 13:50 (4 messages)",
+  "shifts": "2 (Früh, Spät)",
+  "fls_versions": "4.18.0 then 4.18.2"
+ },
+ "block": [
+  [
+   "Files in the folder",
+   "4",
+   "whole folder listed",
+   "all files except results/"
+  ],
+  [
+   "Visit report or log file in the folder",
+   "0 (folder listed completely)",
+   "whole folder listed",
+   "file name has Bericht, Ohlwein, Service, LiftControl, Log or Protokoll"
+  ],
+  [
+   "Last entry of all files until now",
+   "09:31 to 13:40 = 4 h 09 min",
+   "Teams export",
+   "newest message"
+  ],
+  [
+   "Age of the computer list on the day of the swap",
+   "21 days",
+   "computer list",
+   "'Stand: 02.11.2026' to 23.11.2026"
+  ],
+  [
+   "Messages in the Teams export",
+   "20",
+   "Teams export",
+   "all lines with a time stamp"
+  ],
+  [
+   "Teams export starts",
+   "16 Nov 2026, 13:46",
+   "Teams export",
+   "oldest message"
+  ],
+  [
+   "Lift locked for the swap (chat)",
+   "15:47 to 17:22 = 95 min",
+   "Teams export",
+   "'Lift ist gesperrt' to 'lift läuft wieder'"
+  ],
+  [
+   "Same job in the maintenance list",
+   "1.5 h = 90 min",
+   "maintenance list, row 6",
+   "column Std."
+  ],
+  [
+   "New computer running to first complaint",
+   "17:22 to 19:42 = 2 h 20 min",
+   "Teams export",
+   "'lift läuft wieder' to 'irgendwie träge'"
+  ],
+  [
+   "First complaint to FLS update",
+   "19:42 to 22:15 = 2 h 33 min",
+   "Teams export, FLS change list",
+   "first complaint to row 4, Uhrzeit"
+  ],
+  [
+   "First complaint to FLS restart",
+   "19:42 to 22:31 = 2 h 49 min",
+   "Teams export, FLS change list",
+   "first complaint to row 4, Neustart"
+  ],
+  [
+   "Start of the swap to the FLS update",
+   "15:47 to 22:15 = 6 h 28 min",
+   "Teams export, FLS change list",
+   "'Lift ist gesperrt' to row 4, Uhrzeit"
+  ],
+  [
+   "Red lamp on 18 November until it ran again",
+   "10:14 to 10:35 = 21 min",
+   "Teams export",
+   "'Lift rot' to 'geht wieder'"
+  ],
+  [
+   "Complaints after the swap and before the update",
+   "2 (19:42, 21:49)",
+   "Teams export",
+   "träge, wartet or Rückstand, 17:22 to 22:15"
+  ],
+  [
+   "Messages 'stands' or 'again' after the update",
+   "3 (06:38, 07:52, 09:31)",
+   "Teams export",
+   "steht or schon wieder, after 22:31"
+  ],
+  [
+   "Same trouble in the chat before the swap",
+   "0 of 7 messages",
+   "Teams export",
+   "steht, träge, wartet, Rückstand, grün; before 23.11. 15:47"
+  ],
+  [
+   "Same trouble in the maintenance list before the swap",
+   "0 of 4 entries",
+   "maintenance list",
+   "steht, Stillstand, zeitweise; before 23.11."
+  ],
+  [
+   "Entries on the lift in the maintenance list",
+   "7 (14.07.26 to 24.11.26)",
+   "maintenance list",
+   "Anlage = 'Lift Pufferlager'"
+  ],
+  [
+   "Stock phrases among them (same text twice or more)",
+   "0",
+   "maintenance list",
+   "grouped by exact text"
+  ],
+  [
+   "Entries with a useful text",
+   "7 of 7; 5 also have a remark",
+   "maintenance list",
+   "columns Was gemacht, Bemerkung"
+  ],
+  [
+   "Other machines in the list (sister lift)",
+   "0",
+   "maintenance list",
+   "Anlage other than 'Lift Pufferlager'"
+  ],
+  [
+   "Switched off and on, until it was reported again",
+   "07:19 to 07:52 = 33 min",
+   "Teams export",
+   "'aus und ein' to 'schon wieder'"
+  ],
+  [
+   "Light barrier cleaned, until the next report",
+   "08:41 to 09:31 = 50 min",
+   "Teams export",
+   "'noch mal geputzt' to 'Lift steht wieder'"
+  ],
+  [
+   "Messages that say how many minutes the lift stood",
+   "0 (only 'nach paar Minuten', 06:38)",
+   "Teams export",
+   "a number followed by min or Minuten"
+  ],
+  [
+   "First message that says 'stands'",
+   "24 Nov, 06:38",
+   "Teams export",
+   "'Lift steht und die Kassette liegt am Laser'"
+  ],
+  [
+   "Messages that say where the tray was waiting",
+   "1 (laser, 06:38)",
+   "Teams export",
+   "'liegt am ...' after the swap"
+  ],
+  [
+   "Computers that do not use the time server",
+   "1 of 5 (LIFT, from srv-fls)",
+   "computer list",
+   "Zeit von is not 'Zeitserver'"
+  ],
+  [
+   "Computers that IT cannot open",
+   "1 of 5 (LIFT, 'nur Hersteller')",
+   "computer list",
+   "Zugang is not 'IT/OT'"
+  ],
+  [
+   "Set up: lift computer, FLS server",
+   "2021, 2023",
+   "computer list",
+   "Aufgestellt, rows LIFT and Server"
+  ],
+  [
+   "Call to the manufacturer until now",
+   "07:10 to 13:40 = 6 h 30 min",
+   "Teams export",
+   "'hersteller angerufen'"
+  ],
+  [
+   "Call back from the manufacturer in the files",
+   "0 (files end 09:31)",
+   "Teams export",
+   "Hersteller, Ohlwein or Techniker after 07:10"
+  ],
+  [
+   "Early shift writes its handover at",
+   "13:44 to 13:50 (4 messages)",
+   "Teams export",
+   "Schichtltg. Früh, 13:00 to 14:00"
+  ],
+  [
+   "Shifts that report the trouble",
+   "2 (Früh, Spät)",
+   "Teams export",
+   "who wrote the complaints"
+  ],
+  [
+   "FLS versions in the change list",
+   "4.18.0 then 4.18.2",
+   "FLS change list",
+   "column Was"
+  ]
+ ],
+ "times": {
+  "now": "2026-11-24T13:40:00+01:00",
+  "locked": "2026-11-23T15:47:00+01:00",
+  "runs": "2026-11-23T17:22:00+01:00",
+  "first": "2026-11-23T19:42:00+01:00",
+  "second": "2026-11-23T21:49:00+01:00",
+  "update": "2026-11-23T22:15:00+01:00",
+  "restart": "2026-11-23T22:31:00+01:00",
+  "morning": "2026-11-24T06:38:00+01:00",
+  "off": "2026-11-24T07:19:00+01:00",
+  "again": "2026-11-24T07:52:00+01:00",
+  "clean": "2026-11-24T08:41:00+01:00",
+  "again2": "2026-11-24T09:31:00+01:00",
+  "call": "2026-11-24T07:10:00+01:00",
+  "last": "2026-11-24T09:31:00+01:00",
+  "suspect": "2026-11-24T08:43:00+01:00"
+ }
+}

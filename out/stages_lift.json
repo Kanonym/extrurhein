@@ -1,0 +1,152 @@
+{
+ "stages": [
+  "Stage 1 - Chat and list of repairs",
+  "Stage 2 - All the factory can open",
+  "Stage 3 - Plus the list from the vendor"
+ ],
+ "files": [
+  [
+   1,
+   "Shift leaders",
+   "Teams-Export_Schichtuebergabe_Blech.txt",
+   "Chat of the shift leaders"
+  ],
+  [
+   1,
+   "Maintenance",
+   "Wartungsliste_2026_Lift.xlsx",
+   "Everything that was repaired or serviced at the lift"
+  ],
+  [
+   2,
+   "Maintenance",
+   "Servicebericht_20261123.pdf",
+   "Report of the vendor's technician, Monday 23 November"
+  ],
+  [
+   2,
+   "IT",
+   "Rechnerliste_Blech.xlsx",
+   "List of the computers, and where each gets its time from"
+  ],
+  [
+   2,
+   "IT",
+   "Aenderungen_FLS_2026.xlsx",
+   "Changes of the office program"
+  ],
+  [
+   2,
+   "IT",
+   "Transportauftraege_KW47.csv",
+   "The orders of the office computer: what it sent to the lift, when, and when it was reported done"
+  ],
+  [
+   2,
+   "IT",
+   "Transportauftraege_KW48.csv",
+   "The orders of the office computer: what it sent to the lift, when, and when it was reported done"
+  ],
+  [
+   2,
+   "Laser",
+   "LASER1_KW47.csv",
+   "What the laser wrote down"
+  ],
+  [
+   2,
+   "Laser",
+   "LASER1_KW48.csv",
+   "What the laser wrote down"
+  ],
+  [
+   2,
+   "Bending press",
+   "KANT2_KW47.csv",
+   "What the bending press wrote down"
+  ],
+  [
+   2,
+   "Bending press",
+   "KANT2_KW48.csv",
+   "What the bending press wrote down"
+  ],
+  [
+   2,
+   "Welding",
+   "SCHWEISS1_KW47.csv",
+   "What the welding place wrote down"
+  ],
+  [
+   2,
+   "Welding",
+   "SCHWEISS1_KW48.csv",
+   "What the welding place wrote down"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261116.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261117.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261118.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261119.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261120.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261123.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "LiftControl_20261124.log",
+   "The lift's own list: every order, every move, second by second, one file a day"
+  ],
+  [
+   3,
+   "The lift",
+   "Handbuch_LiftControl_Auszug.pdf",
+   "Pages from the manual of the lift"
+  ]
+ ],
+ "numbers": {
+  "orders": 1317,
+  "done": 1315,
+  "imp": 140,
+  "t0": 1.4,
+  "t1": 5.6,
+  "lines": {
+   "lift": 9523,
+   "orders": 1317,
+   "stations": 3288
+  },
+  "files": [
+   2,
+   13,
+   21
+  ]
+ }
+}

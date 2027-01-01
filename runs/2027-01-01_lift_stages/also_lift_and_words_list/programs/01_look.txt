@@ -1,0 +1,23 @@
+log lines read: 9523 | lines that could not be read: 0 []
+events: {'AUFTRAG_EIN': 1317, 'FAHRT_START': 1316, 'LHM_AUF': 1315, 'LHM_AB': 1315, 'FERTIG': 1315, 'PLATZ_FREI': 1314, 'GRUNDSTELLUNG': 959, 'PLATZ_BELEGT': 655, 'STOERUNG': 1, 'BETRIEBSART': 6, 'QUITTIERT': 1, 'PROGRAMMENDE': 2, 'PROGRAMMSTART': 2, 'FAHRT_HAND': 5}
+
+lines whose time is earlier than the line before: 0
+lines whose date is not the date of the file: 0 []
+identical lines: []
+
+different order numbers: 1317 from 47011 to 49642
+    1315 x AUFTRAG_EIN > FAHRT_START > LHM_AUF > LHM_AB > FERTIG
+    1 x AUFTRAG_EIN > FAHRT_START
+    1 x AUFTRAG_EIN
+   not the usual five: 49636
+         LiftControl_20261124.log 599 24.11.2026 13:06:51;AUFTRAG_EIN;ID=49636;LHM=0117;Q=ST01 Z=1-08 START=24.11.2026 13:25:30
+         LiftControl_20261124.log 621 24.11.2026 13:25:30;FAHRT_START;ID=49636;LHM=0117;
+   not the usual five: 49637
+         LiftControl_20261124.log 600 24.11.2026 13:06:51;AUFTRAG_EIN;ID=49637;LHM=0113;Q=2-07 Z=ST01 START=24.11.2026 13:28:00
+orders with a different tray or place than ordered: 0
+
+steps between neighbouring order numbers: [(1, 436), (2, 445), (3, 435)]
+order of arrival against number:  65 times a smaller number came after a larger one
+kinds of transport: {('Fach', 'ST'): 660, ('ST', 'Fach'): 657}
+trays: ['0101', '0102', '0103', '0104', '0105', '0106', '0107', '0108', '0109', '0110', '0111', '0112', '0113', '0114', '0115', '0116', '0117', '0118', '0119', '0120', '0121', '0122', '0123', '0124']
+places: ['1-01', '1-02', '1-03', '1-04', '1-05', '1-06', '1-07', '1-08', '1-09', '1-10', '1-11', '1-12', '2-01', '2-02', '2-03', '2-04', '2-05', '2-06', '2-07', '2-08', '2-09', '2-10', '2-11', '2-12', '3-01', '3-02', '3-03', '3-04', '3-05', '3-06', '3-07', '3-08', '3-09', '3-10', '3-11', '3-12', '4-01', '4-02', '4-03', '4-04', '4-05', '4-06', '4-07', '4-08', '4-09', '4-10', '4-11', '4-12', 'ST01', 'ST02', 'ST03']

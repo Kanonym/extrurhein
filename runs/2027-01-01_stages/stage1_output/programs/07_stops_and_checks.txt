@@ -1,0 +1,147 @@
+CNC 1 alarm lines 62 Counter({('4417', 'STOERUNG KOMMT'): 12, ('4417', 'STOERUNG GEHT'): 12, ('3310', 'HINWEIS'): 10, ('2108', 'HINWEIS'): 10, ('3207', 'HINWEIS'): 7, ('3204', 'HINWEIS'): 6, ('5110', 'HINWEIS'): 3, ('9000', 'INFO'): 1, ('9001', 'INFO'): 1})
+CNC 3 alarm lines 133 Counter({('7041', 'HINWEIS', 'Durchfluss Spindelkuehlung niedrig'): 96, ('5110', 'HINWEIS', 'Tuer Beladeplatz offen'): 9, ('6002', 'WARNUNG', 'Werkzeugstandzeit T14 abgelaufen'): 8, ('5204', 'HINWEIS', 'Palette nicht verriegelt, Vorgang wiederholt'): 6, ('3310', 'HINWEIS', 'Schmierstoff Fuehrungen nachfuellen'): 6, ('3204', 'HINWEIS', 'Spaenefoerderer Fuellstand'): 4, ('3207', 'HINWEIS', 'Kuehlschmierstoff Fuellstand Haupttank'): 2, ('9000', 'INFO', 'Servicemodus EIN'): 1, ('9001', 'INFO', 'Servicemodus AUS'): 1})
+
+is the CNC 1 alarm clock on plant time? earliest / latest time of day
+  CNC 1 before 25 Oct 07:03:48 21:07:16 | after 06:12:51 21:06:43
+  CNC 3 before 25 Oct 09:07:16 19:39:33 | after 07:10:43 23:01:59
+  CNC 3 alarms with a time later than now (14:00): [('20.11. 14:30:15', 'Werkzeugstandzeit T14 abgelaufen', 'real time Fri 20.11. 13:23')]
+  bookings, earliest / latest time of day, all stations: 06:01:00 21:59:00 | weekend bookings: 0
+
+CNC 1, fault 4417 'workpiece clamping not confirmed, feed locked'
+  open at the end of the export: None
+  Mon 05.10. 14:26 to Mon 05.10. 14:28  clock     1.8 min  in shift time    1.8 min job: [('FA-204553', '-', 'Abzugsrahmen', '44 min after log-on')]
+  Fri 09.10. 08:17 to Fri 09.10. 08:19  clock     2.2 min  in shift time    2.2 min job: [('FA-204617', 'GR-2131', 'Grundrahmen', '380 min after log-on')]
+  Mon 12.10. 10:41 to Mon 12.10. 10:42  clock     1.6 min  in shift time    1.6 min job: [('FA-204664', 'GR-2142', 'Grundrahmen', '179 min after log-on')]
+  Fri 16.10. 11:34 to Fri 16.10. 11:37  clock     2.7 min  in shift time    2.7 min job: [('FA-204660', 'GR-2138', 'Grundrahmen', '253 min after log-on')]
+  Tue 20.10. 21:07 to Wed 21.10. 07:03  clock   596.5 min  in shift time  116.5 min job: [('FA-204688', 'AZ-2116', 'Abzugsrahmen', '11 min after log-on')]
+  Fri 23.10. 09:13 to Fri 23.10. 09:15  clock     2.1 min  in shift time    2.1 min job: [('FA-204705', 'GR-2146', 'Grundrahmen', '340 min after log-on')]
+  Tue 27.10. 08:22 to Tue 27.10. 08:23  clock     1.4 min  in shift time    1.4 min job: [('FA-205350', '-', 'Kopfflansch', '85 min after log-on')]
+  Fri 30.10. 08:05 to Fri 30.10. 08:07  clock     1.9 min  in shift time    1.9 min job: [('FA-204753', 'GR-2154', 'Grundrahmen', '205 min after log-on')]
+  Thu 05.11. 14:24 to Thu 05.11. 15:56  clock    91.8 min  in shift time   91.8 min job: [('FA-204779', 'AZ-2120', 'Abzugsrahmen', '7 min after log-on')]
+  Tue 10.11. 14:31 to Tue 10.11. 16:06  clock    95.3 min  in shift time   95.3 min job: [('FA-204823', 'AZ-2122', 'Abzugsrahmen', '127 min after log-on')]
+  Fri 13.11. 09:44 to Fri 13.11. 11:27  clock   102.7 min  in shift time  102.7 min job: [('FA-205467', '-', 'Kopfflansch', '100 min after log-on')]
+  Thu 19.11. 08:12 to Thu 19.11. 09:41  clock    88.5 min  in shift time   88.5 min job: [('FA-204882', 'KF-2167', 'Kopfflansch', '95 min after log-on')]
+  week 41 events 2 | shift minutes 4.0 | events up to Fri 14:00: 2 | of 1 h or more: 0
+  week 42 events 2 | shift minutes 4.3 | events up to Fri 14:00: 2 | of 1 h or more: 0
+  week 43 events 2 | shift minutes 118.6 | events up to Fri 14:00: 2 | of 1 h or more: 1
+  week 44 events 2 | shift minutes 3.3 | events up to Fri 14:00: 2 | of 1 h or more: 0
+  week 45 events 1 | shift minutes 91.8 | events up to Fri 14:00: 1 | of 1 h or more: 1
+  week 46 events 2 | shift minutes 197.9 | events up to Fri 14:00: 2 | of 1 h or more: 2
+  week 47 events 1 | shift minutes 88.5 | events up to Fri 14:00: 1 | of 1 h or more: 1
+  before 5 Nov: n 8, median 2.0 min, sorted [1.4, 1.6, 1.8, 1.9, 2.1, 2.2, 2.7, 116.5] | since 5 Nov: n 4 [91.8, 95.3, 102.7, 88.5]
+  service mode CNC 1: [('Mon 19.10. 08:34', '9000'), ('Mon 19.10. 10:41', '9001')] 128 min
+
+CNC 3, note 7041 'spindle cooling flow low' per week and per day (plant time)
+  first Mon 02.11. 10:31 | last Fri 20.11. 11:25 | per week {41: 0, 42: 0, 43: 0, 44: 0, 45: 30, 46: 35, 47: 31}
+  per day OrderedDict({'02.11.': 6, '03.11.': 6, '04.11.': 5, '05.11.': 5, '06.11.': 8, '09.11.': 6, '10.11.': 6, '11.11.': 6, '12.11.': 8, '13.11.': 9, '16.11.': 6, '17.11.': 8, '18.11.': 7, '19.11.': 8, '20.11.': 2})
+
+CNC 3 log per week in plant time: running, ready, service, not recorded (up to Fri 14:00)
+  week 41 up to Fri 14:00  logged  4320 of 4320 | first runs  3820 (63.7 h) | rework     0 (0.0 h) | ready   500 (8.3 h) | service    0 | not recorded    0 | program running 88.4 % of logged | ready blocks of 60 min or more: 1, longest 243 min
+  week 41 full week        logged  4800 of 4800 | first runs  4045 (67.4 h) | rework     0 (0.0 h) | ready   755 (12.6 h) | service    0 | not recorded    0 | program running 84.3 % of logged | ready blocks of 60 min or more: 2, longest 255 min
+  week 42 up to Fri 14:00  logged  4320 of 4320 | first runs  2955 (49.2 h) | rework     0 (0.0 h) | ready  1365 (22.8 h) | service    0 | not recorded    0 | program running 68.4 % of logged | ready blocks of 60 min or more: 6, longest 315 min
+  week 42 full week        logged  4800 of 4800 | first runs  3242 (54.0 h) | rework     0 (0.0 h) | ready  1558 (26.0 h) | service    0 | not recorded    0 | program running 67.5 % of logged | ready blocks of 60 min or more: 7, longest 315 min
+  week 43 up to Fri 14:00  logged  4320 of 4320 | first runs  2869 (47.8 h) | rework     0 (0.0 h) | ready  1451 (24.2 h) | service    0 | not recorded    0 | program running 66.4 % of logged | ready blocks of 60 min or more: 3, longest 953 min
+  week 43 full week        logged  4800 of 4800 | first runs  3186 (53.1 h) | rework     0 (0.0 h) | ready  1614 (26.9 h) | service    0 | not recorded    0 | program running 66.4 % of logged | ready blocks of 60 min or more: 4, longest 953 min
+  week 44 up to Fri 14:00  logged  4320 of 4320 | first runs  3073 (51.2 h) | rework     0 (0.0 h) | ready  1117 (18.6 h) | service  130 | not recorded    0 | program running 71.1 % of logged | ready blocks of 60 min or more: 4, longest 381 min
+  week 44 full week        logged  4800 of 4800 | first runs  3535 (58.9 h) | rework     0 (0.0 h) | ready  1135 (18.9 h) | service  130 | not recorded    0 | program running 73.6 % of logged | ready blocks of 60 min or more: 4, longest 381 min
+  week 45 up to Fri 14:00  logged  4178 of 4320 | first runs  3436 (57.3 h) | rework     0 (0.0 h) | ready   742 (12.4 h) | service    0 | not recorded  142 | program running 82.2 % of logged | ready blocks of 60 min or more: 4, longest 164 min
+  week 45 full week        logged  4658 of 4800 | first runs  3881 (64.7 h) | rework     0 (0.0 h) | ready   777 (12.9 h) | service    0 | not recorded  142 | program running 83.3 % of logged | ready blocks of 60 min or more: 4, longest 164 min
+  week 46 up to Fri 14:00  logged  4320 of 4320 | first runs  3304 (55.1 h) | rework   698 (11.6 h) | ready   318 (5.3 h) | service    0 | not recorded    0 | program running 92.6 % of logged | ready blocks of 60 min or more: 0, longest 27 min
+  week 46 full week        logged  4800 of 4800 | first runs  3533 (58.9 h) | rework   904 (15.1 h) | ready   363 (6.0 h) | service    0 | not recorded    0 | program running 92.4 % of logged | ready blocks of 60 min or more: 0, longest 27 min
+  week 47 up to Fri 14:00  logged  4320 of 4320 | first runs  2910 (48.5 h) | rework  1062 (17.7 h) | ready   348 (5.8 h) | service    0 | not recorded    0 | program running 91.9 % of logged | ready blocks of 60 min or more: 0, longest 41 min
+  week 47 full week        logged  4320 of 4800 | first runs  2910 (48.5 h) | rework  1062 (17.7 h) | ready   348 (5.8 h) | service    0 | not recorded  480 | program running 91.9 % of logged | ready blocks of 60 min or more: 0, longest 41 min
+
+CNC 3: ready time directly before each rework run = changeover that would not have been needed
+   WK4623_NA Tue 10.11. 06:05 changeover before 23 min
+   DH3367_NA Tue 10.11. 13:41 changeover before 16 min
+   WK4625_NA Wed 11.11. 13:49 changeover before 17 min
+   WK4625_NA Thu 12.11. 11:02 changeover before 15 min
+   WK4486_NA Thu 12.11. 17:40 changeover before 23 min
+   WK4627_NA Fri 13.11. 08:05 changeover before 24 min
+   WK4486_NA Fri 13.11. 14:53 changeover before 17 min
+   WK4630_NA Fri 13.11. 21:20 changeover before 17 min
+   DH3514_NA Mon 16.11. 17:00 changeover before 22 min
+   WK4631_NA Tue 17.11. 07:17 changeover before 16 min
+   WK4634_NA Wed 18.11. 06:19 changeover before 27 min
+   WK4635_NA Wed 18.11. 08:21 changeover before 11 min
+   DH3519_NA Thu 19.11. 08:10 changeover before 19 min
+   WK4638_NA Thu 19.11. 10:00 changeover before 15 min
+   WK4638_NA Thu 19.11. 18:23 changeover before 20 min
+   WK4488_NA Fri 20.11. 08:47 changeover before 14 min
+  per week: number of rework starts, changeover minutes: {46: [8, 152], 47: [8, 144]}
+  median program time of a first run: 266 min (n 88, without the one running now, the one already running on 5 Oct and the one with the recording gap)
+
+check: could a forgotten log-off hide waiting work from CNC 1? work orders for CNC 1 whose previous station has a log-on but no log-off
+   FA-204705 GR-2146 Grundrahmen ROBSW log-on Wed 21.10. 17:15 no log-off | CNC 1 log-on Thu 22.10. 19:34
+   FA-204886 GR-2164 Grundrahmen ROBSW log-on Tue 17.11. 18:05 no log-off | CNC 1 log-on Wed 18.11. 14:31
+check: where are the CNC 1 parts that are not ready yet? (all work orders of that kind without a CNC 1 log-on)
+   FA-204566 - [] last booking: ('MESSR', 'AB', 'Mon 05.10. 06:06')
+   FA-204570 GR-2128 ['26-107'] last booking: none yet
+   FA-204573 GR-2130 ['26-107'] last booking: ('LACK', 'AB', 'Mon 05.10. 06:17')
+   FA-204924 KF-2169 ['26-114'] last booking: none yet
+   FA-204929 KF-2172 ['26-114'] last booking: none yet
+   FA-204932 GR-2170 ['26-115'] last booking: ('ROBSW', 'AB', 'Fri 20.11. 12:56')
+   FA-204935 GR-2172 ['26-115'] last booking: ('LASER', 'AN', 'Fri 20.11. 13:51')
+   FA-204959 AZ-2131 ['26-115'] last booking: none yet
+   FA-204970 KF-2173 ['26-115'] last booking: none yet
+   FA-204972 KF-2177 ['26-115'] last booking: none yet
+   FA-204977 GR-2173 ['26-116'] last booking: none yet
+   FA-204978 GR-2176 ['26-116'] last booking: none yet
+   FA-205003 AZ-2135 ['26-116'] last booking: none yet
+   FA-205014 KF-2179 ['26-116'] last booking: none yet
+   FA-205017 KF-2183 ['26-116'] last booking: none yet
+
+check: log-ons without a log-off, per station
+   BAZ1 3 [('FA-204553', 'Abzugsrahmen', 'Mon 05.10. 13:42'), ('FA-204794', 'Kopfflansch', 'Wed 04.11. 11:18'), ('FA-204912', 'Abzugsrahmen', 'Fri 20.11. 08:30')]
+   BAZ3 6 [('FA-205303', 'Werkzeugkopf', 'Tue 20.10. 14:02'), ('FA-205385', 'Werkzeugkopf', 'Mon 02.11. 10:17'), ('FA-205392', 'Dornhalter', 'Tue 03.11. 13:22'), ('FA-205414', 'Dornhalter', 'Thu 05.11. 19:49'), ('FA-205432', 'Werkzeugkopf', 'Thu 12.11. 11:03'), ('FA-205492', 'Werkzeugkopf', 'Fri 20.11. 11:02')]
+   DZ2 2 [('FA-205400', 'Schnecke', 'Fri 06.11. 16:11'), ('FA-204851', 'Schnecke', 'Fri 20.11. 07:12')]
+   ENDM 2 [('FA-208909', 'Extrusionslinie', 'Thu 05.11. 16:08'), ('FA-208910', 'Extrusionslinie', 'Tue 10.11. 20:12')]
+   KANT 1 [('FA-204918', 'Schutzverkleidung', 'Fri 20.11. 11:23')]
+   LACK 1 [('FA-204890', 'Grundrahmen', 'Fri 20.11. 10:11')]
+   LASER 5 [('FA-204685', 'Kalibriertank', 'Thu 15.10. 18:15'), ('FA-204694', 'Schutzverkleidung', 'Wed 21.10. 16:16'), ('FA-204739', 'Schutzverkleidung', 'Wed 28.10. 09:28'), ('FA-204819', 'Kalibriertank', 'Fri 30.10. 18:41'), ('FA-204935', 'Grundrahmen', 'Fri 20.11. 13:51')]
+   MESSR 6 [('FA-205358', 'Dornhalter', 'Wed 28.10. 20:46'), ('FA-205401', 'Schnecke', 'Tue 10.11. 18:52'), ('FA-204803', 'Zylinder', 'Tue 17.11. 10:08'), ('FA-204907', 'Kalibriertank', 'Tue 17.11. 18:17'), ('FA-205496', 'Kopfflansch', 'Thu 19.11. 18:28'), ('FA-204814', 'Dornhalter', 'Fri 20.11. 13:03')]
+   PROBE 1 [('FA-208908', 'Extrusionslinie', 'Thu 19.11. 15:50')]
+   ROBSW 4 [('FA-204705', 'Grundrahmen', 'Wed 21.10. 17:15'), ('FA-204729', 'Kalibriertank', 'Mon 26.10. 19:11'), ('FA-204886', 'Grundrahmen', 'Tue 17.11. 18:05'), ('FA-204951', 'Kalibriertank', 'Fri 20.11. 13:00')]
+   VERS 0 []
+   VORM 0 []
+   WE 7 [('FA-205222', 'Dornhalter', 'Tue 06.10. 11:32'), ('FA-204705', 'Grundrahmen', 'Tue 20.10. 21:02'), ('FA-204774', 'Kalibriertank', 'Mon 26.10. 18:27'), ('FA-205358', 'Dornhalter', 'Tue 27.10. 19:05'), ('FA-205372', 'Werkzeugkopf', 'Fri 30.10. 08:03'), ('FA-205421', 'Dornhalter', 'Fri 06.11. 09:58'), ('FA-204894', 'Schnecke', 'Fri 20.11. 13:49')]
+
+CNC 2: shift time per job (log-on to finish), by part
+   Mon 05.10. 18:05 Tue 06.10. 15:23 FA-205202 - Zylinder 13.3 h shift time next job
+   Tue 06.10. 15:23 Wed 07.10. 20:37 FA-205208 - Schnecke 21.2 h shift time own log-off
+   Wed 07.10. 20:38 Thu 08.10. 21:45 FA-204533 - Zylinder 17.1 h shift time next job
+   Thu 08.10. 21:45 Mon 12.10. 07:18 FA-204534 - Schnecke 17.6 h shift time own log-off
+   Mon 12.10. 07:21 Mon 12.10. 20:20 FA-205240 - Zylinder 13.0 h shift time next job
+   Mon 12.10. 20:20 Tue 13.10. 21:39 FA-205244 - Zylinder 17.3 h shift time next job
+   Tue 13.10. 21:39 Thu 15.10. 10:51 FA-204576 ZY-2112 Zylinder 21.2 h shift time own log-off
+   Thu 15.10. 10:54 Fri 16.10. 14:40 FA-204579 SN-2121 Schnecke 19.8 h shift time own log-off
+   Fri 16.10. 14:46 Mon 19.10. 15:00 FA-205279 - Schnecke 16.2 h shift time next job
+   Mon 19.10. 15:00 Tue 20.10. 14:59 FA-205288 - Zylinder 16.0 h shift time next job
+   Tue 20.10. 14:59 Wed 21.10. 16:06 FA-205290 - Schnecke 17.1 h shift time own log-off
+   Wed 21.10. 16:08 Thu 22.10. 15:18 FA-204622 ZY-2116 Zylinder 15.2 h shift time next job
+   Thu 22.10. 15:18 Fri 23.10. 11:15 FA-204624 SN-2125 Schnecke 11.9 h shift time own log-off
+   Fri 23.10. 11:21 Mon 26.10. 12:44 FA-205299 - Schnecke 17.4 h shift time own log-off
+   Mon 26.10. 12:49 Tue 27.10. 16:41 FA-205306 - Schnecke 19.9 h shift time next job
+   Tue 27.10. 16:41 Wed 28.10. 18:16 FA-205324 - Schnecke 17.6 h shift time own log-off
+   Wed 28.10. 18:20 Fri 30.10. 07:29 FA-204668 ZY-2117 Zylinder 21.1 h shift time own log-off
+   Fri 30.10. 07:30 Mon 02.11. 12:01 FA-204670 SN-2129 Schnecke 20.5 h shift time own log-off
+   Mon 02.11. 12:03 Tue 03.11. 12:29 FA-205360 - Zylinder 16.4 h shift time own log-off
+   Tue 03.11. 12:34 Wed 04.11. 12:00 FA-204712 ZY-2118 Zylinder 15.4 h shift time own log-off
+   Wed 04.11. 12:03 Thu 05.11. 12:05 FA-204714 SN-2132 Schnecke 16.0 h shift time own log-off
+   Thu 05.11. 12:10 Fri 06.11. 16:11 FA-205380 - Schnecke 20.0 h shift time next job
+   Fri 06.11. 16:11 Mon 09.11. 17:45 FA-205400 - Schnecke 17.6 h shift time next job
+   Mon 09.11. 17:45 Tue 10.11. 18:04 FA-205401 - Schnecke 16.3 h shift time next job
+   Tue 10.11. 18:04 Wed 11.11. 15:24 FA-204758 ZY-2120 Zylinder 13.3 h shift time own log-off
+   Wed 11.11. 15:26 Thu 12.11. 16:37 FA-204760 SN-2134 Schnecke 17.2 h shift time own log-off
+   Thu 12.11. 16:42 Mon 16.11. 07:23 FA-205459 - Zylinder 22.7 h shift time own log-off
+   Mon 16.11. 07:27 Tue 17.11. 09:49 FA-204803 ZY-2123 Zylinder 18.4 h shift time own log-off
+   Tue 17.11. 09:50 Tue 17.11. 21:40 FA-204806 SN-2135 Schnecke 11.8 h shift time next job
+   Tue 17.11. 21:40 Thu 19.11. 06:05 FA-204848 ZY-2124 Zylinder 16.4 h shift time own log-off
+   Thu 19.11. 06:11 Fri 20.11. 07:12 FA-205487 - Zylinder 17.0 h shift time next job
+   Fri 20.11. 07:12 - FA-204851 SN-2139 Schnecke 6.8 h shift time running
+    Schnecke n 16 median 17.5 h, min 11.8, max 21.2
+    Zylinder n 15 median 16.4 h, min 13.0, max 22.7
+CNC 1: shift time per job, by part
+    Kopfflansch n 22 median 4.9 h [(4.4, 41), (4.4, 42), (6.7, 42), (4.9, 42), (4.3, 42), (5.8, 43), (4.8, 44), (5.7, 44), (4.0, 44), (3.6, 44), (5.6, 44), (5.4, 44), (4.5, 45), (4.9, 45), (5.8, 46), (5.6, 46), (5.4, 46), (6.7, 46), (4.5, 47), (3.9, 47), (6.5, 47), (4.8, 47)]
+    Grundrahmen n 14 median 7.5 h [(8.8, 41), (9.8, 42), (7.2, 42), (7.0, 42), (7.5, 43), (7.8, 44), (5.5, 44), (7.6, 44), (8.0, 45), (5.6, 45), (9.2, 45), (6.9, 46), (8.1, 47), (6.5, 47)]
+    Abzugsrahmen n 8 median 7.2 h [(7.3, 41), (6.0, 42), (7.5, 42), (7.3, 43), (5.5, 44), (7.2, 45), (7.1, 46), (5.9, 46)]

@@ -1,0 +1,141 @@
+
+TA-47168 K102 PUFFER -> SCHWEISS1 | start ab 2026-11-16 12:01:30 | done 2026-11-16 12:02:28 | + 58.0 s | Transportauftraege_KW47.csv line 80
+   station log around it:
+      16.11. 11:38:14 101 Start FA-209348
+      16.11. 11:57:50 101 Fertig FA-209348
+      16.11. 11:57:54 101 Kassette ausgeschoben
+      16.11. 11:59:30 101 Platz frei
+      16.11. 12:31:23 102 Kassette eingezogen
+      16.11. 12:32:04 102 Start FA-209345
+   orders with this station around it:
+      TA-47159 K112 SCHWEISS1 -> PUFFER ab 11:33:30 done 11:34:26
+      TA-47161 K101 PUFFER -> SCHWEISS1 ab 11:36:00 done 11:36:57
+      TA-47167 K101 SCHWEISS1 -> PUFFER ab 11:59:00 done 11:59:54
+      TA-47168 K102 PUFFER -> SCHWEISS1 ab 12:01:30 done 12:02:28
+   other orders for the same tray that day:
+      TA-47168 PUFFER -> SCHWEISS1 ab 12:01:30 done 12:02:28
+      TA-47184 SCHWEISS1 -> PUFFER ab 12:56:00 done 12:57:06
+
+TA-47559 K113 PUFFER -> LASER1 | start ab 2026-11-17 11:02:30 | done 2026-11-17 11:03:31 | + 61.0 s | Transportauftraege_KW47.csv line 276
+   station log around it:
+      17.11. 10:59:26 107 Fertig FA-209469
+      17.11. 10:59:30 107 Kassette ausgeschoben
+      17.11. 11:00:31 107 Platz frei
+      17.11. 11:30:21 113 Kassette eingezogen
+      17.11. 11:30:55 113 Start FA-209470
+   orders with this station around it:
+      TA-47544 K110 LASER1 -> PUFFER ab 10:31:00 done 10:32:03
+      TA-47547 K107 PUFFER -> LASER1 ab 10:33:30 done 10:34:27
+      TA-47558 K107 LASER1 -> PUFFER ab 11:00:00 done 11:01:00
+      TA-47559 K113 PUFFER -> LASER1 ab 11:02:30 done 11:03:31
+   other orders for the same tray that day:
+      TA-47497 PUFFER -> SCHWEISS1 ab 08:30:30 done 08:31:28
+      TA-47505 SCHWEISS1 -> PUFFER ab 08:52:00 done 08:52:56
+      TA-47559 PUFFER -> LASER1 ab 11:02:30 done 11:03:31
+      TA-47576 LASER1 -> PUFFER ab 11:55:30 done 11:56:32
+      TA-47598 PUFFER -> KANT2 ab 12:40:00 done 12:41:05
+      TA-47611 KANT2 -> PUFFER ab 13:05:00 done 13:07:08
+      TA-47621 PUFFER -> SCHWEISS1 ab 13:30:00 done 13:31:11
+      TA-47633 SCHWEISS1 -> PUFFER ab 13:57:00 done 13:58:06
+
+TA-47969 K105 PUFFER -> LASER1 | start ab 2026-11-18 11:00:00 | done 2026-11-18 11:01:10 | + 70.0 s | Transportauftraege_KW47.csv line 484
+   station log around it:
+      18.11. 10:36:49 113 Start FA-209543
+      18.11. 10:56:50 113 Fertig FA-209543
+      18.11. 10:56:54 113 Kassette ausgeschoben
+      18.11. 10:57:57 113 Platz frei
+      18.11. 11:30:15 105 Kassette eingezogen
+      18.11. 11:30:55 105 Start FA-209545
+   orders with this station around it:
+      TA-47966 K113 LASER1 -> PUFFER ab 10:57:30 done 10:58:30
+      TA-47969 K105 PUFFER -> LASER1 ab 11:00:00 done 11:01:10
+   other orders for the same tray that day:
+      TA-47969 PUFFER -> LASER1 ab 11:00:00 done 11:01:10
+      TA-47987 LASER1 -> PUFFER ab 11:49:30 done 11:50:30
+      TA-48037 PUFFER -> KANT2 ab 13:37:30 done 13:38:56
+
+TA-48148 K102 PUFFER -> LASER1 | start ab 2026-11-18 18:02:30 | done 2026-11-18 18:03:38 | + 68.0 s | Transportauftraege_KW47.csv line 576
+   station log around it:
+      18.11. 17:59:34 121 Fertig FA-209578
+      18.11. 17:59:38 121 Kassette ausgeschoben
+      18.11. 18:00:28 121 Platz frei
+      18.11. 18:31:01 102 Kassette eingezogen
+      18.11. 18:31:33 102 Start FA-209581
+   orders with this station around it:
+      TA-48127 K110 LASER1 -> PUFFER ab 17:30:30 done 17:31:15
+      TA-48129 K121 PUFFER -> LASER1 ab 17:33:00 done 17:34:02
+      TA-48147 K121 LASER1 -> PUFFER ab 18:00:00 done 18:00:51
+      TA-48148 K102 PUFFER -> LASER1 ab 18:02:30 done 18:03:38
+   other orders for the same tray that day:
+      TA-48071 SCHWEISS1 -> PUFFER ab 15:17:00 done 15:18:04
+      TA-48148 PUFFER -> LASER1 ab 18:02:30 done 18:03:38
+      TA-48165 LASER1 -> PUFFER ab 18:55:00 done 18:55:47
+
+TA-48248 K103 PUFFER -> KANT2 | start ab 2026-11-18 21:59:00 | done 2026-11-18 22:00:00 | + 60.0 s | Transportauftraege_KW47.csv line 626
+   station log around it:
+      18.11. 21:55:35 114 Fertig FA-209596
+      18.11. 21:55:39 114 Kassette ausgeschoben
+      18.11. 21:56:52 114 Platz frei
+   orders with this station around it:
+      TA-48231 K102 KANT2 -> PUFFER ab 21:29:00 done 21:29:53
+      TA-48234 K114 PUFFER -> KANT2 ab 21:31:30 done 21:32:41
+      TA-48245 K114 KANT2 -> PUFFER ab 21:56:30 done 21:57:15
+      TA-48248 K103 PUFFER -> KANT2 ab 21:59:00 done 22:00:00
+   other orders for the same tray that day:
+      TA-48171 LASER1 -> PUFFER ab 19:21:30 done 19:22:20
+      TA-48248 PUFFER -> KANT2 ab 21:59:00 done 22:00:00
+
+TA-48400 K110 PUFFER -> KANT2 | start ab 2026-11-19 11:32:00 | done 2026-11-19 11:33:08 | + 68.0 s | Transportauftraege_KW47.csv line 702
+   station log around it:
+      19.11. 11:11:28 118 Kassette eingezogen
+      19.11. 11:11:56 118 Start FA-209624
+      19.11. 11:28:14 118 Fertig FA-209624
+      19.11. 11:28:18 118 Kassette ausgeschoben
+      19.11. 11:29:55 118 Platz frei
+      19.11. 12:01:21 110 Kassette eingezogen
+      19.11. 12:02:15 110 Start FA-209622
+   orders with this station around it:
+      TA-48386 K122 KANT2 -> PUFFER ab 11:07:30 done 11:08:25
+      TA-48387 K118 PUFFER -> KANT2 ab 11:10:00 done 11:11:05
+      TA-48398 K118 KANT2 -> PUFFER ab 11:29:30 done 11:30:29
+      TA-48400 K110 PUFFER -> KANT2 ab 11:32:00 done 11:33:08
+   other orders for the same tray that day:
+      TA-48315 PUFFER -> LASER1 ab 08:39:00 done 08:39:58
+      TA-48325 LASER1 -> PUFFER ab 08:59:30 done 09:00:28
+      TA-48400 PUFFER -> KANT2 ab 11:32:00 done 11:33:08
+      TA-48415 KANT2 -> PUFFER ab 12:25:30 done 12:26:22
+      TA-48420 PUFFER -> SCHWEISS1 ab 12:35:30 done 12:36:30
+      TA-48432 SCHWEISS1 -> PUFFER ab 12:59:00 done 13:01:00
+      TA-48464 PUFFER -> LASER1 ab 14:15:00 done 14:16:02
+
+TA-49271 K116 PUFFER -> SCHWEISS1 | start ab 2026-11-23 12:02:00 | done 2026-11-23 12:03:00 | + 60.0 s | Transportauftraege_KW48.csv line 83
+   station log around it:
+      23.11. 11:58:31 119 Fertig FA-209789
+      23.11. 11:58:35 119 Kassette ausgeschoben
+      23.11. 11:59:59 119 Platz frei
+      23.11. 12:30:48 116 Kassette eingezogen
+      23.11. 12:31:27 116 Start FA-209785
+   orders with this station around it:
+      TA-49259 K123 SCHWEISS1 -> PUFFER ab 11:32:30 done 11:33:31
+      TA-49261 K119 PUFFER -> SCHWEISS1 ab 11:35:00 done 11:35:52
+      TA-49268 K119 SCHWEISS1 -> PUFFER ab 11:59:30 done 12:00:24
+      TA-49271 K116 PUFFER -> SCHWEISS1 ab 12:02:00 done 12:03:00
+   other orders for the same tray that day:
+      TA-49271 PUFFER -> SCHWEISS1 ab 12:02:00 done 12:03:00
+      TA-49286 SCHWEISS1 -> PUFFER ab 12:54:30 done 12:55:21
+
+TA-49589 K110 PUFFER -> LASER1 | start ab 2026-11-24 10:56:00 | done 2026-11-24 11:00:58 | + 298.0 s | Transportauftraege_KW48.csv line 245
+   station log around it:
+      24.11. 10:52:45 123 Fertig FA-209896
+      24.11. 10:52:49 123 Kassette ausgeschoben
+      24.11. 10:58:05 123 Platz frei
+      24.11. 11:31:14 110 Kassette eingezogen
+      24.11. 11:31:48 110 Start FA-209900
+   orders with this station around it:
+      TA-49576 K124 LASER1 -> PUFFER ab 10:19:30 done 10:24:42
+      TA-49579 K123 PUFFER -> LASER1 ab 10:22:00 done 10:27:03
+      TA-49588 K123 LASER1 -> PUFFER ab 10:53:30 done 10:58:35
+      TA-49589 K110 PUFFER -> LASER1 ab 10:56:00 done 11:00:58
+   other orders for the same tray that day:
+      TA-49589 PUFFER -> LASER1 ab 10:56:00 done 11:00:58
+      TA-49608 LASER1 -> PUFFER ab 11:57:00 done 12:02:11

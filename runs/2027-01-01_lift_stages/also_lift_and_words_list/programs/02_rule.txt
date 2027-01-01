@@ -1,0 +1,76 @@
+source not occupied at start: {'id': 49360, 'q': 'ST01', 'z': '2-09', 'start': datetime.datetime(2026, 11, 23, 17, 7), 'in': datetime.datetime(2026, 11, 23, 17, 1, 37), 'go': datetime.datetime(2026, 11, 23, 17, 7, 22), 'up': datetime.datetime(2026, 11, 23, 17, 7, 56), 'down': datetime.datetime(2026, 11, 23, 17, 8, 28), 'end': datetime.datetime(2026, 11, 23, 17, 8, 29), 'lhm': '0124'}
+source not occupied at start: {'id': 49366, 'q': 'ST03', 'z': '3-08', 'start': datetime.datetime(2026, 11, 23, 17, 7), 'in': datetime.datetime(2026, 11, 23, 17, 1, 39), 'go': datetime.datetime(2026, 11, 23, 17, 8, 31), 'up': datetime.datetime(2026, 11, 23, 17, 8, 52), 'down': datetime.datetime(2026, 11, 23, 17, 9, 18), 'end': datetime.datetime(2026, 11, 23, 17, 9, 19), 'lhm': '0117'}
+trips started: 1316
+start minus the moment all conditions were met, in seconds, by last condition:
+    ('start', 0.0) 1033
+    ('lift busy', 0.0) 239
+    ('start', 5.0) 6
+    ('start', 6.0) 5
+    ('start', 2.0) 5
+    ('start', 11.0) 4
+    ('start', 4.0) 4
+    ('start', 13.0) 3
+    ('start', 9.0) 3
+    ('start', 3.0) 3
+    ('start', 1.0) 3
+    ('start', 7.0) 3
+    ('start', 8.0) 2
+    ('start', 12.0) 1
+    ('start', 14.0) 1
+    ('start', 17.0) 1
+not at once: 44
+    (11.0, 47089, datetime.datetime(2026, 11, 16, 8, 38, 11), ['start'], 'ST02', '2-11')
+    (12.0, 47093, datetime.datetime(2026, 11, 16, 9, 5, 12), ['start'], '4-07', 'ST02')
+    (5.0, 47137, datetime.datetime(2026, 11, 16, 10, 22, 5), ['start'], 'ST02', '1-04')
+    (5.0, 47253, datetime.datetime(2026, 11, 16, 15, 12, 35), ['start'], 'ST02', '1-11')
+    (13.0, 47275, datetime.datetime(2026, 11, 16, 15, 58, 43), ['start'], '4-03', 'ST01')
+    (6.0, 47321, datetime.datetime(2026, 11, 16, 17, 21, 6), ['start'], '3-02', 'ST02')
+    (4.0, 47324, datetime.datetime(2026, 11, 16, 17, 45, 34), ['start'], 'ST01', '3-06')
+    (2.0, 47325, datetime.datetime(2026, 11, 16, 17, 48, 2), ['start'], '3-10', 'ST01')
+    (11.0, 47434, datetime.datetime(2026, 11, 17, 6, 17, 41), ['start'], '3-07', 'ST02')
+    (9.0, 47468, datetime.datetime(2026, 11, 17, 7, 37, 39), ['start'], '4-06', 'ST02')
+    (3.0, 47486, datetime.datetime(2026, 11, 17, 8, 25, 33), ['start'], 'ST01', '1-10')
+    (4.0, 47489, datetime.datetime(2026, 11, 17, 8, 28, 4), ['start'], '3-12', 'ST01')
+    (2.0, 47511, datetime.datetime(2026, 11, 17, 9, 20, 2), ['start'], '4-10', 'ST01')
+    (1.0, 47522, datetime.datetime(2026, 11, 17, 9, 46, 31), ['start'], '1-05', 'ST01')
+    (2.0, 47541, datetime.datetime(2026, 11, 17, 10, 12, 32), ['start'], '2-11', 'ST03')
+    (7.0, 47681, datetime.datetime(2026, 11, 17, 15, 55, 7), ['start'], 'ST03', '4-12')
+    (2.0, 47787, datetime.datetime(2026, 11, 17, 20, 30, 32), ['start'], '3-06', 'ST01')
+    (11.0, 47796, datetime.datetime(2026, 11, 17, 20, 59, 41), ['start'], '2-10', 'ST01')
+    (13.0, 47926, datetime.datetime(2026, 11, 18, 9, 21, 43), ['start'], '2-04', 'ST01')
+    (6.0, 48049, datetime.datetime(2026, 11, 18, 14, 26, 6), ['start'], 'ST03', '3-05')
+    (9.0, 48184, datetime.datetime(2026, 11, 18, 19, 50, 9), ['start'], 'ST02', '3-03')
+    (3.0, 48197, datetime.datetime(2026, 11, 18, 20, 18, 33), ['start'], '2-04', 'ST02')
+    (8.0, 48283, datetime.datetime(2026, 11, 19, 7, 17, 38), ['start'], 'ST03', '2-02')
+    (6.0, 48292, datetime.datetime(2026, 11, 19, 7, 45, 6), ['start'], 'ST03', '4-10')
+    (4.0, 48324, datetime.datetime(2026, 11, 19, 8, 42, 34), ['start'], '1-08', 'ST03')
+    (5.0, 48346, datetime.datetime(2026, 11, 19, 9, 32, 35), ['start'], 'ST03', '4-12')
+    (4.0, 48450, datetime.datetime(2026, 11, 19, 13, 45, 4), ['start'], '1-05', 'ST01')
+    (5.0, 48497, datetime.datetime(2026, 11, 19, 15, 20, 5), ['start'], '3-01', 'ST03')
+    (14.0, 48739, datetime.datetime(2026, 11, 20, 8, 50, 14), ['start'], '3-06', 'ST01')
+    (1.0, 48780, datetime.datetime(2026, 11, 20, 9, 39, 31), ['start'], '2-12', 'ST03')
+    (6.0, 48792, datetime.datetime(2026, 11, 20, 10, 4, 6), ['start'], 'ST03', '4-06')
+    (7.0, 48796, datetime.datetime(2026, 11, 20, 10, 24, 7), ['start'], 'ST01', '4-12')
+    (5.0, 48847, datetime.datetime(2026, 11, 20, 12, 41, 5), ['start'], 'ST01', '1-02')
+    (3.0, 48866, datetime.datetime(2026, 11, 20, 13, 3, 33), ['start'], '2-07', 'ST02')
+    (9.0, 48880, datetime.datetime(2026, 11, 20, 13, 31, 9), ['start'], '3-07', 'ST02')
+    (6.0, 48936, datetime.datetime(2026, 11, 20, 15, 14, 36), ['start'], '3-05', 'ST02')
+    (8.0, 49053, datetime.datetime(2026, 11, 20, 20, 4, 8), ['start'], 'ST01', '1-09')
+    (7.0, 49144, datetime.datetime(2026, 11, 23, 7, 28, 37), ['start'], '1-08', 'ST01')
+    (2.0, 49159, datetime.datetime(2026, 11, 23, 7, 49, 32), ['start'], '3-04', 'ST02')
+    (5.0, 49171, datetime.datetime(2026, 11, 23, 8, 15, 5), ['start'], 'ST03', '2-01')
+started before the planned start: 0
+
+ahead = planned start minus time of arrival at the lift
+   before the swap  ST01 first  n= 189  min 14:28  median 14:29  max 14:30
+   before the swap  ST02 first  n= 196  min 0:43  median 1:01  max 1:14
+   before the swap  ST03 first  n= 199  min 0:43  median 0:57  max 1:14
+   before the swap  to ST01     n= 190  min 0:56  median 16:58  max 16:59
+   before the swap  to ST02     n= 197  min 0:58  median 3:29  max 3:43
+   before the swap  to ST03     n= 200  min 0:46  median 3:26  max 3:43
+   after the swap   ST01 first  n=  22  min 5:23  median 18:39  max 18:40
+   after the swap   ST02 first  n=  24  min 4:55  median 5:07  max 5:21
+   after the swap   ST03 first  n=  23  min 4:55  median 5:11  max 5:22
+   after the swap   to ST01     n=  22  min 7:52  median 21:08  max 21:09
+   after the swap   to ST02     n=  24  min 7:25  median 7:36  max 7:51
+   after the swap   to ST03     n=  23  min 7:22  median 7:40  max 7:51

@@ -1,0 +1,26 @@
+Maintenance list: 7 entries, assets: ['Lift Pufferlager']
+  template check: 7 different texts in 7 entries; texts used more than once: 0
+  entries with a remark: 5 of 7
+  search Uhr/Zeit/zeit              -> rows [7]
+  search Zeitserver                 -> rows []
+  search PC                         -> rows [6]
+  search eingeschaltet              -> rows [7]
+  search Lichtschranke              -> rows [5, 8]
+  search E-117                      -> rows [4]
+  search Kette/Motor                -> rows [2, 8]
+  row 2: 14.07.26 | Kette nachgespannt, Führungen geschmiert | Ha | None
+  row 3: 02.10.26 | Schaltschrank: Filtermatte neu | Ha | None
+  row 4: 18.11.26 | Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Kö | Anschlag am Fach 2-11 gerichtet
+  row 5: 19.11.26 | Lichtschranke am Laser schwach, Reflektor geputzt | Ha | Signal wieder gut
+  row 6: 23.11.26 | Steuerungs-PC getauscht | Fa. Ohlwein | Probelauf gut, Bericht liegt bei
+  row 7: 24.11.26 | Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | Kö | keine Änderung
+  row 8: 24.11.26 | Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | Kö | Ursache nicht gefunden
+
+Lift log, words that never occur:  {'E-101': 0, 'E-109': 0, 'E-117': 2, 'E-124': 0, 'E-131': 0, 'Zeit': 0, 'Uhr': 0}
+
+Shelf check: is each tray fetched from the shelf place where the lift last put it?
+   same place 635 (since the swap 69), other place 0 (since the swap 0), first fetch in the log without known place 24, two trays in one place 0
+
+Tray and route of each order: lift log against FLS
+   orders 1317, other tray 0, other route 0, other start time 0
+   orders in the lift log without FERTIG: ['49636', '49637']

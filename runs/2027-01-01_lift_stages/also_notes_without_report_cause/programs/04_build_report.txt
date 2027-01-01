@@ -1,0 +1,4 @@
+written: /srv/desk/r/Factory_files/results/Lift_report_2026-11-24.html 33207 characters
+written: /srv/desk/r/Factory_files/results/downtime-record_LIFT_2026-11-23.yaml
+record: required fields present: True | open problem has no end and no minutes: True
+figures shown in the report: 24 of 34

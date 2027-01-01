@@ -1,0 +1,93 @@
+trips that start later than planned start / end of trip before: 44 | base position reached 0-2 s before: 0
+   other reason: (47089, 11.0, 'ST02', datetime.datetime(2026, 11, 16, 8, 38, 11), [datetime.datetime(2026, 11, 16, 8, 37, 58)])
+   other reason: (47093, 12.0, '4-07', datetime.datetime(2026, 11, 16, 9, 5, 12), [datetime.datetime(2026, 11, 16, 9, 4, 54)])
+   other reason: (47137, 5.0, 'ST02', datetime.datetime(2026, 11, 16, 10, 22, 5), [datetime.datetime(2026, 11, 16, 10, 21, 52)])
+   other reason: (47253, 5.0, 'ST02', datetime.datetime(2026, 11, 16, 15, 12, 35), [datetime.datetime(2026, 11, 16, 15, 12, 22)])
+   other reason: (47275, 13.0, '4-03', datetime.datetime(2026, 11, 16, 15, 58, 43), [datetime.datetime(2026, 11, 16, 15, 58, 25)])
+   other reason: (47321, 6.0, '3-02', datetime.datetime(2026, 11, 16, 17, 21, 6), [datetime.datetime(2026, 11, 16, 17, 20, 58)])
+   other reason: (47324, 4.0, 'ST01', datetime.datetime(2026, 11, 16, 17, 45, 34), [datetime.datetime(2026, 11, 16, 17, 45, 21)])
+   other reason: (47325, 2.0, '3-10', datetime.datetime(2026, 11, 16, 17, 48, 2), [datetime.datetime(2026, 11, 16, 17, 47, 56)])
+   other reason: (47434, 11.0, '3-07', datetime.datetime(2026, 11, 17, 6, 17, 41), [datetime.datetime(2026, 11, 17, 6, 17, 23)])
+   other reason: (47468, 9.0, '4-06', datetime.datetime(2026, 11, 17, 7, 37, 39), [datetime.datetime(2026, 11, 17, 7, 37, 21)])
+   other reason: (47486, 3.0, 'ST01', datetime.datetime(2026, 11, 17, 8, 25, 33), [datetime.datetime(2026, 11, 17, 8, 25, 20)])
+   other reason: (47489, 4.0, '3-12', datetime.datetime(2026, 11, 17, 8, 28, 4), [datetime.datetime(2026, 11, 17, 8, 27, 58)])
+   other reason: (47511, 2.0, '4-10', datetime.datetime(2026, 11, 17, 9, 20, 2), [datetime.datetime(2026, 11, 17, 9, 19, 56)])
+   other reason: (47522, 1.0, '1-05', datetime.datetime(2026, 11, 17, 9, 46, 31), [datetime.datetime(2026, 11, 17, 9, 46, 25)])
+   other reason: (47541, 2.0, '2-11', datetime.datetime(2026, 11, 17, 10, 12, 32), [datetime.datetime(2026, 11, 17, 10, 12, 19)])
+   other reason: (47681, 7.0, 'ST03', datetime.datetime(2026, 11, 17, 15, 55, 7), [datetime.datetime(2026, 11, 17, 15, 54, 57)])
+   other reason: (47787, 2.0, '3-06', datetime.datetime(2026, 11, 17, 20, 30, 32), [datetime.datetime(2026, 11, 17, 20, 30, 25)])
+   other reason: (47796, 11.0, '2-10', datetime.datetime(2026, 11, 17, 20, 59, 41), [datetime.datetime(2026, 11, 17, 20, 59, 28)])
+   other reason: (47926, 13.0, '2-04', datetime.datetime(2026, 11, 18, 9, 21, 43), [datetime.datetime(2026, 11, 18, 9, 21, 28)])
+   other reason: (48049, 6.0, 'ST03', datetime.datetime(2026, 11, 18, 14, 26, 6), [datetime.datetime(2026, 11, 18, 14, 25, 53)])
+   other reason: (48184, 9.0, 'ST02', datetime.datetime(2026, 11, 18, 19, 50, 9), [datetime.datetime(2026, 11, 18, 19, 49, 56)])
+   other reason: (48197, 3.0, '2-04', datetime.datetime(2026, 11, 18, 20, 18, 33), [datetime.datetime(2026, 11, 18, 20, 18, 28)])
+   other reason: (48283, 8.0, 'ST03', datetime.datetime(2026, 11, 19, 7, 17, 38), [datetime.datetime(2026, 11, 19, 7, 17, 28)])
+   other reason: (48292, 6.0, 'ST03', datetime.datetime(2026, 11, 19, 7, 45, 6), [datetime.datetime(2026, 11, 19, 7, 44, 58)])
+   other reason: (48324, 4.0, '1-08', datetime.datetime(2026, 11, 19, 8, 42, 34), [datetime.datetime(2026, 11, 19, 8, 42, 21)])
+   other reason: (48346, 5.0, 'ST03', datetime.datetime(2026, 11, 19, 9, 32, 35), [datetime.datetime(2026, 11, 19, 9, 32, 29)])
+   other reason: (48450, 4.0, '1-05', datetime.datetime(2026, 11, 19, 13, 45, 4), [datetime.datetime(2026, 11, 19, 13, 44, 58)])
+   other reason: (48497, 5.0, '3-01', datetime.datetime(2026, 11, 19, 15, 20, 5), [datetime.datetime(2026, 11, 19, 15, 19, 52)])
+   other reason: (48739, 14.0, '3-06', datetime.datetime(2026, 11, 20, 8, 50, 14), [datetime.datetime(2026, 11, 20, 8, 49, 56)])
+   other reason: (48780, 1.0, '2-12', datetime.datetime(2026, 11, 20, 9, 39, 31), [datetime.datetime(2026, 11, 20, 9, 39, 18)])
+   other reason: (48792, 6.0, 'ST03', datetime.datetime(2026, 11, 20, 10, 4, 6), [datetime.datetime(2026, 11, 20, 10, 3, 58)])
+   other reason: (48796, 7.0, 'ST01', datetime.datetime(2026, 11, 20, 10, 24, 7), [datetime.datetime(2026, 11, 20, 10, 23, 54)])
+   other reason: (48847, 5.0, 'ST01', datetime.datetime(2026, 11, 20, 12, 41, 5), [datetime.datetime(2026, 11, 20, 12, 40, 52)])
+   other reason: (48866, 3.0, '2-07', datetime.datetime(2026, 11, 20, 13, 3, 33), [datetime.datetime(2026, 11, 20, 13, 3, 15)])
+   other reason: (48880, 9.0, '3-07', datetime.datetime(2026, 11, 20, 13, 31, 9), [datetime.datetime(2026, 11, 20, 13, 30, 58)])
+   other reason: (48936, 6.0, '3-05', datetime.datetime(2026, 11, 20, 15, 14, 36), [datetime.datetime(2026, 11, 20, 15, 14, 23)])
+   other reason: (49053, 8.0, 'ST01', datetime.datetime(2026, 11, 20, 20, 4, 8), [datetime.datetime(2026, 11, 20, 20, 3, 58)])
+   other reason: (49144, 7.0, '1-08', datetime.datetime(2026, 11, 23, 7, 28, 37), [datetime.datetime(2026, 11, 23, 7, 28, 22)])
+   other reason: (49159, 2.0, '3-04', datetime.datetime(2026, 11, 23, 7, 49, 32), [datetime.datetime(2026, 11, 23, 7, 49, 24)])
+   other reason: (49171, 5.0, 'ST03', datetime.datetime(2026, 11, 23, 8, 15, 5), [datetime.datetime(2026, 11, 23, 8, 14, 59)])
+   other reason: (49278, 11.0, '2-02', datetime.datetime(2026, 11, 23, 12, 38, 11), [datetime.datetime(2026, 11, 23, 12, 37, 53)])
+   other reason: (49310, 13.0, '2-04', datetime.datetime(2026, 11, 23, 13, 53, 13), [datetime.datetime(2026, 11, 23, 13, 52, 58)])
+   other reason: (49397, 1.0, '4-10', datetime.datetime(2026, 11, 23, 19, 6, 1), [datetime.datetime(2026, 11, 23, 19, 5, 55)])
+   other reason: (49427, 17.0, 'ST03', datetime.datetime(2026, 11, 23, 20, 3, 47), [datetime.datetime(2026, 11, 23, 20, 3, 29)])
+
+a later planned start went first although an earlier one was due: 0
+
+base position after end of last trip (s): [(32.0, 957), (28832.0, 1), (30.0, 1)]
+
+day        trips  start->up  up->down  start->end   (median seconds)
+2026-11-16   207        27        29        56
+2026-11-17   210        28        29        58
+2026-11-18   206        28        28        57
+2026-11-19   212        27        29        57
+2026-11-20   210        28        28        56
+2026-11-23   186        27        28        56
+2026-11-24    84        26        29        58
+old PC 1176 start->end: median 57.0 max 74.0
+new PC 138 start->end: median 57.5 max 76.0
+
+ST01 pick-up orders: planned start minus arrival
+    old PC [(868.0, 60), (869.0, 65), (870.0, 64)]
+    new PC [(323.0, 1), (1118.0, 8), (1119.0, 9), (1120.0, 4)]
+
+by order kind, one by one after the swap:
+    49360 2026-11-23 17:01:37 start 2026-11-23 17:07:00 5:23
+    49368 2026-11-23 17:17:50 start 2026-11-23 17:36:30 18:40
+    49388 2026-11-23 18:14:20 start 2026-11-23 18:33:00 18:40
+    49396 2026-11-23 18:44:52 start 2026-11-23 19:03:30 18:38
+    49403 2026-11-23 19:14:52 start 2026-11-23 19:33:30 18:38
+    49418 2026-11-23 19:49:50 start 2026-11-23 20:08:30 18:40
+    49432 2026-11-23 20:18:51 start 2026-11-23 20:37:30 18:39
+    49445 2026-11-23 20:45:51 start 2026-11-23 21:04:30 18:39
+    49457 2026-11-23 21:18:51 start 2026-11-23 21:37:30 18:39
+    49470 2026-11-23 21:45:50 start 2026-11-24 06:04:30 8:18:40
+    49484 2026-11-24 06:13:21 start 2026-11-24 06:32:00 18:39
+    49497 2026-11-24 06:47:22 start 2026-11-24 07:06:00 18:38
+    49510 2026-11-24 07:20:52 start 2026-11-24 07:39:30 18:38
+    49523 2026-11-24 07:53:50 start 2026-11-24 08:12:30 18:40
+    49538 2026-11-24 08:27:51 start 2026-11-24 08:46:30 18:39
+    49552 2026-11-24 09:01:21 start 2026-11-24 09:20:00 18:39
+    49564 2026-11-24 09:32:52 start 2026-11-24 09:51:30 18:38
+    49576 2026-11-24 10:00:52 start 2026-11-24 10:19:30 18:38
+    49588 2026-11-24 10:34:51 start 2026-11-24 10:53:30 18:39
+    49608 2026-11-24 11:38:22 start 2026-11-24 11:57:00 18:38
+    49612 2026-11-24 12:06:52 start 2026-11-24 12:25:30 18:38
+    49624 2026-11-24 12:35:51 start 2026-11-24 12:54:30 18:39
+    49636 2026-11-24 13:06:51 start 2026-11-24 13:25:30 18:39
+
+arrival second within the half minute, ST01 pick-up orders:
+    old PC [(0, 66), (1, 66), (2, 60)]
+    new PC [(7, 1), (20, 5), (21, 9), (22, 8)]

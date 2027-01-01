@@ -1,0 +1,54 @@
+tray change time, before the swap (without the red-lamp fault of 18.11.) and after 23.11. 17:20
+           n_before  median_before  n_after  median_after  extra_s  sum_extra_min
+station                                                                          
+KANT2           194          290.0       23         536.0    246.0           98.7
+LASER1          190          257.0       21         515.0    258.0          120.3
+SCHWEISS1       197          289.0       22         547.0    258.0           94.9
+all places: median before 4:41 after 8:56 | changes since 66 | sum of extra waiting 314 min = 5.2 h
+open at the end of the file (not counted):
+   KANT2 2026-11-24 13:25:24 107 Start FA-209902
+   LASER1 2026-11-24 13:25:06 117 Kassette ausgeschoben
+   SCHWEISS1 2026-11-24 13:12:30 123 Start FA-209896
+production hours covered since 17:20: 12.1
+
+jobs finished per place in the same clock window, today 06:00-13:25 against the same hours on each day before
+station     KANT2  LASER1  SCHWEISS1  sum
+t                                        
+2026-11-16     15      15         16   46
+2026-11-17     16      16         16   48
+2026-11-18     16      15         16   47
+2026-11-19     16      17         17   50
+2026-11-20     16      16         16   48
+2026-11-23     17      16         17   50
+2026-11-24     15      13         14   42
+
+same for 17:20-22:00
+station     KANT2  LASER1  SCHWEISS1  sum
+t                                        
+2026-11-16      9       9         10   28
+2026-11-17      9       9         10   28
+2026-11-18     10       9         10   29
+2026-11-19     10       9         10   29
+2026-11-20     10      10          9   29
+2026-11-23      8       8          8   24
+
+06:00-13:25 before: mean 48.2 (min 46, max 50), today 42
+17:20-22:00 before: mean 28.6 (min 28, max 29), 23.11. 24
+
+== Chat messages against the log: trays lying out at the time of the message ==
+2026-11-23 19:42
+    KANT2 19:33:39 122 Kassette ausgeschoben; 19:39:17 122 Platz frei; 19:43:05 123 Kassette eingezogen
+    LASER1 19:32:50 112 Kassette ausgeschoben; 19:38:06 112 Platz frei; 19:41:53 109 Kassette eingezogen
+    SCHWEISS1 19:34:14 103 Kassette ausgeschoben; 19:40:19 103 Platz frei; 19:43:52 104 Kassette eingezogen
+2026-11-24 06:38
+    KANT2 06:32:11 107 Kassette ausgeschoben; 06:37:36 107 Platz frei; 06:40:51 106 Kassette eingezogen
+    LASER1 06:31:23 118 Kassette ausgeschoben; 06:36:37 118 Platz frei; 06:39:52 108 Kassette eingezogen
+    SCHWEISS1 06:39:19 109 Kassette ausgeschoben
+2026-11-24 07:52
+    KANT2 07:56:07 118 Kassette ausgeschoben
+    LASER1 07:44:06 116 Platz frei; 07:47:21 109 Kassette eingezogen
+    SCHWEISS1 07:42:19 117 Kassette eingezogen
+2026-11-24 09:31
+    KANT2 09:21:31 102 Kassette ausgeschoben; 09:28:20 102 Platz frei; 09:30:26 111 Kassette eingezogen
+    LASER1 09:19:30 117 Kassette ausgeschoben; 09:24:36 117 Platz frei; 09:28:08 114 Kassette eingezogen
+    SCHWEISS1 09:29:17 101 Kassette ausgeschoben; 09:35:10 101 Platz frei

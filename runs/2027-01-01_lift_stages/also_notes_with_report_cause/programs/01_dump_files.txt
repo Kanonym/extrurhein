@@ -1,0 +1,73 @@
+====================================================================================================
+FILE IT/Aenderungen_FLS_2026.xlsx | 5409 bytes | sha256 1895d191ee61b113
+  parts: ['docProps/app.xml', 'docProps/core.xml', 'xl/theme/theme1.xml', 'xl/worksheets/sheet1.xml', 'xl/styles.xml', '_rels/.rels', 'xl/workbook.xml', 'xl/_rels/workbook.xml.rels', '[Content_Types].xml']
+  creator: ExtruRhein | lastModifiedBy: None | created: 2026-11-24 07:05:00 | modified: 2026-11-24 07:05:00 | title: None
+  defined names: []
+----------------------------------------------------------------------------------------------------
+  SHEET 'FLS' | state: visible | dims: A1:E4 | autofilter: None | merged: []
+  hidden rows: [] | hidden cols: []
+    1 | Datum | Uhrzeit | Was | Neustart | Bemerkung
+    2 | 06.10.26 | 21:50 | FLS 4.18.0, Rückmeldungen Lackierung | ja | 
+    3 | 12.11.26 | 13:10 | Etiketten Wareneingang, neues Format | nein | 
+    4 | 23.11.26 | 22:15 | FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig | ja, 22:31 | vorher getestet
+====================================================================================================
+FILE IT/Rechnerliste_Blech.xlsx | 5548 bytes | sha256 cd0d2ea2bc93f525
+  parts: ['docProps/app.xml', 'docProps/core.xml', 'xl/theme/theme1.xml', 'xl/worksheets/sheet1.xml', 'xl/styles.xml', '_rels/.rels', 'xl/workbook.xml', 'xl/_rels/workbook.xml.rels', '[Content_Types].xml']
+  creator: ExtruRhein | lastModifiedBy: None | created: 2026-11-02 08:00:00 | modified: 2026-11-02 08:00:00 | title: None
+  defined names: []
+----------------------------------------------------------------------------------------------------
+  SHEET 'Blech' | state: visible | dims: A1:F7 | autofilter: None | merged: []
+  hidden rows: [] | hidden cols: []
+    1 | Platz | Rechner | Programm | Aufgestellt | Zeit von | Zugang
+    2 | Server | srv-fls | FLS (Aufträge, Rückmeldungen) | 2023 | Zeitserver | IT/OT
+    3 | LASER1 | PC-LASER-1 | Laser laden | 2022 | Zeitserver | IT/OT
+    4 | KANT2 | PC-KANT-2 | Biegeplan | 2022 | Zeitserver | IT/OT
+    5 | SCHWEISS1 | PC-SCHWEISS-1 | Schweißplan | 2024 | Zeitserver | IT/OT
+    6 | LIFT | PC des Herstellers | LiftControl | 2021 | srv-fls | nur Hersteller
+    7 | Stand: 02.11.2026 |  |  |  |  | 
+====================================================================================================
+FILE Maintenance/Servicebericht_20261123.pdf | 2450 bytes | sha256 c1f9d85918bac549
+  PDF header: b'%PDF-1.4'
+  info strings: [b'/Author (Ohlwein Lifttechnik)', b"/CreationDate (D:20261123161800+00'00')", b'/Creator (\\(unspecified\\)', b"/ModDate (D:20261123161800+00'00')", b'/Producer (ReportLab PDF Library - \\(opensource\\)', b'/Title (Servicebericht)']
+  pages: 1
+====================================================================================================
+FILE Maintenance/Wartungsliste_2026_Lift.xlsx | 5754 bytes | sha256 3713111f73e08b8c
+  parts: ['docProps/app.xml', 'docProps/core.xml', 'xl/theme/theme1.xml', 'xl/worksheets/sheet1.xml', 'xl/styles.xml', '_rels/.rels', 'xl/workbook.xml', 'xl/_rels/workbook.xml.rels', '[Content_Types].xml']
+  creator: ExtruRhein | lastModifiedBy: None | created: 2026-11-24 09:20:00 | modified: 2026-11-24 09:20:00 | title: None
+  defined names: []
+----------------------------------------------------------------------------------------------------
+  SHEET 'Lift' | state: visible | dims: A1:F8 | autofilter: None | merged: []
+  hidden rows: [] | hidden cols: []
+    1 | Datum | Anlage | Was gemacht | Wer | Std. | Bemerkung
+    2 | 14.07.26 | Lift Pufferlager | Kette nachgespannt, Führungen geschmiert | Ha | 1,5 | 
+    3 | 02.10.26 | Lift Pufferlager | Schaltschrank: Filtermatte neu | Ha | 0,5 | 
+    4 | 18.11.26 | Lift Pufferlager | Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Kö | 0,5 | Anschlag am Fach 2-11 gerichtet
+    5 | 19.11.26 | Lift Pufferlager | Lichtschranke am Laser schwach, Reflektor geputzt | Ha | 0,5 | Signal wieder gut
+    6 | 23.11.26 | Lift Pufferlager | Steuerungs-PC getauscht | Fa. Ohlwein | 1,5 | Probelauf gut, Bericht liegt bei
+    7 | 24.11.26 | Lift Pufferlager | Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | Kö | 0,1 | keine Änderung
+    8 | 24.11.26 | Lift Pufferlager | Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | Kö | 0,5 | Ursache nicht gefunden
+====================================================================================================
+FILE Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt | 1788 bytes | sha256 6feb82a04cf4a048
+  encoding check utf-8 ok: True
+    1 | Teams > Fertigung Blech > Schichtübergabe (Export)
+    2 | 
+    3 | [16.11.2026 13:46] Schichtltg. Früh: Laser läuft, Tafeln für morgen liegen bereit
+    4 | [17.11.2026 21:51] Schichtltg. Spät: kantbank 2 hat neues werkzeug drin, passt
+    5 | [18.11.2026 10:14] Schichtltg. Früh: Lift rot!! Kassette hängt schief. Instandhaltung kommt
+    6 | [18.11.2026 10:35] Schichtltg. Früh: geht wieder
+    7 | [19.11.2026 13:44] Schichtltg. Früh: Lichtschranke am Laser war dreckig, ist geputzt
+    8 | [20.11.2026 13:50] Schichtltg. Früh: ab Montag neuer Kollege am Laser, wird noch eingewiesen
+    9 | [23.11.2026 13:48] Schichtltg. Früh: heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+    10 | [23.11.2026 15:47] Schichtltg. Spät: Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+    11 | [23.11.2026 17:22] Schichtltg. Spät: lift läuft wieder, Techniker ist weg
+    12 | [23.11.2026 19:42] Schichtltg. Spät: Lift ist heut irgendwie träge, kantbank wartet dauernd
+    13 | [23.11.2026 19:44] Instandhaltung: rote Lampe?
+    14 | [23.11.2026 19:44] Schichtltg. Spät: ne, grün
+    15 | [23.11.2026 21:49] Schichtltg. Spät: Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+    16 | [24.11.2026 06:38] Schichtltg. Früh: Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+    17 | [24.11.2026 07:10] Schichtltg. Früh: hersteller angerufen, keiner da. rufen zurück
+    18 | [24.11.2026 07:19] Instandhaltung: Lift mal aus und ein gemacht
+    19 | [24.11.2026 07:52] Schichtltg. Früh: hat nix gebracht, schon wieder
+    20 | [24.11.2026 08:41] Schichtltg. Früh: Instandhaltung findet nix. Lichtschranke noch mal geputzt
+    21 | [24.11.2026 08:43] Schichtltg. Früh: liegt das vielleicht am update von gestern abend?
+    22 | [24.11.2026 09:31] Schichtltg. Früh: Lift steht wieder, alle warten. IT angerufen, Jens kommt

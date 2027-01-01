@@ -1,0 +1,53 @@
+best shift per half day (should be 0 before Monday afternoon)
+   Mon 16.11. morning      n 103  best shift   -1 s
+   Mon 16.11. afternoon    n 104  best shift    1 s
+   Tue 17.11. morning      n 105  best shift    1 s
+   Tue 17.11. afternoon    n 105  best shift    1 s
+   Wed 18.11. morning      n  96  best shift    0 s
+   Wed 18.11. afternoon    n 105  best shift   -1 s
+   Thu 19.11. morning      n 106  best shift    1 s
+   Thu 19.11. afternoon    n 106  best shift   -1 s
+   Fri 20.11. morning      n 104  best shift   -2 s
+   Fri 20.11. afternoon    n 106  best shift    0 s
+   Mon 23.11. morning      n 106  best shift    1 s
+   Mon 23.11. afternoon    n  26  best shift   -2 s
+   Mon 23.11. after 17:05  n  54  best shift  250 s
+   Tue 24.11. morning      n  84  best shift  250 s
+trips done out of 'Start ab' order: 0
+
+FIGURES BLOCK
+Transport orders in the list | 1317 | order list KW47+KW48 | all rows
+of these: before the gap / stop of 18 Nov / after the gap / still open | 1172 / 5 / 138 / 2 | order list KW47+KW48 | 'Fertig gemeldet' before / after 23 Nov 17:00; 18 Nov 10:11-10:40; empty
+'Start ab' to 'Fertig gemeldet' before the gap: min / median / max | 43 / 60 / 150 s | order list KW47+KW48 | before, without the stop of 18 Nov
+the same after the gap: min / median / max | 294 / 312 / 429 s | order list KW47+KW48 | after
+trips after the gap that are later than any normal trip | 138 of 138 | order list KW47+KW48 | after, delay > 150 s
+Shift: median after minus median before, trips where the lift was free | 250 s (95 % range 248 to 252 s) | order list KW47+KW48 | trip before already finished; 978 before, 99 after
+trips after the gap with a free lift that still waited | 99 of 138 | order list KW47+KW48 | trip before finished by 'Start ab' + 250 s
+Replay with shift 0 s: trips matched within 20 s, before the gap | 1169 of 1172 | order list KW47+KW48 | start = later of 'Start ab' + shift and end of the trip before; trip time 58 s
+Replay with shift 250 s: trips matched within 20 s, after the gap | 138 of 138 | order list KW47+KW48 | same rule
+Replay with shift 0 s on the trips after the gap | 42 of 138 | order list KW47+KW48 | same rule
+Best-fitting shift per half day, before the gap / after it | -2 to 1 s / 250 to 250 s | order list KW47+KW48 | replay, each half day on its own
+Change of the shift over time since the gap | +0.06 s per hour (+- 0.22), over 20 h | order list KW47+KW48 | straight line through the free trips
+late trips before the software change / after it | 54 / 84 | order list KW47+KW48 | 'Fertig gemeldet' before / after 23 Nov 22:15
+mean delay with a free lift, before / after the software change | 307 / 309 s | order list KW47+KW48 | n 27 / 72
+Shift by route, smallest / largest of the six | 248 / 253 s | order list KW47+KW48 | difference of means, free lift
+Time per trip when trips follow each other directly, before / after | 60 / 61 s | order list KW47+KW48 | next order already due when the trip before ended
+'Gesendet' to 'Angenommen', before / after | 0 to 3 s / 0 to 3 s | order list KW47+KW48 | all orders
+Tray out (station clock) to 'Gesendet' (FLS clock), press and welding, before / after | 2 to 2 s / 2 to 2 s | station logs KW47+KW48 + order list KW47+KW48 | n 395 / 45; the two trays finished in the gap left out
+LASER1: 'Platz frei' (station clock) to 'Fertig gemeldet' (order list), before / after | 19 to 40 s / 23 to 37 s | station logs KW47+KW48 + order list KW47+KW48 | same tray, n 192 / 22
+KANT2: 'Platz frei' (station clock) to 'Fertig gemeldet' (order list), before / after | 19 to 36 s / 21 to 35 s | station logs KW47+KW48 + order list KW47+KW48 | same tray, n 196 / 24
+SCHWEISS1: 'Platz frei' (station clock) to 'Fertig gemeldet' (order list), before / after | 20 to 40 s / 23 to 39 s | station logs KW47+KW48 + order list KW47+KW48 | same tray, n 199 / 23
+Orders from a machine after the gap where the tray was already out at 'Start ab' | 70 of 70 | station logs KW47+KW48 + order list KW47+KW48 | 'Kassette ausgeschoben' <= 'Start ab'
+Longest time without a sent order inside a working day | 88 min (23 Nov 15:37:57 to 17:05:42) | order list KW47+KW48 | 'Gesendet', consecutive rows, same day
+Second longest | 29 min | order list KW47+KW48 | same
+'ueberfaellig' flags / shortest delay with flag / longest without | 5 / 1228 s / 429 s | order list KW47+KW48 | 'Meldung' not empty
+Tray change ('Fertig' to next 'Start'), median before / after, laser; press; welding | 5.2 / 9.4 min; 5.7 / 9.9 min; 5.7 / 9.8 min | station logs KW47+KW48 | same day, without breaks (changes of 25 min or more)
+Extra waiting of the three machines since Monday 17:05 | 276 min over 65 tray changes = 4.6 machine hours | station logs KW47+KW48 | each change minus the machine's own median before
+Extra waiting caused by the gap itself | 213 min = 3.6 machine hours | station logs KW47+KW48 | the three changes that began 15:46 to 16:11, minus the median before
+Trays finished 06:00 to 13:25: today / the six working days before | 42 / 46 to 50 | station logs KW47+KW48 | 'Fertig', all three machines
+Rule 'three trips in a row more than 200 s after Start ab' would have fired | 18 Nov 10:37:23; 23 Nov 17:13:29 | order list KW47+KW48 | all trips, both weeks
+TA-49636 (still open, 'Start ab' 13:25:30): expected 'Fertig gemeldet' | about 13:30:39 (13:30:26 to 13:30:50); normal would be about 13:26:26 | order list KW47+KW48 | 'Start ab' + delay of the same route since the gap
+TA-49637 (still open, 'Start ab' 13:28:00): expected 'Fertig gemeldet' | about 13:33:11 (13:32:56 to 13:33:20); normal would be about 13:29:02 | order list KW47+KW48 | 'Start ab' + delay of the same route since the gap
+Pauses of 10 min or more between two trips today | 11, median 15 min, longest 23 min | order list KW47+KW48 | 'Fertig gemeldet' to next lift start, 24 Nov
+Different tray numbers in the orders before / after the software change | 24 (K101 to K124) / 17, none of them new | order list KW47+KW48 | 'Kassette', 'Gesendet' before / after 23 Nov 22:15
+How far ahead FLS plans ('Gesendet' to 'Start ab'), median by route, before / after | KANT2 to PUFFER 61 / 57 s; LASER1 to PUFFER 870 / 870 s; PUFFER to KANT2 210 / 206 s; PUFFER to LASER1 1019 / 1019 s; PUFFER to SCHWEISS1 208 / 210 s; SCHWEISS1 to PUFFER 59 / 61 s | order list KW47+KW48 | orders sent the evening before left out

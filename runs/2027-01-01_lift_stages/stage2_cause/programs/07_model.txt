@@ -1,0 +1,52 @@
+Test 1. free orders after the swap (without the one that waited over night), n = 98
+  done minus 'Start ab'    spread (standard deviation)    7.3 s   from 4:54 to 5:27
+  done minus 'Gesendet'    spread (standard deviation)  387.5 s   from 5:42 to 22:22
+  done minus 'Angenommen'  spread (standard deviation)  387.5 s   from 5:40 to 22:21
+  collect only, n=51: done minus 'Start ab'       spread    6.7 s   from 4:54 to 5:20
+  collect only, n=51: done minus tray pushed out  spread   16.7 s   from 5:29 to 6:32
+
+Test 2. prediction error of the finish time
+  before the swap, offset 0       n=1172  median +0 s, 95% within 13 s, largest miss 25 s
+  since the swap,  offset 0       n=138  median +90 s, 95% within 255 s, largest miss 258 s
+  since the swap,  offset 4:10    n=138  median +0 s, 95% within 12 s, largest miss 16 s
+  worst rows since the swap with offset 4:10:
+       Auftrag             route            start_ab           prev_done                done   late         gap   err
+1266  TA-49540     PUFFER>LASER1 2026-11-24 08:49:00 2026-11-24 08:51:42 2026-11-24 08:53:56  296.0   88.515152 -16.5
+1276  TA-49562  PUFFER>SCHWEISS1 2026-11-24 09:33:00 2026-11-24 09:35:44 2026-11-24 09:38:27  327.0   86.515152  16.5
+1224  TA-49455      PUFFER>KANT2 2026-11-23 21:07:30 2026-11-23 21:13:25 2026-11-23 21:14:39  429.0 -104.484848  16.0
+1292  TA-49589     PUFFER>LASER1 2026-11-24 10:56:00 2026-11-24 10:58:35 2026-11-24 11:00:58  298.0   95.515152 -14.5
+1304  TA-49614     PUFFER>LASER1 2026-11-24 12:28:00 2026-11-24 12:30:35 2026-11-24 12:32:59  299.0   95.515152 -13.5
+
+Test 3. open at the end of the file
+   TA-49636 K117 LASER1 > PUFFER start ab 13:25:30 -> leaves about 13:29:40 done about 13:30:36
+   TA-49637 K113 PUFFER > LASER1 start ab 13:28:00 -> leaves about 13:32:10 done about 13:33:12
+
+First six orders on the new PC
+       Auftrag Kassette        Von       Nach                sent                 acc            start_ab                done   late
+1177  TA-49356     K105      KANT2     PUFFER 2026-11-23 17:05:42 2026-11-23 17:05:42 2026-11-23 17:06:30 2026-11-23 17:11:30  300.0
+1178  TA-49357     K102     PUFFER      KANT2 2026-11-23 17:05:43 2026-11-23 17:05:44 2026-11-23 17:09:00 2026-11-23 17:14:24  324.0
+1179  TA-49360     K124     LASER1     PUFFER 2026-11-23 17:05:47 2026-11-23 17:05:47 2026-11-23 17:07:00 2026-11-23 17:12:39  339.0
+1180  TA-49363     K104     PUFFER     LASER1 2026-11-23 17:05:48 2026-11-23 17:05:48 2026-11-23 17:09:30 2026-11-23 17:15:32  362.0
+1181  TA-49366     K117  SCHWEISS1     PUFFER 2026-11-23 17:05:49 2026-11-23 17:05:49 2026-11-23 17:07:00 2026-11-23 17:13:29  389.0
+1182  TA-49367     K120     PUFFER  SCHWEISS1 2026-11-23 17:05:50 2026-11-23 17:05:52 2026-11-23 17:09:30 2026-11-23 17:16:36  426.0
+
+tray lies pushed out until 'Platz frei': before median 1:26 (n=585), after 17:20 median 5:34 (n=66)
+
+breaks (tray delivered, pulled in more than 2 min later):
+        station   Auftrag                done                phys
+78    SCHWEISS1  TA-47168 2026-11-16 12:02:28 2026-11-16 12:31:23
+274      LASER1  TA-47559 2026-11-17 11:03:31 2026-11-17 11:30:21
+482      LASER1  TA-47969 2026-11-18 11:01:10 2026-11-18 11:30:15
+574      LASER1  TA-48148 2026-11-18 18:03:38 2026-11-18 18:31:01
+624       KANT2  TA-48248 2026-11-18 22:00:00 2026-11-19 06:00:15
+700       KANT2  TA-48400 2026-11-19 11:33:08 2026-11-19 12:01:21
+1128  SCHWEISS1  TA-49271 2026-11-23 12:03:00 2026-11-23 12:30:48
+1290     LASER1  TA-49589 2026-11-24 11:00:58 2026-11-24 11:31:14
+
+tray change time without breaks
+           n_before  median_before_s  n_since  median_since_s  extra_min
+station                                                                 
+KANT2           193            290.0       23           536.0       98.7
+LASER1          187            257.0       20           512.5       86.2
+SCHWEISS1       195            289.0       22           547.0       94.9
+all places: median before 4:41, since 8:55; changes since 23.11. 17:20: 65; extra waiting 280 min = 4.7 h; per change 4:18

@@ -1,0 +1,5 @@
+37 programs, 36 with a last pass of this kind; without: ['WK4614_OP20']
+length of the last pass: median 23 min, 8 to 41; load 8 %
+begins after: median 288 min, middle half 258 to 319
+WK-4639 started 10:58 -> last pass begins about 15:46  early 15:16  late 16:17
+spindle speed of WK-4639 in the last 20 minutes of the log: [6790, 6800, 0, 5200, 5190, 5210, 5200, 5200, 5200, 5180, 5200, 5190, 5200, 5190, 5190, 5190, 5190, 5180, 5210, 5210]

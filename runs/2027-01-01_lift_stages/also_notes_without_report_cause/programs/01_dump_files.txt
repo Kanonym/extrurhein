@@ -1,0 +1,146 @@
+==============================================================================================================
+FILE IT/Aenderungen_FLS_2026.xlsx - 5409 bytes
+parts in the file: docProps/app.xml, docProps/core.xml, xl/theme/theme1.xml, xl/worksheets/sheet1.xml, xl/styles.xml, _rels/.rels, xl/workbook.xml, xl/_rels/workbook.xml.rels, [Content_Types].xml
+properties: creator='ExtruRhein' lastModifiedBy=None created=2026-11-24 07:05:00 modified=2026-11-24 07:05:00 title=None
+defined names: []
+--------------------------------------------------------------------------------------------------------------
+SHEET 'FLS' state=visible size=A1:E4 hidden rows=[] hidden cols=[] merged=[]
+  A1    str       'Datum'
+  B1    str       'Uhrzeit'
+  C1    str       'Was'
+  D1    str       'Neustart'
+  E1    str       'Bemerkung'
+  A2    str       '06.10.26'
+  B2    str       '21:50'
+  C2    str       'FLS 4.18.0, Rückmeldungen Lackierung'
+  D2    str       'ja'
+  A3    str       '12.11.26'
+  B3    str       '13:10'
+  C3    str       'Etiketten Wareneingang, neues Format'
+  D3    str       'nein'
+  A4    str       '23.11.26'
+  B4    str       '22:15'
+  C4    str       'FLS 4.18.2, Transportmodul: Anzeige der Kassettennummer dreistellig'
+  D4    str       'ja, 22:31'
+  E4    str       'vorher getestet'
+==============================================================================================================
+FILE IT/Rechnerliste_Blech.xlsx - 5548 bytes
+parts in the file: docProps/app.xml, docProps/core.xml, xl/theme/theme1.xml, xl/worksheets/sheet1.xml, xl/styles.xml, _rels/.rels, xl/workbook.xml, xl/_rels/workbook.xml.rels, [Content_Types].xml
+properties: creator='ExtruRhein' lastModifiedBy=None created=2026-11-02 08:00:00 modified=2026-11-02 08:00:00 title=None
+defined names: []
+--------------------------------------------------------------------------------------------------------------
+SHEET 'Blech' state=visible size=A1:F7 hidden rows=[] hidden cols=[] merged=[]
+  A1    str       'Platz'
+  B1    str       'Rechner'
+  C1    str       'Programm'
+  D1    str       'Aufgestellt'
+  E1    str       'Zeit von'
+  F1    str       'Zugang'
+  A2    str       'Server'
+  B2    str       'srv-fls'
+  C2    str       'FLS (Aufträge, Rückmeldungen)'
+  D2    str       '2023'
+  E2    str       'Zeitserver'
+  F2    str       'IT/OT'
+  A3    str       'LASER1'
+  B3    str       'PC-LASER-1'
+  C3    str       'Laser laden'
+  D3    str       '2022'
+  E3    str       'Zeitserver'
+  F3    str       'IT/OT'
+  A4    str       'KANT2'
+  B4    str       'PC-KANT-2'
+  C4    str       'Biegeplan'
+  D4    str       '2022'
+  E4    str       'Zeitserver'
+  F4    str       'IT/OT'
+  A5    str       'SCHWEISS1'
+  B5    str       'PC-SCHWEISS-1'
+  C5    str       'Schweißplan'
+  D5    str       '2024'
+  E5    str       'Zeitserver'
+  F5    str       'IT/OT'
+  A6    str       'LIFT'
+  B6    str       'PC des Herstellers'
+  C6    str       'LiftControl'
+  D6    str       '2021'
+  E6    str       'srv-fls'
+  F6    str       'nur Hersteller'
+  A7    str       'Stand: 02.11.2026'
+==============================================================================================================
+FILE Maintenance/Wartungsliste_2026_Lift.xlsx - 5754 bytes
+parts in the file: docProps/app.xml, docProps/core.xml, xl/theme/theme1.xml, xl/worksheets/sheet1.xml, xl/styles.xml, _rels/.rels, xl/workbook.xml, xl/_rels/workbook.xml.rels, [Content_Types].xml
+properties: creator='ExtruRhein' lastModifiedBy=None created=2026-11-24 09:20:00 modified=2026-11-24 09:20:00 title=None
+defined names: []
+--------------------------------------------------------------------------------------------------------------
+SHEET 'Lift' state=visible size=A1:F8 hidden rows=[] hidden cols=[] merged=[]
+  A1    str       'Datum'
+  B1    str       'Anlage'
+  C1    str       'Was gemacht'
+  D1    str       'Wer'
+  E1    str       'Std.'
+  F1    str       'Bemerkung'
+  A2    str       '14.07.26'
+  B2    str       'Lift Pufferlager'
+  C2    str       'Kette nachgespannt, Führungen geschmiert'
+  D2    str       'Ha'
+  E2    str       '1,5'
+  A3    str       '02.10.26'
+  B3    str       'Lift Pufferlager'
+  C3    str       'Schaltschrank: Filtermatte neu'
+  D3    str       'Ha'
+  E3    str       '0,5'
+  A4    str       '18.11.26'
+  B4    str       'Lift Pufferlager'
+  C4    str       'Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet'
+  D4    str       'Kö'
+  E4    str       '0,5'
+  F4    str       'Anschlag am Fach 2-11 gerichtet'
+  A5    str       '19.11.26'
+  B5    str       'Lift Pufferlager'
+  C5    str       'Lichtschranke am Laser schwach, Reflektor geputzt'
+  D5    str       'Ha'
+  E5    str       '0,5'
+  F5    str       'Signal wieder gut'
+  A6    str       '23.11.26'
+  B6    str       'Lift Pufferlager'
+  C6    str       'Steuerungs-PC getauscht'
+  D6    str       'Fa. Ohlwein'
+  E6    str       '1,5'
+  F6    str       'Probelauf gut, Bericht liegt bei'
+  A7    str       '24.11.26'
+  B7    str       'Lift Pufferlager'
+  C7    str       'Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet'
+  D7    str       'Kö'
+  E7    str       '0,1'
+  F7    str       'keine Änderung'
+  A8    str       '24.11.26'
+  B8    str       'Lift Pufferlager'
+  C8    str       'Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung'
+  D8    str       'Kö'
+  E8    str       '0,5'
+  F8    str       'Ursache nicht gefunden'
+==============================================================================================================
+FILE Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt - 1788 bytes
+  1 | Teams > Fertigung Blech > Schichtübergabe (Export)
+  2 | 
+  3 | [16.11.2026 13:46] Schichtltg. Früh: Laser läuft, Tafeln für morgen liegen bereit
+  4 | [17.11.2026 21:51] Schichtltg. Spät: kantbank 2 hat neues werkzeug drin, passt
+  5 | [18.11.2026 10:14] Schichtltg. Früh: Lift rot!! Kassette hängt schief. Instandhaltung kommt
+  6 | [18.11.2026 10:35] Schichtltg. Früh: geht wieder
+  7 | [19.11.2026 13:44] Schichtltg. Früh: Lichtschranke am Laser war dreckig, ist geputzt
+  8 | [20.11.2026 13:50] Schichtltg. Früh: ab Montag neuer Kollege am Laser, wird noch eingewiesen
+  9 | [23.11.2026 13:48] Schichtltg. Früh: heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+ 10 | [23.11.2026 15:47] Schichtltg. Spät: Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+ 11 | [23.11.2026 17:22] Schichtltg. Spät: lift läuft wieder, Techniker ist weg
+ 12 | [23.11.2026 19:42] Schichtltg. Spät: Lift ist heut irgendwie träge, kantbank wartet dauernd
+ 13 | [23.11.2026 19:44] Instandhaltung: rote Lampe?
+ 14 | [23.11.2026 19:44] Schichtltg. Spät: ne, grün
+ 15 | [23.11.2026 21:49] Schichtltg. Spät: Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+ 16 | [24.11.2026 06:38] Schichtltg. Früh: Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+ 17 | [24.11.2026 07:10] Schichtltg. Früh: hersteller angerufen, keiner da. rufen zurück
+ 18 | [24.11.2026 07:19] Instandhaltung: Lift mal aus und ein gemacht
+ 19 | [24.11.2026 07:52] Schichtltg. Früh: hat nix gebracht, schon wieder
+ 20 | [24.11.2026 08:41] Schichtltg. Früh: Instandhaltung findet nix. Lichtschranke noch mal geputzt
+ 21 | [24.11.2026 08:43] Schichtltg. Früh: liegt das vielleicht am update von gestern abend?
+ 22 | [24.11.2026 09:31] Schichtltg. Früh: Lift steht wieder, alle warten. IT angerufen, Jens kommt

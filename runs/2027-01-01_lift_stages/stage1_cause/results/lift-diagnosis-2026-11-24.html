@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why the lift stands still with a green lamp</title>
+<style>
+:root { --ink:#1A1D21; --paper:#F2F3F5; --paper-raised:#FFFFFF; --line:#D6D9DD; --accent:#1F5C8B; --accent-soft:#E4EDF4;
+  --good:#2E7248; --good-soft:#E3EFE7; --warn:#A8641A; --warn-soft:#F7EBDA; --critical:#A93226; --critical-soft:#F9E9E7;
+  --font-display:'IBM Plex Sans Condensed','Arial Narrow',Arial,sans-serif;
+  --font-body:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+  --font-mono:'IBM Plex Mono','SF Mono',Consolas,'DejaVu Sans Mono',monospace;
+  --text-xs:0.75rem; --text-sm:0.875rem; --text-base:1rem; --text-lg:1.125rem; --text-xl:1.375rem; --text-2xl:1.75rem; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#E8EAEC; --paper:#15181B; --paper-raised:#1D2126; --line:#2E343A;
+  --accent:#6BA8D4; --accent-soft:#1B2C39; --good:#6FBF88; --good-soft:#1B2E22; --warn:#D9A15C; --warn-soft:#33271A; --critical:#DE8378; --critical-soft:#35201E; } }
+:root[data-theme="dark"] { --ink:#E8EAEC; --paper:#15181B; --paper-raised:#1D2126; --line:#2E343A; --accent:#6BA8D4; --accent-soft:#1B2C39;
+  --good:#6FBF88; --good-soft:#1B2E22; --warn:#D9A15C; --warn-soft:#33271A; --critical:#DE8378; --critical-soft:#35201E; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:400 var(--text-base)/1.5 var(--font-body); }
+.page { display:flex; flex-direction:column; gap:1.25rem; max-width:900px; margin:0 auto; padding:2rem 1.5rem; }
+h1,h2,h3 { font-family:var(--font-display); font-weight:600; line-height:1.25; margin:0; text-wrap:balance; }
+h1 { font-size:var(--text-2xl); } h2 { font-size:var(--text-xl); margin-bottom:0.6rem; } h3 { font-size:var(--text-lg); }
+p { margin:0.5rem 0; max-width:72ch; } ul,ol { margin:0.35rem 0; padding-left:1.25rem; } li { margin:0.2rem 0; max-width:72ch; }
+.meta,.src { font-size:var(--text-sm); opacity:0.8; } .meta { margin:0.35rem 0 0; }
+.panel { background:var(--paper-raised); border:1px solid var(--line); border-radius:4px; padding:1.5rem; min-width:0; }
+.panel--safety { border-color:var(--critical); background:var(--critical-soft); }
+.panel--safety .lead { font-weight:600; }
+.status { display:inline-block; padding:0.15rem 0.55rem; border-radius:2px; font:600 var(--text-xs) var(--font-body); text-transform:uppercase; letter-spacing:0.04em; }
+.status--warn { background:var(--warn-soft); color:var(--warn); } .status--critical { background:var(--critical-soft); color:var(--critical); }
+.panel--safety .status--critical { background:var(--critical); color:var(--paper-raised); margin-bottom:0.5rem; }
+.table-scroll { overflow-x:auto; } table { border-collapse:collapse; width:100%; font-size:var(--text-sm); }
+th,td { text-align:left; vertical-align:top; padding:0.45rem 0.7rem 0.45rem 0; border-bottom:1px solid var(--line); }
+th { font-weight:600; } td.num { font-family:var(--font-mono); font-variant-numeric:tabular-nums; font-size:0.8125rem; }
+.timeline td:nth-child(-n+4) { white-space:nowrap; } .timeline td:first-child,.timeline th:first-child { padding-left:0.5rem; }
+.orig { opacity:0.72; font-style:italic; } .steps td:nth-child(2) { width:30%; } .steps td:first-child { padding-left:0.25rem; }
+.is-swap { background:var(--accent-soft); } .is-trouble { background:var(--warn-soft); }
+.cause { border-top:1px solid var(--line); padding-top:1rem; margin-top:1.1rem; }
+.cause h4 { font:600 var(--text-sm) var(--font-body); margin:0.8rem 0 0.1rem; }
+.cause .conf { font-size:var(--text-sm); margin:0.15rem 0 0; }
+.de { border-left:3px solid var(--accent); padding:0.25rem 0 0.25rem 1rem; margin:0.6rem 0; }
+.page-footer { font-size:var(--text-xs); opacity:0.8; }
+@media (max-width:640px) { .table-scroll table { min-width:36rem; } .panel { padding:1rem; } .page { padding:1rem 0.75rem; } }
+@media print { :root { --text-base:9.5pt; --text-sm:8.5pt; --text-xs:7.5pt; --text-lg:11pt; --text-xl:13pt; --text-2xl:18pt; }
+  body { background:#fff; line-height:1.38; } .page { max-width:none; padding:0; gap:0.6rem; } .panel { padding:0.7rem 0.9rem; }
+  p,li { max-width:none; } p { margin:0.3rem 0; } li { margin:0.1rem 0; } th,td { padding-top:0.22rem; padding-bottom:0.22rem; } td.num { font-size:8pt; }
+  .cause { padding-top:0.55rem; margin-top:0.6rem; } .cause h4 { margin-top:0.4rem; } tr { break-inside:avoid; } h1,h2,h3,h4,.conf { break-after:avoid; }
+  @page { size:A4; margin:14mm 14mm; } }
+</style>
+</head>
+<body><main class="page">
+<header class="page-header">
+<h1>Why the lift stands still with a green lamp</h1>
+<p class="meta">Sheet metal hall. Name in the maintenance list: Lift Pufferlager. Draft as of Tuesday, 24 November 2026, 13:40. Not yet confirmed by a technician.</p>
+</header>
+
+<section class="panel panel--safety">
+<span class="status status--critical">Safety flag</span>
+<p class="lead">Follow your plant's lockout procedure before anyone works on this machine. This is not a safety assessment.</p>
+<p>The flag is on because a fault was answered with a restart, was not repaired, and came back: switched off and on at 07:19, standing again at 07:52. The lift also drives on by itself after a few minutes. So nobody reaches in or pulls out a tray while it stands there with a green lamp. The files do not say whether the fork was raised or loaded when it stood.</p>
+</section>
+
+<section class="panel freshness">
+<h2>What this is based on</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Source</th><th>Covers</th><th>Last entry</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>Ohlwein's report on the computer swap. The maintenance list says it is enclosed ("Bericht liegt bei", row 6)</td><td class="num">23 Nov</td><td class="num">unknown</td><td><span class="status status--critical">Missing</span></td></tr>
+<tr><td>Shift chat, Teams export</td><td class="num">16 to 24 Nov, 20 messages</td><td class="num">24 Nov 09:31</td><td><span class="status status--warn">4 h 09 min old</span></td></tr>
+<tr><td>Maintenance list, Excel</td><td class="num">14 Jul to 24 Nov, 7 rows</td><td class="num">24 Nov, saved 09:20</td><td><span class="status status--warn">Dates, no times</span></td></tr>
+<tr><td>The lift's log, its manual, photos, sensor data</td><td class="num">unknown</td><td class="num">unknown</td><td><span class="status status--warn">Not in the folder</span></td></tr>
+</tbody></table></div>
+<p>The chat names no time zone. I read it as local time in Germany. That fits the message from 15:47 (blocked "bis ca 17 uhr", until about 17:00) and the shift leaders' last messages shortly before 14:00 and 22:00. Both files agree on the swap: 1 h 35 min in the chat, 1.5 h in the list.</p>
+<p>All 7 rows of the list are about this one lift, 5 carry a remark, and no note is a standard phrase. The list has no job numbers, so I cite its rows.</p>
+</section>
+
+<section class="panel">
+<h2>Result</h2>
+<p><strong>Most likely, something on the new control computer is different from the old one.</strong> Ohlwein, the maker of the lift, put it in on Monday, 23 November. What is different, the files do not show. This is the best lead, not a proven root cause. <strong>Confidence: medium.</strong></p>
+<ul>
+<li><strong>Why not lower:</strong> on Monday, the swap is the only change to the lift itself in the files. The first complaint came 2 h 20 min after the lift was given back.</li>
+<li><strong>Why not higher:</strong> only the timing points to the computer. The green lamp and the check by maintenance speak against a mechanical fault, but they fit causes 2, 3 and 4 just as well. And "no complaint before the swap" rests on only 7 chat messages.</li>
+</ul>
+<p><strong>What would change this:</strong></p>
+<ul>
+<li>Someone remembers such a stop from before Monday, 15:47. Then the computer moves down the list.</li>
+<li>Ohlwein's report names a changed setting, version or connection. Then I am surer, and we know where to look.</li>
+<li>The old computer goes back in. If the stops end, cause 1 is confirmed. If they go on, it is out.</li>
+</ul>
+</section>
+
+<section class="panel">
+<h2>Possible causes, most likely first</h2>
+
+<div class="cause">
+<h3>1. Something on the new control computer is different from the old one</h3>
+<p class="conf">Confidence: medium. List rows 6, 7 and 8, and the chat.</p>
+<h4>Evidence</h4>
+<ul>
+<li>For: the swap was on Monday from 15:47 to 17:22, the first complaint came at 19:42.</li>
+<li>For: none of the 7 chat messages before the swap speaks of a lift that stands or is slow. 4 messages after it do.</li>
+<li>For: the restart at 07:19 did not help (row 7). That fits a setting or a connection better than a computer that hung once. This is my reasoning.</li>
+<li>Against: the test run after the swap was good (row 6). But swap and test together took only 1.5 h.</li>
+<li>Against: the late shift wrote that the lift was slow "today". That could include the hours before the swap.</li>
+</ul>
+<h4>First check</h4>
+<p>Ask Monday's late shift. They had the lift before the swap (from about 14:00) and after it, so they can compare. Then read Ohlwein's report.</p>
+<h4>Expected fix and repair path</h4>
+<p>Ohlwein corrects the difference, or puts the old computer back until it is found. Count it as solved only after one full early shift and one full late shift without such a stop. Monday's short test run was good too.</p>
+<p class="src">What could differ: a setting or the tray positions not carried over, another program version, a wrong clock, a connection that fails and tries again, updates in the background. This is general knowledge. Nothing in the files points to one of them, so I do not rank them.</p>
+</div>
+
+<div class="cause">
+<h3>2. The lift does not always notice the tray at the laser</h3>
+<p class="conf">Confidence: low. List rows 5 and 8, and the chat.</p>
+<h4>Evidence</h4>
+<ul>
+<li>For: the light barrier there was weak on 19 November (row 5), and the only stop today with a named place is at the laser (06:38). A lift that gets no "tray is there" would wait without an alarm.</li>
+<li>Against: it was cleaned again at 08:41 today, and the lift stood again at 09:31. Maintenance looked at the light barriers today: in order (row 8).</li>
+<li>Against: it would be chance that the trouble starts on the evening of the swap. But causes 1 and 2 can act together, if the new computer judges a weak signal more strictly than the old one. This is my reasoning.</li>
+</ul>
+<h4>First check</h4>
+<p>At the next stop at the laser, before anyone cleans anything: does the light barrier show the tray, and does the lift's screen show it too?</p>
+<h4>Expected fix and repair path</h4>
+<p>Maintenance aligns or replaces the light barrier, with the lift locked out.</p>
+</div>
+
+<div class="cause">
+<h3>3. The lift waits until someone releases the tray by hand</h3>
+<p class="conf">Confidence: low. A guess: no file says that such a release exists.</p>
+<h4>Evidence</h4>
+<ul>
+<li>For: a new colleague started at the laser on Monday and is still being trained (chat, 20 November).</li>
+<li>Against: both shifts report the trouble, so it hardly depends on one person.</li>
+</ul>
+<h4>First check</h4>
+<p>Ask at the laser: must a tray be confirmed before the lift takes it, and did someone press something just before the lift drove on?</p>
+<h4>Expected fix and repair path</h4>
+<p>A short written step at the laser, or Ohlwein makes the release automatic. This is about the step, not about the person.</p>
+</div>
+
+<div class="cause">
+<h3>4. The lift has a good reason to wait</h3>
+<p class="conf">Confidence: low. A guess: no message says that a place was full.</p>
+<h4>Evidence</h4>
+<ul>
+<li>For: there was a backlog at the welding place on Monday evening (21:49). If the place where the tray should go is full, or there is no order for the tray yet, a lift would wait without an alarm.</li>
+<li>Against: the bending press waited "all the time" (Monday, 19:42), and today "everyone is waiting" (09:31). So people lacked trays.</li>
+</ul>
+<h4>First check</h4>
+<p>At the next stop: is the place where the tray should go free, and is there an order for this tray?</p>
+<h4>Expected fix and repair path</h4>
+<p>Nothing to repair. The order of work changes, or IT finds out why orders arrive late.</p>
+</div>
+
+<div class="cause">
+<h3>5. A mechanical fault</h3>
+<p class="conf">Confidence: low, the least likely of the five. List rows 4 and 8, and the chat.</p>
+<h4>Evidence</h4>
+<ul>
+<li>For: on 18 November a tray hung crooked, and the stop at compartment 2-11 was straightened (row 4).</li>
+<li>Against: that fault gave a red lamp and the code E-117. Now the lamp is green. Maintenance found motor, chain and limit switches in order today (row 8).</li>
+</ul>
+<h4>First check</h4>
+<p>None now. If the lamp turns red, write down the code and call maintenance.</p>
+<h4>Expected fix and repair path</h4>
+<p>None on today's evidence.</p>
+</div>
+
+<div class="cause">
+<h3>The cheapest tests</h3>
+<p>The question to Monday's late shift costs nothing and can move cause 1 down at once. A photo of the lift's screen at the next stop can separate causes 1 to 4: does the lift know about the tray, and what is it waiting for?</p>
+</div>
+</section>
+
+<section class="panel">
+<h2>What is missing, and who has it</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Missing</th><th>Who has it</th><th>What it would show</th></tr></thead>
+<tbody>
+<tr><td>Ohlwein's report of 23 November</td><td>Maintenance (Kö and Ha are the names in the list), otherwise Ohlwein</td><td>What was changed and what was tested</td></tr>
+<tr><td>The lift's log since Monday, 15:47</td><td>Ohlwein, from the new computer. Have it saved today, before it is overwritten</td><td>What the lift was waiting for at each stop</td></tr>
+<tr><td>The old computer with its settings, and why it was replaced</td><td>Ohlwein or maintenance</td><td>The difference, and whether the old one can go back in</td></tr>
+<tr><td>The lift's manual</td><td>Maintenance or Ohlwein</td><td>What has to be true before the lift drives</td></tr>
+<tr><td>Start, end and place of each stop</td><td>The shift leaders, from now on</td><td>Whether all stops are alike</td></tr>
+<tr><td>Clock, network and updates of the new computer, and where the lift gets its orders from</td><td>You in IT, with Ohlwein</td><td>Whether the computer works undisturbed and orders arrive in time</td></tr>
+<tr><td>Everything after 09:31 today, also a call back from Ohlwein</td><td>Early shift leader, maintenance</td><td>Whether someone has already changed something</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="panel">
+<h2>What to do today</h2>
+<div class="table-scroll"><table class="steps">
+<thead><tr><th></th><th>When and who</th><th>What</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td>Now, before the shifts change at about 14:00. You, with maintenance and both shift leaders</td><td>Get Ohlwein's report from maintenance. Ask both shift leaders: did the lift ever stand with a green lamp and a tray waiting before Monday, 15:47? If yes, the computer moves down the list. If no, the lead gets stronger.</td></tr>
+<tr><td class="num">2</td><td>Right after. You</td><td>Call Ohlwein again with the questions below. At 07:10 nobody was there, and the files show no call back.</td></tr>
+<tr><td class="num">3</td><td>At every stop from now on. Shift leader</td><td>Take a photo of the lift's screen, if it has one, before anyone presses anything. Write down start, end, where the tray is, where it should go and whether that place is free.</td></tr>
+<tr><td class="num">4</td><td>This afternoon. You in IT, looking only</td><td>Compare the clock and time zone of the new computer with your time server. Check whether it has the same name and address as the old one. Look for refused or repeated connections since Monday, 15:47, and for updates since Monday, 17:22. These are general checks. The files give no hint.</td></tr>
+<tr><td class="num">5</td><td>This afternoon. Maintenance</td><td>Say whether the light barrier at the laser was measured today or only looked at, and how the signal compares with 19 November.</td></tr>
+<tr><td class="num">6</td><td>At 16:00, if Ohlwein has no explanation by then. Whoever is responsible for the hall</td><td>Decide whether Ohlwein should put the old computer back in, if it still works. This is the clearest test of cause 1. The swap on Monday blocked the lift for 1 h 35 min.</td></tr>
+</tbody></table></div>
+<p><strong>Until we know more:</strong> no restarts as a cure. The one at 07:19 did not help, and a restart can delete traces. No trial changes on the new computer: it moves a machine, so changes are for Ohlwein. Nobody wipes or throws away the old one. If something is changed after all, change one thing at a time and write down when.</p>
+<p><strong>Before you compare the lift's log with the chat,</strong> check the clock of the lift's computer. If it is wrong, you look at the wrong minutes.</p>
+</section>
+
+<section class="panel">
+<h2>German texts, ready to paste</h2>
+<p>Drafts. I have sent nothing. Please read them before you use them.</p>
+<h3>For the shift chat</h3>
+<div class="de" lang="de">
+<p>Zum Lift: bitte ab sofort bei jedem Stillstand mit grüner Lampe:</p>
+<ul>
+<li>Nicht hineingreifen und keine Kassette herausziehen. Der Lift fährt von selbst wieder an. Bei Gefahr: Not-Halt.</li>
+<li>Zuerst ein Foto vom Bildschirm des Lifts machen, erst danach etwas drücken. Bitte nicht aus- und einschalten.</li>
+<li>Hier schreiben: Beginn, Ende, wo liegt die Kassette, wohin soll sie, ist der Platz dort frei? Hat jemand etwas gedrückt, kurz bevor der Lift weiterfuhr?</li>
+</ul>
+<p>Frage an beide Schichten: Stand der Lift schon vor Montag, 15:47 Uhr, einmal mit grüner Lampe, obwohl eine Kassette da war? Wann ungefähr?</p>
+</div>
+<p class="src">In English: do not reach in, the lift starts by itself, emergency stop if there is danger. First a photo of the screen, no restart. Write down start, end, where the tray is, where it should go, whether that place is free, and whether someone pressed something just before the lift drove on. Did it happen before Monday, 15:47?</p>
+<h3>For Ohlwein</h3>
+<div class="de" lang="de">
+<p>Sie haben am Montag, 23.11., den Steuerungs-PC an unserem Lift (Pufferlager) getauscht. Seit Montagabend bleibt der Lift immer wieder einige Minuten stehen: grüne Lampe, keine Störung, die nächste Kassette liegt bereit. Danach fährt er von selbst weiter. Gemeldet wurde das am 23.11. um 19:42 Uhr und am 24.11. um 06:38, 07:52 und 09:31 Uhr. Bitte helfen Sie uns heute noch mit diesen Punkten:</p>
+<ol>
+<li>Bitte schicken Sie uns Ihren Bericht vom 23.11.</li>
+<li>Warum wurde der PC getauscht?</li>
+<li>Was wurde vom alten PC übernommen und was nicht (Einstellungen, Kassettenplätze, Verbindungen)?</li>
+<li>Welche Programmversion lief auf dem alten PC, welche läuft auf dem neuen?</li>
+<li>Wurde nach 17:22 Uhr noch etwas geändert, zum Beispiel per Fernwartung oder durch ein automatisches Update?</li>
+<li>Bitte sichern Sie das Protokoll des Lifts ab Montag, 15:47 Uhr. Worauf hat der Lift bei diesen Stillständen gewartet?</li>
+<li>Wo ist der alte PC, läuft er noch, und kann er notfalls wieder eingebaut werden? Bitte nichts löschen.</li>
+</ol>
+</div>
+<p class="src">In English: what happened and when. Then: 1. send the report, 2. why was the computer replaced, 3. what was carried over and what not, 4. program version old and new, 5. any change after 17:22, 6. save the log and say what the lift was waiting for, 7. where is the old computer, does it still work, can it go back in, delete nothing.</p>
+</section>
+
+<section class="panel">
+<h2>What happened since 18 November</h2>
+<div class="table-scroll"><table class="timeline">
+<thead><tr><th>Day</th><th>Time</th><th>From</th><th>Mark</th><th>Entry, with the original</th></tr></thead>
+<tbody>
+<tr class=""><td class="num">Wed 18 Nov</td><td class="num">10:14</td><td>early shift</td><td></td><td>Lift red!! Tray hangs crooked. Maintenance is coming <span class="orig" lang="de">Lift rot!! Kassette hängt schief. Instandhaltung kommt</span></td></tr>
+<tr class=""><td class="num"></td><td class="num"></td><td>list row 4, Kö</td><td></td><td>Red lamp, E-117: tray lay crooked on the fork, straightened. Stop at compartment 2-11 straightened <span class="orig" lang="de">Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet | Anschlag am Fach 2-11 gerichtet</span></td></tr>
+<tr class=""><td class="num">Thu 19 Nov</td><td class="num">13:44</td><td>early shift</td><td></td><td>Light barrier at the laser was dirty, has been cleaned <span class="orig" lang="de">Lichtschranke am Laser war dreckig, ist geputzt</span></td></tr>
+<tr class=""><td class="num"></td><td class="num"></td><td>list row 5, Ha</td><td></td><td>Light barrier at the laser weak, reflector cleaned. Signal good again <span class="orig" lang="de">Lichtschranke am Laser schwach, Reflektor geputzt | Signal wieder gut</span></td></tr>
+<tr class=""><td class="num">Fri 20 Nov</td><td class="num">13:50</td><td>early shift</td><td></td><td>From Monday a new colleague at the laser, still being trained <span class="orig" lang="de">ab Montag neuer Kollege am Laser, wird noch eingewiesen</span></td></tr>
+<tr class="is-swap"><td class="num">Mon 23 Nov</td><td class="num">13:48</td><td>early shift</td><td>swap</td><td>This afternoon the maker of the lift comes, new computer <span class="orig" lang="de">heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner</span></td></tr>
+<tr class="is-swap"><td class="num"></td><td class="num">15:47</td><td>late shift</td><td>swap</td><td>Lift is blocked until about 17:00, trays stay where they are until then <span class="orig" lang="de">Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen</span></td></tr>
+<tr class="is-swap"><td class="num"></td><td class="num">17:22</td><td>late shift</td><td>swap</td><td>Lift runs again, technician has left <span class="orig" lang="de">lift läuft wieder, Techniker ist weg</span></td></tr>
+<tr class="is-swap"><td class="num"></td><td class="num"></td><td>list row 6, Fa. Ohlwein</td><td>swap</td><td>Control computer replaced. Test run good, report enclosed <span class="orig" lang="de">Steuerungs-PC getauscht | Probelauf gut, Bericht liegt bei</span></td></tr>
+<tr class="is-trouble"><td class="num"></td><td class="num">19:42</td><td>late shift</td><td>trouble</td><td>Lift is somehow slow today, bending press is waiting all the time <span class="orig" lang="de">Lift ist heut irgendwie träge, kantbank wartet dauernd</span></td></tr>
+<tr class=""><td class="num"></td><td class="num">19:44</td><td>maintenance</td><td></td><td>red lamp? <span class="orig" lang="de">rote Lampe?</span></td></tr>
+<tr class="is-trouble"><td class="num"></td><td class="num">19:44</td><td>late shift</td><td>trouble</td><td>no, green <span class="orig" lang="de">ne, grün</span></td></tr>
+<tr class="is-trouble"><td class="num"></td><td class="num">21:49</td><td>late shift</td><td>trouble</td><td>Backlog at the welding place, laser did not keep up either. Please have a look tomorrow <span class="orig" lang="de">Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte</span></td></tr>
+<tr class="is-trouble"><td class="num">Tue 24 Nov</td><td class="num">06:38</td><td>early shift</td><td>trouble</td><td>Lift stands and the tray is at the laser. Lamp green. After a few minutes it drives after all?? <span class="orig" lang="de">Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??</span></td></tr>
+<tr class=""><td class="num"></td><td class="num">07:10</td><td>early shift</td><td></td><td>Called the maker, nobody there. Will call back <span class="orig" lang="de">hersteller angerufen, keiner da. rufen zurück</span></td></tr>
+<tr class=""><td class="num"></td><td class="num">07:19</td><td>maintenance</td><td>tried</td><td>Switched the lift off and on <span class="orig" lang="de">Lift mal aus und ein gemacht</span></td></tr>
+<tr class="is-trouble"><td class="num"></td><td class="num">07:52</td><td>early shift</td><td>trouble</td><td>Did not help, again <span class="orig" lang="de">hat nix gebracht, schon wieder</span></td></tr>
+<tr class=""><td class="num"></td><td class="num"></td><td>list row 7, Kö</td><td>tried</td><td>Stands at times, no fault shown. Switched off and on again. No change <span class="orig" lang="de">Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet | keine Änderung</span></td></tr>
+<tr class=""><td class="num"></td><td class="num">08:41</td><td>early shift</td><td>tried</td><td>Maintenance finds nothing. Light barrier cleaned once more <span class="orig" lang="de">Instandhaltung findet nix. Lichtschranke noch mal geputzt</span></td></tr>
+<tr class=""><td class="num"></td><td class="num"></td><td>list row 8, Kö</td><td>tried</td><td>Motor, chain, limit switches, light barriers looked at: in order. Cause not found <span class="orig" lang="de">Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung | Ursache nicht gefunden</span></td></tr>
+<tr class=""><td class="num"></td><td class="num">08:43</td><td>early shift</td><td></td><td>Could it be last night&#x27;s update? <span class="orig" lang="de">liegt das vielleicht am update von gestern abend?</span></td></tr>
+<tr class="is-trouble"><td class="num"></td><td class="num">09:31</td><td>early shift</td><td>trouble</td><td>Lift stands again, everyone is waiting. IT called, Jens is coming <span class="orig" lang="de">Lift steht wieder, alle warten. IT angerufen, Jens kommt</span></td></tr>
+</tbody></table></div>
+<p>The times are the times of the messages. When each stop began and how long it lasted is written nowhere. So I cannot add up the lost minutes, and three stops in one morning are too few to see a pattern.</p>
+<p>At 08:43 the early shift asks about "last night's update". That is the same guess as mine, not a second proof. The list speaks of a new computer in the afternoon, so Ohlwein should say whether an update also ran in the evening.</p>
+<p>I see no link to the new tool in bending press 2 (17 November), the new filter mat in the control cabinet (2 October, row 3) and the tightened chain (14 July, row 2).</p>
+</section>
+
+<section class="panel proposal">
+<span class="status status--warn">Proposal, not decided</span>
+<h2>So that it does not happen again</h2>
+<p>For the person who plans the maintenance. First two questions, because the files do not answer them: how often are the light barriers cleaned today, and is there a rule for accepting work by outside companies?</p>
+<ul>
+<li><strong>Light barrier at the laser:</strong> cleaned on 19 and on 24 November. Clean it once a week and write down the signal, until you see how fast it gets dirty.</li>
+<li><strong>After every swap of a control computer or its program</strong> (if cause 1 is confirmed): Ohlwein hands over a written comparison of settings and versions, old and new. The test run uses real trays at the laser, the bending press, the welding place and the shelf. The old computer stays in the house unchanged, for example for two weeks. IT and both shift leaders know the date beforehand. The report is saved next to the list.</li>
+</ul>
+</section>
+
+<section class="panel">
+<h2>Where the numbers come from</h2>
+<p>A program read both files and printed each number. It is saved with its printout as 02_timeline_and_checks in the scratch folder.</p>
+<div class="table-scroll"><table class="figures">
+<thead><tr><th>Number</th><th>Value</th><th>How it was counted</th></tr></thead>
+<tbody>
+<tr><td>Messages in the chat</td><td class="num">20</td><td class="src">Lines with a time stamp</td></tr>
+<tr><td>Age of the last message</td><td class="num">4 h 09 min</td><td class="src">From 09:31 to 13:40 today</td></tr>
+<tr><td>Rows in the maintenance list</td><td class="num">7</td><td class="src">Rows below the heading</td></tr>
+<tr><td>Machines in the list</td><td class="num">Lift Pufferlager</td><td class="src">Different names in the column &#x27;Anlage&#x27;</td></tr>
+<tr><td>Rows with a remark</td><td class="num">5</td><td class="src">Column &#x27;Bemerkung&#x27; is not empty</td></tr>
+<tr><td>Same note on more than one machine</td><td class="num">0</td><td class="src">Rows grouped by their exact text, to find standard phrases</td></tr>
+<tr><td>Length of the swap, chat</td><td class="num">15:47 to 17:22 = 1 h 35 min</td><td class="src">From &#x27;gesperrt&#x27; to &#x27;läuft wieder&#x27;</td></tr>
+<tr><td>Length of the swap, list</td><td class="num">1,5 h</td><td class="src">Row 6, column &#x27;Std.&#x27;</td></tr>
+<tr><td>From giving back to the first complaint</td><td class="num">2 h 20 min</td><td class="src">Monday, 17:22 to 19:42</td></tr>
+<tr><td>Messages before the swap</td><td class="num">7</td><td class="src">Before Monday, 15:47</td></tr>
+<tr><td>Of these, about a lift that stands or is slow</td><td class="num">0</td><td class="src">Searched for: steht, träge, wartet, warten, schon wieder</td></tr>
+<tr><td>Such messages after the swap</td><td class="num">4</td><td class="src">Same words: Monday 19:42, today 06:38, 07:52 and 09:31</td></tr>
+<tr><td>Stops written down today</td><td class="num">3</td><td class="src">06:38, 07:52 and 09:31</td></tr>
+<tr><td>Of these, with a place</td><td class="num">1</td><td class="src">06:38, at the laser</td></tr>
+<tr><td>Messages since the swap with a red lamp</td><td class="num">0</td><td class="src">The question at 19:44 does not count</td></tr>
+<tr><td>Early shift&#x27;s last message of the day</td><td class="num">13:44 to 13:50</td><td class="src">On four days</td></tr>
+<tr><td>Late shift&#x27;s last message of the day</td><td class="num">21:49 to 21:51</td><td class="src">On two days</td></tr>
+<tr><td>Entries about a release by hand</td><td class="num">0</td><td class="src">Searched for: quittieren, freigeben, Freigabe, Taste, Knopf</td></tr>
+<tr><td>Entries about network, clock or version</td><td class="num">0</td><td class="src">Searched for: IP, Netz, Server, Firewall, Uhrzeit, Version</td></tr>
+</tbody></table></div>
+</section>
+
+<footer class="page-footer">
+<p>Written by Claude with the plugin Claude for Manufacturing (skill breakdown-diagnosis). The cause is a proposal until a technician confirms it. This page exists only in this folder. Nothing was sent, published or entered in another system. Beside it lies a record for the next production report: lift-downtime-record-2026-11-24.yaml. The files do not name the site, so that field is empty and has to be filled in before the record is used.</p>
+</footer>
+</main>
+</body>
+</html>

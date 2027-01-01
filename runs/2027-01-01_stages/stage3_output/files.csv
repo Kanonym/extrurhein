@@ -1,0 +1,815 @@
+seconds;what;detail
+10;runs;"ls -la ""Measuring room"" | tail -n +55; for d in Purchasing Quality Sales results; do echo ""== $d""; ls -la ""$d""; done; echo ""== scratch""; ls -la "
+42;runs;"P=PLUGIN ; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I ""$P/shared/scripts/plant_setup.py"" find | python3 -I -c "" ; import json,sys ; d=json.load(sys.stdin) ; for k,v in d.items(): ; if k!='setup_page_first': print(k,':',v) ; print('setup_page_first: account step, left out (folder only)')"" ; for v in MFG_DOWNTIME_COST_PER_HOUR MFG_SCRAP_COSTING_BASIS MFG_LABOR_RATE MFG_BURDEN_RATE; do if [ -n ""${!v+x}"" ]; then echo ""$v is set""; else echo ""$v is not set""; fi; done ; echo ""--- lockout check"" ; cd . && python3 -I ""$P/skills/morning-plant-pulse/scripts/pulse_compute.py"" --exports """" --safety-only  ..."
+42;opens;Assembly/20261118_Probelauf_3_12.eml
+42;opens;Assembly/20261119_WK-4486_wann_frei.eml
+42;opens;Factory management/20261120_Linien_26-111_und_26-112.eml
+42;opens;IT/20261026_Zeitumstellung.eml
+42;opens;Maintenance/20261026_Kleinteile_KW44.eml
+42;opens;Purchasing/20261110_Charge_S-2611_Haertewerte.eml
+42;opens;Purchasing/20261116_AW_Charge_S-2611.eml
+42;opens;Quality/20261110_Bohrungslage_Charge_gesperrt.eml
+42;opens;Quality/20261112_Auswertung_Bohrungslage.eml
+42;opens;Quality/20261116_Charge_wieder_frei.eml
+42;opens;Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt
+42;runs;"cd ; echo ""#### Teams export""; cat ""Manufacturing/Teams-Export_Schichtuebergabe_Mechanik.txt""; echo; echo ""#### Standardkosten""; cat ""Finance/Standardkosten_Mechanik_2026.csv""; echo; echo ""#### Import logs""; for f in ""IT/MES (FLS)/Import""/*.log; do echo ""## $f""; cat ""$f""; echo; done; echo ""#### Signalliste""; cat ""IT/Machine data/Signalliste_BAZ3.csv"""
+42;opens;Finance/Standardkosten_Mechanik_2026.csv
+42;opens;IT/MES (FLS)/Import/Import_20261005.log
+42;opens;IT/MES (FLS)/Import/Import_20261008.log
+43;opens;IT/MES (FLS)/Import/Import_20261015.log
+43;opens;IT/MES (FLS)/Import/Import_20261022.log
+43;opens;IT/MES (FLS)/Import/Import_20261028.log
+43;opens;IT/MES (FLS)/Import/Import_20261103.log
+43;opens;IT/MES (FLS)/Import/Import_20261109.log
+43;opens;IT/MES (FLS)/Import/Import_20261116.log
+43;opens;IT/MES (FLS)/Import/Import_20261120.log
+43;opens;IT/Machine data/Signalliste_BAZ3.csv
+55;runs;"cd ; python3 -c "" ; import sys; print(sys.version) ; for m in ['openpyxl','pandas','numpy','docx','pypdf','pdfplumber','fitz','matplotlib','scipy','xlsxwriter','pdfminer','reportlab']: ; try: ; mod=__import__(m); print(m, getattr(mod,'__version__','ok')) ; except Exception as e: print(m,'MISSING',e) ; ""; which pdftotext pdftoppm libreoffice soffice chromium google-chrome wkhtmltopdf node"
+56;opens;programs/00_dump_xlsx.py
+56;opens;programs/00_dump_xlsx.txt
+56;saves;programs/00_dump_xlsx.py
+56;saves;programs/00_dump_xlsx.txt
+56;runs;"cat > 00_dump_xlsx.py <<'EOF' ... ; cd && python3 00_dump_xlsx.py | tee 00_dump_xlsx.txt | wc"
+56;opens;programs/00_dump_xlsx.py
+56;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+56;opens;Factory management/Feinplan_KW47.xlsx
+56;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+56;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+56;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+56;opens;IT/Stationen_und_Anlagen_2026.xlsx
+56;opens;Logistics/Stellplaetze_Teilelager.xlsx
+56;opens;Logistics/Wareneingang_2026.xlsx
+56;opens;Maintenance/Wartungsliste_2026.xlsx
+56;opens;Manufacturing/Schichtplan_KW47.xlsx
+56;opens;Quality/QM-Meldungen_2026.xlsx
+56;opens;Sales/26-111_Auftragsblatt.xlsx
+56;opens;Sales/26-112_Auftragsblatt.xlsx
+57;opens;programs/00_dump_xlsx.txt
+64;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+64;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+64;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+64;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+64;opens;Logistics/MB51_Materialbelege.csv
+64;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+56;saves;programs/00_dump_xlsx.txt
+64;runs;"cd ""IT/Machine data""; echo ""#### MELDUNGEN_BAZ1""; file MELDUNGEN_BAZ1_EXPORT.txt; cat MELDUNGEN_BAZ1_EXPORT.txt | iconv -f latin1 -t utf8; echo; echo ""#### head BAZ3 log KW47""; file BAZ3_LOG_2026_KW47.csv; head -15 BAZ3_LOG_2026_KW47.csv | iconv -f latin1 -t utf8; echo ...; tail -5 BAZ3_LOG_2026_KW47.csv | iconv -f latin1 -t utf8; wc -l BAZ3_LOG_*.csv"
+64;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+64;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+65;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+65;runs;"cd ""IT/Machine data""; echo ""#### MELDUNGEN_BAZ3""; file MELDUNGEN_BAZ3_EXPORT.txt; cat MELDUNGEN_BAZ3_EXPORT.txt | iconv -f latin1 -t utf8"
+65;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+80;opens;programs/01_dump_docs.txt
+80;opens;Engineering/DH-3365.pdf
+80;opens;Engineering/DH-3367.pdf
+80;opens;Engineering/DH-3368.pdf
+80;opens;Engineering/DH-3370.pdf
+80;opens;Engineering/Messplan_DH-3365.pdf
+80;opens;Engineering/Messplan_DH-3367.pdf
+80;opens;Engineering/Messplan_DH-3368.pdf
+80;opens;Engineering/Messplan_DH-3370.pdf
+80;opens;Engineering/Messplan_WK-4486.pdf
+80;opens;Engineering/Messplan_WK-4488.pdf
+80;opens;Engineering/WK-4486.pdf
+80;opens;Engineering/WK-4488.pdf
+80;opens;Factory management/Shopfloor_KW47.pdf
+80;opens;Maintenance/BAZ1_Betriebsanleitung_Kap9_Auszug.pdf
+80;opens;Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+80;opens;Quality/Qualitaetsrunde_KW47.pdf
+80;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+80;saves;programs/01_dump_docs.txt
+147;opens;Measuring room/20261005_DH-3433.pdf
+147;opens;Measuring room/20261109_WK-4623.pdf
+147;opens;Measuring room/20261112_WK-4625_NA2.pdf
+147;opens;Measuring room/20261014_KF-2139.pdf
+147;opens;Measuring room/20261120_WK-4488.pdf
+147;opens;Measuring room/20261120_WK-4638_NA2.pdf
+147;opens;Measuring room/20261119_DH-3368.pdf
+147;runs;"mkdir -p img; cd img; pdftoppm -r 70 -png ""Measuring room/20261120_WK-4488.pdf"" mess; pdftoppm -r 70 -png ""Quality/Qualitaetsrunde_KW47.pdf"" qr; pdftoppm -r 70 -png ""Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf"" man; pdftoppm -r 70 -png ""Factory management/Shopfloor_KW47.pdf"" sf; ls -la"
+147;opens;Quality/Qualitaetsrunde_KW47.pdf
+148;opens;Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+148;opens;Factory management/Shopfloor_KW47.pdf
+166;opens;programs/02_messprotokolle.py
+166;saves;programs/02_messprotokolle.py
+166;runs;"cat > 02_messprotokolle.py <<'EOF' ... ; cd && python3 02_messprotokolle.py | tee 02_messprotokolle.txt"
+166;opens;programs/02_messprotokolle.txt
+166;opens;programs/02_messprotokolle.py
+166;opens;Measuring room/20261005_DH-3433.pdf
+166;opens;Measuring room/20261005_KF-2128.pdf
+166;opens;Measuring room/20261005_WK-4470.pdf
+166;opens;Measuring room/20261005_WK-4569.pdf
+166;opens;Measuring room/20261006_WK-4572.pdf
+166;opens;Measuring room/20261006_WK-4574.pdf
+166;opens;Measuring room/20261007_DH-3336.pdf
+166;opens;Measuring room/20261007_DH-3435.pdf
+166;opens;Measuring room/20261007_KF-2132.pdf
+166;opens;Measuring room/20261007_WK-4575.pdf
+166;opens;Measuring room/20261008_DH-3439.pdf
+166;opens;Measuring room/20261008_WK-4577.pdf
+166;opens;Measuring room/20261008_WK-4581.pdf
+166;opens;Measuring room/20261009_DH-3337.pdf
+166;opens;Measuring room/20261009_WK-4472.pdf
+166;opens;Measuring room/20261009_WK-4583.pdf
+166;opens;Measuring room/20261012_DH-3441.pdf
+166;opens;Measuring room/20261012_DH-3445.pdf
+166;opens;Measuring room/20261013_DH-3449.pdf
+166;opens;Measuring room/20261013_KF-2135.pdf
+166;opens;Measuring room/20261013_KF-2191.pdf
+166;opens;Measuring room/20261013_WK-4586.pdf
+166;opens;Measuring room/20261014_DH-3338.pdf
+166;opens;Measuring room/20261014_DH-3342.pdf
+166;opens;Measuring room/20261014_KF-2139.pdf
+166;opens;Measuring room/20261014_WK-4476.pdf
+166;opens;Measuring room/20261015_DH-3450.pdf
+166;opens;Measuring room/20261015_DH-3453.pdf
+166;opens;Measuring room/20261016_DH-3364.pdf
+166;opens;Measuring room/20261016_DH-3454.pdf
+166;opens;Measuring room/20261016_DH-3455.pdf
+166;opens;Measuring room/20261016_KF-2145.pdf
+166;opens;Measuring room/20261019_WK-4589.pdf
+166;opens;Measuring room/20261020_DH-3458.pdf
+166;opens;Measuring room/20261020_KF-2141.pdf
+166;opens;Measuring room/20261021_DH-3347.pdf
+166;opens;Measuring room/20261021_DH-3460.pdf
+166;opens;Measuring room/20261021_WK-4592.pdf
+166;opens;Measuring room/20261022_DH-3350.pdf
+166;opens;Measuring room/20261022_DH-3463.pdf
+166;opens;Measuring room/20261022_DH-3465.pdf
+166;opens;Measuring room/20261022_WK-4595.pdf
+166;opens;Measuring room/20261023_DH-3468.pdf
+166;opens;Measuring room/20261023_WK-4478.pdf
+166;opens;Measuring room/20261023_WK-4599.pdf
+166;opens;Measuring room/20261026_DH-3353.pdf
+166;opens;Measuring room/20261026_DH-3472.pdf
+166;opens;Measuring room/20261026_DH-3476.pdf
+166;opens;Measuring room/20261026_KF-2148.pdf
+166;opens;Measuring room/20261026_KF-2149.pdf
+166;opens;Measuring room/20261027_DH-3477.pdf
+166;opens;Measuring room/20261027_KF-2195.pdf
+166;opens;Measuring room/20261027_KF-2198.pdf
+166;opens;Measuring room/20261027_WK-4602.pdf
+166;opens;Measuring room/20261027_WK-4606.pdf
+166;opens;Measuring room/20261028_DH-3354.pdf
+166;opens;Measuring room/20261028_DH-3478.pdf
+166;opens;Measuring room/20261028_DH-3481.pdf
+166;opens;Measuring room/20261029_KF-2152.pdf
+166;opens;Measuring room/20261029_KF-2154.pdf
+166;opens;Measuring room/20261029_WK-4481.pdf
+166;opens;Measuring room/20261030_DH-3485.pdf
+166;opens;Measuring room/20261030_WK-4607.pdf
+166;opens;Measuring room/20261030_WK-4608.pdf
+166;opens;Measuring room/20261102_DH-3487.pdf
+166;opens;Measuring room/20261102_WK-4609.pdf
+166;opens;Measuring room/20261102_WK-4611.pdf
+166;opens;Measuring room/20261103_DH-3358.pdf
+166;opens;Measuring room/20261103_DH-3489.pdf
+166;opens;Measuring room/20261103_WK-4614.pdf
+166;opens;Measuring room/20261104_DH-3490.pdf
+166;opens;Measuring room/20261104_KF-2157.pdf
+166;opens;Measuring room/20261104_WK-4484.pdf
+166;opens;Measuring room/20261104_WK-4616.pdf
+166;opens;Measuring room/20261105_DH-3361.pdf
+166;opens;Measuring room/20261105_DH-3491.pdf
+166;opens;Measuring room/20261105_DH-3494.pdf
+166;opens;Measuring room/20261105_KF-2155.pdf
+166;opens;Measuring room/20261106_DH-3496.pdf
+166;opens;Measuring room/20261106_DH-3499.pdf
+166;opens;Measuring room/20261106_DH-3503.pdf
+166;opens;Measuring room/20261106_DH-3504.pdf
+166;opens;Measuring room/20261109_WK-4619.pdf
+166;opens;Measuring room/20261109_WK-4623.pdf
+166;opens;Measuring room/20261110_DH-3365.pdf
+166;opens;Measuring room/20261110_DH-3367.pdf
+166;opens;Measuring room/20261110_DH-3367_NA.pdf
+166;opens;Measuring room/20261110_DH-3508.pdf
+166;opens;Measuring room/20261110_KF-2160.pdf
+166;opens;Measuring room/20261110_KF-2200.pdf
+166;opens;Measuring room/20261110_WK-4623_NA.pdf
+166;opens;Measuring room/20261111_DH-3510.pdf
+166;opens;Measuring room/20261111_DH-3511.pdf
+167;opens;Measuring room/20261111_KF-2158.pdf
+167;opens;Measuring room/20261111_WK-4625.pdf
+167;opens;Measuring room/20261111_WK-4625_NA.pdf
+167;opens;Measuring room/20261112_DH-3512.pdf
+167;opens;Measuring room/20261112_WK-4486.pdf
+167;opens;Measuring room/20261112_WK-4625_NA2.pdf
+167;opens;Measuring room/20261113_KF-2203.pdf
+167;opens;Measuring room/20261113_WK-4486_NA.pdf
+167;opens;Measuring room/20261113_WK-4627.pdf
+167;opens;Measuring room/20261113_WK-4627_NA.pdf
+167;opens;Measuring room/20261113_WK-4630.pdf
+167;opens;Measuring room/20261113_WK-4682.pdf
+167;opens;Measuring room/20261116_DH-3514.pdf
+167;opens;Measuring room/20261116_WK-4486_NA2.pdf
+167;opens;Measuring room/20261116_WK-4630_NA.pdf
+167;opens;Measuring room/20261117_DH-3514_NA.pdf
+167;opens;Measuring room/20261117_DH-3515.pdf
+167;opens;Measuring room/20261117_WK-4631.pdf
+167;opens;Measuring room/20261117_WK-4631_NA.pdf
+167;opens;Measuring room/20261117_WK-4634.pdf
+167;opens;Measuring room/20261118_DH-3516.pdf
+167;opens;Measuring room/20261118_DH-3519.pdf
+167;opens;Measuring room/20261118_KF-2163.pdf
+167;opens;Measuring room/20261118_KF-2205.pdf
+167;opens;Measuring room/20261118_WK-4634_NA.pdf
+167;opens;Measuring room/20261118_WK-4635.pdf
+167;opens;Measuring room/20261118_WK-4635_NA.pdf
+167;opens;Measuring room/20261119_DH-3368.pdf
+167;opens;Measuring room/20261119_DH-3519_NA.pdf
+167;opens;Measuring room/20261119_KF-2167.pdf
+167;opens;Measuring room/20261119_KF-2206.pdf
+167;opens;Measuring room/20261119_WK-4638.pdf
+167;opens;Measuring room/20261119_WK-4638_NA.pdf
+167;opens;Measuring room/20261120_WK-4488.pdf
+167;opens;Measuring room/20261120_WK-4638_NA2.pdf
+167;opens;programs/02_messprotokolle.csv
+166;saves;programs/02_messprotokolle.py
+166;saves;programs/02_messprotokolle.txt
+167;saves;programs/02_messprotokolle.csv
+167;runs;"cat > 03_fls_runs.py <<'EOF' ... ; cd && python3 03_fls_runs.py | tee 03_fls_runs.txt | head -400"
+167;opens;programs/03_fls_runs.py
+167;opens;programs/03_fls_runs.txt
+167;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+167;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+167;opens;programs/03_fls_runs.csv
+167;saves;programs/03_fls_runs.py
+167;saves;programs/03_fls_runs.txt
+167;saves;programs/03_fls_runs.csv
+184;runs;"sed -n '1,400p' 03_fls_runs.txt | sed -n '330,420p'; echo; grep -n ""MESSR Tue 10.11"" 03_fls_runs.txt; awk 'NR>300' 03_fls_runs.txt | tail -75"
+184;opens;programs/03_fls_runs.txt
+184;opens;programs/04_baz3_log.py
+184;opens;programs/04_baz3_log.txt
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+184;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+184;saves;programs/04_baz3_log.py
+184;saves;programs/04_baz3_log.txt
+188;runs;sed -n '60,290p' 04_baz3_log.txt
+188;opens;programs/04_baz3_log.txt
+204;opens;programs/05_baz3_idle_in_program.py
+204;opens;programs/05_baz3_idle_in_program.txt
+204;saves;programs/05_baz3_idle_in_program.py
+204;saves;programs/05_baz3_idle_in_program.txt
+204;runs;"cat > 05_baz3_idle_in_program.py <<'EOF' ... ; cd && python3 05_baz3_idle_in_program.py | tee 05_baz3_idle_in_program.txt"
+204;opens;programs/05_baz3_idle_in_program.py
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+204;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+222;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+205;saves;programs/05_baz3_idle_in_program.txt
+222;runs;"cd ""Factory management/SAP""; tr -d '\r' < CO_Rueckmeldungen.csv | awk -F';' 'NR==1|| $4==""BAZ1""||$4==""DZ2""||$4==""BAZ3""'; echo; echo ""ops x place""; tr -d '\r' < CO_Rueckmeldungen.csv | awk -F';' 'NR>1{k=$3"" ""$4; c[k]++; g[k]+=$5; n[k]+=$6} END{for(k in c) print k, c[k], ""good"",g[k],""rework"",n[k]}' | sort"
+222;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+320;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+320;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+320;runs;"cd ""IT/MES (FLS)""; tr -d '\r' < FLS_Buchungen_20261005_20261120_ohne_Personal.csv | awk -F';' '$4==""VORM""||$4==""ENDM""||$4==""PROBE""||$4==""VERS""'; echo; echo ""--- FAs in FLS_Arbeitspakete per order and place count""; tr -d '\r' < FLS_Arbeitspakete.csv | awk -F';' 'NR>1{c[$1]++} END{for(k in c) print k,c[k]}' | sort; echo ""--- FLS_Arbeitspakete for E- orders?""; tr -d '\r' < FLS_Arbeitspakete.csv | awk -F';' '$1 ~ /^E/' | head"
+320;opens;IT/MES (FLS)/FLS_Arbeitspakete.csv
+320;runs;"cd ""Logistics""; iconv -f latin1 -t utf8 MB51_Materialbelege.csv | tr -d '\r' | awk -F';' 'NR==1|| $5!=""261""'; echo; iconv -f latin1 -t utf8 MB51_Materialbelege.csv | tr -d '\r' | awk -F';' 'NR>1{k=$5"" ""$6"" ""$8"" ""$4; c[k]++} END{for(k in c) print k,c[k]}' | sort; echo; iconv -f latin1 -t utf8 MB51_Materialbelege.csv | tr -d '\r' | awk -F';' '$5==""261"" && $2 ~ /\.11\./' | cut -d';' -f2,8,9,11"
+320;opens;Logistics/MB51_Materialbelege.csv
+385;opens;programs/06_check_daily_report.py
+385;opens;programs/06_check_daily_report.txt
+385;saves;programs/06_check_daily_report.py
+385;saves;programs/06_check_daily_report.txt
+385;runs;"cat > 06_check_daily_report.py <<'EOF' ... ; cd && python3 06_check_daily_report.py | tee 06_check_daily_report.txt"
+385;opens;programs/06_check_daily_report.py
+385;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+385;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+385;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+396;opens;programs/07_program_phases.py
+396;opens;programs/07_program_phases.txt
+419;opens;programs/08_y_vs_head_temp.py
+419;opens;programs/08_y_vs_head_temp.txt
+385;saves;programs/06_check_daily_report.txt
+396;saves;programs/07_program_phases.py
+396;saves;programs/07_program_phases.txt
+419;saves;programs/08_y_vs_head_temp.py
+419;saves;programs/08_y_vs_head_temp.txt
+419;runs;cat > 08_y_vs_head_temp.py <<'EOF' ...
+419;opens;programs/08_y_vs_head_temp.py
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+419;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+419;opens;programs/02_messprotokolle.csv
+419;opens;programs/08_y_vs_head_temp.csv
+419;saves;programs/08_y_vs_head_temp.csv
+419;saves;programs/08_y_vs_head_temp.txt
+480;runs;"cat > 09_baz1_waiting.py <<'EOF' ... ; cd && python3 09_baz1_waiting.py | tee 09_baz1_waiting.txt"
+480;opens;programs/09_baz1_waiting.py
+480;opens;programs/09_baz1_waiting.txt
+480;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+480;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+480;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+480;saves;programs/09_baz1_waiting.py
+480;saves;programs/09_baz1_waiting.txt
+497;runs;"cd && python3 - <<'EOF' ... ; python3 09_baz1_waiting.py | tee 09_baz1_waiting.txt | tail -16"
+497;opens;programs/09_baz1_waiting.py
+497;opens;programs/09_baz1_waiting.txt
+497;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+497;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+497;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+497;opens;programs/10_line_times.py
+497;saves;programs/09_baz1_waiting.py
+497;saves;programs/09_baz1_waiting.txt
+497;saves;programs/10_line_times.py
+497;runs;"cat > 10_line_times.py <<'EOF' ... ; cd && python3 10_line_times.py | tee 10_line_times.txt"
+497;opens;programs/10_line_times.txt
+497;opens;programs/10_line_times.py
+497;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+497;saves;programs/10_line_times.txt
+685;opens;programs/11_checks.py
+685;saves;programs/11_checks.py
+685;runs;cat > 11_checks.py <<'EOF' ...
+685;opens;programs/11_checks.txt
+685;opens;programs/11_checks.py
+685;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+685;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+685;opens;programs/02_messprotokolle.csv
+685;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+685;opens;Quality/QM-Meldungen_2026.xlsx
+685;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+685;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+685;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+685;opens;programs/03_fls_runs.csv
+685;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+685;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+685;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+685;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+686;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+686;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+686;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+685;saves;programs/11_checks.py
+685;saves;programs/11_checks.txt
+747;opens;programs/12_lockout_check.py
+747;opens;programs/12_lockout_check.txt
+747;saves;programs/12_lockout_check.py
+747;saves;programs/12_lockout_check.txt
+747;runs;"cat > 12_lockout_check.py <<'EOF' ... ; cd && python3 12_lockout_check.py | tee 12_lockout_check.txt; cat lockout_exports/maintenance.csv | tail -8"
+747;opens;programs/12_lockout_check.py
+747;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+747;opens;Maintenance/Wartungsliste_2026.xlsx
+747;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+747;saves;programs/12_lockout_check.txt
+876;runs;cat > 20_figures.py <<'EOF' ...
+876;opens;programs/20_figures.py
+876;opens;programs/20_figures.txt
+876;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+876;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+876;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+876;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+876;saves;programs/20_figures.py
+876;saves;programs/20_figures.txt
+882;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py | tee 20_figures.txt"
+882;opens;programs/20_figures.py
+882;opens;programs/20_figures.txt
+882;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+882;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+882;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+882;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+882;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+882;opens;programs/02_messprotokolle.csv
+882;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+882;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+882;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+882;opens;Finance/Standardkosten_Mechanik_2026.csv
+882;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+882;opens;Logistics/MB51_Materialbelege.csv
+882;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+882;opens;programs/20_figures.json
+882;opens;programs/20_figures.csv
+882;saves;programs/20_figures.py
+882;saves;programs/20_figures.json
+882;saves;programs/20_figures.csv
+883;saves;programs/20_figures.txt
+1035;runs;cd && python3 - <<'EOF' ...
+1035;opens;programs/20_figures.py
+1035;opens;programs/20_figures.txt
+1036;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1036;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1036;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1036;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1036;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1036;opens;programs/02_messprotokolle.csv
+1036;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+1036;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1036;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+1036;opens;Finance/Standardkosten_Mechanik_2026.csv
+1036;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1036;opens;Logistics/MB51_Materialbelege.csv
+1036;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1036;opens;programs/20_figures.json
+1036;opens;programs/20_figures.csv
+1035;saves;programs/20_figures.py
+1036;saves;programs/20_figures.json
+1036;saves;programs/20_figures.csv
+1036;saves;programs/20_figures.txt
+1187;runs;cat > 30_report.py <<'EOF' ...
+1187;opens;programs/30_report.py
+1187;opens;programs/12_lockout_check.py
+1187;opens;programs/12_lockout_check.txt
+1187;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+1187;opens;Maintenance/Wartungsliste_2026.xlsx
+1187;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+1187;opens;programs/30_report.txt
+1187;opens;programs/20_figures.json
+1187;saves;programs/30_report.py
+1187;saves;programs/12_lockout_check.py
+1187;saves;programs/12_lockout_check.txt
+1187;saves;programs/30_report.txt
+1194;runs;"cd && sed -i ""s/', '.join('%s (%s)'%p for p in pp\[m\])/', '.join('%s (%s)'%tuple(p) for p in pp[m])/"" 30_report.py && python3 30_report.py | tee 30_report.txt && mkdir -p chrome_profile shots && google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=chrome_profile --window-size=1100,6000 --screenshot=shots/report_top.png ""file://results/CNC_week47_report.html"" 2>&1 | tail -2; ls -la shots ../Factory_files/results"
+1194;opens;programs/30_report.py
+1194;opens;programs/20_figures.json
+1194;opens;programs/12_lockout_check.txt
+1194;opens;results/CNC_week47_report.html
+1194;opens;programs/30_used_figures.json
+1194;saves;results/CNC_week47_report.html
+1194;saves;programs/30_used_figures.json
+1194;saves;programs/30_report.txt
+1282;runs;"cd ; echo ""bookings of the three 26-113 parts:""; grep -c ""FA-204853\|FA-204856\|FA-204860"" ""IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv""; grep ""204853\|204856\|204860"" ""Logistics/MB51_Materialbelege.csv"" ""Factory management/SAP/CO_Rueckmeldungen.csv""; echo ""spare orders:""; grep ""FA-205504\|FA-205507\|FA-205511"" ""IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv""; echo ""GR-2164:""; grep ""FA-204886"" ""IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv""; echo ""WK-4630:""; grep ""FA-205454"" ""IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv""; ec ..."
+1282;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1282;opens;Logistics/MB51_Materialbelege.csv
+1282;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1282;runs;"cat > 13_overnight_finish.py <<'EOF' ... ; cd && python3 13_overnight_finish.py | tee 13_overnight_finish.txt"
+1282;opens;programs/13_overnight_finish.py
+1282;opens;programs/13_overnight_finish.txt
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1282;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1282;opens;programs/02_messprotokolle.csv
+1282;saves;programs/13_overnight_finish.py
+1282;saves;programs/13_overnight_finish.txt
+1298;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py > 20_figures.txt; tail -3 20_figures.txt | cut -c1-200; egrep ""^(night|wk4630|cnc._same_w46|stops_s|rework_as|cnc3_tonight)"" 20_figures.txt"
+1298;opens;programs/20_figures.py
+1298;opens;programs/20_figures.txt
+1299;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1299;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1299;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1299;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1299;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1299;opens;programs/02_messprotokolle.csv
+1299;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+1299;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1299;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+1299;opens;Finance/Standardkosten_Mechanik_2026.csv
+1299;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1299;opens;Logistics/MB51_Materialbelege.csv
+1299;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1299;opens;programs/20_figures.json
+1299;opens;programs/20_figures.csv
+1298;saves;programs/20_figures.py
+1299;saves;programs/20_figures.json
+1299;saves;programs/20_figures.csv
+1300;saves;programs/20_figures.txt
+1350;runs;cd && python3 - <<'EOF' ...
+1350;opens;programs/30_report.py
+1350;opens;programs/30_report.txt
+1350;opens;programs/20_figures.json
+1350;opens;programs/12_lockout_check.txt
+1350;opens;results/CNC_week47_report.html
+1350;opens;programs/30_used_figures.json
+1350;saves;programs/30_report.py
+1350;saves;results/CNC_week47_report.html
+1350;saves;programs/30_used_figures.json
+1350;saves;programs/30_report.txt
+1360;runs;"cd && sed -i ""s/Measured around noon\. If no: new tool head, same rule\./Measured by about 13:00. If no: new tool head, same rule./"" 30_report.py && python3 30_report.py && cat > 31_shots.sh <<'EOF' ... ; bash 31_shots.sh; ls shots | head -40"
+1360;opens;programs/30_report.py
+1360;opens;programs/20_figures.json
+1360;opens;programs/12_lockout_check.txt
+1360;opens;results/CNC_week47_report.html
+1360;opens;programs/30_used_figures.json
+1397;opens;programs/14_cnc1_orders_on_time.py
+1397;opens;programs/14_cnc1_orders_on_time.txt
+1397;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1397;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1397;opens;programs/30_report.py
+1397;opens;programs/20_figures.json
+1397;opens;programs/12_lockout_check.txt
+1397;opens;results/CNC_week47_report.html
+1397;opens;programs/30_used_figures.json
+1360;saves;results/CNC_week47_report.html
+1360;saves;programs/30_used_figures.json
+1397;saves;programs/14_cnc1_orders_on_time.py
+1397;saves;programs/14_cnc1_orders_on_time.txt
+1397;saves;programs/30_report.py
+1397;saves;results/CNC_week47_report.html
+1397;saves;programs/30_used_figures.json
+1409;opens;programs/32_number_check.py
+1409;opens;programs/32_number_check.txt
+1409;saves;programs/32_number_check.py
+1409;saves;programs/32_number_check.txt
+1409;runs;"cat > 32_number_check.py <<'EOF' ... ; cd && python3 32_number_check.py | tee 32_number_check.txt"
+1409;opens;programs/32_number_check.py
+1409;opens;programs/20_figures.json
+1409;opens;results/CNC_week47_report.html
+1409;saves;programs/32_number_check.txt
+1434;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py > 20_figures.txt && python3 30_report.py | tee 30_report.txt && python3 32_number_check.py | head -4 ; cat > 33_figures_xlsx.py <<'EOF' ..."
+1434;opens;programs/20_figures.py
+1434;opens;programs/30_report.py
+1434;opens;programs/20_figures.txt
+1434;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1434;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1434;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1434;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1434;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1434;opens;programs/02_messprotokolle.csv
+1434;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+1434;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1434;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+1434;opens;Finance/Standardkosten_Mechanik_2026.csv
+1434;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1435;opens;Logistics/MB51_Materialbelege.csv
+1435;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1435;opens;programs/20_figures.json
+1435;opens;programs/20_figures.csv
+1435;opens;programs/30_report.txt
+1435;opens;programs/12_lockout_check.txt
+1435;opens;results/CNC_week47_report.html
+1435;opens;programs/30_used_figures.json
+1435;opens;programs/32_number_check.py
+1435;opens;programs/33_figures_xlsx.py
+1435;opens;programs/33_figures_xlsx.txt
+1435;opens;results/CNC_week47_figures.xlsx
+1434;saves;programs/20_figures.py
+1434;saves;programs/30_report.py
+1435;saves;programs/20_figures.json
+1435;saves;programs/20_figures.csv
+1435;saves;programs/20_figures.txt
+1435;saves;results/CNC_week47_report.html
+1435;saves;programs/30_used_figures.json
+1435;saves;programs/30_report.txt
+1435;saves;programs/33_figures_xlsx.py
+1435;saves;programs/33_figures_xlsx.txt
+1435;saves;results/CNC_week47_figures.xlsx
+1465;runs;"cat > 15_last_pass.py <<'EOF' ... ; cd && python3 15_last_pass.py | tee 15_last_pass.txt"
+1465;opens;programs/15_last_pass.py
+1465;opens;programs/15_last_pass.txt
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1465;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1465;saves;programs/15_last_pass.py
+1465;saves;programs/15_last_pass.txt
+1492;runs;"cd && python3 - <<'EOF' ... ; python3 20_figures.py > 20_figures.txt && egrep ""^(last_pass|run_end_r)"" 20_figures.txt && python3 30_report.py | tee 30_report.txt && python3 33_figures_xlsx.py | tee 33_figures_xlsx.txt && python3 32_number_check.py | head -3 ; # store the calculated values of the two formula columns, so that previews show them ; cd && rm -rf recalc && mkdir recalc && soffice -env:UserInstallation=file://lo_profile --headless --convert-to xlsx --outdir recalc ../Factory_files/results/CNC_week47_figures.xlsx >/dev/null 2>&1 && python3 - <<'EOF' ... ; ls -la results"
+1492;opens;programs/20_figures.py
+1492;opens;programs/30_report.py
+1492;opens;programs/20_figures.txt
+1493;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW41.csv
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW42.csv
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW43.csv
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW44.csv
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW45.csv
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW46.csv
+1493;opens;IT/Machine data/BAZ3_LOG_2026_KW47.csv
+1493;opens;IT/MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv
+1493;opens;Factory management/SAP/COOIS_FAUF_EXPORT.csv
+1493;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1493;opens;programs/02_messprotokolle.csv
+1493;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+1493;opens;IT/Machine data/MELDUNGEN_BAZ1_EXPORT.txt
+1493;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+1493;opens;Finance/Standardkosten_Mechanik_2026.csv
+1493;opens;IT/Machine data/MELDUNGEN_BAZ3_EXPORT.txt
+1494;opens;Logistics/MB51_Materialbelege.csv
+1494;opens;Factory management/SAP/CO_Rueckmeldungen.csv
+1494;opens;programs/20_figures.json
+1494;opens;programs/20_figures.csv
+1494;opens;programs/30_report.txt
+1494;opens;programs/12_lockout_check.txt
+1494;opens;results/CNC_week47_report.html
+1494;opens;programs/30_used_figures.json
+1494;opens;programs/33_figures_xlsx.txt
+1494;opens;programs/33_figures_xlsx.py
+1494;opens;results/CNC_week47_figures.xlsx
+1494;opens;programs/32_number_check.py
+1492;saves;programs/20_figures.py
+1492;saves;programs/30_report.py
+1494;saves;programs/20_figures.json
+1494;saves;programs/20_figures.csv
+1494;saves;programs/20_figures.txt
+1494;saves;results/CNC_week47_report.html
+1494;saves;programs/30_used_figures.json
+1494;saves;programs/30_report.txt
+1494;saves;results/CNC_week47_figures.xlsx
+1494;saves;programs/33_figures_xlsx.txt
+1515;runs;"cd && python3 - <<'EOF' ... ; python3 30_report.py ; cat > reply_1.md <<'EOF' ... ; wc -w re"
+1515;opens;programs/30_report.py
+1515;opens;programs/20_figures.json
+1515;opens;programs/12_lockout_check.txt
+1515;opens;results/CNC_week47_report.html
+1515;opens;programs/30_used_figures.json
+1515;opens;programs/32_number_check.py
+1515;saves;programs/30_report.py
+1515;saves;results/CNC_week47_report.html
+1515;saves;programs/30_used_figures.json
+1521;runs;"cat > 34_one_page.sh <<'EOF' ... ; cd && bash 34_one_page.sh; ls shots | grep reply"
+1549;runs;"cat > reply_1.md <<'EOF' ... ; cd && bash 34_one_page.sh; wc -w reply_1.md; python3 32_number_check.py | sed -n '/== reply/,$p'"
+1549;opens;programs/32_number_check.py
+1549;opens;programs/20_figures.json
+1549;opens;results/CNC_week47_report.html
+1569;runs;"cat > reply_1.md <<'EOF' ... ; cd && sed -i 's/li{margin-bottom:2px}/li{margin-bottom:2px}blockquote{margin:0 0 6px;padding-left:8px;border-left:3px solid #ccc}table{font-size:10.5pt;margin-bottom:6px}/' 34_one_page.sh && bash 34_one_page.sh; wc -w reply_1.md"
+1591;runs;"cat > reply_1.md <<'EOF' ... ; cd && bash 34_one_page.sh; wc -w reply_1.md; python3 32_number_check.py | sed -n '/== reply/,$p'"
+1592;opens;programs/32_number_check.py
+1592;opens;programs/20_figures.json
+1592;opens;results/CNC_week47_report.html
+1614;runs;"cd && python3 - <<'EOF' ... ; python3 30_report.py && python3 - <<'EOF' ..."
+1614;opens;programs/30_report.py
+1614;opens;programs/20_figures.json
+1614;opens;programs/12_lockout_check.txt
+1614;opens;results/CNC_week47_report.html
+1614;opens;programs/30_used_figures.json
+1614;saves;programs/30_report.py
+1614;saves;results/CNC_week47_report.html
+1614;saves;programs/30_used_figures.json
+1644;runs;"cd && python3 - <<'EOF' ... ; python3 30_report.py | tee 30_report.txt; python3 32_number_check.py > 32_number_check.txt; head -3 32_number_check.txt ; cat > reply_1.md <<'EOF' ..."
+1644;opens;programs/30_report.py
+1644;opens;programs/30_report.txt
+1644;opens;programs/20_figures.json
+1644;opens;programs/12_lockout_check.txt
+1644;opens;results/CNC_week47_report.html
+1644;opens;programs/30_used_figures.json
+1644;opens;programs/32_number_check.txt
+1644;opens;programs/32_number_check.py
+1644;saves;programs/30_report.py
+1644;saves;results/CNC_week47_report.html
+1644;saves;programs/30_used_figures.json
+1644;saves;programs/30_report.txt
+1644;saves;programs/32_number_check.txt
+1654;runs;"cd . && python3 - <<'EOF' ... ; cd scratch && bash 34_one_page.sh"
+1662;runs;"cd . && python3 - <<'EOF' ... ; cd scratch && bash 34_one_page.sh; python3 32_number_check.py | sed -n '/== reply/,$p'"
+1663;opens;programs/32_number_check.py
+1663;opens;programs/20_figures.json
+1663;opens;results/CNC_week47_report.html
+1677;runs;"cd . && python3 - <<'EOF' ... ; cd scratch && bash 34_one_page.sh"
+1685;runs;"cd . && python3 - <<'EOF' ... ; cd scratch && bash 34_one_page.sh; python3 32_number_check.py > 32_number_check.txt; sed -n '/== reply/,$p' 32_number_check.txt; cat reply_1.md"
+1686;opens;programs/32_number_check.txt
+1686;opens;programs/32_number_check.py
+1686;opens;programs/20_figures.json
+1686;opens;results/CNC_week47_report.html
+1705;opens;programs/33_figures_xlsx.py
+1705;opens;programs/10_line_times.py
+1705;opens;programs/01_dump_docs.txt
+1705;opens;Engineering/DH-3365.pdf
+1705;opens;Engineering/DH-3367.pdf
+1705;opens;Engineering/DH-3368.pdf
+1705;opens;Engineering/DH-3370.pdf
+1705;opens;Engineering/Messplan_DH-3365.pdf
+1705;opens;Engineering/Messplan_DH-3367.pdf
+1705;opens;Engineering/Messplan_DH-3368.pdf
+1705;opens;Engineering/Messplan_DH-3370.pdf
+1705;opens;Engineering/Messplan_WK-4486.pdf
+1705;opens;Engineering/Messplan_WK-4488.pdf
+1705;opens;Engineering/WK-4486.pdf
+1705;opens;Engineering/WK-4488.pdf
+1705;opens;Factory management/Shopfloor_KW47.pdf
+1705;opens;Maintenance/BAZ1_Betriebsanleitung_Kap9_Auszug.pdf
+1705;opens;Maintenance/BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf
+1706;opens;Quality/Qualitaetsrunde_KW47.pdf
+1706;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+1706;opens;programs/00_dump_xlsx.txt
+1706;opens;programs/00_dump_xlsx.py
+1706;opens;Factory management/Ausbeute_Mechanik_2026.xlsx
+1706;opens;Factory management/Feinplan_KW47.xlsx
+1706;opens;Factory management/Stillstaende_Mechanik_2026.xlsx
+1706;opens;Factory management/Tagesbericht_Mechanik_2026.xlsx
+1706;opens;Finance/Maschinenstundensaetze_2026_Mechanik.xlsx
+1706;opens;IT/Stationen_und_Anlagen_2026.xlsx
+1706;opens;Logistics/Stellplaetze_Teilelager.xlsx
+1706;opens;Logistics/Wareneingang_2026.xlsx
+1706;opens;Maintenance/Wartungsliste_2026.xlsx
+1706;opens;Manufacturing/Schichtplan_KW47.xlsx
+1706;opens;Quality/QM-Meldungen_2026.xlsx
+1706;opens;Sales/26-111_Auftragsblatt.xlsx
+1706;opens;Sales/26-112_Auftragsblatt.xlsx
+1706;opens;results/CNC_week47_figures.xlsx
+1706;opens;programs/02_messprotokolle.txt
+1706;opens;programs/02_messprotokolle.py
+1706;opens;Measuring room/20261005_DH-3433.pdf
+1706;opens;Measuring room/20261005_KF-2128.pdf
+1706;opens;Measuring room/20261005_WK-4470.pdf
+1706;opens;Measuring room/20261005_WK-4569.pdf
+1706;opens;Measuring room/20261006_WK-4572.pdf
+1706;opens;Measuring room/20261006_WK-4574.pdf
+1706;opens;Measuring room/20261007_DH-3336.pdf
+1706;opens;Measuring room/20261007_DH-3435.pdf
+1706;opens;Measuring room/20261007_KF-2132.pdf
+1706;opens;Measuring room/20261007_WK-4575.pdf
+1706;opens;Measuring room/20261008_DH-3439.pdf
+1706;opens;Measuring room/20261008_WK-4577.pdf
+1706;opens;Measuring room/20261008_WK-4581.pdf
+1706;opens;Measuring room/20261009_DH-3337.pdf
+1706;opens;Measuring room/20261009_WK-4472.pdf
+1706;opens;Measuring room/20261009_WK-4583.pdf
+1706;opens;Measuring room/20261012_DH-3441.pdf
+1706;opens;Measuring room/20261012_DH-3445.pdf
+1706;opens;Measuring room/20261013_DH-3449.pdf
+1706;opens;Measuring room/20261013_KF-2135.pdf
+1706;opens;Measuring room/20261013_KF-2191.pdf
+1706;opens;Measuring room/20261013_WK-4586.pdf
+1706;opens;Measuring room/20261014_DH-3338.pdf
+1706;opens;Measuring room/20261014_DH-3342.pdf
+1706;opens;Measuring room/20261014_KF-2139.pdf
+1706;opens;Measuring room/20261014_WK-4476.pdf
+1706;opens;Measuring room/20261015_DH-3450.pdf
+1706;opens;Measuring room/20261015_DH-3453.pdf
+1706;opens;Measuring room/20261016_DH-3364.pdf
+1706;opens;Measuring room/20261016_DH-3454.pdf
+1706;opens;Measuring room/20261016_DH-3455.pdf
+1706;opens;Measuring room/20261016_KF-2145.pdf
+1706;opens;Measuring room/20261019_WK-4589.pdf
+1706;opens;Measuring room/20261020_DH-3458.pdf
+1706;opens;Measuring room/20261020_KF-2141.pdf
+1706;opens;Measuring room/20261021_DH-3347.pdf
+1706;opens;Measuring room/20261021_DH-3460.pdf
+1706;opens;Measuring room/20261021_WK-4592.pdf
+1706;opens;Measuring room/20261022_DH-3350.pdf
+1706;opens;Measuring room/20261022_DH-3463.pdf
+1706;opens;Measuring room/20261022_DH-3465.pdf
+1706;opens;Measuring room/20261022_WK-4595.pdf
+1706;opens;Measuring room/20261023_DH-3468.pdf
+1706;opens;Measuring room/20261023_WK-4478.pdf
+1706;opens;Measuring room/20261023_WK-4599.pdf
+1706;opens;Measuring room/20261026_DH-3353.pdf
+1706;opens;Measuring room/20261026_DH-3472.pdf
+1706;opens;Measuring room/20261026_DH-3476.pdf
+1706;opens;Measuring room/20261026_KF-2148.pdf
+1706;opens;Measuring room/20261026_KF-2149.pdf
+1706;opens;Measuring room/20261027_DH-3477.pdf
+1706;opens;Measuring room/20261027_KF-2195.pdf
+1706;opens;Measuring room/20261027_KF-2198.pdf
+1706;opens;Measuring room/20261027_WK-4602.pdf
+1706;opens;Measuring room/20261027_WK-4606.pdf
+1706;opens;Measuring room/20261028_DH-3354.pdf
+1706;opens;Measuring room/20261028_DH-3478.pdf
+1706;opens;Measuring room/20261028_DH-3481.pdf
+1706;opens;Measuring room/20261029_KF-2152.pdf
+1706;opens;Measuring room/20261029_KF-2154.pdf
+1706;opens;Measuring room/20261029_WK-4481.pdf
+1706;opens;Measuring room/20261030_DH-3485.pdf
+1706;opens;Measuring room/20261030_WK-4607.pdf
+1706;opens;Measuring room/20261030_WK-4608.pdf
+1706;opens;Measuring room/20261102_DH-3487.pdf
+1706;opens;Measuring room/20261102_WK-4609.pdf
+1686;saves;programs/32_number_check.txt
+1705;saves;programs/33_figures_xlsx.py
+1705;saves;programs/10_line_times.py
+1706;saves;programs/01_dump_docs.txt
+1706;saves;programs/00_dump_xlsx.txt

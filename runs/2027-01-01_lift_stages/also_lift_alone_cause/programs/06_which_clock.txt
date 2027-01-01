@@ -1,0 +1,54 @@
+station events made by people: 1313 | before: 1178 | after: 135
+
+A. Times of day at which NO person touched the station on any day before the stop (gaps of 20 min and more)
+    ST01 [('10:59:31', '11:30:15', '30:44'), ('17:59:38', '18:31:01', '31:23')] events: 385
+    ST02 [('11:28:19', '12:01:21', '33:02'), ('18:27:27', '19:04:00', '36:33')] events: 394
+    ST03 [('11:58:35', '12:30:48', '32:13'), ('18:59:52', '19:37:27', '37:35')] events: 399
+
+B. Every event of the days before, in the five minutes around the ends of these quiet times
+    ST01 10:59:31 to 11:30:15
+        last ones before: [('10:55:21', '2026-11-20', 'PLATZ_FREI'), ('10:56:54', '2026-11-18', 'PLATZ_BELEGT'), ('10:58:34', '2026-11-16', 'PLATZ_FREI'), ('10:59:31', '2026-11-17', 'PLATZ_BELEGT')]
+        first ones after:  [('11:30:15', '2026-11-18', 'PLATZ_FREI'), ('11:30:21', '2026-11-17', 'PLATZ_FREI'), ('11:34:58', '2026-11-19', 'PLATZ_BELEGT')]
+    ST01 17:59:38 to 18:31:01
+        last ones before: [('17:59:38', '2026-11-18', 'PLATZ_BELEGT')]
+        first ones after:  [('18:31:01', '2026-11-18', 'PLATZ_FREI'), ('18:35:46', '2026-11-17', 'PLATZ_BELEGT')]
+    ST02 11:28:19 to 12:01:21
+        last ones before: [('11:24:49', '2026-11-18', 'PLATZ_FREI'), ('11:28:19', '2026-11-19', 'PLATZ_BELEGT')]
+        first ones after:  [('12:01:21', '2026-11-19', 'PLATZ_FREI')]
+    ST02 18:27:27 to 19:04:00
+        last ones before: [('18:22:53', '2026-11-18', 'PLATZ_BELEGT'), ('18:27:27', '2026-11-18', 'PLATZ_FREI')]
+        first ones after:  [('19:04:00', '2026-11-17', 'PLATZ_BELEGT'), ('19:04:27', '2026-11-16', 'PLATZ_BELEGT'), ('19:07:37', '2026-11-19', 'PLATZ_BELEGT'), ('19:08:43', '2026-11-20', 'PLATZ_BELEGT'), ('19:08:56', '2026-11-17', 'PLATZ_FREI')]
+    ST03 11:58:35 to 12:30:48
+        last ones before: [('11:57:40', '2026-11-18', 'PLATZ_FREI'), ('11:57:54', '2026-11-16', 'PLATZ_BELEGT'), ('11:58:35', '2026-11-23', 'PLATZ_BELEGT')]
+        first ones after:  [('12:30:48', '2026-11-23', 'PLATZ_FREI'), ('12:31:23', '2026-11-16', 'PLATZ_FREI'), ('12:31:54', '2026-11-19', 'PLATZ_BELEGT'), ('12:35:00', '2026-11-20', 'PLATZ_BELEGT')]
+    ST03 18:59:52 to 19:37:27
+        last ones before: [('18:55:08', '2026-11-16', 'PLATZ_BELEGT'), ('18:58:39', '2026-11-20', 'PLATZ_FREI'), ('18:58:50', '2026-11-19', 'PLATZ_FREI'), ('18:59:52', '2026-11-16', 'PLATZ_FREI')]
+        first ones after:  [('19:37:27', '2026-11-18', 'PLATZ_BELEGT'), ('19:38:37', '2026-11-17', 'PLATZ_BELEGT'), ('19:42:04', '2026-11-18', 'PLATZ_FREI')]
+
+C. Events since the stop that fall INTO a quiet time: as logged, and with 4:10 added
+    half hours on the wall clock inside the quiet times: {'ST01': [('11:00:00', '11:30:00'), ('18:00:00', '18:30:00')], 'ST02': [('11:30:00', '12:00:00'), ('18:30:00', '19:00:00')], 'ST03': [('12:00:00', '12:30:00'), ('19:00:00', '19:30:00')]}
+    as logged by the lift  inside: 4
+         ('2026-11-23 18:28:16', 'ST01', 'PLATZ_BELEGT', 'tray 0123')
+         ('2026-11-23 18:57:01', 'ST02', 'PLATZ_BELEGT', 'tray 0104')
+         ('2026-11-24 11:27:04', 'ST01', 'PLATZ_FREI', 'tray 0110')
+         ('2026-11-24 12:26:42', 'ST03', 'PLATZ_BELEGT', 'tray 0111')
+    with 4:10 added        inside: 0
+    check, days before the stop, inside the same half hours: 0 of 1178
+
+D. Return from the break: first event at the station after the block, per day (minutes:seconds after the end of the block)
+    ST01 11:00:00 - 11:30:00 | Mon 16 21:56; Tue 17 0:21; Wed 18 0:15; Thu 19 4:58; Fri 20 13:40; Mon 23 12:51; Tue 24* -2:56 (+4:10 = 1:14)
+    ST01 18:00:00 - 18:30:00 | Mon 16 6:55; Tue 17 5:46; Wed 18 1:01; Thu 19 7:39; Fri 20 13:35; Mon 23* -1:44 (+4:10 = 2:26)
+    ST02 11:30:00 - 12:00:00 | Mon 16 10:53; Tue 17 11:59; Wed 18 18:29; Thu 19 1:21; Fri 20 10:29; Mon 23 6:39; Tue 24* 11:29 (+4:10 = 15:39)
+    ST02 18:30:00 - 19:00:00 | Mon 16 4:27; Tue 17 4:00; Wed 18 20:21; Thu 19 7:37; Fri 20 8:43; Mon 23* -2:59 (+4:10 = 1:11)
+    ST03 12:00:00 - 12:30:00 | Mon 16 1:23; Tue 17 8:54; Wed 18 17:19; Thu 19 1:54; Fri 20 5:00; Mon 23 0:48; Tue 24* -3:18 (+4:10 = 0:52)
+    ST03 19:00:00 - 19:30:00 | Mon 16 18:35; Tue 17 8:37; Wed 18 7:27; Thu 19 17:28; Fri 20 19:40; Mon 23* 0:04 (+4:10 = 4:14)
+    * = after the service stop, lift clock
+
+E. Start of the early shift: first station event made by a person, per day
+     2026-11-16 06:05:19 PLATZ_FREI ST03 
+     2026-11-17 06:11:55 PLATZ_BELEGT ST01 
+     2026-11-18 06:03:17 PLATZ_BELEGT ST02 
+     2026-11-19 06:00:15 PLATZ_FREI ST02 
+     2026-11-20 06:03:36 PLATZ_BELEGT ST02 
+     2026-11-23 06:01:35 PLATZ_BELEGT ST02 
+     2026-11-24 05:59:36 PLATZ_BELEGT ST01 (+4:10 = 06:03:46)

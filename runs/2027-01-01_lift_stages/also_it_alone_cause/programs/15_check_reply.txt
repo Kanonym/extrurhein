@@ -1,0 +1,9 @@
+words without the last line: 484
+ok    4 min 10 s = shift of 250 s
+ok    54 late trips before 22:15
+ok    138 trips, all within 20 s
+ok    2.5 minutes = longest normal trip, every late trip is above it
+ok    file exists: Lift_diagnosis_2026-11-24.html
+ok    file exists: downtime_record_LIFT_2026-11-23.yaml
+ok    one line after the three dashes
+A4 pages: 1

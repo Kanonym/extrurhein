@@ -1,0 +1,3 @@
+written: /srv/cases/holes/CNC3_holes/results/8D-report_CNC3_seat-hole_DRAFT.docx
+form taken from: Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx | headings kept: 9
+statements: 41 | lines in the source table: 71 | quotes looked up and found: 93

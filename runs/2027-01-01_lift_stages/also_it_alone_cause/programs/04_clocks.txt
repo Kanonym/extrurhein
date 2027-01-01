@@ -1,0 +1,57 @@
+
+1. tray pushed out (station clock) -> order sent (server clock), seconds
+   KANT2     before gap n=196  min     2  p5     2  median    2.0  p95     2  max      2
+   KANT2     after gap  n=24   min     2  p5     2  median    2.0  p95     2  max   4757
+   SCHWEISS1 before gap n=199  min     2  p5     2  median    2.0  p95     2  max      2
+   SCHWEISS1 after gap  n=23   min     2  p5     2  median    2.0  p95     2  max   3736
+   larger than 5 s: [('KANT2', 'after gap', 4757.0, 'TA-49356'), ('SCHWEISS1', 'after gap', 3736.0, 'TA-49366')]
+no 'Kassette eingezogen' partner: TA-47168
+no 'Kassette eingezogen' partner: TA-47559
+no 'Kassette eingezogen' partner: TA-47969
+no 'Kassette eingezogen' partner: TA-48148
+no 'Kassette eingezogen' partner: TA-48248
+no 'Kassette eingezogen' partner: TA-48400
+no 'Kassette eingezogen' partner: TA-49271
+no 'Kassette eingezogen' partner: TA-49589
+
+2. place free (station clock) -> reported done (order list), seconds
+   LASER1    before gap n=192  min    19  p5    21  median   30.0  p95    37  max     40
+   LASER1    after gap  n=22   min    23  p5    24  median   33.0  p95    37  max     37
+   KANT2     before gap n=196  min    19  p5    21  median   28.0  p95    35  max     36
+   KANT2     after gap  n=24   min    21  p5    22  median   26.5  p95    32  max     35
+   SCHWEISS1 before gap n=199  min    20  p5    21  median   30.0  p95    37  max     40
+   SCHWEISS1 after gap  n=23   min    23  p5    23  median   32.0  p95    38  max     39
+
+3. reported done (order list) -> tray pulled in (station clock), seconds
+   LASER1    before gap n=190  min     5  p5     7  median   14.0  p95    23  max     24
+   LASER1    after gap  n=21   min     5  p5     8  median   15.0  p95    22  max     22
+   KANT2     before gap n=195  min     5  p5     6  median   15.0  p95    22  max     24
+   KANT2     after gap  n=24   min     7  p5     7  median   15.0  p95    20  max     22
+   SCHWEISS1 before gap n=198  min     5  p5     6  median   15.0  p95    23  max     24
+   SCHWEISS1 after gap  n=23   min     7  p5     7  median   15.0  p95    22  max     24
+
+4. accepted minus sent, seconds
+   before gap n 1177 {0.0: 200, 1.0: 379, 2.0: 385, 3.0: 213}
+   after gap  n 140 {0.0: 22, 1.0: 51, 2.0: 46, 3.0: 21}
+
+5. how far ahead does FLS plan ('Start ab' minus 'Gesendet'), seconds, normal orders only (not the ones carried over night)
+       KANT2->PUFFER    before gap n=196  min     45 median     61 max     74
+       KANT2->PUFFER    after gap  n=24   min     47 median     57 max     73
+      LASER1->PUFFER    before gap n=189  min    870 median    870 max    870
+      LASER1->PUFFER    after gap  n=22   min     73 median    870 max    870
+      PUFFER->KANT2     before gap n=197  min     60 median    210 max    223
+      PUFFER->KANT2     after gap  n=24   min    196 median    206 max    222
+      PUFFER->LASER1    before gap n=190  min     58 median   1019 max   1019
+      PUFFER->LASER1    after gap  n=22   min    222 median   1019 max   1019
+      PUFFER->SCHWEISS1 before gap n=200  min     46 median    208 max    223
+      PUFFER->SCHWEISS1 after gap  n=23   min    194 median    210 max    223
+   SCHWEISS1->PUFFER    before gap n=199  min     45 median     59 max     74
+   SCHWEISS1->PUFFER    after gap  n=23   min     45 median     61 max     74
+
+6. tray pushed out before 'Start ab'? (station -> shelf orders), seconds between 'Kassette ausgeschoben' and 'Start ab'
+   LASER1    before gap n=192  min     18 median     31 max     44  | tray not out yet at 'Start ab': 0
+   LASER1    after gap  n=23   min     18 median     35 max   3394  | tray not out yet at 'Start ab': 0
+   KANT2     before gap n=196  min     47 median     63 max     76  | tray not out yet at 'Start ab': 0
+   KANT2     after gap  n=24   min     49 median     60 max   4805  | tray not out yet at 'Start ab': 0
+   SCHWEISS1 before gap n=199  min     47 median     61 max     76  | tray not out yet at 'Start ab': 0
+   SCHWEISS1 after gap  n=23   min     47 median     63 max   3807  | tray not out yet at 'Start ab': 0

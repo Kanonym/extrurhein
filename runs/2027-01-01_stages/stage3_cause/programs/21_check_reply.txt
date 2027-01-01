@@ -1,0 +1,23 @@
+words in the reply body: 544
+21.0                         computed: 21.0                         ok
+18.2                         computed: 18.2                         ok
+11.2                         computed: 11.2                         ok
+32 of 32                     computed: 32 of 32                     ok
+19 of 25                     computed: 19 of 25                     ok
+96 times                     computed: 96 times                     ok
++0.038                       computed: +0.038                       ok
+all 11 holes                 computed: all 11 holes                 ok
+about an hour                computed: about an hour                ok
+less than two working days   computed: less than two working days   ok
+13 quality notifications     computed: 13 quality notifications     ok
+source 10 µm / 25 µm -> manual 7.1; stock movement 5000071383
+source 20 to 24 -> manual 7.1
+source January -> e-mail 26 Oct
+source 29 October -> service list, downtime list
+source 30 October -> WK-4609, first part above the control limit, 30 Oct 20:01
+source 2 November -> first message 7041, 2 Nov 10:31
+source 5 November -> service list, remote restart
+source 9 November -> WK-4623, 9 Nov 17:18
+source 08:15 -> latest of the 11 holes at 08:10
+source QM-26-307, QM-26-322 -> quality notifications, 13 entries 'Bohrungslage'
+em dashes: 0

@@ -1,0 +1,476 @@
+{
+ "log_rows": {
+  "label": "Rows in the BAZ3 log",
+  "value": "32,978",
+  "source": "log",
+  "filter": "all rows, one per minute, shift hours only"
+ },
+ "log_last": {
+  "label": "Last row of the BAZ3 log, plant time",
+  "value": "20 Nov 13:59",
+  "source": "log",
+  "filter": "last row minus 67 min"
+ },
+ "gap": {
+  "label": "Gap in the log inside a shift",
+  "value": "5 Nov 09:11 to 11:34 (142 minutes missing)",
+  "source": "log",
+  "filter": "step between rows above 1 min and below 4 h; 1 found"
+ },
+ "match": {
+  "label": "Program runs matched to an MES start",
+  "value": "106 of 107, MES start 0 to 6 min after the log start",
+  "source": "log + MES",
+  "filter": "same part type, start within 12 min, clock corrected"
+ },
+ "joined": {
+  "label": "of these confirmed by the drawing number",
+  "value": "22, contradicted 0",
+  "source": "MES work packages",
+  "filter": "FA number with a drawing in the work packages"
+ },
+ "clock": {
+  "label": "BAZ3 clock ahead of plant time",
+  "value": "7 min until 24 Oct, 67 min since 26 Oct",
+  "source": "log + MES",
+  "filter": "shift starts 06:07 then 07:07 in the log; MES first booking 06:01; 18 starts joined by drawing differ by at most 7 and 67 min"
+ },
+ "f_cl": {
+  "label": "Cooling flow: centre line",
+  "value": "20.8 l/min",
+  "source": "log",
+  "filter": "individuals chart on daily means, 18 production days 5 to 28 Oct"
+ },
+ "f_ucl": {
+  "label": "Cooling flow: upper control limit",
+  "value": "21.7 l/min",
+  "source": "log",
+  "filter": "same chart, centre line + 3 sigma (moving range)"
+ },
+ "f_lcl": {
+  "label": "Cooling flow: lower control limit",
+  "value": "19.9 l/min",
+  "source": "log",
+  "filter": "same chart, centre line - 3 sigma (moving range)"
+ },
+ "f_basis": {
+  "label": "Cooling flow: basis of the chart",
+  "value": "daily means, 18 days before the service",
+  "source": "log",
+  "filter": "service minutes left out"
+ },
+ "f_rule": {
+  "label": "Cooling flow: points below the lower limit since the service",
+  "value": "17 of 17, first on 29 Oct",
+  "source": "log",
+  "filter": "rule: one point beyond 3 sigma"
+ },
+ "f_before": {
+  "label": "Flow on 29 Oct before the service",
+  "value": "21.0 l/min",
+  "source": "log",
+  "filter": "06:00 to 10:10 plant time"
+ },
+ "f_after": {
+  "label": "Flow in the first hour after the service",
+  "value": "18.2 l/min",
+  "source": "log",
+  "filter": "12:20 to 13:20 plant time"
+ },
+ "f_step": {
+  "label": "Step over the service",
+  "value": "-2.8 l/min (-13 %)",
+  "source": "log",
+  "filter": "first hour after minus morning before"
+ },
+ "f_today": {
+  "label": "Flow today",
+  "value": "11.2 l/min",
+  "source": "log",
+  "filter": "mean of 20 Nov up to 13:59"
+ },
+ "f_loss": {
+  "label": "Flow today against the centre line",
+  "value": "-46 %",
+  "source": "log",
+  "filter": "same computation"
+ },
+ "f_s0": {
+  "label": "Flow trend before the service",
+  "value": "-0.04 l/min per production day",
+  "source": "log",
+  "filter": "straight line through the daily means, 5 to 28 Oct"
+ },
+ "f_s1": {
+  "label": "Flow trend after the service",
+  "value": "-0.80 l/min per production day, then -0.19",
+  "source": "log",
+  "filter": "30 Oct to 6 Nov, then 9 to 20 Nov"
+ },
+ "f_shape": {
+  "label": "Since the service: change of flow during running hours / over nights and weekends",
+  "value": "-6.3 / -0.7 l/min",
+  "source": "log",
+  "filter": "first and last hour of each day, 29 Oct 12:20 to 20 Nov"
+ },
+ "svc": {
+  "label": "Service mode on BAZ3, plant time",
+  "value": "29 Oct 10:10 to 12:20, flow 0 throughout",
+  "source": "messages + log",
+  "filter": "codes 9000 and 9001; log state 9, 130 rows, highest flow 0.0"
+ },
+ "n7041": {
+  "label": "'Low spindle cooling flow' notices (7041)",
+  "value": "96, first 2 Nov 10:31",
+  "source": "messages",
+  "filter": "code 7041"
+ },
+ "n7041split": {
+  "label": "of these before 9 Nov / from 9 Nov",
+  "value": "30 / 66",
+  "source": "messages",
+  "filter": "code 7041 by date"
+ },
+ "n7041flow": {
+  "label": "Highest flow at which 7041 came",
+  "value": "15.9 l/min",
+  "source": "messages + log",
+  "filter": "same minute"
+ },
+ "stoer": {
+  "label": "Messages of the level STOERUNG on BAZ3",
+  "value": "0 of 133",
+  "source": "messages",
+  "filter": "level column"
+ },
+ "h_oct": {
+  "label": "Hottest spindle head before the service",
+  "value": "28.6 C on 28 Oct",
+  "source": "log",
+  "filter": "5 to 28 Oct, single minute"
+ },
+ "h_max": {
+  "label": "Hottest spindle head since the service",
+  "value": "33.3 C on 18 Nov",
+  "source": "log",
+  "filter": "since 29 Oct 12:20, single minute"
+ },
+ "h_now": {
+  "label": "Spindle head now",
+  "value": "32.7 C at 13:59, flow 11.0 l/min",
+  "source": "log",
+  "filter": "last row"
+ },
+ "inlet_oct": {
+  "label": "Cooling water at the inlet, 5 to 28 Oct",
+  "value": "20.0 C (19.6 to 20.5)",
+  "source": "log",
+  "filter": "AI_021"
+ },
+ "work_oct": {
+  "label": "Mean speed and load while cutting, 5 to 28 Oct",
+  "value": "2,868 rpm, 38.7 %",
+  "source": "log",
+  "filter": "state 2 and speed above 0"
+ },
+ "busy_oct": {
+  "label": "Share of minutes with a running program, 5 to 28 Oct",
+  "value": "74 %",
+  "source": "log",
+  "filter": "state 2 over all rows"
+ },
+ "morn_oct": {
+  "label": "Spindle head at the start of the day, 5 to 28 Oct",
+  "value": "21.0 C",
+  "source": "log",
+  "filter": "first three minutes of each day"
+ },
+ "inlet_nov": {
+  "label": "Cooling water at the inlet, from 9 Nov",
+  "value": "20.0 C (19.6 to 20.5)",
+  "source": "log",
+  "filter": "AI_021"
+ },
+ "work_nov": {
+  "label": "Mean speed and load while cutting, from 9 Nov",
+  "value": "2,872 rpm, 38.7 %",
+  "source": "log",
+  "filter": "state 2 and speed above 0"
+ },
+ "busy_nov": {
+  "label": "Share of minutes with a running program, from 9 Nov",
+  "value": "92 %",
+  "source": "log",
+  "filter": "state 2 over all rows"
+ },
+ "morn_nov": {
+  "label": "Spindle head at the start of the day, from 9 Nov",
+  "value": "21.1 C",
+  "source": "log",
+  "filter": "first three minutes of each day"
+ },
+ "p_all": {
+  "label": "Parts machined on BAZ3 and measured",
+  "value": "87, sent back 13",
+  "source": "log + MES",
+  "filter": "OP20 programs; sent back = measuring room, then BAZ3 again"
+ },
+ "p_pre": {
+  "label": "of these finished before the service",
+  "value": "45, sent back 0",
+  "source": "log + MES",
+  "filter": "by finish time"
+ },
+ "p_mid": {
+  "label": "of these finished 29 Oct to 6 Nov",
+  "value": "20, sent back 0",
+  "source": "log + MES",
+  "filter": "by finish time"
+ },
+ "p_post": {
+  "label": "of these finished from 9 Nov",
+  "value": "22, sent back 13",
+  "source": "log + MES",
+  "filter": "by finish time"
+ },
+ "p_type": {
+  "label": "From 9 Nov: die heads / mandrel holders sent back",
+  "value": "10 of 11 / 3 of 11",
+  "source": "log + MES",
+  "filter": "program name WK / DH"
+ },
+ "p_draw": {
+  "label": "Different drawings among the parts sent back",
+  "value": "13",
+  "source": "log + MES",
+  "filter": "program names"
+ },
+ "t_cool": {
+  "label": "Parts finished with the head below 30 C",
+  "value": "71, sent back 0",
+  "source": "log + MES",
+  "filter": "mean head temperature at the last tool, all since 5 Oct"
+ },
+ "t_hot": {
+  "label": "Parts finished with the head at 30 C or more",
+  "value": "16, sent back 13",
+  "source": "log + MES",
+  "filter": "same"
+ },
+ "t_cool9": {
+  "label": "Same split, only parts from 9 Nov, below 30 C",
+  "value": "7, sent back 0",
+  "source": "log + MES",
+  "filter": "same"
+ },
+ "t_hot9": {
+  "label": "Same split, only parts from 9 Nov, 30 C or more",
+  "value": "15, sent back 13 (Fisher p = 0.0002)",
+  "source": "log + MES",
+  "filter": "same"
+ },
+ "t_bands": {
+  "label": "30 to 31 C / 31 C and more",
+  "value": "5 of 7 / 8 of 9 sent back",
+  "source": "log + MES",
+  "filter": "same"
+ },
+ "t_maxoct": {
+  "label": "Hottest part at the last tool before the service",
+  "value": "28.2 C",
+  "source": "log + MES",
+  "filter": "45 parts"
+ },
+ "t_meanoct": {
+  "label": "Mean at the last tool, parts started and finished on one day, before the service",
+  "value": "27.2 C",
+  "source": "log + MES",
+  "filter": "31 parts"
+ },
+ "t_meanback": {
+  "label": "Mean at the last tool, parts sent back",
+  "value": "31.3 C",
+  "source": "log + MES",
+  "filter": "13 parts"
+ },
+ "t_firsthot": {
+  "label": "First part finished at 30 C or more",
+  "value": "WK-4619 on 6 Nov at 30.6 C (no return booked)",
+  "source": "log + MES",
+  "filter": "by finish time"
+ },
+ "night": {
+  "label": "From 9 Nov: parts roughed in the evening, finished before 09:00 next morning",
+  "value": "4, sent back 0; head at the last tool 24.6 to 27.6 C",
+  "source": "log + MES",
+  "filter": "DH-3510, WK-4628, DH-3515, DH-3368"
+ },
+ "sh_e": {
+  "label": "From 9 Nov, finished 06-14 h: hot / cooler parts sent back",
+  "value": "2 of 2 / 0 of 6",
+  "source": "log + MES",
+  "filter": "hot = 30 C or more"
+ },
+ "sh_l": {
+  "label": "From 9 Nov, finished 14-22 h: hot / cooler parts sent back",
+  "value": "11 of 13 / 0 of 1",
+  "source": "log + MES",
+  "filter": "hot = 30 C or more"
+ },
+ "auc": {
+  "label": "Separation of sent back from not (1.0 perfect, 0.5 chance)",
+  "value": "head at the last tool 0.95; head during roughing 0.58; clock time 0.72",
+  "source": "log + MES",
+  "filter": "rank comparison, parts from 9 Nov"
+ },
+ "na": {
+  "label": "Rework runs (programs _NA)",
+  "value": "16 on 13 parts, 33 machine hours, 26 % of BAZ3 running time since 10 Nov",
+  "source": "log",
+  "filter": "program name ends with _NA"
+ },
+ "na_hot": {
+  "label": "Rework finished at 30 C or more",
+  "value": "10: 3 sent back again, 6 not, 1 not measured yet",
+  "source": "log + MES",
+  "filter": "same split"
+ },
+ "na_cool": {
+  "label": "Rework finished below 30 C",
+  "value": "6: 0 sent back again, 6 not",
+  "source": "log + MES",
+  "filter": "same split"
+ },
+ "hotpass": {
+  "label": "Parts whose last cut was made at 30 C or more and that were not sent back",
+  "value": "9",
+  "source": "log + MES",
+  "filter": "WK-4619, DH-3512, WK-4625 (rework), WK-4486 (rework), DH-3514 (rework), WK-4631 (rework), DH-3516, WK-4635 (rework), WK-4638 (rework)"
+ },
+ "other": {
+  "label": "Parts from other machines measured since 9 Nov",
+  "value": "25, returned to their machine 0",
+  "source": "MES",
+  "filter": "BAZ1 11, DZ2 9, ROBSW 5"
+ },
+ "t14": {
+  "label": "Tool life warnings T14",
+  "value": "5 before the service, 3 since",
+  "source": "messages",
+  "filter": "code 6002"
+ },
+ "pal": {
+  "label": "'Pallet not locked' notices",
+  "value": "6, none since 6 Nov",
+  "source": "messages",
+  "filter": "code 5204"
+ },
+ "now": {
+  "label": "On BAZ3 now",
+  "value": "WK-4639 (FA-205492), running since 10:58",
+  "source": "log + MES",
+  "filter": "last program in the log"
+ },
+ "now_last": {
+  "label": "Expected start of its last tool",
+  "value": "about 14:58, range 14:01 to 16:47",
+  "source": "log",
+  "filter": "same interval in 28 earlier die heads: median 120 min, 63 to 229"
+ },
+ "dh3370": {
+  "label": "DH-3370, in the measuring room since 13:03",
+  "value": "finished at 28.8 C",
+  "source": "log + MES",
+  "filter": "no result booked yet"
+ },
+ "cooldown": {
+  "label": "Head cools with the spindle standing",
+  "value": "from 31.5 to 28.6 C in 40 minutes",
+  "source": "log",
+  "filter": "18 Nov 14:03 to 14:43 plant time, state 1"
+ },
+ "m_err": {
+  "label": "Heat model, typical error",
+  "value": "0.4 C with the flow in it, 1.4 C without",
+  "source": "heat model (program 10)",
+  "filter": "one heat store, minute steps, all days except 29 Oct"
+ },
+ "m_cf": {
+  "label": "Head at the last tool, parts from 9 Nov: measured / model with October's flow",
+  "value": "24.6 to 33.1 C / 24.1 to 27.7 C",
+  "source": "heat model (program 10)",
+  "filter": "22 parts"
+ },
+ "growth": {
+  "label": "Rule of thumb: growth of half a metre of cast iron for the extra heat",
+  "value": "4.1 C more = about 0.02 mm",
+  "source": "handbook value",
+  "filter": "11 micrometres per metre and C; the half metre is my assumption; extra heat = mean of parts sent back minus mean of one-day parts before the service"
+ },
+ "h_cl": {
+  "label": "Head at the last tool: centre line",
+  "value": "27.2 C",
+  "source": "log",
+  "filter": "individuals chart, 32 parts started and finished on one day before the service"
+ },
+ "h_ucl": {
+  "label": "Head at the last tool: upper control limit",
+  "value": "28.7 C",
+  "source": "log",
+  "filter": "centre line + 3 sigma (moving range)"
+ },
+ "h_lcl": {
+  "label": "Head at the last tool: lower control limit",
+  "value": "25.7 C",
+  "source": "log",
+  "filter": "centre line - 3 sigma (moving range)"
+ },
+ "h_rule": {
+  "label": "Head at the last tool: points above the upper limit since the service",
+  "value": "24 of 30, first WK-4609 on 30 Oct at 28.9 C",
+  "source": "log",
+  "filter": "rule: one point beyond 3 sigma; same kind of parts"
+ },
+ "h_diff": {
+  "label": "Hottest head since the service minus before",
+  "value": "4.7 C",
+  "source": "log",
+  "filter": "same computation"
+ },
+ "sh_tot": {
+  "label": "From 9 Nov: sent back by shift",
+  "value": "early 2 of 8, late 11 of 14",
+  "source": "log + MES",
+  "filter": "finished before / after 14:00"
+ },
+ "orders": {
+  "label": "Parts sent back by order",
+  "value": "10 with no order in the import logs, 2 from 26-111, 1 from 26-112",
+  "source": "log + MES + work packages",
+  "filter": "FA number looked up"
+ },
+ "bytime": {
+  "label": "Runs linked to their FA number by time only",
+  "value": "84 of 106",
+  "source": "log + MES",
+  "filter": "no drawing number in the work packages"
+ },
+ "twice": {
+  "label": "Parts sent back twice",
+  "value": "3 (WK-4486, WK-4625, WK-4638)",
+  "source": "log + MES",
+  "filter": "two returns from the measuring room"
+ },
+ "first_back": {
+  "label": "First part sent back",
+  "value": "WK-4623, finished 9 Nov 11:22 at 30.4 C, rework from 10 Nov 06:05",
+  "source": "log + MES",
+  "filter": "by finish time"
+ },
+ "load_same": {
+  "label": "Spindle load at the same speed, from 9 Nov minus October",
+  "value": "-2.3 to +1.3 points over 13 speed steps",
+  "source": "log",
+  "filter": "program 13, OP20 programs"
+ }
+}

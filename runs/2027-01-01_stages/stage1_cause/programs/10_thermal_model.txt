@@ -1,0 +1,50 @@
+October fit: run 0.0476 speed 0.0038 load 0.00060 head-type 0.0113 base 21.12 tau 73 min | RMSE 0.35 K over 5760 points
+From 9 Nov: measured minus predicted with October cooling: mean +2.92 K, last 2 h of each day mean +3.68 K
+day          measured max   predicted max with October cooling   flow mean
+   2026-10-26     28.3           28.0                     20.7
+   2026-10-27     28.0           27.8                     20.8
+   2026-10-28     28.6           27.9                     20.6
+   2026-10-29     28.6           27.4                     18.8
+   2026-10-30     29.4           28.0                     17.3
+   2026-11-02     28.7           27.5                     16.1
+   2026-11-03     30.4           27.9                     15.0
+   2026-11-04     29.7           27.7                     14.5
+   2026-11-05     29.8           29.5                     13.9
+   2026-11-06     31.1           27.9                     13.1
+   2026-11-09     30.7           27.7                     12.6
+   2026-11-10     31.2           28.0                     12.6
+   2026-11-11     30.6           27.5                     12.2
+   2026-11-12     31.9           27.9                     11.8
+   2026-11-13     31.4           27.8                     11.7
+   2026-11-16     32.4           27.9                     11.5
+   2026-11-17     32.4           27.8                     11.3
+   2026-11-18     33.3           27.8                     10.7
+   2026-11-19     32.6           28.1                     11.3
+   2026-11-20     32.7           27.9                     11.2
+Fit on all days, cooling ~ flow^p: p 0.84 tau at 20.8 l/min 70 min base 21.09 | RMSE 0.38 K (without flow term: see next line)
+Same fit without any flow term: RMSE 1.35 K
+
+Parts from 9 Nov: head at the last slow tool, measured / modelled with real flow / modelled with 20.8 l/min
+   WK4623_OP20  30.4  30.4  27.5  sent back
+   DH3365_OP20  29.9  29.6  26.6  no return booked
+   DH3367_OP20  30.0  29.5  26.5  sent back
+   DH3508_OP20  29.2  29.6  26.7  no return booked
+   WK4625_OP20  30.8  31.1  27.6  sent back
+   DH3510_OP20  27.6  27.7  26.1  no return booked
+   DH3511_OP20  29.6  29.8  26.7  no return booked
+   DH3512_OP20  30.0  30.1  26.8  no return booked
+   WK4486_OP20  30.9  30.7  27.4  sent back
+   WK4627_OP20  31.6  31.6  27.7  sent back
+   WK4628_OP20  26.8  26.9  25.8  no return booked
+   WK4630_OP20  31.1  31.4  27.5  sent back
+   DH3514_OP20  30.3  30.4  26.7  sent back
+   WK4631_OP20  31.6  31.6  27.4  sent back
+   DH3515_OP20  24.6  24.6  24.1  no return booked
+   WK4634_OP20  32.0  31.7  27.5  sent back
+   WK4635_OP20  31.8  31.5  27.4  sent back
+   DH3516_OP20  31.1  30.7  26.9  no return booked
+   DH3519_OP20  31.5  30.8  26.7  sent back
+   WK4638_OP20  33.1  32.1  27.4  sent back
+   DH3368_OP20  26.9  26.8  25.6  no return booked
+   WK4488_OP20  32.1  32.1  27.7  sent back
+   DH3370_OP20  28.8  28.0  26.1  in measuring room, not finished

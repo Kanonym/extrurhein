@@ -1,0 +1,45 @@
+== A. planned start minus time of receipt (seconds), by direction and station
+   ('ST01', 'from station', '1 before Mon 15:50') n= 192 min=  868 p10=  868 median=  869.0 p90=  870 max=202470
+   ('ST01', 'from station', '2 Mon 16:48 to Tue 07:10') n=  12 min=  323 p10= 1118 median= 1119.0 p90= 1120 max=29920
+   ('ST01', 'from station', '3 after Tue 07:12') n=  11 min= 1118 p10= 1118 median= 1119.0 p90= 1119 max= 1120
+   ('ST01', 'to station', '1 before Mon 15:50') n= 193 min=   56 p10= 1017 median= 1018.0 p90= 1019 max=202617
+   ('ST01', 'to station', '2 Mon 16:48 to Tue 07:10') n=  12 min=  472 p10= 1267 median= 1268.0 p90= 1269 max=30069
+   ('ST01', 'to station', '3 after Tue 07:12') n=  11 min= 1267 p10= 1267 median= 1269.0 p90= 1269 max= 1269
+   ('ST02', 'from station', '1 before Mon 15:50') n= 196 min=   43 p10=   46 median=   61.0 p90=   71 max=   74
+   ('ST02', 'from station', '2 Mon 16:48 to Tue 07:10') n=  12 min=  296 p10=  296 median=  303.5 p90=  318 max=  321
+   ('ST02', 'from station', '3 after Tue 07:12') n=  12 min=  295 p10=  297 median=  308.0 p90=  310 max=  317
+   ('ST02', 'to station', '1 before Mon 15:50') n= 197 min=   58 p10=  195 median=  209.0 p90=  219 max=  223
+   ('ST02', 'to station', '2 Mon 16:48 to Tue 07:10') n=  12 min=  445 p10=  446 median=  452.0 p90=  467 max=  471
+   ('ST02', 'to station', '3 after Tue 07:12') n=  12 min=  446 p10=  447 median=  456.5 p90=  459 max=  467
+   ('ST03', 'from station', '1 before Mon 15:50') n= 199 min=   43 p10=   46 median=   57.0 p90=   70 max=   74
+   ('ST03', 'from station', '2 Mon 16:48 to Tue 07:10') n=  12 min=  295 p10=  296 median=  311.0 p90=  321 max=  322
+   ('ST03', 'from station', '3 after Tue 07:12') n=  11 min=  297 p10=  298 median=  301.0 p90=  321 max=  322
+   ('ST03', 'to station', '1 before Mon 15:50') n= 200 min=   46 p10=  195 median=  206.5 p90=  219 max=  223
+   ('ST03', 'to station', '2 Mon 16:48 to Tue 07:10') n=  12 min=  442 p10=  446 median=  460.0 p90=  469 max=  471
+   ('ST03', 'to station', '3 after Tue 07:12') n=  11 min=  446 p10=  447 median=  451.0 p90=  469 max=  471
+
+== B. per day: planned start minus receipt, ST02 and ST03 from station (the 'pick it up now' orders)
+   ('2026-11-16', '1 before Mon 15:50') n=  69 min=   44 p10=   48 median=   61.0 p90=   70 max=   73
+   ('2026-11-17', '1 before Mon 15:50') n=  71 min=   43 p10=   47 median=   58.0 p90=   70 max=   73
+   ('2026-11-18', '1 before Mon 15:50') n=  70 min=   43 p10=   46 median=   58.5 p90=   69 max=   74
+   ('2026-11-19', '1 before Mon 15:50') n=  71 min=   44 p10=   47 median=   59.0 p90=   70 max=   74
+   ('2026-11-20', '1 before Mon 15:50') n=  70 min=   44 p10=   45 median=   56.5 p90=   70 max=   74
+   ('2026-11-23', '1 before Mon 15:50') n=  44 min=   43 p10=   49 median=   63.5 p90=   72 max=   74
+   ('2026-11-23', '2 Mon 16:48 to Tue 07:10') n=  18 min=  295 p10=  296 median=  308.5 p90=  321 max=  322
+   ('2026-11-24', '2 Mon 16:48 to Tue 07:10') n=   6 min=  296 p10=  296 median=  311.0 p90=  312 max=  317
+   ('2026-11-24', '3 after Tue 07:12') n=  23 min=  295 p10=  297 median=  307.0 p90=  317 max=  322
+
+== C. histogram of the same, in 10 s steps
+   1 before Mon 15:50 {40: 75, 50: 131, 60: 139, 70: 50}
+   2 Mon 16:48 to Tue 07:10 {290: 7, 300: 4, 310: 8, 320: 5}
+   3 after Tue 07:12 {290: 5, 300: 9, 310: 7, 320: 2}
+
+== D. real start minus planned start (waiting because busy, blocked or fault)
+   1 before Mon 15:50 n=1177 min=    0 p10=    0 median=    0.0 p90=   29 max= 1405 on the second: 935
+   2 Mon 16:48 to Tue 07:10 n=  72 min=    0 p10=    0 median=    1.5 p90=   50 max=  113 on the second: 34
+   3 after Tue 07:12 n=  67 min=    0 p10=    0 median=    0.0 p90=    0 max=   74 on the second: 64
+
+== E. trip length: start to finished
+   1 before Mon 15:50 n=1177 min=   42 p10=   48 median=   57.0 p90=   67 max= 1433
+   2 Mon 16:48 to Tue 07:10 n=  72 min=   43 p10=   49 median=   58.5 p90=   66 max=   71
+   3 after Tue 07:12 n=  66 min=   43 p10=   48 median=   56.0 p90=   68 max=   76

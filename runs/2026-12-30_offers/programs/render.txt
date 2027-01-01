@@ -1,0 +1,16 @@
+comp-1.png
+comp-2.png
+comp-3.png
+comp-4.png
+comparison.pdf
+dark.png
+fin-1.png
+fin-2.png
+fin-3.png
+fin-4.png
+lohsiepen-1.png
+manual-1.png
+manual-2.png
+narrow.png
+screen.png
+sheet-1.png

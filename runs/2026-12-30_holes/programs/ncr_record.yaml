@@ -1,0 +1,442 @@
+# Approved by S. Berger. Reports: results/Defect-report_CNC3_seat-hole_approved.docx and results/8D-report_CNC3_seat-hole_DRAFT.docx
+ncr:
+  contract_version: 4
+  ncr_ref: not given yet; covers QM-26-307, 308, 310, 311, 313, 315 to 322
+  site: ExtruRhein (no site name in the files)
+  part_number: 13 one-off parts, see rejected_parts
+  part_number_verbatim: WK-4623, DH-3367, WK-4625, WK-4486, WK-4627, WK-4630, DH-3514, WK-4631, WK-4634, WK-4635, DH-3519, WK-4638, WK-4488
+  part_revision: null
+  production_wo: one order per part, see report table 1
+  production_wo_verbatim: null
+  lot_number: S-2611 (8 parts), S-2588 (5 parts)
+  lot_number_verbatim: S-2611, S-2588
+  operation: OP20 on BAZ3 (CNC 3)
+  found_by: TK, measuring room, KMG 1
+  found_at: '2026-11-09T17:18:00+01:00'
+  disposition_pending: true
+  condition_found: Seat hole out of position in Y, +0.026 to +0.043 mm, limit +/-0.025 mm; X and diameter inside
+  is_subjective: false
+  measurements:
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4623
+    measured: 0,026
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 09.11.2026 17:18
+    source_ref: Measuring room/20261109_WK-4623.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4623
+    measured: -0,006
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 10.11.2026 13:33
+    source_ref: Measuring room/20261110_WK-4623_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: DH-3367
+    measured: 0,029
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 10.11.2026 11:39
+    source_ref: Measuring room/20261110_DH-3367.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: DH-3367
+    measured: 0,014
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 10.11.2026 21:25
+    source_ref: Measuring room/20261110_DH-3367_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4625
+    measured: 0,030
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 11.11.2026 10:44
+    source_ref: Measuring room/20261111_WK-4625.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4625
+    measured: 0,029
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 11.11.2026 21:58
+    source_ref: Measuring room/20261111_WK-4625_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4625
+    measured: 0,027
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 12.11.2026 18:51
+    source_ref: Measuring room/20261112_WK-4625_NA2.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4486
+    measured: 0,030
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 12.11.2026 16:05
+    source_ref: Measuring room/20261112_WK-4486.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4486
+    measured: 0,029
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 13.11.2026 09:53
+    source_ref: Measuring room/20261113_WK-4486_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4486
+    measured: 0,034
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 16.11.2026 06:51
+    source_ref: Measuring room/20261116_WK-4486_NA2.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4627
+    measured: 0,032
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 13.11.2026 07:34
+    source_ref: Measuring room/20261113_WK-4627.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4627
+    measured: 0,009
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 13.11.2026 15:05
+    source_ref: Measuring room/20261113_WK-4627_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4630
+    measured: 0,035
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 13.11.2026 20:53
+    source_ref: Measuring room/20261113_WK-4630.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4630
+    measured: 0,000
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 16.11.2026 12:47
+    source_ref: Measuring room/20261116_WK-4630_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: DH-3514
+    measured: 0,026
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 16.11.2026 10:30
+    source_ref: Measuring room/20261116_DH-3514.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: DH-3514
+    measured: 0,019
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 17.11.2026 08:31
+    source_ref: Measuring room/20261117_DH-3514_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4631
+    measured: 0,040
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 17.11.2026 06:23
+    source_ref: Measuring room/20261117_WK-4631.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4631
+    measured: 0,025
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 17.11.2026 15:13
+    source_ref: Measuring room/20261117_WK-4631_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4634
+    measured: 0,036
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 17.11.2026 20:55
+    source_ref: Measuring room/20261117_WK-4634.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4634
+    measured: 0,005
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 18.11.2026 13:57
+    source_ref: Measuring room/20261118_WK-4634_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4635
+    measured: 0,034
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 18.11.2026 08:06
+    source_ref: Measuring room/20261118_WK-4635.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4635
+    measured: 0,017
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 18.11.2026 15:40
+    source_ref: Measuring room/20261118_WK-4635_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: DH-3519
+    measured: 0,028
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 18.11.2026 20:12
+    source_ref: Measuring room/20261118_DH-3519.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: DH-3519
+    measured: 0,015
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 19.11.2026 15:32
+    source_ref: Measuring room/20261119_DH-3519_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4638
+    measured: 0,043
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 19.11.2026 09:21
+    source_ref: Measuring room/20261119_WK-4638.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4638
+    measured: 0,029
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 19.11.2026 18:04
+    source_ref: Measuring room/20261119_WK-4638_NA.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4638
+    measured: 0,031
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 20.11.2026 10:31
+    source_ref: Measuring room/20261120_WK-4638_NA2.pdf
+  - characteristic: Position Aufnahmebohrung Y
+    part: WK-4488
+    measured: 0,029
+    nominal: 0,000
+    tolerance: ± 0,025
+    uom: mm
+    gage: KMG 1
+    at: 20.11.2026 07:53
+    source_ref: Measuring room/20261120_WK-4488.pdf
+  qty_found: 13
+  qty_found_reason: null
+  uom: each
+  requirement_cited:
+    source: internal drawing
+    document: drawings, compared by S. Berger on 20 November 2026 (0.025 mm; revision not named); same limit on all 128 measuring reports
+    locator: line 'Position Aufnahmebohrung Y', column 'Toleranz'
+    characteristic: position of the seat hole in Y
+    stated_value: ± 0,025 mm
+  requirement_not_locatable: false
+  open_before_approval: null
+  qty_suspect: 12
+  qty_suspect_is_minimum: false
+  suspect_parts:
+  - WK-4625
+  - WK-4486
+  - WK-4638
+  - WK-4488
+  - DH-3370
+  - WK-4639
+  - WK-4628
+  - DH-3365
+  - WK-4631
+  - WK-4619
+  - DH-3512
+  - DH-3516
+  qty_in_window: 41
+  cleared_by_measurement:
+  - WK-4609
+  - DH-3487
+  - WK-4611
+  - DH-3358
+  - DH-3489
+  - WK-4614
+  - DH-3490
+  - WK-4484
+  - WK-4616
+  - DH-3491
+  - DH-3494
+  - DH-3361
+  - DH-3496
+  - DH-3499
+  - DH-3503
+  - DH-3504
+  - DH-3508
+  - DH-3510
+  - DH-3511
+  - DH-3515
+  - DH-3368
+  repaired_and_inside:
+  - WK-4623
+  - DH-3367
+  - WK-4627
+  - WK-4630
+  - DH-3514
+  - WK-4634
+  - WK-4635
+  - DH-3519
+  scope_basis: production_window
+  scope_reasoning: 'All 41 WK and DH parts bored on CNC 3 from WK-4609 (bored 30 Oct, measured 2 Nov, first above the October values) until 20
+    Nov 14:00. Assumption: what moves the hole sits at CNC 3 and can hit every part bored there. Cleared: 21 parts measured inside with more than
+    0.002 mm to spare, 8 repaired parts measured inside. Not limited to a steel lot: rejects come from two lots. Each further part bored on CNC
+    3 adds to it.'
+  traceability_complete: false
+  traceability_reason: WK-4628 has no report under its number (report WK-4682, no order number); 32 of 128 reports carry no order number
+  containment:
+  - location: installed_at_customer
+    qty: 0
+    uom: each
+    checked: true
+    action: none
+    urgency: routine
+    owner: null
+    customer: null
+    source_ref: 'S. Berger, 20 November 2026: no finished part has left the house'
+  - location: at_customer
+    qty: 0
+    uom: each
+    checked: true
+    action: none
+    urgency: routine
+    owner: null
+    customer: null
+    source_ref: 'S. Berger, 20 November 2026: no finished part has left the house'
+  - location: in_transit
+    qty: 0
+    uom: each
+    checked: true
+    action: none
+    urgency: routine
+    owner: null
+    customer: null
+    source_ref: 'S. Berger, 20 November 2026: no finished part has left the house'
+  - location: wip_at_machine
+    qty: 6
+    uom: each
+    checked: true
+    action: 'Keep blocked or measure first: WK-4625, WK-4486, WK-4638, WK-4488, DH-3370, WK-4639. No more seat holes or repairs on CNC 3 until
+      Quality decides'
+    urgency: immediate
+    owner: null
+    customer: null
+    source_ref: Planning/COOIS_FAUF_EXPORT.csv, FREI TRÜC
+  - location: finished_goods
+    qty: 14
+    uom: each
+    checked: false
+    action: Find and tag; booked as finished, place not confirmed
+    urgency: same_day
+    owner: null
+    customer: null
+    source_ref: Planning/COOIS_FAUF_EXPORT.csv, RÜCK GLFT
+  recurrence: no_searchable_history
+  recurrence_note: History was searched and one prior case read. Whether its fix held cannot be judged before the cause is known; this value is
+    the closest the contract has.
+  prior_ncrs_found: 1
+  history_searched: true
+  related_records:
+  - ref: 8D-2024-017
+    date: '2024-06-03'
+    what_matched: same hole, same machine (BAZ3), die heads
+    fix_held: null
+    note: '2024: scatter in X and Y; now Y only, one way'
+  escape_occurred: false
+  escape_possible: false
+  verify_shipment_action: null
+  escape_detected_at: null
+  notification_drafted: false
+  notification_note: 'not needed: S. Berger, 20 November 2026: no finished part has left the house'
+  notification_deadline: null
+  affected_customers: []
+  approval_state: approved
+  approved_by: S. Berger
+  approved_at: 2026-11-20 (time not given)
+---
+register_row:
+  contract_version: 1
+  record_key: ExtruRhein_(number not given yet)
+  stored: false
+  stored_note: 'Quality Register not updated: folder-only run, nothing is published'
+  ncr_ref: not given yet; covers QM-26-307, 308, 310, 311, 313, 315 to 322
+  site: ExtruRhein (no site name in the files)
+  part_number: 13 one-off parts, see rejected_parts
+  found_at: '2026-11-09T17:18:00+01:00'
+  qty_found: 13
+  uom: each
+  requirement_cited: ± 0,025 mm in Y, measuring reports and drawings
+  disposition_pending: true
+  summary: Seat hole out of position in Y, +0.026 to +0.043 mm, limit +/-0.025 mm; X and diameter inside
+  customers: []
+  status: open
+  approval_state: approved
+  containment_summary: 5 of 5 places addressed; no finished part has left the house
+  escape_clock: null
+  escape_clock_unknown: false
+  owner: null
+  due_date: null
+  recurrence: no_searchable_history
+  prior_ncr_refs:
+  - 8D-2024-017
+  previous_fix_held: null
+  eight_d_step: D1 to D5 and D7 drafted; D6 and D8 placeholders
+  leading_cause: 'Candidate: filter element 10 µm instead of 25 µm in the spindle cooling of CNC 3 since the service on 29 October; element not
+    looked at yet'
+  supplier_caused: false
+  effectiveness_check_due: null
+  closed_at: null
+  closed_by: null
+  last_written_by: root-cause-capa
+  last_written_at: 2026-11-20 (time not given)
+  first_recorded_at: '2026-11-20T14:00:00+01:00'

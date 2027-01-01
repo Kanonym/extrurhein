@@ -1,4 +1,4 @@
-"""Turns the recorded run in runs/2026-12-27 into the view "A real run".
+"""Turns the recorded run in runs/2026-12-27 into the view "Claude at work".
 
 quality/, cnc1/   the two chats: set-up, defect report and cause; the stops of CNC 1
   files.csv       every file of the company the AI opened, with the second (recorded from outside, not told by the AI)

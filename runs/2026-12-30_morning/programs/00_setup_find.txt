@@ -1,0 +1,11 @@
+{
+ "profile_path": "/srv/cases/morning/scratch/plant-setup/plant-context.md",
+ "exists": false,
+ "rates_path": "/srv/cases/morning/scratch/plant-setup/plant-rates.md",
+ "rates_exists": false,
+ "work_path": "/srv/cases/morning/scratch/plant-setup/open-work/open-work.md",
+ "work_exists": false,
+ "companies": [],
+ "company": null,
+ "persistent": false
+}

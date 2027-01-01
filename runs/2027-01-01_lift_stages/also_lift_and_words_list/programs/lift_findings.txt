@@ -1,0 +1,32 @@
+
+== fits
+  * | Every finished transport is complete | All 1,315 finished transports have their five steps (order arrived, trip started, picked up, put down, finished), in the right order, with the same tray and at the ordered places. | 1,315 | ['lift logs']
+  * | The light barriers | All 1,969 light barrier lines belong to a transport. No trip had to wait for a light barrier signal. | 1,317 | ['lift logs']
+  * | The shelf | Each of the 24 trays can be followed from place to place. The only gaps are from the time when the control PC was off. | 1,317 | ['lift logs']
+  * | The start rule | All 1,316 trips started when the manual says they should (3.2 and 3.3), by the lift's own clock. | 1,316 | ['lift logs', 'manual']
+  * | The red lamp on 18 November | Fault E-117, tray 0113 lay askew on the fork at shelf place 2-11, from 10:12:07 to 10:34:45. This transport was stuck and four more had to wait. It was repaired and did not come back. | 5 (47954, 47956, 47959, 47961, 47963) | ['lift logs', 'chat', 'maintenance list', 'manual']
+  * | The PC swap on 23 November | Service mode at 15:49:10, new PC on at 16:48:10, five test trips by hand, automatic at 17:00:20. | 3 trays had to wait (49356, 49360, 49366) | ['lift logs', 'chat', 'maintenance list', 'service report']
+  * | The restart on 24 November | Program end at 07:10:10, automatic again at 07:13:03. It changed nothing: the delay is the same before and after. | - | ['lift logs', 'chat', 'maintenance list']
+  * | Green lamp, no fault | No fault line since 18 November. Green means ready (manual 2.1), so the lift was waiting, not broken. | - | ['lift logs', 'chat', 'maintenance list', 'service report', 'manual']
+
+== notfit
+  * | The clock of the lift and the clock of the order computer (FLS) | Before the PC swap an order for ST01 arrived 14:28 to 14:30 before its planned start (189 orders). Since the swap it is 18:38 to 18:40 (21 orders): 4:10 more, always the same. ST02 and ST03 show the same step. The likely reason: the lift's clock fell 4:10 behind the order computer when it was set by hand. So each trip starts that much too late. | 140 (all since the PC swap) | ['lift logs', 'service report', 'manual'] | Proposed: add 4:10 to the lift's times since 23.11. 16:48:10, in extra columns. Needs your yes.
+  * | The check by maintenance on 24 November | The maintenance list says that motor, chain, limit switches and light barriers were looked at (0.5 h). By the log the lift stayed in automatic all the time after 07:13:03, so it could have started by itself. | - | ['maintenance list', 'lift logs', 'manual'] | No automatic fix. Ask maintenance how the lift was secured.
+  * | The light barrier at the laser on 19 November | Chat and maintenance list say it was dirty or weak and was cleaned. The log shows no fault E-109 and no trip that had to wait for it. | 0 | ['chat', 'maintenance list', 'lift logs'] | No fix needed. It is not the cause of today's waiting.
+  * | The "update" in the chat of 24 November | Service report and logs show a new PC with the same program version, LiftControl 3.2. It was not a new version. | - | ['chat', 'service report', 'lift logs'] | No fix needed.
+  * | Three lines that the log should have | 49360 and 49366 have no line for the tray being put on the station, 49500 has none for the station becoming free. The control PC was off at these moments. | 3 (49360, 49366, 49500) | ['lift logs'] | No fix possible: nothing was recorded.
+
+== missing
+  * | The time the lift received an order against the time the order computer sent it. This would prove the 4:10 from the other side | 140 | Order list of the order computer (FLS) with its own send time, 16 to 24 November | whoever runs the FLS
+  * | Which job or part lies on which tray | 1,317 | The same list, with the job number of each order | whoever runs the FLS
+  * | 1,315 order numbers between 47011 and 49642 that are not in the logs: other machines, or orders that never reached the lift? | 0 | The same list, with the machine of each order | whoever runs the FLS
+  * | Which station is the laser, the bending press, the welding place | 1,317 | List of the stations ST01 to ST03 (settings of the lift or of the FLS) | you, or Ohlwein
+  * | How the last two orders ended (49636 under way, 49637 waiting) | 2 | Today's log after 13:25:30 | control PC of the lift, service password needed
+  * | How long the laser, the press and the welding place stood still | 140 | Running times of these machines on 23 and 24 November | shift leaders
+  * | Whether the old PC synchronised its clock, and how the new one is set | 140 | The settings saved before the swap (service report, item 1) | Ohlwein
+  * | What the hall saw after 09:31 and what maintenance did after 10:20 today | - | New exports of the chat and of the maintenance list | shift leaders, maintenance
+  * | Two maintenance entries from 14 July and 2 October | 0 | Logs of these two days. Not needed for today's question | -
+
+== decisions
+  * {'no': 'The list stays as it is. The 140 lines keep the mark "Does not fit: clock".', 'title': 'The clock of the lift', 'q': "May I add 4:10 to the lift's times since 23 November, 16:48:10?", 'yes': 'I add columns with the corrected times beside the printed ones: 897 times in 140 transports. Nothing is overwritten. The planned start stays as it is, because it comes from the order computer.'}
+  * {'no': 'The list keeps ST01 to ST03. Please tell me the right names.', 'title': 'The names of the stations', 'q': 'Is ST01 the laser, ST02 the bending press and ST03 the welding place?', 'yes': 'I write the three names beside ST01 to ST03 in all 1,317 lines.'}

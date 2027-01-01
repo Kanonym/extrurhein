@@ -1,0 +1,47 @@
+contract_version: 1
+site: ExtruRhein (site not named in the files)
+event_ref: SRC-2026-11-26-FLT-4711-25
+bid_ref: SRC-2026-11-26-FLT-4711-25/lohsiepen/1
+supersedes: null
+supplier_id: unlisted
+supplier_id_verbatim: Lohsiepen Filterbau GmbH
+supplier_name: Lohsiepen Filterbau GmbH
+ingested_at: '2026-12-02T12:30:00+01:00'
+restatement_requested: false
+approval_status: approved_single_source
+received_at: null
+received_note: offer dated 30.11.2026, no time of receipt in the file
+received_via: pdf
+source_ref: Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf, p1
+currency: EUR
+breaks:
+- quantity: 4
+  uom: ST
+  unit_price: 46.8
+  as_quoted: FLT-4711-25, Rev. B, L = 250 mm, 25 µm absolut, EPDM | 4 | 46,80 EUR | 187,20 EUR
+  lead_time_production: KW 3 / 2027 (Engpass beim Filtermedium)
+  source_ref: Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf, p1, Pos 1
+- quantity: 10
+  uom: ST
+  unit_price: 43.9
+  as_quoted: wie vor | 10 | 43,90 EUR | 439,00 EUR
+  lead_time_production: KW 3 / 2027 (Engpass beim Filtermedium)
+  source_ref: Offers/20261130_Lohsiepen_Angebot_LA-26-2207.pdf, p1, Pos 2
+moq: null
+validity_until: '2026-12-31'
+freight_basis: Frachtfrei ab 150 EUR
+quality_clause_acceptance: accepted_with_exceptions
+clause_exceptions:
+- 'Rev. B, L = 250 mm (sheet Rev. C: 254 mm)'
+- 'Kollapsdruck 6 bar (sheet Rev. C: mindestens 10 bar)'
+exceptions:
+- gemäß Ihren hinterlegten Stammdaten
+conformance: off_format
+fields_missing:
+- Mindestmenge
+- Lieferzeit in Arbeitstagen (only a calendar week)
+- Abweichungen vom Kaufteilblatt
+- Beta 25
+- Durchmesser
+- Druckverlust bei 24 l/min
+- Medium

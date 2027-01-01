@@ -1,0 +1,56 @@
+### 1. same event in two systems: tray pushed out (machine PC) -> order sent (FLS)
+   KANT2 before swap n 196 [(2.0, 196)] min 2.0 max 2.0
+   KANT2 after swap n 24 [(2.0, 23), (4757.0, 1)] min 2.0 max 4757.0
+   SCHWEISS1 before swap n 199 [(2.0, 199)] min 2.0 max 2.0
+   SCHWEISS1 after swap n 23 [(2.0, 22), (3736.0, 1)] min 2.0 max 3736.0
+   LASER1 before swap n 192 [(-846.0, 12), (-848.0, 11), (-828.0, 10), (-835.0, 10), (-839.0, 10), (-841.0, 9)] min -202433.0 max -826.0
+   LASER1 after swap n 23 [(-830.0, 4), (-834.0, 2), (-837.0, 2), (-833.0, 2), (3321.0, 1), (-847.0, 1)] min -29626.0 max 3321.0
+   orders sent more than 5 s after push-out at KANT2/SCHWEISS1:
+      TA-49356 KANT2 4757.0 2026-11-23 15:46:25 2026-11-23 17:05:42
+      TA-49366 SCHWEISS1 3736.0 2026-11-23 16:03:33 2026-11-23 17:05:49
+
+### 2. job number on a tray: does the same job travel laser -> bending -> welding on the same tray?
+   job routes [('LASER1 > KANT2 > SCHWEISS1', 207), ('KANT2 > SCHWEISS1', 8), ('SCHWEISS1', 8), ('LASER1 > KANT2', 6), ('LASER1', 2)]
+   jobs seen on more than one tray: 0
+   jobs twice at the same place: 0
+   tray: next place and job [(('KANT2', 'SCHWEISS1', 'same job'), 215), (('LASER1', 'KANT2', 'same job'), 213), (('SCHWEISS1', 'LASER1', 'other job'), 207)]
+   job numbers 209311 209906 count 231 missing in range 365
+
+### 3. lift can only carry one tray: overlap of trips (place free .. done / done-30s .. done)
+   smallest distance between two finished trips (44.0, 'TA-48955', 'TA-48958')
+   place free earlier than the previous trip's done: [] 0
+   trips done in another order than Start ab: 0 []
+
+### 4. order numbers that are not in the list
+   range 47011 49642 numbers 2632 in list 1317 not in list 1315
+   first orders of the week 48 file: TA-49114 last of week 47: TA-49112
+
+### 5. Start ab -> event, only trips that did not have to wait for the trip before (previous trip done before Start ab + known offset)
+   done ('KANT2', 'PUFFER', 'after') n 20 min 294.0 median 300.5 max 309.0
+   done ('KANT2', 'PUFFER', 'before') n 155 min 43.0 median 52.0 max 65.0
+   done ('LASER1', 'PUFFER', 'after') n 17 min 302.0 median 309.0 max 313.0
+   done ('LASER1', 'PUFFER', 'before') n 166 min 43.0 median 56.0 max 71.0
+   done ('LASER1', 'PUFFER', 'between') n 1 min 49.0 median 49.0 max 49.0
+   done ('PUFFER', 'KANT2', 'after') n 16 min 296.0 median 309.0 max 320.0
+   done ('PUFFER', 'KANT2', 'before') n 152 min 44.0 median 58.0 max 83.0
+   done ('PUFFER', 'LASER1', 'after') n 15 min 296.0 median 311.0 max 323.0
+   done ('PUFFER', 'LASER1', 'before') n 170 min 43.0 median 62.0 max 1435.0
+   done ('PUFFER', 'LASER1', 'between') n 1 min 59.0 median 59.0 max 59.0
+   done ('PUFFER', 'SCHWEISS1', 'after') n 16 min 302.0 median 309.0 max 327.0
+   done ('PUFFER', 'SCHWEISS1', 'before') n 168 min 45.0 median 60.0 max 74.0
+   done ('PUFFER', 'SCHWEISS1', 'between') n 1 min 59.0 median 59.0 max 59.0
+   done ('SCHWEISS1', 'PUFFER', 'after') n 15 min 307.0 median 314.0 max 320.0
+   done ('SCHWEISS1', 'PUFFER', 'before') n 165 min 49.0 median 61.0 max 75.0
+   place free ('KANT2', 'after') n 20 min 272.0 median 275.0 mean 274.6 max 276.0
+   place free ('KANT2', 'before') n 155 min 22.0 median 24.0 mean 24.5 max 35.0
+   place free ('LASER1', 'after') n 17 min 274.0 median 276.0 mean 275.7 max 278.0
+   place free ('LASER1', 'before') n 166 min 24.0 median 27.0 mean 26.6 max 36.0
+   place free ('LASER1', 'between') n 1 min 24.0 median 24.0 mean 24.0 max 24.0
+   place free ('SCHWEISS1', 'after') n 15 min 279.0 median 281.0 mean 281.9 max 297.0
+   place free ('SCHWEISS1', 'before') n 165 min 25.0 median 31.0 mean 31.1 max 38.0
+
+### 6. does the offset move after the swap? (unqueued trips, pickups: place free - Start ab)
+   n 52 mean 277.0 slope s/hour -0.034
+    23.11. before FLS restart 22:31 n 16 min 272.0 median 276.0 max 297.0
+    24.11. before lift off/on 07:19 n 5 min 274.0 median 276.0 max 282.0
+    24.11. after lift off/on n 31 min 272.0 median 276.0 max 282.0

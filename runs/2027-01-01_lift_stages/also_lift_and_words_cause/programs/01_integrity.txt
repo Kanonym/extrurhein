@@ -1,0 +1,30 @@
+events 9523 | files 7
+LiftControl_20261116.log first 06:03:14 last 21:59:01 | lines out of time order: 0
+LiftControl_20261117.log first 06:11:55 last 21:52:15 | lines out of time order: 0
+LiftControl_20261118.log first 06:01:00 last 21:59:59 | lines out of time order: 0
+LiftControl_20261119.log first 06:00:15 last 21:59:55 | lines out of time order: 0
+LiftControl_20261120.log first 06:01:01 last 21:59:33 | lines out of time order: 0
+LiftControl_20261123.log first 06:01:35 last 21:45:51 | lines out of time order: 0
+LiftControl_20261124.log first 05:59:36 last 13:25:30 | lines out of time order: 0
+orders received 1317 unique 1317
+automatic trips started 1316 unique 1316
+trips whose AUFTRAG_EIN is not in these files: []
+orders without a trip in these files:
+           id                 ein     q     z               start
+1314  49637.0 2026-11-24 13:06:51  2-07  ST01 2026-11-24 13:28:00
+faults:
+                       t         ev                                        info
+3463 2026-11-18 10:12:07   STOERUNG  E-117 Kassette schief auf Gabel, Lampe rot
+3468 2026-11-18 10:34:24  QUITTIERT                                       E-117
+mode changes:
+                       t             ev             info
+3467 2026-11-18 10:27:32    BETRIEBSART             Hand
+3469 2026-11-18 10:34:45    BETRIEBSART        Automatik
+8519 2026-11-23 15:49:10    BETRIEBSART          Service
+8520 2026-11-23 15:50:25   PROGRAMMENDE                 
+8521 2026-11-23 16:48:10  PROGRAMMSTART  LiftControl 3.2
+8522 2026-11-23 16:48:18    BETRIEBSART             Hand
+8528 2026-11-23 17:00:20    BETRIEBSART        Automatik
+9024 2026-11-24 07:10:10   PROGRAMMENDE                 
+9025 2026-11-24 07:12:55  PROGRAMMSTART  LiftControl 3.2
+9026 2026-11-24 07:13:03    BETRIEBSART        Automatik

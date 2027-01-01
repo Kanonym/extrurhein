@@ -1,0 +1,109 @@
+seconds;what;detail
+5;runs;ls -laR . | head -100
+24;runs;"cd ; find . -type f -printf '%p | %s bytes | mtime %TY-%Tm-%Td %TH:%TM:%TS %TZ ; '; echo; file ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"" ""Maintenance/Wartungsliste_2026_Lift.xlsx""; echo; cat -A ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"" | head -80; echo; echo ------; cat ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"""
+24;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+24;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+25;runs;"cd Maintenance; python3 -I - <<'EOF' ..."
+25;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+396;saves;programs/read_sources.py
+397;runs;cd && python3 -I read_sources.py | tee read_sources.txt
+397;opens;programs/read_sources.txt
+397;opens;programs/read_sources.py
+397;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+397;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+397;saves;programs/read_sources.txt
+605;opens;programs/build_lift_list.txt
+604;saves;programs/build_lift_list.py
+605;saves;programs/build_lift_list.txt
+605;runs;cd && python3 -I build_lift_list.py 2>&1 | tee build_lift_list.txt
+605;opens;programs/build_lift_list.py
+605;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+605;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+605;opens;results/Lift_list_2026-11-24.xlsx
+605;opens;results/Lift_report_2026-11-24.html
+605;saves;results/Lift_list_2026-11-24.xlsx
+605;saves;results/Lift_report_2026-11-24.html
+605;saves;programs/build_lift_list.txt
+616;runs;"mkdir -p preview && cd preview && export HOME=preview/home && mkdir -p $HOME ; soffice -env:UserInstallation=file://preview/lo --headless --convert-to pdf --outdir . ../../Factory_files/results/Lift_list_2026-11-24.xlsx >/dev/null 2>&1 ; pdfinfo Lift_list_2026-11-24.pdf | egrep 'Pages|Page size' ; pdftoppm -r 70 -png Lift_list_2026-11-24.pdf list ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=preview/chrome --no-pdf-header-footer --print-to-pdf=report.pdf ""file://results/Lift_report_2026-11-24.html"" >/dev/null 2>&1 ; pdfinfo report.pdf | egrep 'Pages|Page size' ; pdf ..."
+616;opens;results/Lift_list_2026-11-24.xlsx
+617;opens;results/Lift_report_2026-11-24.html
+634;runs;"cd preview && export HOME=preview/home ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=preview/chrome --hide-scrollbars --window-size=1100,5200 --screenshot=report_full.png ""file://results/Lift_report_2026-11-24.html"" >/dev/null 2>&1 ; python3 -I -c "" ; from PIL import Image ; im=Image.open('report_full.png'); print(im.size) ; w,h=im.size ; # find the last non-background row ; px=im.convert('L') ; import itertools ; bg=px.getpixel((5,h-5)); last=h ; for y in range(h-1,0,-10): ; if any(abs(px.getpixel((x,y))-bg)>12 for x in range(40,w-40,7)): last=y; break ; print('con ..."
+634;opens;results/Lift_report_2026-11-24.html
+746;runs;cd && cat > preview/patch.py <<'EOF' ...
+746;opens;programs/build_lift_list.py
+746;opens;programs/build_lift_list.txt
+747;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+747;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+747;opens;results/Lift_list_2026-11-24.xlsx
+747;opens;results/Lift_report_2026-11-24.html
+746;saves;programs/build_lift_list.py
+747;saves;results/Lift_list_2026-11-24.xlsx
+747;saves;results/Lift_report_2026-11-24.html
+747;saves;programs/build_lift_list.txt
+747;runs;"cd preview && export HOME=preview/home && rm -f *.png *.pdf ; soffice -env:UserInstallation=file://preview/lo --headless --convert-to pdf --outdir . ../../Factory_files/results/Lift_list_2026-11-24.xlsx >/dev/null 2>&1 ; pdfinfo Lift_list_2026-11-24.pdf | egrep 'Pages|Page size'; pdftoppm -r 80 -png Lift_list_2026-11-24.pdf list ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=preview/chrome --no-pdf-header-footer --print-to-pdf=report.pdf ""file://results/Lift_report_2026-11-24.html"" >/dev/null 2>&1 ; pdfinfo report.pdf | egrep 'Pages|Page size'; pdftoppm -r 80 -png re ..."
+747;opens;results/Lift_list_2026-11-24.xlsx
+748;opens;results/Lift_report_2026-11-24.html
+779;runs;"cd && cat > preview/patch2.py <<'EOF' ... ; python3 -I preview/patch2.py && python3 -I build_lift_list.py 2>&1 | tee build_lift_list.txt | tail -4 ; cd preview && export HOME=preview/home && rm -f *.png *.pdf ; soffice -env:UserInstallation=file://preview/lo --headless --convert-to pdf --outdir . ../../Factory_files/results/Lift_list_2026-11-24.xlsx >/dev/null 2>&1 ; pdftoppm -r 110 -f 1 -l 1 -png Lift_list_2026-11-24.pdf list; pdfinfo Lift_list_2026-11-24.pdf | grep Pages ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=preview/chrome --no-pdf-header-footer --print-to ..."
+779;opens;programs/build_lift_list.py
+779;opens;programs/build_lift_list.txt
+779;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+779;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+779;opens;results/Lift_list_2026-11-24.xlsx
+779;opens;results/Lift_report_2026-11-24.html
+779;saves;programs/build_lift_list.py
+779;saves;results/Lift_list_2026-11-24.xlsx
+779;saves;results/Lift_report_2026-11-24.html
+779;saves;programs/build_lift_list.txt
+832;runs;"cd && cat > preview/patch3.py <<'EOF' ... ; python3 -I preview/patch3.py && python3 -I build_lift_list.py 2>&1 | tee build_lift_list.txt | tail -3"
+832;opens;programs/build_lift_list.py
+832;opens;programs/build_lift_list.txt
+832;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+832;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+832;opens;results/Lift_list_2026-11-24.xlsx
+832;opens;results/Lift_report_2026-11-24.html
+833;opens;programs/check_results.txt
+832;saves;programs/build_lift_list.py
+832;saves;results/Lift_list_2026-11-24.xlsx
+832;saves;results/Lift_report_2026-11-24.html
+832;saves;programs/build_lift_list.txt
+833;saves;programs/check_results.py
+833;saves;programs/check_results.txt
+833;runs;"cd && python3 -I check_results.py 2>&1 | tee check_results.txt ; cd preview && export HOME=preview/home && python3 -I -c "" ; import markdown,pathlib ; b=markdown.markdown(pathlib.Path('reply_1.md').read_text(encoding='utf-8'),extensions=['tables']) ; pathlib.Path('reply.html').write_text('<meta charset=utf-8><style>@page{size:A4;margin:18mm}body{font:10.5pt/1.38 Arial}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:2pt 5pt;text-align:left;font-size:9.5pt}p,ul,ol{margin:5pt 0}</style>'+b,encoding='utf-8')"" ; google-chrome --headless=new --no-sandbox --disable-gpu - ..."
+833;opens;programs/check_results.py
+833;opens;programs/read_sources.txt
+833;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+833;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+833;opens;results/Lift_list_2026-11-24.xlsx
+833;opens;results/Lift_report_2026-11-24.html
+857;opens;programs/build_lift_list.txt
+857;opens;programs/read_sources.txt
+857;opens;programs/build_lift_list.py
+857;opens;programs/read_sources.py
+857;opens;programs/check_results.py
+857;opens;programs/check_results.txt
+857;opens;results/Lift_list_2026-11-24.xlsx
+857;opens;results/Lift_report_2026-11-24.html
+833;saves;programs/check_results.txt
+859;runs;"cd preview && export HOME=preview/home && rm -f reply*.png reply.pdf && python3 -I -c "" ; import markdown,pathlib ; b=markdown.markdown(pathlib.Path('reply_1.md').read_text(encoding='utf-8'),extensions=['tables']) ; pathlib.Path('reply.html').write_text('<meta charset=utf-8><style>@page{size:A4;margin:18mm}body{font:10.5pt/1.38 Arial}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:2pt 5pt;text-align:left;font-size:9.5pt}p,ul,ol{margin:5pt 0}</style>'+b,encoding='utf-8')"" ; google-chrome --headless=new --no-sandbox --disable-gpu --user-data-dir=preview/chrome --no- ..."
+859;opens;programs/check_results.py
+859;opens;programs/read_sources.txt
+859;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+859;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+859;opens;results/Lift_list_2026-11-24.xlsx
+859;opens;results/Lift_report_2026-11-24.html
+889;runs;"cd && cat > preview/patch4.py <<'EOF' ... ; python3 -I preview/patch4.py && python3 -I build_lift_list.py 2>&1 | tee build_lift_list.txt | tail -3 && python3 -I check_results.py 2>&1 | tee check_results.txt ; cd preview && export HOME=preview/home && rm -f *.png *.pdf && python3 -I -c "" ; import markdown,pathlib ; b=markdown.markdown(pathlib.Path('reply_1.md').read_text(encoding='utf-8'),extensions=['tables']) ; pathlib.Path('reply.html').write_text('<meta charset=utf-8><style>@page{size:A4;margin:20mm}body{font:10.5pt/1.38 Arial}table{border-collapse:collapse;width:100%}td,th{border:1px solid ..."
+890;opens;programs/build_lift_list.py
+890;opens;programs/check_results.py
+890;opens;programs/build_lift_list.txt
+890;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+890;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+890;opens;results/Lift_list_2026-11-24.xlsx
+890;opens;results/Lift_report_2026-11-24.html
+890;opens;programs/check_results.txt
+890;opens;programs/read_sources.txt
+890;saves;programs/build_lift_list.py
+890;saves;programs/check_results.py
+890;saves;results/Lift_list_2026-11-24.xlsx
+890;saves;results/Lift_report_2026-11-24.html
+890;saves;programs/build_lift_list.txt
+890;saves;programs/check_results.txt

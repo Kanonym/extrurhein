@@ -1,0 +1,30 @@
+[
+ {
+  "file": "draft_1_today_Hasselbrink.eml",
+  "to": "info@hasselbrink-filter.example",
+  "subject": "AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C",
+  "words": 212,
+  "attachment": null
+ },
+ {
+  "file": "draft_2_today_Quality.eml",
+  "to": "qualitaet@extrurhein.example",
+  "subject": "AW: Filter Spindelkühlung BAZ3, dringend: Freigabe für Hasselbrink bis Freitag, 4.12.?",
+  "words": 212,
+  "attachment": null
+ },
+ {
+  "file": "draft_3_today_Norderau.eml",
+  "to": "anfragen@norderau-filtertechnik.example",
+  "subject": "AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C (Ihr Angebot N-7731)",
+  "words": 137,
+  "attachment": null
+ },
+ {
+  "file": "draft_4_hold_Lohsiepen.eml",
+  "to": "angebote@lohsiepen-filterbau.example",
+  "subject": "AW: Anfrage 26-318: Filterelement nach KT-0417 Rev. C (Ihr Angebot LA-26-2207)",
+  "words": 82,
+  "attachment": "Kaufteilblatt_KT-0417_RevC.pdf"
+ }
+]

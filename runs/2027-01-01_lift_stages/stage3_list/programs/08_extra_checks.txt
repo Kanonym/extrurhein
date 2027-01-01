@@ -1,0 +1,11 @@
+trays per source: server 24 | lift 24 {'LASER1': 24, 'KANT2': 24, 'SCHWEISS1': 24}
+sent to accepted (server), seconds: min/max 0 3
+way of the production orders through the workplaces: {'KANT2 > SCHWEISS1': 8, 'LASER1 > KANT2 > SCHWEISS1': 207, 'LASER1 > KANT2': 6, 'LASER1': 2, 'SCHWEISS1': 8}
+work time per tray, minutes, median LASER1 {'old': (188, 21.4), 'new': (21, 21.9)}
+work time per tray, minutes, median KANT2 {'old': (193, 20.0), 'new': (22, 18.9)}
+work time per tray, minutes, median SCHWEISS1 {'old': (196, 19.8), 'new': (21, 21.2)}
+finished to home place, seconds: min/median 32 32 | home place is always {'1-05'}
+example TA-49484: {'AUFTRAG_EIN': '24.11.2026 06:13:21', 'FAHRT_START': '24.11.2026 06:32:00', 'LHM_AUF': '24.11.2026 06:32:26', 'LHM_AB': '24.11.2026 06:32:59', 'FERTIG': '24.11.2026 06:33:00'} | ready 24.11.2026 06:27:13 | free 24.11.2026 06:32:27 | workplace {'work': '24.11.2026 06:31:19', 'out': '24.11.2026 06:31:23', 'free': '24.11.2026 06:36:37'} | server 24.11.2026 06:32:00 24.11.2026 06:37:12
+events in the lift log that the handbook names as faults: ['18.11.2026 10:12:07 E-117 Kassette schief auf Gabel, Lampe rot']
+directions where the lead time after the server update lies inside the range before it: 6 of 6
+longest pauses between two trips on 24.11. until 09:40 (lift clock): [(1289, '24.11.2026 06:11:31', '24.11.2026 06:33:00'), (1155, '24.11.2026 07:10:04', '24.11.2026 07:29:19'), (1145, '24.11.2026 06:43:52', '24.11.2026 07:02:57'), (927, '24.11.2026 09:34:16', '24.11.2026 09:49:43')]

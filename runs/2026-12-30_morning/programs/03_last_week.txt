@@ -1,0 +1,78 @@
+Stops whose minutes cannot be used:
+  FLS/Stillstaende_KW47.csv line 2  KANT2;16.11.2026 07:34;16.11.2026 07:27;7;Stopp;12;Werkzeug gewechselt  -> end_before_start, 7 min stated, not counted in the minutes
+
+Day         steps  good  scrap  scrap EUR  stop events  stop min | steps, scrap, stop min, A, P, Q, OEE per station
+2026-11-16    102  1232      9     404.18            6        27 | LASER1 33, 2, 16, 98, 78, 99, 77 | KANT2 34, 6, 0, 100, 74, 99, 73 | SCHWEISS1 35, 1, 11, 99, 77, 100, 76
+2026-11-17    105  1295      6     213.46            8        49 | LASER1 34, 4, 20, 98, 81, 99, 79 | KANT2 35, 0, 12, 99, 77, 100, 76 | SCHWEISS1 36, 2, 17, 98, 80, 100, 78
+2026-11-18    103  1203      8     346.38            8       109 | LASER1 33, 2, 45, 95, 81, 99, 77 | KANT2 35, 4, 27, 97, 78, 99, 75 | SCHWEISS1 35, 2, 37, 96, 79, 100, 75
+2026-11-19    106  1196      5     279.41            2        14 | LASER1 35, 0, 0, 100, 82, 100, 82 | KANT2 35, 3, 14, 98, 77, 99, 75 | SCHWEISS1 36, 2, 0, 100, 78, 100, 78
+2026-11-20    105  1294     11     552.88            5        32 | LASER1 35, 3, 6, 99, 82, 99, 81 | KANT2 35, 4, 8, 99, 77, 99, 75 | SCHWEISS1 35, 4, 18, 98, 77, 99, 75
+2026-11-23     93  1056     12     230.16           35       520 | LASER1 31, 0, 155, 83, 87, 100, 72 | KANT2 31, 11, 199, 78, 86, 97, 65 | SCHWEISS1 31, 1, 166, 82, 82, 100, 67
+average of last week's 5 days: steps 104.2, good 1244, scrap 7.8, scrap EUR 359.26, stop min 46
+range last week: steps 102-106, scrap 5-11, stop min 14-109
+  LASER1     OEE last week 77-82 %, average 78.9 %, Monday 72.3 %
+  KANT2      OEE last week 73-76 %, average 74.8 %, Monday 65.1 %
+  SCHWEISS1  OEE last week 75-78 %, average 76.3 %, Monday 67.0 %
+
+All scrap bookings, both weeks
+  KW47 line   8  16.11. 07:18 KANT2     KT-2125 Kalibriertank     scrap 2 of 12  Winkel außer Toleranz
+  KW47 line  29  16.11. 10:17 SCHWEISS1 SV-2108 Schutzverkleidung scrap 1 of 22  Naht porig
+  KW47 line  42  16.11. 12:38 KANT2     AZ-2159 Abzugsrahmen      scrap 2 of  8  Winkel außer Toleranz
+  KW47 line  48  16.11. 13:26 KANT2     SV-2109 Schutzverkleidung scrap 2 of 20  Winkel außer Toleranz
+  KW47 line 101  16.11. 21:44 LASER1    AZ-2176 Abzugsrahmen      scrap 2 of 11  Grat
+  KW47 line 107  17.11. 06:40 LASER1    SV-2160 Schutzverkleidung scrap 2 of 17  Grat
+  KW47 line 145  17.11. 12:21 LASER1    SV-2100 Schutzverkleidung scrap 2 of 14  Grat
+  KW47 line 156  17.11. 13:55 SCHWEISS1 GR-2103 Grundrahmen       scrap 2 of  7  Naht porig
+  KW47 line 259  18.11. 13:56 SCHWEISS1 AZ-2141 Abzugsrahmen      scrap 2 of  8  Naht porig
+  KW47 line 269  18.11. 15:19 KANT2     KT-2165 Kalibriertank     scrap 2 of  9  Winkel außer Toleranz
+  KW47 line 272  18.11. 15:43 LASER1    SV-2161 Schutzverkleidung scrap 2 of 19  Grat
+  KW47 line 293  18.11. 19:20 KANT2     SV-2190 Schutzverkleidung scrap 2 of 15  Winkel außer Toleranz
+  KW47 line 314  19.11. 06:22 KANT2     SV-2109 Schutzverkleidung scrap 2 of 12  Winkel außer Toleranz
+  KW47 line 359  19.11. 13:16 KANT2     AZ-2135 Abzugsrahmen      scrap 1 of 12  Winkel außer Toleranz
+  KW47 line 395  19.11. 18:29 SCHWEISS1 KT-2111 Kalibriertank     scrap 2 of  9  Naht porig
+  KW47 line 425  20.11. 07:03 LASER1    KT-2158 Kalibriertank     scrap 1 of 12  Grat
+  KW47 line 448  20.11. 10:21 KANT2     AZ-2161 Abzugsrahmen      scrap 1 of 10  Winkel außer Toleranz
+  KW47 line 453  20.11. 10:52 SCHWEISS1 SV-2124 Schutzverkleidung scrap 2 of 17  Naht porig
+  KW47 line 463  20.11. 13:00 KANT2     GR-2170 Grundrahmen       scrap 1 of  7  Winkel außer Toleranz
+  KW47 line 477  20.11. 14:52 LASER1    GR-2130 Grundrahmen       scrap 2 of  7  Grat
+  KW47 line 484  20.11. 15:59 SCHWEISS1 KT-2143 Kalibriertank     scrap 2 of  9  Naht porig
+  KW47 line 520  20.11. 21:33 KANT2     SV-2110 Schutzverkleidung scrap 2 of 21  Winkel außer Toleranz
+  KW48 line   5  23.11. 06:28 KANT2     SV-2133 Schutzverkleidung scrap 2 of 17  Winkel außer Toleranz
+  KW48 line  17  23.11. 08:09 KANT2     SV-2180 Schutzverkleidung scrap 5 of 17  Winkel außer Toleranz
+  KW48 line  30  23.11. 09:49 KANT2     SV-2147 Schutzverkleidung scrap 4 of 24  Winkel außer Toleranz
+  KW48 line  63  23.11. 15:09 SCHWEISS1 AZ-2160 Abzugsrahmen      scrap 1 of 10  Naht porig
+
+Kantbank 2, 'Winkel außer Toleranz' per day
+  2026-11-16:  6 pieces of 411 in 3 of 34 orders | early shift 6, late shift 0
+  2026-11-17:  0 pieces of 438 in 0 of 35 orders | early shift 0, late shift 0
+  2026-11-18:  4 pieces of 412 in 2 of 35 orders | early shift 0, late shift 4
+  2026-11-19:  3 pieces of 384 in 2 of 35 orders | early shift 3, late shift 0
+  2026-11-20:  4 pieces of 444 in 3 of 35 orders | early shift 2, late shift 2
+  2026-11-23: 11 pieces of 351 in 3 of 31 orders | early shift 11, late shift 0
+  by product: {'Abzugsrahmen': 4, 'Grundrahmen': 1, 'Kalibriertank': 4, 'Schutzverkleidung': 19}
+  covers (Schutzverkleidung) bent on Monday, in order:
+    line 5 06:07-06:28 FA-209785 SV-2133 good 15 scrap 2
+    line 17 07:51-08:09 FA-209781 SV-2180 good 12 scrap 5
+    line 30 09:31-09:49 FA-209802 SV-2147 good 20 scrap 4
+    line 35 10:23-10:40 FA-209803 SV-2182 good 18 scrap 0
+    line 51 13:03-13:19 FA-209818 SV-2132 good 12 scrap 0
+    line 53 13:26-13:49 FA-209823 SV-2141 good 14 scrap 0
+  stops with code 17 (angle readjusted) at KANT2: [('2026-11-17 07:16:00', 7), ('2026-11-17 12:48:00', 5), ('2026-11-20 13:10:00', 8), ('2026-11-23 13:32:00', 7)]
+  tool changes (12) at KANT2: [('2026-11-16 07:34:00', 7), ('2026-11-19 06:58:00', 6), ('2026-11-19 07:27:00', 8), ('2026-11-23 06:10:00', 7), ('2026-11-23 10:51:00', 8), ('2026-11-23 20:15:00', 4)]
+
+Orders with scrap at bending: what did welding book as good?
+  FA-209328 bending 16.11. 07:18 good 10 scrap 2 | welding 16.11. 07:42 good 12 scrap 0
+  FA-209362 bending 16.11. 12:38 good  6 scrap 2 | welding 16.11. 15:32 good  8 scrap 0
+  FA-209346 bending 16.11. 13:26 good 18 scrap 2 | welding 16.11. 16:49 good 20 scrap 0
+  FA-209555 bending 18.11. 15:19 good  7 scrap 2 | welding 18.11. 16:10 good  9 scrap 0
+  FA-209578 bending 18.11. 19:20 good 13 scrap 2 | welding 18.11. 20:00 good 15 scrap 0
+  FA-209585 bending 19.11. 06:22 good 10 scrap 2 | welding 19.11. 07:44 good 12 scrap 0
+  FA-209631 bending 19.11. 13:16 good 11 scrap 1 | welding 19.11. 13:46 good 12 scrap 0
+  FA-209695 bending 20.11. 10:21 good  9 scrap 1 | welding 20.11. 13:57 good 10 scrap 0
+  FA-209728 bending 20.11. 13:00 good  6 scrap 1 | welding 20.11. 15:38 good  7 scrap 0
+  FA-209775 bending 20.11. 21:33 good 19 scrap 2 | welding 23.11. 06:31 good 21 scrap 0
+  FA-209785 bending 23.11. 06:28 good 15 scrap 2 | welding 23.11. 12:53 good 17 scrap 0
+  FA-209781 bending 23.11. 08:09 good 12 scrap 5 | welding 23.11. 11:03 good 17 scrap 0
+  FA-209802 bending 23.11. 09:49 good 20 scrap 4 | welding 23.11. 17:33 good 24 scrap 0
+  welding booked the full order: 13, only the good ones: 0, not welded yet: 0
+  the same check laser -> bending: full order booked 6, less 0

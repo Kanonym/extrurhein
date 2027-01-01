@@ -1,0 +1,18 @@
+tables: 5 | rows: [6, 14, 13, 6, 122]
+
+1. Source table: every quoted line
+   quoted lines found again: 91 | not found: 0 | counted or searched (slanted): 30 | numbers 1 to 48 without a gap: True
+   numbers used in the text: 48 | same as in the table: True
+
+2. Table 1 against the measuring reports, the quality list, planning and bookings
+   rows checked: 13 | problems: 0
+
+3. Table 2 against planning and the newest report of each part
+   rows checked: 12 | problems: 0
+
+4. Counts made again with plain text search
+   reports 128 | first 113 | after repair 15 | after repair outside 6
+   CNC 3 up to 30 Oct: 50 parts, -0.010 to 0.013 | 2 to 6 Nov: 16, above 0.013: 8, outside: 0 | from 9 Nov: 23, outside: 13
+   KF: 23 parts, -0.003 to 0.010, in the CNC 3 log: 0
+   bored on CNC 3 from WK4609 on: 41 | last: WK4639
+   order number missing on 32 reports

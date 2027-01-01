@@ -1,0 +1,1595 @@
+{
+"CNC 1": [
+{
+"fa": "FA-204553",
+"bez": "Abzugsrahmen",
+"start": "2026-10-05T13:42:00",
+"end": "2026-10-05T20:59:00",
+"how": "next station",
+"ab": null
+},
+{
+"fa": "FA-204569",
+"bez": "Kopfflansch",
+"start": "2026-10-07T16:01:00",
+"end": "2026-10-07T20:23:00",
+"how": "own log-off",
+"ab": "2026-10-07T20:23:00"
+},
+{
+"fa": "FA-204617",
+"bez": "Grundrahmen",
+"start": "2026-10-08T17:58:00",
+"end": "2026-10-09T10:48:00",
+"how": "own log-off",
+"ab": "2026-10-09T10:48:00"
+},
+{
+"fa": "FA-204664",
+"bez": "Grundrahmen",
+"start": "2026-10-12T07:42:00",
+"end": "2026-10-12T17:29:00",
+"how": "next job",
+"ab": "2026-10-12T21:46:00"
+},
+{
+"fa": "FA-205257",
+"bez": "Kopfflansch",
+"start": "2026-10-12T17:29:00",
+"end": "2026-10-12T21:53:00",
+"how": "next station",
+"ab": "2026-10-13T07:27:00"
+},
+{
+"fa": "FA-204598",
+"bez": "Abzugsrahmen",
+"start": "2026-10-13T07:30:00",
+"end": "2026-10-13T13:29:00",
+"how": "next job",
+"ab": "2026-10-13T13:29:00"
+},
+{
+"fa": "FA-204611",
+"bez": "Kopfflansch",
+"start": "2026-10-13T13:29:00",
+"end": "2026-10-13T20:11:00",
+"how": "own log-off",
+"ab": "2026-10-13T20:11:00"
+},
+{
+"fa": "FA-204614",
+"bez": "Kopfflansch",
+"start": "2026-10-13T20:16:00",
+"end": "2026-10-14T09:11:00",
+"how": "own log-off",
+"ab": "2026-10-14T09:11:00"
+},
+{
+"fa": "FA-204619",
+"bez": "Grundrahmen",
+"start": "2026-10-14T09:19:00",
+"end": "2026-10-14T16:33:00",
+"how": "own log-off",
+"ab": "2026-10-14T16:33:00"
+},
+{
+"fa": "FA-204657",
+"bez": "Kopfflansch",
+"start": "2026-10-15T17:22:00",
+"end": "2026-10-15T21:38:00",
+"how": "next station",
+"ab": "2026-10-16T07:18:00"
+},
+{
+"fa": "FA-204660",
+"bez": "Grundrahmen",
+"start": "2026-10-16T07:21:00",
+"end": "2026-10-16T14:21:00",
+"how": "own log-off",
+"ab": "2026-10-16T14:21:00"
+},
+{
+"fa": "FA-204644",
+"bez": "Abzugsrahmen",
+"start": "2026-10-16T14:23:00",
+"end": "2026-10-16T21:50:00",
+"how": "own log-off",
+"ab": "2026-10-16T21:50:00"
+},
+{
+"fa": "FA-204656",
+"bez": "Kopfflansch",
+"start": "2026-10-20T15:05:00",
+"end": "2026-10-20T20:50:00",
+"how": "own log-off",
+"ab": "2026-10-20T20:50:00"
+},
+{
+"fa": "FA-204688",
+"bez": "Abzugsrahmen",
+"start": "2026-10-20T20:56:00",
+"end": "2026-10-21T12:14:00",
+"how": "own log-off",
+"ab": "2026-10-21T12:14:00"
+},
+{
+"fa": "FA-204705",
+"bez": "Grundrahmen",
+"start": "2026-10-22T19:34:00",
+"end": "2026-10-23T11:05:00",
+"how": "own log-off",
+"ab": "2026-10-23T11:05:00"
+},
+{
+"fa": "FA-204710",
+"bez": "Grundrahmen",
+"start": "2026-10-23T14:58:00",
+"end": "2026-10-26T06:48:00",
+"how": "own log-off",
+"ab": "2026-10-26T06:48:00"
+},
+{
+"fa": "FA-204700",
+"bez": "Kopfflansch",
+"start": "2026-10-26T06:52:00",
+"end": "2026-10-26T11:38:00",
+"how": "own log-off",
+"ab": "2026-10-26T11:38:00"
+},
+{
+"fa": "FA-204704",
+"bez": "Kopfflansch",
+"start": "2026-10-26T11:39:00",
+"end": "2026-10-26T17:20:00",
+"how": "own log-off",
+"ab": "2026-10-26T17:20:00"
+},
+{
+"fa": "FA-205344",
+"bez": "Kopfflansch",
+"start": "2026-10-26T17:24:00",
+"end": "2026-10-26T21:21:00",
+"how": "own log-off",
+"ab": "2026-10-26T21:21:00"
+},
+{
+"fa": "FA-205350",
+"bez": "Kopfflansch",
+"start": "2026-10-27T06:57:00",
+"end": "2026-10-27T10:34:00",
+"how": "own log-off",
+"ab": "2026-10-27T10:34:00"
+},
+{
+"fa": "FA-204750",
+"bez": "Grundrahmen",
+"start": "2026-10-28T13:31:00",
+"end": "2026-10-28T19:02:00",
+"how": "next job",
+"ab": "2026-10-28T19:02:00"
+},
+{
+"fa": "FA-204746",
+"bez": "Kopfflansch",
+"start": "2026-10-28T19:02:00",
+"end": "2026-10-29T08:40:00",
+"how": "own log-off",
+"ab": "2026-10-29T08:40:00"
+},
+{
+"fa": "FA-204732",
+"bez": "Abzugsrahmen",
+"start": "2026-10-29T08:46:00",
+"end": "2026-10-29T14:15:00",
+"how": "own log-off",
+"ab": "2026-10-29T14:15:00"
+},
+{
+"fa": "FA-204749",
+"bez": "Kopfflansch",
+"start": "2026-10-29T14:18:00",
+"end": "2026-10-29T19:42:00",
+"how": "own log-off",
+"ab": "2026-10-29T19:42:00"
+},
+{
+"fa": "FA-204753",
+"bez": "Grundrahmen",
+"start": "2026-10-29T20:41:00",
+"end": "2026-10-30T12:15:00",
+"how": "own log-off",
+"ab": "2026-10-30T12:15:00"
+},
+{
+"fa": "FA-204795",
+"bez": "Grundrahmen",
+"start": "2026-11-03T10:42:00",
+"end": "2026-11-03T18:41:00",
+"how": "own log-off",
+"ab": "2026-11-03T18:41:00"
+},
+{
+"fa": "FA-204800",
+"bez": "Grundrahmen",
+"start": "2026-11-03T21:37:00",
+"end": "2026-11-04T11:14:00",
+"how": "own log-off",
+"ab": "2026-11-04T11:14:00"
+},
+{
+"fa": "FA-204794",
+"bez": "Kopfflansch",
+"start": "2026-11-04T11:18:00",
+"end": "2026-11-04T15:48:00",
+"how": "next station",
+"ab": null
+},
+{
+"fa": "FA-204789",
+"bez": "Kopfflansch",
+"start": "2026-11-05T08:34:00",
+"end": "2026-11-05T13:30:00",
+"how": "own log-off",
+"ab": "2026-11-05T13:30:00"
+},
+{
+"fa": "FA-204779",
+"bez": "Abzugsrahmen",
+"start": "2026-11-05T14:17:00",
+"end": "2026-11-05T21:32:00",
+"how": "next station",
+"ab": "2026-11-05T21:42:00"
+},
+{
+"fa": "FA-204844",
+"bez": "Grundrahmen",
+"start": "2026-11-06T08:53:00",
+"end": "2026-11-06T18:03:00",
+"how": "next station",
+"ab": "2026-11-06T21:39:00"
+},
+{
+"fa": "FA-204838",
+"bez": "Kopfflansch",
+"start": "2026-11-09T16:57:00",
+"end": "2026-11-10T06:44:00",
+"how": "own log-off",
+"ab": "2026-11-10T06:44:00"
+},
+{
+"fa": "FA-205434",
+"bez": "Kopfflansch",
+"start": "2026-11-10T06:47:00",
+"end": "2026-11-10T12:22:00",
+"how": "own log-off",
+"ab": "2026-11-10T12:22:00"
+},
+{
+"fa": "FA-204823",
+"bez": "Abzugsrahmen",
+"start": "2026-11-10T12:24:00",
+"end": "2026-11-10T19:28:00",
+"how": "own log-off",
+"ab": "2026-11-10T19:28:00"
+},
+{
+"fa": "FA-204841",
+"bez": "Grundrahmen",
+"start": "2026-11-11T07:43:00",
+"end": "2026-11-11T14:39:00",
+"how": "own log-off",
+"ab": "2026-11-11T14:39:00"
+},
+{
+"fa": "FA-204834",
+"bez": "Kopfflansch",
+"start": "2026-11-11T14:40:00",
+"end": "2026-11-11T20:04:00",
+"how": "own log-off",
+"ab": "2026-11-11T20:04:00"
+},
+{
+"fa": "FA-205467",
+"bez": "Kopfflansch",
+"start": "2026-11-13T08:05:00",
+"end": "2026-11-13T14:45:00",
+"how": "next job",
+"ab": "2026-11-13T21:56:00"
+},
+{
+"fa": "FA-204868",
+"bez": "Abzugsrahmen",
+"start": "2026-11-13T14:45:00",
+"end": "2026-11-13T20:37:00",
+"how": "next station",
+"ab": "2026-11-13T21:43:00"
+},
+{
+"fa": "FA-205480",
+"bez": "Kopfflansch",
+"start": "2026-11-17T18:06:00",
+"end": "2026-11-18T06:38:00",
+"how": "own log-off",
+"ab": "2026-11-18T06:38:00"
+},
+{
+"fa": "FA-204879",
+"bez": "Kopfflansch",
+"start": "2026-11-18T07:00:00",
+"end": "2026-11-18T10:55:00",
+"how": "own log-off",
+"ab": "2026-11-18T10:55:00"
+},
+{
+"fa": "FA-204886",
+"bez": "Grundrahmen",
+"start": "2026-11-18T14:31:00",
+"end": "2026-11-19T06:38:00",
+"how": "next job",
+"ab": "2026-11-19T06:38:00"
+},
+{
+"fa": "FA-204882",
+"bez": "Kopfflansch",
+"start": "2026-11-19T06:38:00",
+"end": "2026-11-19T13:11:00",
+"how": "next job",
+"ab": "2026-11-19T13:11:00"
+},
+{
+"fa": "FA-205496",
+"bez": "Kopfflansch",
+"start": "2026-11-19T13:11:00",
+"end": "2026-11-19T17:59:00",
+"how": "own log-off",
+"ab": "2026-11-19T17:59:00"
+},
+{
+"fa": "FA-204890",
+"bez": "Grundrahmen",
+"start": "2026-11-19T18:00:00",
+"end": "2026-11-20T08:27:00",
+"how": "own log-off",
+"ab": "2026-11-20T08:27:00"
+},
+{
+"fa": "FA-204912",
+"bez": "Abzugsrahmen",
+"start": "2026-11-20T08:30:00",
+"end": null,
+"how": "running",
+"ab": null
+}
+],
+"CNC 2": [
+{
+"fa": "FA-204491",
+"bez": "Schnecke",
+"start": null,
+"end": "2026-10-05T18:05:00",
+"how": "before export start",
+"ab": "2026-10-05T21:43:00"
+},
+{
+"fa": "FA-205202",
+"bez": "Zylinder",
+"start": "2026-10-05T18:05:00",
+"end": "2026-10-06T15:23:00",
+"how": "next job",
+"ab": "2026-10-06T21:40:00"
+},
+{
+"fa": "FA-205208",
+"bez": "Schnecke",
+"start": "2026-10-06T15:23:00",
+"end": "2026-10-07T20:37:00",
+"how": "own log-off",
+"ab": "2026-10-07T20:37:00"
+},
+{
+"fa": "FA-204533",
+"bez": "Zylinder",
+"start": "2026-10-07T20:38:00",
+"end": "2026-10-08T21:45:00",
+"how": "next job",
+"ab": "2026-10-08T21:45:00"
+},
+{
+"fa": "FA-204534",
+"bez": "Schnecke",
+"start": "2026-10-08T21:45:00",
+"end": "2026-10-12T07:18:00",
+"how": "own log-off",
+"ab": "2026-10-12T07:18:00"
+},
+{
+"fa": "FA-205240",
+"bez": "Zylinder",
+"start": "2026-10-12T07:21:00",
+"end": "2026-10-12T20:20:00",
+"how": "next job",
+"ab": "2026-10-12T20:20:00"
+},
+{
+"fa": "FA-205244",
+"bez": "Zylinder",
+"start": "2026-10-12T20:20:00",
+"end": "2026-10-13T21:39:00",
+"how": "next job",
+"ab": "2026-10-13T21:53:00"
+},
+{
+"fa": "FA-204576",
+"bez": "Zylinder",
+"start": "2026-10-13T21:39:00",
+"end": "2026-10-15T10:51:00",
+"how": "own log-off",
+"ab": "2026-10-15T10:51:00"
+},
+{
+"fa": "FA-204579",
+"bez": "Schnecke",
+"start": "2026-10-15T10:54:00",
+"end": "2026-10-16T14:40:00",
+"how": "own log-off",
+"ab": "2026-10-16T14:40:00"
+},
+{
+"fa": "FA-205279",
+"bez": "Schnecke",
+"start": "2026-10-16T14:46:00",
+"end": "2026-10-19T15:00:00",
+"how": "next job",
+"ab": "2026-10-19T21:55:00"
+},
+{
+"fa": "FA-205288",
+"bez": "Zylinder",
+"start": "2026-10-19T15:00:00",
+"end": "2026-10-20T14:59:00",
+"how": "next job",
+"ab": "2026-10-20T14:59:00"
+},
+{
+"fa": "FA-205290",
+"bez": "Schnecke",
+"start": "2026-10-20T14:59:00",
+"end": "2026-10-21T16:06:00",
+"how": "own log-off",
+"ab": "2026-10-21T16:06:00"
+},
+{
+"fa": "FA-204622",
+"bez": "Zylinder",
+"start": "2026-10-21T16:08:00",
+"end": "2026-10-22T15:18:00",
+"how": "next job",
+"ab": "2026-10-22T21:55:00"
+},
+{
+"fa": "FA-204624",
+"bez": "Schnecke",
+"start": "2026-10-22T15:18:00",
+"end": "2026-10-23T11:15:00",
+"how": "own log-off",
+"ab": "2026-10-23T11:15:00"
+},
+{
+"fa": "FA-205299",
+"bez": "Schnecke",
+"start": "2026-10-23T11:21:00",
+"end": "2026-10-26T12:44:00",
+"how": "own log-off",
+"ab": "2026-10-26T12:44:00"
+},
+{
+"fa": "FA-205306",
+"bez": "Schnecke",
+"start": "2026-10-26T12:49:00",
+"end": "2026-10-27T16:41:00",
+"how": "next job",
+"ab": "2026-10-27T21:56:00"
+},
+{
+"fa": "FA-205324",
+"bez": "Schnecke",
+"start": "2026-10-27T16:41:00",
+"end": "2026-10-28T18:16:00",
+"how": "own log-off",
+"ab": "2026-10-28T18:16:00"
+},
+{
+"fa": "FA-204668",
+"bez": "Zylinder",
+"start": "2026-10-28T18:20:00",
+"end": "2026-10-30T07:29:00",
+"how": "own log-off",
+"ab": "2026-10-30T07:29:00"
+},
+{
+"fa": "FA-204670",
+"bez": "Schnecke",
+"start": "2026-10-30T07:30:00",
+"end": "2026-11-02T12:01:00",
+"how": "own log-off",
+"ab": "2026-11-02T12:01:00"
+},
+{
+"fa": "FA-205360",
+"bez": "Zylinder",
+"start": "2026-11-02T12:03:00",
+"end": "2026-11-03T12:29:00",
+"how": "own log-off",
+"ab": "2026-11-03T12:29:00"
+},
+{
+"fa": "FA-204712",
+"bez": "Zylinder",
+"start": "2026-11-03T12:34:00",
+"end": "2026-11-04T12:00:00",
+"how": "own log-off",
+"ab": "2026-11-04T12:00:00"
+},
+{
+"fa": "FA-204714",
+"bez": "Schnecke",
+"start": "2026-11-04T12:03:00",
+"end": "2026-11-05T12:05:00",
+"how": "own log-off",
+"ab": "2026-11-05T12:05:00"
+},
+{
+"fa": "FA-205380",
+"bez": "Schnecke",
+"start": "2026-11-05T12:10:00",
+"end": "2026-11-06T16:11:00",
+"how": "next job",
+"ab": "2026-11-06T21:55:00"
+},
+{
+"fa": "FA-205400",
+"bez": "Schnecke",
+"start": "2026-11-06T16:11:00",
+"end": "2026-11-09T17:45:00",
+"how": "next job",
+"ab": null
+},
+{
+"fa": "FA-205401",
+"bez": "Schnecke",
+"start": "2026-11-09T17:45:00",
+"end": "2026-11-10T18:04:00",
+"how": "next job",
+"ab": "2026-11-10T18:04:00"
+},
+{
+"fa": "FA-204758",
+"bez": "Zylinder",
+"start": "2026-11-10T18:04:00",
+"end": "2026-11-11T15:24:00",
+"how": "own log-off",
+"ab": "2026-11-11T15:24:00"
+},
+{
+"fa": "FA-204760",
+"bez": "Schnecke",
+"start": "2026-11-11T15:26:00",
+"end": "2026-11-12T16:37:00",
+"how": "own log-off",
+"ab": "2026-11-12T16:37:00"
+},
+{
+"fa": "FA-205459",
+"bez": "Zylinder",
+"start": "2026-11-12T16:42:00",
+"end": "2026-11-16T07:23:00",
+"how": "own log-off",
+"ab": "2026-11-16T07:23:00"
+},
+{
+"fa": "FA-204803",
+"bez": "Zylinder",
+"start": "2026-11-16T07:27:00",
+"end": "2026-11-17T09:49:00",
+"how": "own log-off",
+"ab": "2026-11-17T09:49:00"
+},
+{
+"fa": "FA-204806",
+"bez": "Schnecke",
+"start": "2026-11-17T09:50:00",
+"end": "2026-11-17T21:40:00",
+"how": "next job",
+"ab": "2026-11-17T21:46:00"
+},
+{
+"fa": "FA-204848",
+"bez": "Zylinder",
+"start": "2026-11-17T21:40:00",
+"end": "2026-11-19T06:05:00",
+"how": "own log-off",
+"ab": "2026-11-19T06:05:00"
+},
+{
+"fa": "FA-205487",
+"bez": "Zylinder",
+"start": "2026-11-19T06:11:00",
+"end": "2026-11-20T07:12:00",
+"how": "next job",
+"ab": "2026-11-20T07:12:00"
+},
+{
+"fa": "FA-204851",
+"bez": "Schnecke",
+"start": "2026-11-20T07:12:00",
+"end": null,
+"how": "running",
+"ab": null
+}
+],
+"CNC 3": [
+{
+"fa": "FA-204494",
+"bez": "Werkzeugkopf",
+"start": "2026-10-05T06:00:00",
+"end": "2026-10-05T08:32:00",
+"how": "machine log",
+"prg": "WK4470_OP20",
+"n": 152
+},
+{
+"fa": "FA-205211",
+"bez": "Werkzeugkopf",
+"start": "2026-10-05T08:46:00",
+"end": "2026-10-05T15:15:00",
+"how": "machine log",
+"prg": "WK4569_OP20",
+"n": 389
+},
+{
+"fa": "FA-205212",
+"bez": "Werkzeugkopf",
+"start": "2026-10-05T19:18:00",
+"end": "2026-10-06T08:31:00",
+"how": "machine log",
+"prg": "WK4572_OP20",
+"n": 313
+},
+{
+"fa": "FA-205215",
+"bez": "Werkzeugkopf",
+"start": "2026-10-06T09:17:00",
+"end": "2026-10-06T15:10:00",
+"how": "machine log",
+"prg": "WK4574_OP20",
+"n": 353
+},
+{
+"fa": "FA-205218",
+"bez": "Werkzeugkopf",
+"start": "2026-10-06T15:21:00",
+"end": "2026-10-06T20:21:00",
+"how": "machine log",
+"prg": "WK4575_OP20",
+"n": 300
+},
+{
+"fa": "FA-204499",
+"bez": "Dornhalter",
+"start": "2026-10-06T20:39:00",
+"end": "2026-10-07T08:46:00",
+"how": "machine log",
+"prg": "DH3336_OP20",
+"n": 247
+},
+{
+"fa": "FA-205222",
+"bez": "Dornhalter",
+"start": "2026-10-07T09:09:00",
+"end": "2026-10-07T13:56:00",
+"how": "machine log",
+"prg": "DH3435_OP20",
+"n": 287
+},
+{
+"fa": "FA-205224",
+"bez": "Werkzeugkopf",
+"start": "2026-10-07T14:13:00",
+"end": "2026-10-07T19:34:00",
+"how": "machine log",
+"prg": "WK4577_OP20",
+"n": 321
+},
+{
+"fa": "FA-205228",
+"bez": "Werkzeugkopf",
+"start": "2026-10-07T19:53:00",
+"end": "2026-10-08T09:06:00",
+"how": "machine log",
+"prg": "WK4581_OP20",
+"n": 313
+},
+{
+"fa": "FA-205230",
+"bez": "Dornhalter",
+"start": "2026-10-08T09:33:00",
+"end": "2026-10-08T13:33:00",
+"how": "machine log",
+"prg": "DH3439_OP20",
+"n": 240
+},
+{
+"fa": "FA-204537",
+"bez": "Werkzeugkopf",
+"start": "2026-10-08T13:53:00",
+"end": "2026-10-08T18:32:00",
+"how": "machine log",
+"prg": "WK4472_OP20",
+"n": 279
+},
+{
+"fa": "FA-204540",
+"bez": "Dornhalter",
+"start": "2026-10-08T18:57:00",
+"end": "2026-10-09T07:12:00",
+"how": "machine log",
+"prg": "DH3337_OP20",
+"n": 255
+},
+{
+"fa": "FA-205235",
+"bez": "Werkzeugkopf",
+"start": "2026-10-09T07:38:00",
+"end": "2026-10-09T13:02:00",
+"how": "machine log",
+"prg": "WK4583_OP20",
+"n": 324
+},
+{
+"fa": "FA-205237",
+"bez": "Dornhalter",
+"start": "2026-10-09T13:13:00",
+"end": "2026-10-09T17:23:00",
+"how": "machine log",
+"prg": "DH3441_OP20",
+"n": 250
+},
+{
+"fa": "FA-205248",
+"bez": "Dornhalter",
+"start": "2026-10-09T21:38:00",
+"end": "2026-10-12T10:58:00",
+"how": "machine log",
+"prg": "DH3445_OP20",
+"n": 320
+},
+{
+"fa": "FA-205252",
+"bez": "Dornhalter",
+"start": "2026-10-12T11:17:00",
+"end": "2026-10-12T16:45:00",
+"how": "machine log",
+"prg": "DH3449_OP20",
+"n": 328
+},
+{
+"fa": "FA-205261",
+"bez": "Werkzeugkopf",
+"start": "2026-10-13T08:31:00",
+"end": "2026-10-13T14:06:00",
+"how": "machine log",
+"prg": "WK4586_OP20",
+"n": 335
+},
+{
+"fa": "FA-204585",
+"bez": "Dornhalter",
+"start": "2026-10-13T15:38:00",
+"end": "2026-10-13T19:50:00",
+"how": "machine log",
+"prg": "DH3342_OP20",
+"n": 252
+},
+{
+"fa": "FA-204545",
+"bez": "Dornhalter",
+"start": "2026-10-13T20:09:00",
+"end": "2026-10-14T08:36:00",
+"how": "machine log",
+"prg": "DH3338_OP20",
+"n": 267
+},
+{
+"fa": "FA-204582",
+"bez": "Werkzeugkopf",
+"start": "2026-10-14T08:52:00",
+"end": "2026-10-14T13:09:00",
+"how": "machine log",
+"prg": "WK4476_OP20",
+"n": 257
+},
+{
+"fa": "FA-205265",
+"bez": "Dornhalter",
+"start": "2026-10-14T13:29:00",
+"end": "2026-10-14T18:07:00",
+"how": "machine log",
+"prg": "DH3450_OP20",
+"n": 278
+},
+{
+"fa": "FA-205272",
+"bez": "Dornhalter",
+"start": "2026-10-15T10:57:00",
+"end": "2026-10-15T14:30:00",
+"how": "machine log",
+"prg": "DH3453_OP20",
+"n": 213
+},
+{
+"fa": "FA-205275",
+"bez": "Dornhalter",
+"start": "2026-10-15T14:45:00",
+"end": "2026-10-15T18:16:00",
+"how": "machine log",
+"prg": "DH3454_OP20",
+"n": 211
+},
+{
+"fa": "FA-205282",
+"bez": "Dornhalter",
+"start": "2026-10-15T20:02:00",
+"end": "2026-10-16T07:45:00",
+"how": "machine log",
+"prg": "DH3455_OP20",
+"n": 223
+},
+{
+"fa": "FA-204590",
+"bez": "Dornhalter",
+"start": "2026-10-16T08:42:00",
+"end": "2026-10-16T12:48:00",
+"how": "machine log",
+"prg": "DH3346_OP20",
+"n": 246
+},
+{
+"fa": "FA-205284",
+"bez": "Werkzeugkopf",
+"start": "2026-10-16T13:13:00",
+"end": "2026-10-16T18:47:00",
+"how": "machine log",
+"prg": "WK4589_OP20",
+"n": 334
+},
+{
+"fa": "FA-205297",
+"bez": "Dornhalter",
+"start": "2026-10-19T21:53:00",
+"end": "2026-10-20T09:32:00",
+"how": "machine log",
+"prg": "DH3458_OP20",
+"n": 219
+},
+{
+"fa": "FA-205303",
+"bez": "Werkzeugkopf",
+"start": "2026-10-20T14:02:00",
+"end": "2026-10-20T20:57:00",
+"how": "machine log",
+"prg": "WK4592_OP20",
+"n": 415
+},
+{
+"fa": "FA-204630",
+"bez": "Dornhalter",
+"start": "2026-10-20T21:15:00",
+"end": "2026-10-21T08:30:00",
+"how": "machine log",
+"prg": "DH3347_OP20",
+"n": 195
+},
+{
+"fa": "FA-205309",
+"bez": "Dornhalter",
+"start": "2026-10-21T08:47:00",
+"end": "2026-10-21T13:24:00",
+"how": "machine log",
+"prg": "DH3460_OP20",
+"n": 277
+},
+{
+"fa": "FA-204633",
+"bez": "Dornhalter",
+"start": "2026-10-21T13:40:00",
+"end": "2026-10-21T16:21:00",
+"how": "machine log",
+"prg": "DH3350_OP20",
+"n": 161
+},
+{
+"fa": "FA-205312",
+"bez": "Werkzeugkopf",
+"start": "2026-10-21T16:44:00",
+"end": "2026-10-22T06:35:00",
+"how": "machine log",
+"prg": "WK4595_OP20",
+"n": 351
+},
+{
+"fa": "FA-205318",
+"bez": "Dornhalter",
+"start": "2026-10-22T07:02:00",
+"end": "2026-10-22T11:06:00",
+"how": "machine log",
+"prg": "DH3463_OP20",
+"n": 244
+},
+{
+"fa": "FA-205320",
+"bez": "Dornhalter",
+"start": "2026-10-22T11:19:00",
+"end": "2026-10-22T15:47:00",
+"how": "machine log",
+"prg": "DH3465_OP20",
+"n": 268
+},
+{
+"fa": "FA-205327",
+"bez": "Werkzeugkopf",
+"start": "2026-10-22T17:02:00",
+"end": "2026-10-22T20:24:00",
+"how": "machine log",
+"prg": "WK4599_OP20",
+"n": 202
+},
+{
+"fa": "FA-204629",
+"bez": "Werkzeugkopf",
+"start": "2026-10-22T20:36:00",
+"end": "2026-10-23T10:47:00",
+"how": "machine log",
+"prg": "WK4478_OP20",
+"n": 371
+},
+{
+"fa": "FA-205329",
+"bez": "Dornhalter",
+"start": "2026-10-23T11:03:00",
+"end": "2026-10-23T13:49:00",
+"how": "machine log",
+"prg": "DH3468_OP20",
+"n": 166
+},
+{
+"fa": "FA-205333",
+"bez": "Dornhalter",
+"start": "2026-10-23T14:10:00",
+"end": "2026-10-23T18:17:00",
+"how": "machine log",
+"prg": "DH3472_OP20",
+"n": 247
+},
+{
+"fa": "FA-205336",
+"bez": "Dornhalter",
+"start": "2026-10-23T20:50:00",
+"end": "2026-10-26T08:02:00",
+"how": "machine log",
+"prg": "DH3476_OP20",
+"n": 192
+},
+{
+"fa": "FA-204676",
+"bez": "Dornhalter",
+"start": "2026-10-26T08:19:00",
+"end": "2026-10-26T12:52:00",
+"how": "machine log",
+"prg": "DH3353_OP20",
+"n": 273
+},
+{
+"fa": "FA-205338",
+"bez": "Werkzeugkopf",
+"start": "2026-10-26T13:12:00",
+"end": "2026-10-26T18:40:00",
+"how": "machine log",
+"prg": "WK4602_OP20",
+"n": 328
+},
+{
+"fa": "FA-205341",
+"bez": "Dornhalter",
+"start": "2026-10-26T18:54:00",
+"end": "2026-10-27T06:33:00",
+"how": "machine log",
+"prg": "DH3477_OP20",
+"n": 219
+},
+{
+"fa": "FA-205347",
+"bez": "Werkzeugkopf",
+"start": "2026-10-27T06:52:00",
+"end": "2026-10-27T12:33:00",
+"how": "machine log",
+"prg": "WK4606_OP20",
+"n": 341
+},
+{
+"fa": "FA-205353",
+"bez": "Dornhalter",
+"start": "2026-10-27T18:54:00",
+"end": "2026-10-28T07:21:00",
+"how": "machine log",
+"prg": "DH3478_OP20",
+"n": 267
+},
+{
+"fa": "FA-204680",
+"bez": "Dornhalter",
+"start": "2026-10-28T07:44:00",
+"end": "2026-10-28T11:51:00",
+"how": "machine log",
+"prg": "DH3354_OP20",
+"n": 247
+},
+{
+"fa": "FA-205358",
+"bez": "Dornhalter",
+"start": "2026-10-28T12:09:00",
+"end": "2026-10-28T15:42:00",
+"how": "machine log",
+"prg": "DH3481_OP20",
+"n": 213
+},
+{
+"fa": "FA-204672",
+"bez": "Werkzeugkopf",
+"start": "2026-10-28T16:09:00",
+"end": "2026-10-28T20:46:00",
+"how": "machine log",
+"prg": "WK4481_OP20",
+"n": 277
+},
+{
+"fa": "FA-205362",
+"bez": "Dornhalter",
+"start": "2026-10-29T16:11:00",
+"end": "2026-10-29T19:53:00",
+"how": "machine log",
+"prg": "DH3485_OP20",
+"n": 222
+},
+{
+"fa": "FA-205366",
+"bez": "Werkzeugkopf",
+"start": "2026-10-29T20:07:00",
+"end": "2026-10-30T08:55:00",
+"how": "machine log",
+"prg": "WK4607_OP20",
+"n": 288
+},
+{
+"fa": "FA-205372",
+"bez": "Werkzeugkopf",
+"start": "2026-10-30T09:10:00",
+"end": "2026-10-30T13:46:00",
+"how": "machine log",
+"prg": "WK4608_OP20",
+"n": 276
+},
+{
+"fa": "FA-205376",
+"bez": "Werkzeugkopf",
+"start": "2026-10-30T14:00:00",
+"end": "2026-10-30T20:02:00",
+"how": "machine log",
+"prg": "WK4609_OP20",
+"n": 362
+},
+{
+"fa": "FA-205379",
+"bez": "Dornhalter",
+"start": "2026-10-30T20:20:00",
+"end": "2026-11-02T08:11:00",
+"how": "machine log",
+"prg": "DH3487_OP20",
+"n": 231
+},
+{
+"fa": "FA-205385",
+"bez": "Werkzeugkopf",
+"start": "2026-11-02T10:13:00",
+"end": "2026-11-02T14:39:00",
+"how": "machine log",
+"prg": "WK4611_OP20",
+"n": 266
+},
+{
+"fa": "FA-204720",
+"bez": "Dornhalter",
+"start": "2026-11-02T14:53:00",
+"end": "2026-11-02T19:23:00",
+"how": "machine log",
+"prg": "DH3358_OP20",
+"n": 270
+},
+{
+"fa": "FA-205386",
+"bez": "Dornhalter",
+"start": "2026-11-02T19:44:00",
+"end": "2026-11-03T07:55:00",
+"how": "machine log",
+"prg": "DH3489_OP20",
+"n": 251
+},
+{
+"fa": "FA-205390",
+"bez": "Werkzeugkopf",
+"start": "2026-11-03T08:14:00",
+"end": "2026-11-03T12:59:00",
+"how": "machine log",
+"prg": "WK4614_OP20",
+"n": 285
+},
+{
+"fa": "FA-205392",
+"bez": "Dornhalter",
+"start": "2026-11-03T13:20:00",
+"end": "2026-11-03T17:26:00",
+"how": "machine log",
+"prg": "DH3490_OP20",
+"n": 246
+},
+{
+"fa": "FA-204719",
+"bez": "Werkzeugkopf",
+"start": "2026-11-03T17:52:00",
+"end": "2026-11-04T06:42:00",
+"how": "machine log",
+"prg": "WK4484_OP20",
+"n": 290
+},
+{
+"fa": "FA-205395",
+"bez": "Werkzeugkopf",
+"start": "2026-11-04T07:01:00",
+"end": "2026-11-04T11:31:00",
+"how": "machine log",
+"prg": "WK4616_OP20",
+"n": 270
+},
+{
+"fa": "FA-205406",
+"bez": "Dornhalter",
+"start": "2026-11-04T13:26:00",
+"end": "2026-11-04T17:17:00",
+"how": "machine log",
+"prg": "DH3491_OP20",
+"n": 231
+},
+{
+"fa": "FA-205409",
+"bez": "Dornhalter",
+"start": "2026-11-04T20:01:00",
+"end": "2026-11-05T07:32:00",
+"how": "machine log",
+"prg": "DH3494_OP20",
+"n": 211
+},
+{
+"fa": "FA-204725",
+"bez": "Dornhalter",
+"start": "2026-11-05T07:56:00",
+"end": "2026-11-05T12:37:00",
+"how": "machine log",
+"prg": "DH3361_OP20",
+"n": 139
+},
+{
+"fa": "FA-205411",
+"bez": "Dornhalter",
+"start": "2026-11-05T14:56:00",
+"end": "2026-11-05T19:22:00",
+"how": "machine log",
+"prg": "DH3496_OP20",
+"n": 266
+},
+{
+"fa": "FA-205414",
+"bez": "Dornhalter",
+"start": "2026-11-05T19:43:00",
+"end": "2026-11-06T06:57:00",
+"how": "machine log",
+"prg": "DH3499_OP20",
+"n": 194
+},
+{
+"fa": "FA-205417",
+"bez": "Dornhalter",
+"start": "2026-11-06T07:22:00",
+"end": "2026-11-06T11:38:00",
+"how": "machine log",
+"prg": "DH3503_OP20",
+"n": 256
+},
+{
+"fa": "FA-205421",
+"bez": "Dornhalter",
+"start": "2026-11-06T11:50:00",
+"end": "2026-11-06T16:03:00",
+"how": "machine log",
+"prg": "DH3504_OP20",
+"n": 253
+},
+{
+"fa": "FA-205424",
+"bez": "Werkzeugkopf",
+"start": "2026-11-06T16:14:00",
+"end": "2026-11-06T21:26:00",
+"how": "machine log",
+"prg": "WK4619_OP20",
+"n": 312
+},
+{
+"fa": "FA-205426",
+"bez": "Werkzeugkopf",
+"start": "2026-11-06T21:50:00",
+"end": "2026-11-09T11:23:00",
+"how": "machine log",
+"prg": "WK4623_OP20",
+"n": 333
+},
+{
+"fa": "FA-204765",
+"bez": "Dornhalter",
+"start": "2026-11-09T11:40:00",
+"end": "2026-11-09T16:03:00",
+"how": "machine log",
+"prg": "DH3365_OP20",
+"n": 263
+},
+{
+"fa": "FA-204769",
+"bez": "Dornhalter",
+"start": "2026-11-09T16:30:00",
+"end": "2026-11-09T21:42:00",
+"how": "machine log",
+"prg": "DH3367_OP20",
+"n": 312
+},
+{
+"fa": "FA-205426",
+"bez": "Werkzeugkopf",
+"start": "2026-11-10T06:05:00",
+"end": "2026-11-10T07:57:00",
+"how": "machine log",
+"prg": "WK4623_NA",
+"n": 112
+},
+{
+"fa": "FA-205428",
+"bez": "Dornhalter",
+"start": "2026-11-10T08:13:00",
+"end": "2026-11-10T13:25:00",
+"how": "machine log",
+"prg": "DH3508_OP20",
+"n": 312
+},
+{
+"fa": "FA-204769",
+"bez": "Dornhalter",
+"start": "2026-11-10T13:41:00",
+"end": "2026-11-10T15:18:00",
+"how": "machine log",
+"prg": "DH3367_NA",
+"n": 97
+},
+{
+"fa": "FA-205432",
+"bez": "Werkzeugkopf",
+"start": "2026-11-10T15:30:00",
+"end": "2026-11-10T20:38:00",
+"how": "machine log",
+"prg": "WK4625_OP20",
+"n": 308
+},
+{
+"fa": "FA-205439",
+"bez": "Dornhalter",
+"start": "2026-11-10T20:56:00",
+"end": "2026-11-11T08:39:00",
+"how": "machine log",
+"prg": "DH3510_OP20",
+"n": 223
+},
+{
+"fa": "FA-205441",
+"bez": "Dornhalter",
+"start": "2026-11-11T08:53:00",
+"end": "2026-11-11T13:32:00",
+"how": "machine log",
+"prg": "DH3511_OP20",
+"n": 279
+},
+{
+"fa": "FA-205432",
+"bez": "Werkzeugkopf",
+"start": "2026-11-11T13:49:00",
+"end": "2026-11-11T16:08:00",
+"how": "machine log",
+"prg": "WK4625_NA",
+"n": 139
+},
+{
+"fa": "FA-205443",
+"bez": "Dornhalter",
+"start": "2026-11-11T16:25:00",
+"end": "2026-11-11T20:44:00",
+"how": "machine log",
+"prg": "DH3512_OP20",
+"n": 259
+},
+{
+"fa": "FA-204762",
+"bez": "Werkzeugkopf",
+"start": "2026-11-11T21:02:00",
+"end": "2026-11-12T10:47:00",
+"how": "machine log",
+"prg": "WK4486_OP20",
+"n": 345
+},
+{
+"fa": "FA-205432",
+"bez": "Werkzeugkopf",
+"start": "2026-11-12T11:02:00",
+"end": "2026-11-12T13:10:00",
+"how": "machine log",
+"prg": "WK4625_NA",
+"n": 128
+},
+{
+"fa": "FA-205447",
+"bez": "Werkzeugkopf",
+"start": "2026-11-12T13:26:00",
+"end": "2026-11-12T17:17:00",
+"how": "machine log",
+"prg": "WK4627_OP20",
+"n": 231
+},
+{
+"fa": "FA-204762",
+"bez": "Werkzeugkopf",
+"start": "2026-11-12T17:40:00",
+"end": "2026-11-12T19:55:00",
+"how": "machine log",
+"prg": "WK4486_NA",
+"n": 135
+},
+{
+"fa": "FA-205451",
+"bez": "Werkzeugkopf",
+"start": "2026-11-12T20:21:00",
+"end": "2026-11-13T07:41:00",
+"how": "machine log",
+"prg": "WK4628_OP20",
+"n": 200
+},
+{
+"fa": "FA-205447",
+"bez": "Werkzeugkopf",
+"start": "2026-11-13T08:05:00",
+"end": "2026-11-13T09:32:00",
+"how": "machine log",
+"prg": "WK4627_NA",
+"n": 87
+},
+{
+"fa": "FA-205454",
+"bez": "Werkzeugkopf",
+"start": "2026-11-13T09:51:00",
+"end": "2026-11-13T14:36:00",
+"how": "machine log",
+"prg": "WK4630_OP20",
+"n": 285
+},
+{
+"fa": "FA-204762",
+"bez": "Werkzeugkopf",
+"start": "2026-11-13T14:53:00",
+"end": "2026-11-13T17:39:00",
+"how": "machine log",
+"prg": "WK4486_NA",
+"n": 166
+},
+{
+"fa": "FA-205457",
+"bez": "Dornhalter",
+"start": "2026-11-13T17:50:00",
+"end": "2026-11-13T21:03:00",
+"how": "machine log",
+"prg": "DH3514_OP20",
+"n": 193
+},
+{
+"fa": "FA-205454",
+"bez": "Werkzeugkopf",
+"start": "2026-11-13T21:20:00",
+"end": "2026-11-16T07:21:00",
+"how": "machine log",
+"prg": "WK4630_NA",
+"n": 121
+},
+{
+"fa": "FA-205463",
+"bez": "Werkzeugkopf",
+"start": "2026-11-16T07:35:00",
+"end": "2026-11-16T16:38:00",
+"how": "machine log",
+"prg": "WK4631_OP20",
+"n": 543
+},
+{
+"fa": "FA-205457",
+"bez": "Dornhalter",
+"start": "2026-11-16T17:00:00",
+"end": "2026-11-16T18:52:00",
+"how": "machine log",
+"prg": "DH3514_NA",
+"n": 112
+},
+{
+"fa": "FA-205465",
+"bez": "Dornhalter",
+"start": "2026-11-16T19:03:00",
+"end": "2026-11-17T07:01:00",
+"how": "machine log",
+"prg": "DH3515_OP20",
+"n": 238
+},
+{
+"fa": "FA-205463",
+"bez": "Werkzeugkopf",
+"start": "2026-11-17T07:17:00",
+"end": "2026-11-17T09:38:00",
+"how": "machine log",
+"prg": "WK4631_NA",
+"n": 141
+},
+{
+"fa": "FA-205470",
+"bez": "Werkzeugkopf",
+"start": "2026-11-17T09:51:00",
+"end": "2026-11-17T15:07:00",
+"how": "machine log",
+"prg": "WK4634_OP20",
+"n": 316
+},
+{
+"fa": "FA-205475",
+"bez": "Werkzeugkopf",
+"start": "2026-11-17T15:27:00",
+"end": "2026-11-17T17:51:00",
+"how": "machine log",
+"prg": "WK4635_OP20",
+"n": 144
+},
+{
+"fa": "FA-205476",
+"bez": "Dornhalter",
+"start": "2026-11-17T18:07:00",
+"end": "2026-11-17T21:52:00",
+"how": "machine log",
+"prg": "DH3516_OP20",
+"n": 225
+},
+{
+"fa": "FA-205470",
+"bez": "Werkzeugkopf",
+"start": "2026-11-18T06:19:00",
+"end": "2026-11-18T08:10:00",
+"how": "machine log",
+"prg": "WK4634_NA",
+"n": 111
+},
+{
+"fa": "FA-205475",
+"bez": "Werkzeugkopf",
+"start": "2026-11-18T08:21:00",
+"end": "2026-11-18T10:28:00",
+"how": "machine log",
+"prg": "WK4635_NA",
+"n": 127
+},
+{
+"fa": "FA-205482",
+"bez": "Dornhalter",
+"start": "2026-11-18T10:46:00",
+"end": "2026-11-18T14:03:00",
+"how": "machine log",
+"prg": "DH3519_OP20",
+"n": 197
+},
+{
+"fa": "FA-205489",
+"bez": "Werkzeugkopf",
+"start": "2026-11-18T14:44:00",
+"end": "2026-11-18T19:32:00",
+"how": "machine log",
+"prg": "WK4638_OP20",
+"n": 288
+},
+{
+"fa": "FA-204812",
+"bez": "Dornhalter",
+"start": "2026-11-18T19:55:00",
+"end": "2026-11-19T07:51:00",
+"how": "machine log",
+"prg": "DH3368_OP20",
+"n": 236
+},
+{
+"fa": "FA-205482",
+"bez": "Dornhalter",
+"start": "2026-11-19T08:10:00",
+"end": "2026-11-19T09:45:00",
+"how": "machine log",
+"prg": "DH3519_NA",
+"n": 95
+},
+{
+"fa": "FA-205489",
+"bez": "Werkzeugkopf",
+"start": "2026-11-19T10:00:00",
+"end": "2026-11-19T12:38:00",
+"how": "machine log",
+"prg": "WK4638_NA",
+"n": 158
+},
+{
+"fa": "FA-204808",
+"bez": "Werkzeugkopf",
+"start": "2026-11-19T12:49:00",
+"end": "2026-11-19T18:03:00",
+"how": "machine log",
+"prg": "WK4488_OP20",
+"n": 314
+},
+{
+"fa": "FA-205489",
+"bez": "Werkzeugkopf",
+"start": "2026-11-19T18:23:00",
+"end": "2026-11-19T20:31:00",
+"how": "machine log",
+"prg": "WK4638_NA",
+"n": 128
+},
+{
+"fa": "FA-204814",
+"bez": "Dornhalter",
+"start": "2026-11-19T20:46:00",
+"end": "2026-11-20T08:33:00",
+"how": "machine log",
+"prg": "DH3370_OP20",
+"n": 227
+},
+{
+"fa": "FA-204808",
+"bez": "Werkzeugkopf",
+"start": "2026-11-20T08:47:00",
+"end": "2026-11-20T10:36:00",
+"how": "machine log",
+"prg": "WK4488_NA",
+"n": 109
+},
+{
+"fa": "FA-205492",
+"bez": "Werkzeugkopf",
+"start": "2026-11-20T10:58:00",
+"end": null,
+"how": "running",
+"prg": "WK4639_OP20",
+"n": 182
+}
+]
+}

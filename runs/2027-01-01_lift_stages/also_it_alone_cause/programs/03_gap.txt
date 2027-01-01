@@ -1,0 +1,156 @@
+MONDAY 23.11. 15:15 - 17:50
+23.11. 15:15:24 SCHWEISS1  111 Start FA-209813  [SCHWEISS1_KW48.csv:106]
+23.11. 15:20:02 LASER1     105 Fertig FA-209835  [LASER1_KW48.csv:102]
+23.11. 15:20:06 LASER1     105 Kassette ausgeschoben  [LASER1_KW48.csv:103]
+23.11. 15:20:57 LASER1     105 Platz frei  [LASER1_KW48.csv:104]
+23.11. 15:21:29 FLS           reported done TA-49343 K105 LASER1->PUFFER  (start ab 15:20:30, +59 s) 
+23.11. 15:23:03 KANT2      103 Fertig FA-209834  [KANT2_KW48.csv:107]
+23.11. 15:23:07 KANT2      103 Kassette ausgeschoben  [KANT2_KW48.csv:108]
+23.11. 15:23:09 FLS           sent      TA-49349 K103 KANT2->PUFFER  (start ab 15:24:00)  [Transportauftraege_KW48.csv:126]
+23.11. 15:23:10 FLS           sent      TA-49350 K105 PUFFER->KANT2  (start ab 15:26:30)  [Transportauftraege_KW48.csv:127]
+23.11. 15:24:05 FLS           reported done TA-49346 K122 PUFFER->LASER1  (start ab 15:23:00, +65 s) 
+23.11. 15:24:24 LASER1     122 Kassette eingezogen  [LASER1_KW48.csv:105]
+23.11. 15:24:34 KANT2      103 Platz frei  [KANT2_KW48.csv:109]
+23.11. 15:24:51 LASER1     122 Start FA-209839  [LASER1_KW48.csv:106]
+23.11. 15:25:06 FLS           reported done TA-49349 K103 KANT2->PUFFER  (start ab 15:24:00, +66 s) 
+23.11. 15:27:43 FLS           reported done TA-49350 K105 PUFFER->KANT2  (start ab 15:26:30, +73 s) 
+23.11. 15:28:02 KANT2      105 Kassette eingezogen  [KANT2_KW48.csv:110]
+23.11. 15:28:30 KANT2      105 Start FA-209835  [KANT2_KW48.csv:111]
+23.11. 15:30:30 FLS           sent      TA-49351 K122 LASER1->PUFFER  (start ab 15:45:00)  [Transportauftraege_KW48.csv:128]
+23.11. 15:30:31 FLS           sent      TA-49352 K124 PUFFER->LASER1  (start ab 15:47:30)  [Transportauftraege_KW48.csv:129]
+23.11. 15:37:50 SCHWEISS1  111 Fertig FA-209813  [SCHWEISS1_KW48.csv:107]
+23.11. 15:37:54 SCHWEISS1  111 Kassette ausgeschoben  [SCHWEISS1_KW48.csv:108]
+23.11. 15:37:56 FLS           sent      TA-49354 K111 SCHWEISS1->PUFFER  (start ab 15:39:00)  [Transportauftraege_KW48.csv:130]
+23.11. 15:37:57 FLS           sent      TA-49355 K117 PUFFER->SCHWEISS1  (start ab 15:41:30)  [Transportauftraege_KW48.csv:131]
+23.11. 15:39:32 SCHWEISS1  111 Platz frei  [SCHWEISS1_KW48.csv:109]
+23.11. 15:40:03 FLS           reported done TA-49354 K111 SCHWEISS1->PUFFER  (start ab 15:39:00, +63 s) 
+23.11. 15:42:29 FLS           reported done TA-49355 K117 PUFFER->SCHWEISS1  (start ab 15:41:30, +59 s) 
+23.11. 15:42:43 SCHWEISS1  117 Kassette eingezogen  [SCHWEISS1_KW48.csv:110]
+23.11. 15:43:34 SCHWEISS1  117 Start FA-209829  [SCHWEISS1_KW48.csv:111]
+23.11. 15:44:13 LASER1     122 Fertig FA-209839  [LASER1_KW48.csv:107]
+23.11. 15:44:17 LASER1     122 Kassette ausgeschoben  [LASER1_KW48.csv:108]
+23.11. 15:45:24 LASER1     122 Platz frei  [LASER1_KW48.csv:109]
+23.11. 15:45:49 FLS           reported done TA-49351 K122 LASER1->PUFFER  (start ab 15:45:00, +49 s) 
+23.11. 15:46:21 KANT2      105 Fertig FA-209835  [KANT2_KW48.csv:112]
+23.11. 15:46:25 KANT2      105 Kassette ausgeschoben  [KANT2_KW48.csv:113]
+23.11. 15:48:29 FLS           reported done TA-49352 K124 PUFFER->LASER1  (start ab 15:47:30, +59 s) 
+23.11. 15:48:50 LASER1     124 Kassette eingezogen  [LASER1_KW48.csv:110]
+23.11. 15:49:47 LASER1     124 Start FA-209842  [LASER1_KW48.csv:111]
+23.11. 16:03:29 SCHWEISS1  117 Fertig FA-209829  [SCHWEISS1_KW48.csv:112]
+23.11. 16:03:33 SCHWEISS1  117 Kassette ausgeschoben  [SCHWEISS1_KW48.csv:113]
+23.11. 16:10:22 LASER1     124 Fertig FA-209842  [LASER1_KW48.csv:112]
+23.11. 16:10:26 LASER1     124 Kassette ausgeschoben  [LASER1_KW48.csv:113]
+23.11. 17:05:42 FLS           sent      TA-49356 K105 KANT2->PUFFER  (start ab 17:06:30)  [Transportauftraege_KW48.csv:132]
+23.11. 17:05:43 FLS           sent      TA-49357 K102 PUFFER->KANT2  (start ab 17:09:00)  [Transportauftraege_KW48.csv:133]
+23.11. 17:05:47 FLS           sent      TA-49360 K124 LASER1->PUFFER  (start ab 17:07:00)  [Transportauftraege_KW48.csv:134]
+23.11. 17:05:48 FLS           sent      TA-49363 K104 PUFFER->LASER1  (start ab 17:09:30)  [Transportauftraege_KW48.csv:135]
+23.11. 17:05:49 FLS           sent      TA-49366 K117 SCHWEISS1->PUFFER  (start ab 17:07:00)  [Transportauftraege_KW48.csv:136]
+23.11. 17:05:50 FLS           sent      TA-49367 K120 PUFFER->SCHWEISS1  (start ab 17:09:30)  [Transportauftraege_KW48.csv:137]
+23.11. 17:11:06 KANT2      105 Platz frei  [KANT2_KW48.csv:114]
+23.11. 17:11:30 FLS           reported done TA-49356 K105 KANT2->PUFFER  (start ab 17:06:30, +300 s) 
+23.11. 17:12:07 LASER1     124 Platz frei  [LASER1_KW48.csv:114]
+23.11. 17:12:39 FLS           reported done TA-49360 K124 LASER1->PUFFER  (start ab 17:07:00, +339 s) 
+23.11. 17:13:03 SCHWEISS1  117 Platz frei  [SCHWEISS1_KW48.csv:114]
+23.11. 17:13:29 FLS           reported done TA-49366 K117 SCHWEISS1->PUFFER  (start ab 17:07:00, +389 s) 
+23.11. 17:14:24 FLS           reported done TA-49357 K102 PUFFER->KANT2  (start ab 17:09:00, +324 s) 
+23.11. 17:14:40 KANT2      102 Kassette eingezogen  [KANT2_KW48.csv:115]
+23.11. 17:15:32 FLS           reported done TA-49363 K104 PUFFER->LASER1  (start ab 17:09:30, +362 s) 
+23.11. 17:15:46 KANT2      102 Start FA-209830  [KANT2_KW48.csv:116]
+23.11. 17:15:54 LASER1     104 Kassette eingezogen  [LASER1_KW48.csv:115]
+23.11. 17:16:20 LASER1     104 Start FA-209846  [LASER1_KW48.csv:116]
+23.11. 17:16:36 FLS           reported done TA-49367 K120 PUFFER->SCHWEISS1  (start ab 17:09:30, +426 s) 
+23.11. 17:17:00 SCHWEISS1  120 Kassette eingezogen  [SCHWEISS1_KW48.csv:115]
+23.11. 17:17:54 SCHWEISS1  120 Start FA-209802  [SCHWEISS1_KW48.csv:116]
+23.11. 17:22:00 FLS           sent      TA-49368 K104 LASER1->PUFFER  (start ab 17:36:30)  [Transportauftraege_KW48.csv:138]
+23.11. 17:22:01 FLS           sent      TA-49369 K123 PUFFER->LASER1  (start ab 17:39:00)  [Transportauftraege_KW48.csv:139]
+23.11. 17:33:07 KANT2      102 Fertig FA-209830  [KANT2_KW48.csv:117]
+23.11. 17:33:11 KANT2      102 Kassette ausgeschoben  [KANT2_KW48.csv:118]
+23.11. 17:33:13 FLS           sent      TA-49372 K102 KANT2->PUFFER  (start ab 17:34:00)  [Transportauftraege_KW48.csv:140]
+23.11. 17:33:14 FLS           sent      TA-49373 K124 PUFFER->KANT2  (start ab 17:36:30)  [Transportauftraege_KW48.csv:141]
+23.11. 17:33:21 SCHWEISS1  120 Fertig FA-209802  [SCHWEISS1_KW48.csv:117]
+23.11. 17:33:25 SCHWEISS1  120 Kassette ausgeschoben  [SCHWEISS1_KW48.csv:118]
+23.11. 17:33:27 FLS           sent      TA-49374 K120 SCHWEISS1->PUFFER  (start ab 17:34:30)  [Transportauftraege_KW48.csv:142]
+23.11. 17:33:28 FLS           sent      TA-49377 K105 PUFFER->SCHWEISS1  (start ab 17:37:00)  [Transportauftraege_KW48.csv:143]
+23.11. 17:36:03 LASER1     104 Fertig FA-209846  [LASER1_KW48.csv:117]
+23.11. 17:36:07 LASER1     104 Kassette ausgeschoben  [LASER1_KW48.csv:118]
+23.11. 17:38:35 KANT2      102 Platz frei  [KANT2_KW48.csv:119]
+23.11. 17:38:57 FLS           reported done TA-49372 K102 KANT2->PUFFER  (start ab 17:34:00, +297 s) 
+23.11. 17:39:22 SCHWEISS1  120 Platz frei  [SCHWEISS1_KW48.csv:119]
+23.11. 17:39:57 FLS           reported done TA-49374 K120 SCHWEISS1->PUFFER  (start ab 17:34:30, +327 s) 
+23.11. 17:41:07 LASER1     104 Platz frei  [LASER1_KW48.csv:119]
+23.11. 17:41:43 FLS           reported done TA-49368 K104 LASER1->PUFFER  (start ab 17:36:30, +313 s) 
+23.11. 17:42:36 FLS           reported done TA-49373 K124 PUFFER->KANT2  (start ab 17:36:30, +366 s) 
+23.11. 17:42:54 KANT2      124 Kassette eingezogen  [KANT2_KW48.csv:120]
+23.11. 17:43:28 FLS           reported done TA-49377 K105 PUFFER->SCHWEISS1  (start ab 17:37:00, +388 s) 
+23.11. 17:43:45 KANT2      124 Start FA-209842  [KANT2_KW48.csv:121]
+23.11. 17:43:46 SCHWEISS1  105 Kassette eingezogen  [SCHWEISS1_KW48.csv:120]
+23.11. 17:44:34 FLS           reported done TA-49369 K123 PUFFER->LASER1  (start ab 17:39:00, +334 s) 
+23.11. 17:44:42 LASER1     123 Kassette eingezogen  [LASER1_KW48.csv:120]
+23.11. 17:44:45 SCHWEISS1  105 Start FA-209835  [SCHWEISS1_KW48.csv:121]
+23.11. 17:45:34 LASER1     123 Start FA-209850  [LASER1_KW48.csv:121]
+
+
+WEDNESDAY 18.11. 09:50 - 11:05
+18.11. 09:50:08 FLS           reported done TA-47946 K121 PUFFER->KANT2  (start ab 09:49:00, +68 s) 
+18.11. 09:50:17 KANT2      121 Kassette eingezogen  [KANT2_KW47.csv:397]
+18.11. 09:51:15 KANT2      121 Start FA-209536  [KANT2_KW47.csv:398]
+18.11. 09:52:57 SCHWEISS1  123 Fertig FA-209524  [SCHWEISS1_KW47.csv:404]
+18.11. 09:53:01 SCHWEISS1  123 Kassette ausgeschoben  [SCHWEISS1_KW47.csv:405]
+18.11. 09:53:03 FLS           sent      TA-47948 K123 SCHWEISS1->PUFFER  (start ab 09:54:00)  [Transportauftraege_KW47.csv:475]
+18.11. 09:53:04 FLS           sent      TA-47951 K104 PUFFER->SCHWEISS1  (start ab 09:56:30)  [Transportauftraege_KW47.csv:476]
+18.11. 09:54:29 SCHWEISS1  123 Platz frei  [SCHWEISS1_KW47.csv:406]
+18.11. 09:54:30 FLS           sent      TA-47953 K124 LASER1->PUFFER  (start ab 10:09:00)  [Transportauftraege_KW47.csv:477]
+18.11. 09:54:31 FLS           sent      TA-47954 K113 PUFFER->LASER1  (start ab 10:11:30)  [Transportauftraege_KW47.csv:478]
+18.11. 09:55:03 FLS           reported done TA-47948 K123 SCHWEISS1->PUFFER  (start ab 09:54:00, +63 s) 
+18.11. 09:57:26 FLS           reported done TA-47951 K104 PUFFER->SCHWEISS1  (start ab 09:56:30, +56 s) 
+18.11. 09:57:44 SCHWEISS1  104 Kassette eingezogen  [SCHWEISS1_KW47.csv:407]
+18.11. 09:58:18 SCHWEISS1  104 Start FA-209530  [SCHWEISS1_KW47.csv:408]
+18.11. 10:08:17 LASER1     124 Fertig FA-209540  [LASER1_KW47.csv:384]
+18.11. 10:08:21 LASER1     124 Kassette ausgeschoben  [LASER1_KW47.csv:385]
+18.11. 10:09:24 LASER1     124 Platz frei  [LASER1_KW47.csv:386]
+18.11. 10:09:55 FLS           reported done TA-47953 K124 LASER1->PUFFER  (start ab 10:09:00, +55 s) 
+18.11. 10:11:09 KANT2      121 Fertig FA-209536  [KANT2_KW47.csv:399]
+18.11. 10:11:13 KANT2      121 Kassette ausgeschoben  [KANT2_KW47.csv:400]
+18.11. 10:11:15 FLS           sent      TA-47956 K121 KANT2->PUFFER  (start ab 10:12:00)  [Transportauftraege_KW47.csv:479]
+18.11. 10:11:16 FLS           sent      TA-47959 K124 PUFFER->KANT2  (start ab 10:14:30)  [Transportauftraege_KW47.csv:480]
+18.11. 10:15:37 SCHWEISS1  104 Fertig FA-209530  [SCHWEISS1_KW47.csv:409]
+18.11. 10:15:41 SCHWEISS1  104 Kassette ausgeschoben  [SCHWEISS1_KW47.csv:410]
+18.11. 10:15:43 FLS           sent      TA-47961 K104 SCHWEISS1->PUFFER  (start ab 10:16:30)  [Transportauftraege_KW47.csv:481]
+18.11. 10:15:44 FLS           sent      TA-47963 K107 PUFFER->SCHWEISS1  (start ab 10:19:00)  [Transportauftraege_KW47.csv:482]
+18.11. 10:35:25 FLS           reported done TA-47954 K113 PUFFER->LASER1  (start ab 10:11:30, +1435 s) ueberfaellig
+18.11. 10:35:43 LASER1     113 Kassette eingezogen  [LASER1_KW47.csv:387]
+18.11. 10:35:54 KANT2      121 Platz frei  [KANT2_KW47.csv:401]
+18.11. 10:36:20 FLS           reported done TA-47956 K121 KANT2->PUFFER  (start ab 10:12:00, +1460 s) ueberfaellig
+18.11. 10:36:49 LASER1     113 Start FA-209543  [LASER1_KW47.csv:388]
+18.11. 10:37:23 FLS           reported done TA-47959 K124 PUFFER->KANT2  (start ab 10:14:30, +1373 s) ueberfaellig
+18.11. 10:37:42 KANT2      124 Kassette eingezogen  [KANT2_KW47.csv:402]
+18.11. 10:37:49 SCHWEISS1  104 Platz frei  [SCHWEISS1_KW47.csv:411]
+18.11. 10:38:22 FLS           reported done TA-47961 K104 SCHWEISS1->PUFFER  (start ab 10:16:30, +1312 s) ueberfaellig
+18.11. 10:38:35 KANT2      124 Start FA-209540  [KANT2_KW47.csv:403]
+18.11. 10:39:28 FLS           reported done TA-47963 K107 PUFFER->SCHWEISS1  (start ab 10:19:00, +1228 s) ueberfaellig
+18.11. 10:39:33 SCHWEISS1  107 Kassette eingezogen  [SCHWEISS1_KW47.csv:412]
+18.11. 10:40:42 SCHWEISS1  107 Start FA-209518  [SCHWEISS1_KW47.csv:413]
+18.11. 10:43:00 FLS           sent      TA-47966 K113 LASER1->PUFFER  (start ab 10:57:30)  [Transportauftraege_KW47.csv:483]
+18.11. 10:43:01 FLS           sent      TA-47969 K105 PUFFER->LASER1  (start ab 11:00:00)  [Transportauftraege_KW47.csv:484]
+18.11. 10:56:32 KANT2      124 Fertig FA-209540  [KANT2_KW47.csv:404]
+18.11. 10:56:36 KANT2      124 Kassette ausgeschoben  [KANT2_KW47.csv:405]
+18.11. 10:56:38 FLS           sent      TA-47972 K124 KANT2->PUFFER  (start ab 10:57:30)  [Transportauftraege_KW47.csv:485]
+18.11. 10:56:39 FLS           sent      TA-47975 K108 PUFFER->KANT2  (start ab 11:00:00)  [Transportauftraege_KW47.csv:486]
+18.11. 10:56:50 LASER1     113 Fertig FA-209543  [LASER1_KW47.csv:389]
+18.11. 10:56:54 LASER1     113 Kassette ausgeschoben  [LASER1_KW47.csv:390]
+18.11. 10:57:57 LASER1     113 Platz frei  [LASER1_KW47.csv:391]
+18.11. 10:58:30 FLS           reported done TA-47966 K113 LASER1->PUFFER  (start ab 10:57:30, +60 s) 
+18.11. 10:59:04 KANT2      124 Platz frei  [KANT2_KW47.csv:406]
+18.11. 10:59:33 FLS           reported done TA-47972 K124 KANT2->PUFFER  (start ab 10:57:30, +123 s) 
+18.11. 10:59:46 SCHWEISS1  107 Fertig FA-209518  [SCHWEISS1_KW47.csv:414]
+18.11. 10:59:50 SCHWEISS1  107 Kassette ausgeschoben  [SCHWEISS1_KW47.csv:415]
+18.11. 10:59:52 FLS           sent      TA-47976 K107 SCHWEISS1->PUFFER  (start ab 11:01:00)  [Transportauftraege_KW47.csv:487]
+18.11. 10:59:53 FLS           sent      TA-47977 K101 PUFFER->SCHWEISS1  (start ab 11:03:30)  [Transportauftraege_KW47.csv:488]
+18.11. 11:01:10 FLS           reported done TA-47969 K105 PUFFER->LASER1  (start ab 11:00:00, +70 s) 
+18.11. 11:02:10 FLS           reported done TA-47975 K108 PUFFER->KANT2  (start ab 11:00:00, +130 s) 
+18.11. 11:02:18 KANT2      108 Kassette eingezogen  [KANT2_KW47.csv:407]
+18.11. 11:02:39 SCHWEISS1  107 Platz frei  [SCHWEISS1_KW47.csv:416]
+18.11. 11:03:08 FLS           reported done TA-47976 K107 SCHWEISS1->PUFFER  (start ab 11:01:00, +128 s) 
+18.11. 11:03:26 KANT2      108 Start FA-209520  [KANT2_KW47.csv:408]
+18.11. 11:04:34 FLS           reported done TA-47977 K101 PUFFER->SCHWEISS1  (start ab 11:03:30, +64 s) 
+18.11. 11:04:55 SCHWEISS1  101 Kassette eingezogen  [SCHWEISS1_KW47.csv:417]

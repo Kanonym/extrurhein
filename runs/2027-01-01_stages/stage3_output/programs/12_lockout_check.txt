@@ -1,0 +1,6 @@
+words for a stuck or crashed machine in the two lists: ['klemmt']
+safety: May still be down or under repair, so lock out before anyone works on them: CNC 1 (BAZ1) (Wartungsliste row 23 on 2026-11-19 records "wieder Spannung, Hersteller angerufen; Techniker frühestens KW 50").
+safety: Follow your plant's lockout procedure before anyone works on a machine. This is not a safety assessment, and a machine this report does not name is not cleared.
+
+
+exit 0

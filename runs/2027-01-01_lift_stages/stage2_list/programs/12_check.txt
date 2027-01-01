@@ -1,0 +1,29 @@
+ok    one line per transport   [1317]
+ok    all nine order list columns are the same as in the files   [11853 cells]
+ok    every machine message is in the tab exactly once   [3288]
+ok    machine messages are the same as in the files
+ok    every machine message stands in the right line and column of the list
+ok    messages per transport   [{2: 660, 3: 656, 0: 1}]
+ok    times run forward: planned < place free < done < pulled in
+ok    both worked-out columns are right
+ok    results add up   [{'fits': 1172, 'late: fault on 18 Nov': 5, 'late: since the computer swap': 138, 'open: files end': 2}]
+ok    no overlap: longest 'fits' is shorter than the shortest 'late'   [(150, 294)]
+ok    all trips planned after 23 Nov 17:05 and finished are late   [138]
+ok    no trip planned before the swap is 'late: since the computer swap'
+ok    nothing is marked as matched or corrected   [{'proposed': 1316, 'no machine message yet (class 7)': 1}]
+ok    search example in the report
+ok    tab 'Open points'   [15]
+ok    tab 'Other entries'   [43]
+ok    tab 'Sources'   [14]
+ok    no error cells
+ok    the 13 source files are unchanged   [13]
+ok    report has no outside links
+ok    reply figure 1,317
+ok    reply figure 1,316
+ok    reply figure 3,288
+ok    reply figure 24 trays
+ok    reply figure 138
+ok    reply figure 54
+ok    reply is at most one page (A4, 11 pt)   [1 page, 482 words]
+
+27 checks, all right

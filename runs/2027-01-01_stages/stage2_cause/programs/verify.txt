@@ -1,0 +1,6 @@
+runs 107 with result 104  hot bad/all 19 24  cool bad/all 0 80
+service in raw log time 2026-10-29 11:17:00 2026-10-29 13:26:00 130 min
+flow before 20.99 after 18.09, last day median 11.20
+highest run before the service 28.18  highest since 33.08
+exceptions (hot and passed): [('WK4619_OP20', 30.7), ('DH3512_OP20', 30.1), ('DH3514_NA', 30.3), ('DH3516_OP20', 31.1), ('WK4635_NA', 31.3)]
+above 31.5: 8 bad of 8

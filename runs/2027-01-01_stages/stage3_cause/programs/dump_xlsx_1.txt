@@ -1,0 +1,167 @@
+============================== Maintenance/Wartungsliste_2026.xlsx
+--- sheet 2026 A1:F23 state: visible
+1 | Datum | Anlage | Was gemacht | Wer | Std. | Bemerkung
+2 | 02.09.26 | Laser | Düse gewechselt | Kö | 0,5 | 
+3 | 07.09.26 | BAZ1 | Führungen abgeschmiert | Ha | 1 | 
+4 | 10.09.26 | Kantbank 2 | Hydraulik undicht, Schlauch neu | Kö | 3 | Schlauch auf Lager
+5 | 16.09.26 | BAZ3 | Späneförderer klemmt | Ha | 1,5 | 
+6 | 22.09.26 | Robi-Zelle | Brenner getauscht | Kö | 1 | 
+7 | 28.09.26 | DZ2 | Spannzylinder verliert Druck | Ha | 2 | Dichtsatz bestellt
+8 | 05.10.26 | Laser | Optik gereinigt | Kö | 1 | 
+9 | 8.10. | Schaltschränke Halle 2 | Filtermatten | Ha | 2 | 
+10 | 14.10.26 | DZ2 | Dichtsatz Spannzylinder eingebaut | Ha | 2,5 | 
+11 | 19.10.26 | BAZ1 | Jahreswartung Kühlaggregat, Filterelement gew. | Ha | 2 | i.O.
+12 | 22.10.26 | Lackierkabine | Zuluft Filter | Kö | 1 | 
+13 | 29.10.26 | BAZ3 | Jahreswartung Kühlaggregat, Filterelement gew. | Ha | 2 | läuft
+14 | 30.10.26 | Kran Halle 1 | UVV Prüfung | extern | 4 | Plakette bis 10/27
+15 | 03.11.26 | Kantbank 1 | Öl nachgefüllt | Kö | 0,5 | 
+16 | 5.11. | BAZ3 | Log-PC hängt, Hersteller hat per Fernwartung neu gestartet | Ha |  | läuft wieder
+17 | 05.11.26 | BAZ1 | Spannung nicht bestätigt, Näherungsschalter gewechselt | Kö | 1,5 | läuft wieder
+18 | 10.11.26 | Schaltschränke Halle 1 | Filtermatten | Ha | 1 | 
+19 | 10.11.26 | BAZ1 | wieder Spannung, Druck und Kabel geprüft | Ha | 1,5 | nichts gefunden, läuft
+20 | 12.11.26 | Robi-Zelle | Drahtvorschub | Kö | 1,5 | 
+21 | 13.11.26 | BAZ1 | wieder Spannung, Schalter noch mal neu | Kö | 1,5 | läuft
+22 | 17.11.26 | Laser | Düse gewechselt | Kö | 0,5 | 
+23 | 19.11.26 | BAZ1 | wieder Spannung, Hersteller angerufen | Ha | 1,5 | Techniker frühestens KW 50
+============================== IT/Stationen_und_Anlagen_2026.xlsx
+--- sheet Stationen A1:H35 state: visible
+1 | Nr | Platz | PC | Station-App | Holt sich | Aus | Uhr | Wer kommt ran
+2 | 1 | WE | PC-WE-1 | Wareneingang | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+3 | 2 | WE | PC-WE-2 | Wareneingang | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+4 | 3 | LASER | PC-LASER-1 | Laser laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+5 | 4 | LASER | PC-LASER-2 | Laser laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+6 | 5 | KANT | PC-KANT-1 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+7 | 6 | KANT | PC-KANT-2 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+8 | 7 | KANT | PC-KANT-3 | Biegeplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+9 | 8 | ROBSW | PC-ROBSW-1 | Schweißzelle | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+10 | 9 | SCHWEISS | PC-SCHWEISS-1 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+11 | 10 | SCHWEISS | PC-SCHWEISS-2 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+12 | 11 | SCHWEISS | PC-SCHWEISS-3 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+13 | 12 | SCHWEISS | PC-SCHWEISS-4 | Schweißplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+14 | 13 | BAZ1 | PC-BAZ1-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+15 | 14 | DZ2 | PC-DZ2-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+16 | 15 | DZ2 | PC-DZ2-2 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+17 | 16 | DZ2 | PC-DZ2-3 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+18 | 17 | BAZ3 | PC-BAZ3-1 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+19 | 18 | BAZ3 | PC-BAZ3-2 | NC laden | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+20 | 19 | MESSR | PC-MESSR-1 | Messplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+21 | 20 | MESSR | PC-MESSR-2 | Messplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+22 | 21 | LACK | PC-LACK-1 | Lackierplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Hersteller | nur Hersteller
+23 | 22 | LACK | PC-LACK-2 | Lackierplan | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+24 | 23 | SUMA | PC-SUMA-1 | Stellplatz | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+25 | 24 | SUMA | PC-SUMA-2 | Stellplatz | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+26 | 25 | VORM | PC-VORM-1 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+27 | 26 | VORM | PC-VORM-2 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+28 | 27 | VORM | PC-VORM-3 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+29 | 28 | ENDM | PC-ENDM-1 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+30 | 29 | ENDM | PC-ENDM-2 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+31 | 30 | ENDM | PC-ENDM-3 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+32 | 31 | ENDM | PC-ENDM-4 | Montageanleitung | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+33 | 32 | PROBE | PC-PROBE-1 | Probelauf | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+34 | 33 | VERS | PC-VERS-1 | Packliste | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+35 | 34 | VERS | PC-VERS-2 | Packliste | Auftragsdatei, Programm, Anleitung | fs01, Ordner nach Auftragsnummer | Zeitserver | IT/OT
+--- sheet Anlagen A1:D57 state: visible
+1 | Nr | Anlage | Baujahr | Daten
+2 | 1 | Flachbettlaser 1 | 2019 | nur am Gerät
+3 | 2 | Flachbettlaser 2 | 2020 | nur am Gerät
+4 | 3 | Kantbank 1 | 2008 | keine
+5 | 4 | Kantbank 2 | 2009 | keine
+6 | 5 | Kantbank 3 | 2010 | keine
+7 | 6 | Tafelschere | 1998 | keine
+8 | 7 | Schweißplatz 1 | 2011 | keine
+9 | 8 | Schweißplatz 2 | 2012 | keine
+10 | 9 | Schweißplatz 3 | 2013 | keine
+11 | 10 | Schweißplatz 4 | 2014 | keine
+12 | 11 | Schweißplatz 5 | 2015 | keine
+13 | 12 | Schweißplatz 6 | 2016 | keine
+14 | 13 | Schweißplatz 7 | 2017 | keine
+15 | 14 | Schweißplatz 8 | 2018 | keine
+16 | 15 | Robi-Zelle | 2018 | nur am Gerät
+17 | 16 | Strahlkabine | 2006 | keine
+18 | 17 | Grundierkabine | 2006 | keine
+19 | 18 | Portalfräse BAZ1 | 2012 | nur am Gerät
+20 | 19 | Drehmaschine 1 | 2004 | keine
+21 | 20 | Drehmaschine 2 | 2005 | keine
+22 | 21 | Drehmaschine 3 | 2006 | keine
+23 | 22 | Drehmaschine 4 | 2007 | keine
+24 | 23 | Drehmaschine 5 | 2008 | keine
+25 | 24 | Bearbeitungszentrum 1 | 2014 | Protokoll auf fs01
+26 | 25 | Bearbeitungszentrum 2 | 2015 | Protokoll auf fs01
+27 | 26 | Bearbeitungszentrum 3 | 2016 | Protokoll auf fs01
+28 | 27 | Bearbeitungszentrum 4 | 2017 | Protokoll auf fs01
+29 | 28 | Tieflochbohrmaschine | 2001 | keine
+30 | 29 | Rundschleifmaschine 1 | 1999 | keine
+31 | 30 | Rundschleifmaschine 2 | 2000 | keine
+32 | 31 | Säge 1 | 2009 | keine
+33 | 32 | Säge 2 | 2010 | keine
+34 | 33 | Säge 3 | 2011 | keine
+35 | 34 | Lackierkabine 1 | 2016 | nur am Gerät
+36 | 35 | Lackierkabine 2 | 2017 | nur am Gerät
+37 | 36 | Trockner | 2016 | nur am Gerät
+38 | 37 | Messmaschine KMG | 2017 | Protokoll auf fs01
+39 | 38 | Lift mit Pufferlager Blech, Steuerung vom Hersteller | 2021 | nur am Gerät
+40 | 39 | Kran 1 | 2003 | keine
+41 | 40 | Kran 2 | 2004 | keine
+42 | 41 | Kran 3 | 2005 | keine
+43 | 42 | Kran 4 | 2006 | keine
+44 | 43 | Kran 5 | 2007 | keine
+45 | 44 | Kran 6 | 2008 | keine
+46 | 45 | Kran 7 | 2009 | keine
+47 | 46 | Kran 8 | 2010 | keine
+48 | 47 | Montageplatz mit Hubtisch 1 | 2013 | nur am Gerät
+49 | 48 | Montageplatz mit Hubtisch 2 | 2014 | nur am Gerät
+50 | 49 | Montageplatz mit Hubtisch 3 | 2015 | nur am Gerät
+51 | 50 | Montageplatz mit Hubtisch 4 | 2016 | nur am Gerät
+52 | 51 | Teststand | 2015 | nur am Gerät
+53 | 52 | Kompressor 1 | 2010 | keine
+54 | 53 | Kompressor 2 | 2011 | keine
+55 | 54 | Stapler 1 | 2020 | nur am Gerät
+56 | 55 | Stapler 2 | 2021 | nur am Gerät
+57 | 56 | Stapler 3 | 2022 | nur am Gerät
+============================== Quality/QM-Meldungen_2026.xlsx
+--- sheet QM-Meldungen A1:I38 state: visible
+1 | Meldung | Datum | FA | Zeichnung | Fehlerbild | Abw. Y [mm] | Maßnahme | Vermutete Ursache | Status
+2 | QM-26-287 | 08.09.2026 | FA-204349 | GR-2106 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+3 | QM-26-288 | 09.09.2026 | FA-204332 | SV-2101 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+4 | QM-26-289 | 16.09.2026 | FA-204418 | AZ-2106 | Farbton falsch |  | neu lackiert | Auftrag falsch gelesen | erledigt
+5 | QM-26-290 | 17.09.2026 | FA-204437 | GR-2113 | Farbton falsch |  | neu lackiert | Auftrag falsch gelesen | erledigt
+6 | QM-26-291 | 21.09.2026 | FA-204461 | KT-2122 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+7 | QM-26-292 | 25.09.2026 | FA-204525 | GR-2123 | Schweißnaht porös |  | nachgeschweißt | Gasdüse | erledigt
+8 | QM-26-293 | 28.09.2026 | FA-204525 | GR-2123 | Kratzer |  | ausgebessert | Transport | erledigt
+9 | QM-26-294 | 28.09.2026 | FA-205170 | SV-2222 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+10 | QM-26-295 | 05.10.2026 | FA-204553 | AZ-2111 | Verzug Rahmen 2 mm |  | gerichtet | Schweißfolge | erledigt
+11 | QM-26-296 | 13.10.2026 | FA-204641 | KT-2142 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+12 | QM-26-297 | 13.10.2026 | FA-205255 | SV-2225 | Läufer im Lack |  | geschliffen, neu lackiert | zu dick aufgetragen | erledigt
+13 | QM-26-298 | 14.10.2026 | FA-204614 | KF-2139 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+14 | QM-26-299 | 14.10.2026 | FA-204598 | AZ-2112 | Kratzer |  | ausgebessert | Transport | erledigt
+15 | QM-26-300 | 20.10.2026 | FA-205288 | ZY-2152 | Oberfläche Rz zu hoch |  | nachgedreht | Werkzeug | erledigt
+16 | QM-26-301 | 21.10.2026 | FA-204688 | AZ-2116 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+17 | QM-26-302 | 21.10.2026 | FA-204694 | SV-2169 | Grat an Schnittkante |  | entgratet | Düse verschlissen | erledigt
+18 | QM-26-303 | 30.10.2026 | FA-204819 | KT-2164 | Grat an Schnittkante |  | entgratet | Düse verschlissen | erledigt
+19 | QM-26-304 | 03.11.2026 | FA-204779 | AZ-2120 | Kantwinkel 1,5° daneben |  | nachgekantet | Blechcharge | erledigt
+20 | QM-26-305 | 05.11.2026 | FA-204789 | KF-2155 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+21 | QM-26-306 | 05.11.2026 | FA-204779 | AZ-2120 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+22 | QM-26-307 | 09.11.2026 | FA-205426 | WK-4623 | Bohrungslage Y außer Tol. | 0,026 | aufbohren, Buchse setzen, neu fertigbohren | Charge S-2611 ? | erledigt
+23 | QM-26-308 | 10.11.2026 | FA-204769 | DH-3367 | Bohrungslage Y außer Tol. | 0,029 | aufbohren, Buchse setzen, neu fertigbohren | Charge S-2611 ? | erledigt
+24 | QM-26-309 | 10.11.2026 | FA-204823 | AZ-2122 | Gewinde zu flach |  | nachgeschnitten | Bohrer | erledigt
+25 | QM-26-310 | 11.11.2026 | FA-205432 | WK-4625 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,030 | gesperrt, Entscheidung offen | Charge S-2611 ? | offen
+26 | QM-26-311 | 12.11.2026 | FA-204762 | WK-4486 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,030 | gesperrt, Entscheidung offen | offen | offen
+27 | QM-26-312 | 12.11.2026 | FA-204866 | KT-2166 | Kratzer |  | ausgebessert | Transport | erledigt
+28 | QM-26-313 | 13.11.2026 | FA-205447 | WK-4627 | Bohrungslage Y außer Tol. | 0,032 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+29 | QM-26-314 | 13.11.2026 | FA-204829 | SV-2190 | Farbton falsch |  | neu lackiert | Auftrag falsch gelesen | erledigt
+30 | QM-26-315 | 13.11.2026 | FA-205454 | WK-4630 | Bohrungslage Y außer Tol. | 0,035 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+31 | QM-26-316 | 16.11.2026 | FA-205457 | DH-3514 | Bohrungslage Y außer Tol. | 0,026 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+32 | QM-26-317 | 17.11.2026 | FA-205463 | WK-4631 | Bohrungslage Y außer Tol. | 0,040 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+33 | QM-26-318 | 17.11.2026 | FA-205470 | WK-4634 | Bohrungslage Y außer Tol. | 0,036 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+34 | QM-26-319 | 18.11.2026 | FA-205475 | WK-4635 | Bohrungslage Y außer Tol. | 0,034 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+35 | QM-26-320 | 18.11.2026 | FA-205482 | DH-3519 | Bohrungslage Y außer Tol. | 0,028 | aufbohren, Buchse setzen, neu fertigbohren | offen | erledigt
+36 | QM-26-321 | 19.11.2026 | FA-205489 | WK-4638 | Bohrungslage Y außer Tol., nach Nacharbeit 2x wieder n.i.O. | 0,043 | gesperrt, Entscheidung offen | offen | offen
+37 | QM-26-322 | 20.11.2026 | FA-204808 | WK-4488 | Bohrungslage Y außer Tol. | 0,029 | aufbohren, Buchse setzen, neu fertigbohren | offen | offen
+38 | QM-26-323 | 20.11.2026 | FA-204918 | SV-2199 | Grat an Schnittkante |  | entgratet | Düse verschlissen | offen
+============================== Manufacturing/Schichtplan_KW47.xlsx
+--- sheet KW 47 A1:C5 state: visible
+1 | Bereich | Früh | Spät
+2 | Blech und Schweißen | 14 | 11
+3 | Mechanik | 12 | 10
+4 | Lackierung | 5 | 4
+5 | Springer, Ausbildung | 8 | 4

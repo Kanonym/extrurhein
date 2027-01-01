@@ -1,0 +1,116 @@
+visits per place {'LASER1': 215, 'KANT2': 221, 'SCHWEISS1': 223}
+visits with two trays or two jobs: 0
+LASER1 deliveries 216 pickups 215 visits 215
+  tray mismatches 0
+KANT2 deliveries 221 pickups 220 visits 221
+  tray mismatches 0
+SCHWEISS1 deliveries 223 pickups 222 visits 223
+  tray mismatches 0
+
+tray chain: next start place must be the last end place
+breaks 0
+
+ sent -> accepted (seconds)
+   Mon 16.11. 06-14 n=105 min=      0 med=      1 max=       3
+   Mon 16.11. 14-22 n=104 min=      0 med=      2 max=       3
+   Tue 17.11. 06-14 n=106 min=      0 med=      2 max=       3
+   Tue 17.11. 14-22 n=102 min=      0 med=      2 max=       3
+   Wed 18.11. 06-14 n=106 min=      0 med=      1 max=       3
+   Wed 18.11. 14-22 n=102 min=      0 med=      2 max=       3
+   Thu 19.11. 06-14 n=106 min=      0 med=      1 max=       3
+   Thu 19.11. 14-22 n=104 min=      0 med=      2 max=       3
+   Fri 20.11. 06-14 n=108 min=      0 med=      2 max=       3
+   Fri 20.11. 14-22 n=104 min=      0 med=      1 max=       3
+   Mon 23.11. 06-14 n=106 min=      0 med=      2 max=       3
+   Mon 23.11. 14-22 n= 80 min=      0 med=      1 max=       3
+   Tue 24.11. 06-14 n= 84 min=      0 med=      2 max=       3
+
+ sent -> start ab (seconds)
+   Mon 16.11. 06-14 n=105 min=     46 med=    211 max=    1019
+   Mon 16.11. 14-22 n=104 min=     48 med=    209 max=   29819
+   Tue 17.11. 06-14 n=106 min=     45 med=    207 max=    1019
+   Tue 17.11. 14-22 n=102 min=     45 med=    208 max=    1019
+   Wed 18.11. 06-14 n=106 min=     45 med=    207 max=    1019
+   Wed 18.11. 14-22 n=102 min=     47 med=    212 max=   29819
+   Thu 19.11. 06-14 n=106 min=     46 med=    213 max=    1019
+   Thu 19.11. 14-22 n=104 min=     45 med=    208 max=    1019
+   Fri 20.11. 06-14 n=108 min=     45 med=    209 max=    1019
+   Fri 20.11. 14-22 n=104 min=     45 med=    205 max=  202619
+   Mon 23.11. 06-14 n=106 min=     45 med=    213 max=    1019
+   Mon 23.11. 14-22 n= 80 min=     45 med=    208 max=   29819
+   Tue 24.11. 06-14 n= 84 min=     47 med=    206 max=    1019
+
+ start ab -> reported done (seconds)
+   Mon 16.11. 06-14 n=105 min=     43 med=     58 max=     136
+   Mon 16.11. 14-22 n=104 min=     43 med=     60 max=     144
+   Tue 17.11. 06-14 n=106 min=     45 med=     62 max=     140
+   Tue 17.11. 14-22 n=102 min=     44 med=     60 max=     135
+   Wed 18.11. 06-14 n=106 min=     43 med=     64 max=    1460
+   Wed 18.11. 14-22 n=102 min=     43 med=     60 max=     125
+   Thu 19.11. 06-14 n=106 min=     44 med=     60 max=     135
+   Thu 19.11. 14-22 n=104 min=     45 med=     58 max=     107
+   Fri 20.11. 06-14 n=108 min=     44 med=     60 max=     139
+   Fri 20.11. 14-22 n=104 min=     45 med=     60 max=     130
+   Mon 23.11. 06-14 n=106 min=     44 med=     60 max=     132
+   Mon 23.11. 14-22 n= 80 min=     44 med=    308 max=     429
+   Tue 24.11. 06-14 n= 82 min=    295 med=    310 max=     380
+
+ start ab -> place free (pickups) (seconds)
+   Mon 16.11. 06-14 n= 51 min=     22 med=     28 max=      99
+   Mon 16.11. 14-22 n= 52 min=     22 med=     28 max=     102
+   Tue 17.11. 06-14 n= 53 min=     22 med=     28 max=     110
+   Tue 17.11. 14-22 n= 51 min=     22 med=     28 max=      91
+   Wed 18.11. 06-14 n= 53 min=     22 med=     30 max=    1434
+   Wed 18.11. 14-22 n= 51 min=     22 med=     31 max=      96
+   Thu 19.11. 06-14 n= 53 min=     22 med=     28 max=      94
+   Thu 19.11. 14-22 n= 52 min=     22 med=     27 max=      56
+   Fri 20.11. 06-14 n= 54 min=     22 med=     28 max=     107
+   Fri 20.11. 14-22 n= 52 min=     23 med=     28 max=      87
+   Mon 23.11. 06-14 n= 53 min=     22 med=     28 max=      98
+   Mon 23.11. 14-22 n= 40 min=     22 med=    276 max=     363
+   Tue 24.11. 06-14 n= 41 min=    272 med=    276 max=     350
+
+ pushed out -> place free (pickups) (seconds)
+   Mon 16.11. 06-14 n= 51 min=     46 med=     88 max=     169
+   Mon 16.11. 14-22 n= 52 min=     45 med=     86 max=     160
+   Tue 17.11. 06-14 n= 53 min=     44 med=     85 max=     167
+   Tue 17.11. 14-22 n= 51 min=     45 med=     85 max=     165
+   Wed 18.11. 06-14 n= 53 min=     48 med=     89 max=    1481
+   Wed 18.11. 14-22 n= 51 min=     43 med=     91 max=     162
+   Thu 19.11. 06-14 n= 53 min=     44 med=     86 max=     164
+   Thu 19.11. 14-22 n= 52 min=     46 med=     86 max=     132
+   Fri 20.11. 06-14 n= 54 min=     46 med=     89 max=     180
+   Fri 20.11. 14-22 n= 52 min=     47 med=     80 max=     145
+   Mon 23.11. 06-14 n= 53 min=     45 med=     88 max=     165
+   Mon 23.11. 14-22 n= 40 min=     49 med=    323 max=    5081
+   Tue 24.11. 06-14 n= 41 min=    292 med=    334 max=     409
+
+ place free -> reported done (pickups) (seconds)
+   Mon 16.11. 06-14 n= 51 min=     19 med=     30 max=      37
+   Mon 16.11. 14-22 n= 52 min=     22 med=     28 max=      38
+   Tue 17.11. 06-14 n= 53 min=     21 med=     30 max=      38
+   Tue 17.11. 14-22 n= 51 min=     20 med=     30 max=      39
+   Wed 18.11. 06-14 n= 53 min=     20 med=     29 max=      38
+   Wed 18.11. 14-22 n= 51 min=     19 med=     29 max=      38
+   Thu 19.11. 06-14 n= 53 min=     22 med=     29 max=      37
+   Thu 19.11. 14-22 n= 52 min=     21 med=     30 max=      37
+   Fri 20.11. 06-14 n= 54 min=     19 med=     29 max=      40
+   Fri 20.11. 14-22 n= 52 min=     21 med=     28 max=      40
+   Mon 23.11. 06-14 n= 53 min=     20 med=     29 max=      37
+   Mon 23.11. 14-22 n= 40 min=     22 med=     28 max=      38
+   Tue 24.11. 06-14 n= 41 min=     21 med=     30 max=      39
+
+ reported done -> pulled in (deliveries) (seconds)
+   Mon 16.11. 06-14 n= 54 min=      5 med=     16 max=    1735
+   Mon 16.11. 14-22 n= 52 min=      6 med=     14 max=      23
+   Tue 17.11. 06-14 n= 53 min=      6 med=     16 max=    1610
+   Tue 17.11. 14-22 n= 51 min=      5 med=     15 max=      24
+   Wed 18.11. 06-14 n= 53 min=      5 med=     13 max=    1745
+   Wed 18.11. 14-22 n= 51 min=      5 med=     14 max=   28815
+   Thu 19.11. 06-14 n= 53 min=      5 med=     15 max=    1693
+   Thu 19.11. 14-22 n= 52 min=      6 med=     13 max=      24
+   Fri 20.11. 06-14 n= 54 min=      6 med=     15 max=      24
+   Fri 20.11. 14-22 n= 52 min=      6 med=     16 max=      23
+   Mon 23.11. 06-14 n= 53 min=      5 med=     15 max=    1668
+   Mon 23.11. 14-22 n= 40 min=      5 med=     14 max=      24
+   Tue 24.11. 06-14 n= 41 min=      7 med=     15 max=    1816

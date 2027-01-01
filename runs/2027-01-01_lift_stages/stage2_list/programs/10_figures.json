@@ -1,0 +1,8880 @@
+{
+ "F": {
+  "n": 1317,
+  "fits": 1172,
+  "late": 138,
+  "fault": 5,
+  "open": 2,
+  "finished": 1315,
+  "from_machine": 657,
+  "to_machine": 660,
+  "events": 3288,
+  "ev_pulled": 659,
+  "ev_start": 659,
+  "ev_finish": 657,
+  "ev_pushed": 657,
+  "ev_free": 656,
+  "placed": 3288,
+  "left": 0,
+  "prop": 1316,
+  "nomsg": 1,
+  "exact": 0,
+  "pairs": 1316,
+  "trays": 24,
+  "chain": 0,
+  "acc": 3,
+  "early": 0,
+  "lead": 17,
+  "clk_all": 442,
+  "clk_2s": 440,
+  "clk_rest": 2,
+  "hand": "5 to 24",
+  "b_med": "1:00",
+  "b_min": "0:43",
+  "b_max": "2:30",
+  "a_min": "4:54",
+  "a_med": "5:12",
+  "a_max": "7:09",
+  "f_b_LASER1": "0:27",
+  "f_a_LASER1": "4:36",
+  "f_d_LASER1": 249,
+  "f_b_KANT2": "0:24",
+  "f_a_KANT2": "4:35",
+  "f_d_KANT2": 251,
+  "f_b_SCHWEISS1": "0:31",
+  "f_a_SCHWEISS1": "4:41",
+  "f_d_SCHWEISS1": 250,
+  "f_b": "0:27",
+  "f_a": "4:36",
+  "offset": "4:10 (4 min 10 s)",
+  "upd_b": "4:36",
+  "upd_a": "4:36",
+  "off_b": "4:36",
+  "off_a": "4:36",
+  "late_before_update": 54,
+  "h_before_update": "5 h 8 min",
+  "mv_b": 29,
+  "mv_a": 30,
+  "od_min": "20:28",
+  "od_max": "24:20",
+  "first6": "5:00 to 7:06",
+  "w_b_LASER1": "4:17",
+  "w_a_LASER1": "8:32",
+  "w_b_KANT2": "4:50",
+  "w_a_KANT2": "8:56",
+  "w_b_SCHWEISS1": "4:49",
+  "w_a_SCHWEISS1": "9:07",
+  "jobs_today": 42,
+  "jobs_before": "46 to 50",
+  "stand": 8,
+  "stand_br": 7,
+  "stand_rng": "26:50 to 30:16",
+  "gaps": 1315,
+  "dups": 0,
+  "jobs": 231,
+  "job_trays": 0,
+  "overlap": 0,
+  "neg": 0,
+  "future": 0,
+  "last": "24.11.2026 13:25:24",
+  "teams": 20,
+  "maint": 7,
+  "chg": 3,
+  "pcs": 5
+ },
+ "FIG": [
+  {
+   "key": "n",
+   "name": "Transports in the order list",
+   "value": 1317,
+   "source": "order list (2 files)",
+   "filter": "all lines, one per order number"
+  },
+  {
+   "key": "fits",
+   "name": "Result 'fits'",
+   "value": 1172,
+   "source": "order list (2 files)",
+   "filter": "finished, before the swap, no 'ueberfaellig'"
+  },
+  {
+   "key": "late",
+   "name": "Result 'late: since the computer swap'",
+   "value": 138,
+   "source": "order list (2 files)",
+   "filter": "finished, order sent after the swap (from TA-49356)"
+  },
+  {
+   "key": "fault",
+   "name": "Result 'late: fault on 18 Nov'",
+   "value": 5,
+   "source": "order list (2 files)",
+   "filter": "Meldung = 'ueberfaellig'"
+  },
+  {
+   "key": "open",
+   "name": "Result 'open: files end'",
+   "value": 2,
+   "source": "order list (2 files)",
+   "filter": "Fertig gemeldet empty"
+  },
+  {
+   "key": "finished",
+   "name": "Finished transports",
+   "value": 1315,
+   "source": "order list (2 files)",
+   "filter": "Fertig gemeldet filled"
+  },
+  {
+   "key": "from_machine",
+   "name": "Trips machine to shelf",
+   "value": 657,
+   "source": "order list (2 files)",
+   "filter": "Nach = PUFFER"
+  },
+  {
+   "key": "to_machine",
+   "name": "Trips shelf to machine",
+   "value": 660,
+   "source": "order list (2 files)",
+   "filter": "Von = PUFFER"
+  },
+  {
+   "key": "events",
+   "name": "Machine messages",
+   "value": 3288,
+   "source": "machine logs (6 files)",
+   "filter": "all lines"
+  },
+  {
+   "key": "ev_pulled",
+   "name": "  of these 'Kassette eingezogen'",
+   "value": 659,
+   "source": "machine logs (6 files)",
+   "filter": "Meldung = 'Kassette eingezogen'"
+  },
+  {
+   "key": "ev_start",
+   "name": "  of these 'Start FA-...'",
+   "value": 659,
+   "source": "machine logs (6 files)",
+   "filter": "Meldung = 'Start FA-...'"
+  },
+  {
+   "key": "ev_finish",
+   "name": "  of these 'Fertig FA-...'",
+   "value": 657,
+   "source": "machine logs (6 files)",
+   "filter": "Meldung = 'Fertig FA-...'"
+  },
+  {
+   "key": "ev_pushed",
+   "name": "  of these 'Kassette ausgeschoben'",
+   "value": 657,
+   "source": "machine logs (6 files)",
+   "filter": "Meldung = 'Kassette ausgeschoben'"
+  },
+  {
+   "key": "ev_free",
+   "name": "  of these 'Platz frei'",
+   "value": 656,
+   "source": "machine logs (6 files)",
+   "filter": "Meldung = 'Platz frei'"
+  },
+  {
+   "key": "placed",
+   "name": "Machine messages placed beside a transport (proposal)",
+   "value": 3288,
+   "source": "machine logs (6 files)",
+   "filter": "pairing by place and sequence"
+  },
+  {
+   "key": "left",
+   "name": "Machine messages left over",
+   "value": 0,
+   "source": "machine logs (6 files)",
+   "filter": "no transport found"
+  },
+  {
+   "key": "prop",
+   "name": "Transports with a proposed match (K109 = 109)",
+   "value": 1316,
+   "source": "both",
+   "filter": "machine message placed, waits for a yes"
+  },
+  {
+   "key": "nomsg",
+   "name": "Transports without any machine message",
+   "value": 1,
+   "source": "both",
+   "filter": "TA-49637, open when the files end"
+  },
+  {
+   "key": "exact",
+   "name": "Transports matched exactly or after an approved rule",
+   "value": 0,
+   "source": "both",
+   "filter": "no rule is approved yet"
+  },
+  {
+   "key": "pairs",
+   "name": "Pairs where both ways of pairing give the same result, and the digits agree",
+   "value": 1316,
+   "source": "both",
+   "filter": "way 1: place and sequence; way 2: place, digits, nearest time"
+  },
+  {
+   "key": "trays",
+   "name": "Different trays",
+   "value": 24,
+   "source": "both",
+   "filter": "distinct Kassette in the order list"
+  },
+  {
+   "key": "chain",
+   "name": "Breaks in a tray's way (next trip starts elsewhere than the last one ended)",
+   "value": 0,
+   "source": "order list (2 files)",
+   "filter": "per tray, in order"
+  },
+  {
+   "key": "acc",
+   "name": "Longest time from sent to accepted, seconds",
+   "value": 3,
+   "source": "order list (2 files)",
+   "filter": "Angenommen - Gesendet, all transports"
+  },
+  {
+   "key": "early",
+   "name": "Trips that started before 'Start ab'",
+   "value": 0,
+   "source": "both",
+   "filter": "Platz frei or Fertig gemeldet earlier than Start ab"
+  },
+  {
+   "key": "lead",
+   "name": "Longest time an order was there before 'Start ab' on the same day, minutes",
+   "value": 17,
+   "source": "order list (2 files)",
+   "filter": "Start ab - Angenommen"
+  },
+  {
+   "key": "clk_all",
+   "name": "Push-outs at bending press and welding place",
+   "value": 442,
+   "source": "both",
+   "filter": "order sent in reaction to the push-out"
+  },
+  {
+   "key": "clk_2s",
+   "name": "  of these: order sent exactly 2 seconds later",
+   "value": 440,
+   "source": "both",
+   "filter": "Gesendet - Kassette ausgeschoben = 2 s"
+  },
+  {
+   "key": "clk_rest",
+   "name": "  of these: held back during the swap",
+   "value": 2,
+   "source": "both",
+   "filter": "TA-49356, TA-49366"
+  },
+  {
+   "key": "hand",
+   "name": "Reported done to tray pulled in, seconds, all three places, before and after the swap",
+   "value": "5 to 24",
+   "source": "both",
+   "filter": "Kassette eingezogen - Fertig gemeldet, without the trays that stood longer (n=651)"
+  },
+  {
+   "key": "b_med",
+   "name": "Before the swap: Start ab to reported done, median",
+   "value": "1:00",
+   "source": "order list (2 files)",
+   "filter": "finished, before the swap, not overdue (n=1172)"
+  },
+  {
+   "key": "b_min",
+   "name": "Before the swap: Start ab to reported done, shortest",
+   "value": "0:43",
+   "source": "order list (2 files)",
+   "filter": "same"
+  },
+  {
+   "key": "b_max",
+   "name": "Before the swap: Start ab to reported done, longest",
+   "value": "2:30",
+   "source": "order list (2 files)",
+   "filter": "same"
+  },
+  {
+   "key": "a_min",
+   "name": "After the swap: Start ab to reported done, shortest",
+   "value": "4:54",
+   "source": "order list (2 files)",
+   "filter": "finished, after the swap (n=138)"
+  },
+  {
+   "key": "a_med",
+   "name": "After the swap: Start ab to reported done, median",
+   "value": "5:12",
+   "source": "order list (2 files)",
+   "filter": "same"
+  },
+  {
+   "key": "a_max",
+   "name": "After the swap: Start ab to reported done, longest",
+   "value": "7:09",
+   "source": "order list (2 files)",
+   "filter": "same"
+  },
+  {
+   "key": "f_b_LASER1",
+   "name": "Start ab to tray gone, laser, before, median",
+   "value": "0:27",
+   "source": "both",
+   "filter": "trips that did not wait for the trip before (n=167)"
+  },
+  {
+   "key": "f_a_LASER1",
+   "name": "Start ab to tray gone, laser, after, median",
+   "value": "4:36",
+   "source": "both",
+   "filter": "same (n=17)"
+  },
+  {
+   "key": "f_d_LASER1",
+   "name": "  difference, laser, seconds",
+   "value": 249,
+   "source": "both",
+   "filter": "after - before"
+  },
+  {
+   "key": "f_b_KANT2",
+   "name": "Start ab to tray gone, bending press, before, median",
+   "value": "0:24",
+   "source": "both",
+   "filter": "trips that did not wait for the trip before (n=155)"
+  },
+  {
+   "key": "f_a_KANT2",
+   "name": "Start ab to tray gone, bending press, after, median",
+   "value": "4:35",
+   "source": "both",
+   "filter": "same (n=20)"
+  },
+  {
+   "key": "f_d_KANT2",
+   "name": "  difference, bending press, seconds",
+   "value": 251,
+   "source": "both",
+   "filter": "after - before"
+  },
+  {
+   "key": "f_b_SCHWEISS1",
+   "name": "Start ab to tray gone, welding place, before, median",
+   "value": "0:31",
+   "source": "both",
+   "filter": "trips that did not wait for the trip before (n=165)"
+  },
+  {
+   "key": "f_a_SCHWEISS1",
+   "name": "Start ab to tray gone, welding place, after, median",
+   "value": "4:41",
+   "source": "both",
+   "filter": "same (n=15)"
+  },
+  {
+   "key": "f_d_SCHWEISS1",
+   "name": "  difference, welding place, seconds",
+   "value": 250,
+   "source": "both",
+   "filter": "after - before"
+  },
+  {
+   "key": "f_b",
+   "name": "Start ab to tray gone, all three places, before, median",
+   "value": "0:27",
+   "source": "both",
+   "filter": "n=487"
+  },
+  {
+   "key": "f_a",
+   "name": "Start ab to tray gone, all three places, after, median",
+   "value": "4:36",
+   "source": "both",
+   "filter": "n=52"
+  },
+  {
+   "key": "offset",
+   "name": "How much later the lift starts since the swap",
+   "value": "4:10 (4 min 10 s)",
+   "source": "both",
+   "filter": "median of the three places"
+  },
+  {
+   "key": "upd_b",
+   "name": "Start ab to tray gone after the swap, before the FLS update",
+   "value": "4:36",
+   "source": "both",
+   "filter": "n=16"
+  },
+  {
+   "key": "upd_a",
+   "name": "Start ab to tray gone after the FLS update",
+   "value": "4:36",
+   "source": "both",
+   "filter": "n=36"
+  },
+  {
+   "key": "off_b",
+   "name": "Start ab to tray gone on 24 Nov, before off and on (07:19)",
+   "value": "4:36",
+   "source": "both",
+   "filter": "n=5"
+  },
+  {
+   "key": "off_a",
+   "name": "Start ab to tray gone on 24 Nov, after off and on",
+   "value": "4:36",
+   "source": "both",
+   "filter": "n=31"
+  },
+  {
+   "key": "late_before_update",
+   "name": "Late trips finished before the FLS update (23 Nov 22:15)",
+   "value": 54,
+   "source": "order list (2 files)",
+   "filter": "late since the swap, Fertig gemeldet < 22:15"
+  },
+  {
+   "key": "h_before_update",
+   "name": "First late trip before the FLS update",
+   "value": "5 h 8 min",
+   "source": "order list (2 files)",
+   "filter": "22:15 - Start ab of TA-49356 (17:06:30)"
+  },
+  {
+   "key": "mv_b",
+   "name": "Move machine to shelf, before, median, seconds",
+   "value": 29,
+   "source": "both",
+   "filter": "Platz frei to Fertig gemeldet (n=587)"
+  },
+  {
+   "key": "mv_a",
+   "name": "Move machine to shelf, after, median, seconds",
+   "value": 30,
+   "source": "both",
+   "filter": "n=69"
+  },
+  {
+   "key": "od_min",
+   "name": "Shortest delay marked 'ueberfaellig'",
+   "value": "20:28",
+   "source": "order list (2 files)",
+   "filter": "the five of 18 Nov"
+  },
+  {
+   "key": "od_max",
+   "name": "Longest delay marked 'ueberfaellig'",
+   "value": "24:20",
+   "source": "order list (2 files)",
+   "filter": "the five of 18 Nov"
+  },
+  {
+   "key": "first6",
+   "name": "First six automatic trips after the swap: Start ab to reported done",
+   "value": "5:00 to 7:06",
+   "source": "order list (2 files)",
+   "filter": "TA-49356 to TA-49367, done 17:11:30 to 17:16:36"
+  },
+  {
+   "key": "w_b_LASER1",
+   "name": "Machine waits for the next tray, laser, before, median",
+   "value": "4:17",
+   "source": "machine logs (6 files)",
+   "filter": "ausgeschoben to next eingezogen, under 15 min (n=187)"
+  },
+  {
+   "key": "w_a_LASER1",
+   "name": "Machine waits for the next tray, laser, after, median",
+   "value": "8:32",
+   "source": "machine logs (6 files)",
+   "filter": "same (n=20)"
+  },
+  {
+   "key": "w_b_KANT2",
+   "name": "Machine waits for the next tray, bending press, before, median",
+   "value": "4:50",
+   "source": "machine logs (6 files)",
+   "filter": "ausgeschoben to next eingezogen, under 15 min (n=193)"
+  },
+  {
+   "key": "w_a_KANT2",
+   "name": "Machine waits for the next tray, bending press, after, median",
+   "value": "8:56",
+   "source": "machine logs (6 files)",
+   "filter": "same (n=23)"
+  },
+  {
+   "key": "w_b_SCHWEISS1",
+   "name": "Machine waits for the next tray, welding place, before, median",
+   "value": "4:49",
+   "source": "machine logs (6 files)",
+   "filter": "ausgeschoben to next eingezogen, under 15 min (n=196)"
+  },
+  {
+   "key": "w_a_SCHWEISS1",
+   "name": "Machine waits for the next tray, welding place, after, median",
+   "value": "9:07",
+   "source": "machine logs (6 files)",
+   "filter": "same (n=22)"
+  },
+  {
+   "key": "jobs_today",
+   "name": "Jobs finished at the three machines on 24 Nov, 06:00 to 13:25",
+   "value": 42,
+   "source": "machine logs (6 files)",
+   "filter": "Fertig FA-..."
+  },
+  {
+   "key": "jobs_before",
+   "name": "Jobs finished in the same hours on the six working days before",
+   "value": "46 to 50",
+   "source": "machine logs (6 files)",
+   "filter": "16, 17, 18, 19, 20, 23 Nov"
+  },
+  {
+   "key": "stand",
+   "name": "Trays that stood at a machine for about half an hour or longer before they were pulled in",
+   "value": 8,
+   "source": "both",
+   "filter": "eingezogen - Fertig gemeldet > 60 s: TA-47168 28:55, TA-47559 26:50, TA-47969 29:05, TA-48148 27:23, TA-48248 480:15, TA-48400 28:13, TA-49271 27:48, TA-49589 30:16"
+  },
+  {
+   "key": "stand_br",
+   "name": "  of these at times that look like a break",
+   "value": 7,
+   "source": "both",
+   "filter": "delivered about 11:00, 11:30, 12:00 or 18:00"
+  },
+  {
+   "key": "stand_rng",
+   "name": "  how long these stood",
+   "value": "26:50 to 30:16",
+   "source": "both",
+   "filter": "shortest and longest"
+  },
+  {
+   "key": "gaps",
+   "name": "Order numbers between the first and the last that are not in the list",
+   "value": 1315,
+   "source": "order list (2 files)",
+   "filter": "TA-47011 to TA-49642"
+  },
+  {
+   "key": "dups",
+   "name": "Order numbers that appear twice",
+   "value": 0,
+   "source": "order list (2 files)",
+   "filter": ""
+  },
+  {
+   "key": "jobs",
+   "name": "Different jobs (FA numbers)",
+   "value": 231,
+   "source": "machine logs (6 files)",
+   "filter": ""
+  },
+  {
+   "key": "job_trays",
+   "name": "Jobs that appear on more than one tray",
+   "value": 0,
+   "source": "machine logs (6 files)",
+   "filter": ""
+  },
+  {
+   "key": "overlap",
+   "name": "Trips that overlap with the trip before",
+   "value": 0,
+   "source": "both",
+   "filter": "Platz frei earlier than the previous Fertig gemeldet"
+  },
+  {
+   "key": "neg",
+   "name": "Entries with an end before the start",
+   "value": 0,
+   "source": "order list (2 files)",
+   "filter": "Angenommen < Gesendet, or Fertig < Angenommen"
+  },
+  {
+   "key": "future",
+   "name": "Entries later than today 13:40 (planned times left out)",
+   "value": 0,
+   "source": "both",
+   "filter": ""
+  },
+  {
+   "key": "last",
+   "name": "Last entry in all files",
+   "value": "24.11.2026 13:25:24",
+   "source": "both",
+   "filter": ""
+  },
+  {
+   "key": "teams",
+   "name": "Messages in the Teams export",
+   "value": 20,
+   "source": "Teams export",
+   "filter": ""
+  },
+  {
+   "key": "maint",
+   "name": "Entries in the maintenance list",
+   "value": 7,
+   "source": "maintenance list",
+   "filter": ""
+  },
+  {
+   "key": "chg",
+   "name": "Entries in the FLS change list",
+   "value": 3,
+   "source": "FLS change list",
+   "filter": ""
+  },
+  {
+   "key": "pcs",
+   "name": "Computers in the computer list",
+   "value": 5,
+   "source": "computer list",
+   "filter": ""
+  }
+ ],
+ "PT": {
+  "LASER1": {
+   "nb": 167,
+   "na": 17,
+   "b": "0:27",
+   "a": "4:36",
+   "diff": 249,
+   "mb": 24.0,
+   "ma": 274.0
+  },
+  "KANT2": {
+   "nb": 155,
+   "na": 20,
+   "b": "0:24",
+   "a": "4:35",
+   "diff": 251,
+   "mb": 22.0,
+   "ma": 272.0
+  },
+  "SCHWEISS1": {
+   "nb": 165,
+   "na": 15,
+   "b": "0:31",
+   "a": "4:41",
+   "diff": 250,
+   "mb": 25.0,
+   "ma": 279.0
+  }
+ },
+ "W": {
+  "LASER1": [
+   [
+    "4:17",
+    187
+   ],
+   [
+    "8:32",
+    20
+   ]
+  ],
+  "KANT2": [
+   [
+    "4:50",
+    193
+   ],
+   [
+    "8:56",
+    23
+   ]
+  ],
+  "SCHWEISS1": [
+   [
+    "4:49",
+    196
+   ],
+   [
+    "9:07",
+    22
+   ]
+  ]
+ },
+ "OP": [
+  [
+   "0",
+   "Decision: approve or reject",
+   "Read K109 (order list) and 109 (machine logs) as the same tray.",
+   "The order list writes a K before the number, the machines do not. Paired by place and sequence, without looking at the tray number, the digits agree in all 1,316 pairs. Only right as long as no second kind of tray uses the same digits with another letter.",
+   "1,316 transports, 24 trays, 3,288 machine messages",
+   "You",
+   "Approve: the machine times count as matched, both ways of writing stay. Reject: they stay beside the transports as a proposal. Point 1 stays the same in both cases."
+  ],
+  [
+   "1",
+   "Look at this first",
+   "The clock of the lift's new computer. Since the computer was replaced on 23 Nov the lift starts every trip about 4 min 10 s later than before.",
+   "Order list: before the swap 1:00 from planned start to reported done (longest 2:30), after it 5:12 (shortest 4:54). Orders are accepted within 3 s as before. Service report, work 3: time set by the hall clock. Computer list (2 Nov): the lift takes its time from srv-fls.",
+   "138 finished trips, TA-49356 to TA-49642",
+   "Not proven: nothing in the folder comes from the lift itself",
+   "Read the time on the lift's computer and on srv-fls at the same moment. If I am right, the lift is about 4 min 10 s behind."
+  ],
+  [
+   "2",
+   "Does not fit",
+   "Computer list and service report disagree about where the lift gets its time.",
+   "Computer list of 2 Nov: 'Zeit von: srv-fls'. Service report of 23 Nov: 'nach Hallenuhr eingestellt' and 'nur die Verbindung zum FLS ist freigegeben'.",
+   "all since TA-49356",
+   "The computer list is older than the swap",
+   "Ask Ohlwein whether the new computer takes its time from srv-fls."
+  ],
+  [
+   "3",
+   "Does not fit",
+   "The shift leader suspects the FLS update of 23 Nov, 22:15. The delay is older.",
+   "54 late trips were finished before 22:15. First late trip: planned 17:06:30. Delay before the update 4:36, after it 4:36.",
+   "TA-49356 to TA-49469",
+   "",
+   "Leave the update where it is."
+  ],
+  [
+   "4",
+   "Does not fit",
+   "The service report says 'Anlage läuft', but the first automatic trips were late already.",
+   "Six trips between 17:11 and 17:17: 5:00 to 7:06 from planned start to reported done. The test run was by hand. Trips by hand have no order and no planned start.",
+   "TA-49356, TA-49357, TA-49360, TA-49363, TA-49366, TA-49367",
+   "",
+   "Tell Ohlwein."
+  ],
+  [
+   "5",
+   "Does not fit",
+   "The FLS shows no message for the late trips.",
+   "'ueberfaellig' stands only at the five trips of 18 Nov (20:28 to 24:20). The longest delay without a mark is 7:09.",
+   "all since TA-49356",
+   "",
+   "For later: ask for a lower limit for 'ueberfaellig'."
+  ],
+  [
+   "6",
+   "Does not fit, harmless",
+   "The service report starts at 15:42, but two trips were finished after that.",
+   "TA-49351 done 15:45:49, TA-49352 done 15:48:29. Probably the last open orders. The report's times may also come from another clock.",
+   "TA-49351, TA-49352",
+   "",
+   "Nothing."
+  ],
+  [
+   "7",
+   "Does not fit, harmless",
+   "FLS change 'tray number with three digits' cannot be seen in the order list.",
+   "The tray number is written the same way (K and three digits) in all lines before and after 23 Nov, 22:31.",
+   "",
+   "",
+   "Nothing."
+  ],
+  [
+   "8",
+   "Cannot be matched",
+   "When the lift itself started a trip, what it waited for, and what its clock said.",
+   "No file from the lift is in the folder. Service report, work 1 and 2: logs were saved and loaded back, so they exist.",
+   "all 1,317",
+   "Lift's own log (LiftControl), 16 to 24 Nov, new computer and backup of the old one. Access: manufacturer only",
+   "Ask Ohlwein for it."
+  ],
+  [
+   "9",
+   "Cannot be matched",
+   "The five test trips by hand on 23 Nov.",
+   "Only in the service report (work 6). No order and no machine message.",
+   "",
+   "Lift's own log",
+   "Comes with point 8."
+  ],
+  [
+   "10",
+   "Cannot be matched",
+   "The shelf side of every transport, and compartment 2-11.",
+   "The order list only says PUFFER. The maintenance list names compartment 2-11 for 18 Nov. Probably tray K113 (TA-47954), the first of the five, but that is a guess.",
+   "all 1,317",
+   "Lift's own log, or a list of the compartments",
+   "Comes with point 8."
+  ],
+  [
+   "11",
+   "Cannot be matched",
+   "Two trips that were still open when the files end.",
+   "TA-49636: tray pushed out 13:25:06, not fetched yet. TA-49637: planned 13:28:00, no machine message yet.",
+   "TA-49636, TA-49637",
+   "Newer export of the order list and of LASER1",
+   "Leave them open, or send new exports and I run the list again."
+  ],
+  [
+   "12",
+   "Cannot be matched",
+   "8 trays stood at a machine for about half an hour or longer before they were pulled in.",
+   "7 of them (26:50 to 30:16 min) about 11:00, 11:30, 12:00 or 18:00, so probably breaks. One over night (18 to 19 Nov). Not the lift: it had delivered them.",
+   "TA-47168, TA-47559, TA-47969, TA-48148, TA-48248, TA-48400, TA-49271, TA-49589",
+   "Break and shift times",
+   "Only if you want to be sure."
+  ],
+  [
+   "13",
+   "Question",
+   "Order numbers jump by 1 to 3.",
+   "1,315 numbers between TA-47011 and TA-49642 are not in the list. Every tray's next trip starts where the last one ended, so I see no missing trip of this lift.",
+   "",
+   "FLS: who uses the other numbers?",
+   "Only if you want to be sure."
+  ],
+  [
+   "14",
+   "Question",
+   "The lift has four names in the files.",
+   "'Lift Pufferlager' (maintenance), 'Pufferlager Blech, PLB-21-0447' (manufacturer), 'LIFT' (computer list), 'Lift' (shift leaders). I read them as one and the same lift.",
+   "",
+   "",
+   "Tell me if there is a second lift."
+  ]
+ ],
+ "S": [
+  [
+   "MISSING: lift's own log (LiftControl)",
+   "The lift's own times, faults, compartments",
+   null,
+   null,
+   null,
+   "unknown",
+   "Not in the folder. Only the manufacturer has access. Without it the lift's clock cannot be checked from here"
+  ],
+  [
+   "IT/Transportauftraege_KW47.csv",
+   "Order list of the FLS",
+   1047,
+   "2026-11-16 06:03:14",
+   "2026-11-23 06:17:40",
+   "FLS server",
+   "Window: first and last of Gesendet and Fertig gemeldet"
+  ],
+  [
+   "IT/Transportauftraege_KW48.csv",
+   "Order list of the FLS",
+   270,
+   "2026-11-23 06:01:36",
+   "2026-11-24 13:24:26",
+   "FLS server",
+   "Window: first and last of Gesendet and Fertig gemeldet"
+  ],
+  [
+   "Laser/LASER1_KW47.csv",
+   "Log of the laser",
+   852,
+   "2026-11-16 06:07:13",
+   "2026-11-20 21:49:49",
+   "machine computer, time server",
+   ""
+  ],
+  [
+   "Laser/LASER1_KW48.csv",
+   "Log of the laser",
+   222,
+   "2026-11-23 06:13:19",
+   "2026-11-24 13:25:06",
+   "machine computer, time server",
+   ""
+  ],
+  [
+   "Bending press/KANT2_KW47.csv",
+   "Log of the bending press",
+   872,
+   "2026-11-16 06:06:07",
+   "2026-11-20 21:39:05",
+   "machine computer, time server",
+   ""
+  ],
+  [
+   "Bending press/KANT2_KW48.csv",
+   "Log of the bending press",
+   230,
+   "2026-11-23 06:01:30",
+   "2026-11-24 13:25:24",
+   "machine computer, time server",
+   ""
+  ],
+  [
+   "Welding/SCHWEISS1_KW47.csv",
+   "Log of the welding place",
+   887,
+   "2026-11-16 06:05:19",
+   "2026-11-20 21:48:40",
+   "machine computer, time server",
+   ""
+  ],
+  [
+   "Welding/SCHWEISS1_KW48.csv",
+   "Log of the welding place",
+   225,
+   "2026-11-23 06:08:10",
+   "2026-11-24 13:12:30",
+   "machine computer, time server",
+   ""
+  ],
+  [
+   "Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt",
+   "Messages of the shift leaders",
+   20,
+   "2026-11-16 13:46:00",
+   "2026-11-24 09:31:00",
+   "Teams, minutes only",
+   "Ends at 09:31 today. Later messages are not in it"
+  ],
+  [
+   "Maintenance/Wartungsliste_2026_Lift.xlsx",
+   "Maintenance list of the lift",
+   7,
+   "2026-07-14 00:00:00",
+   "2026-11-24 00:00:00",
+   "date only",
+   "No times of day. Two entries are older than 16 November"
+  ],
+  [
+   "Maintenance/Servicebericht_20261123.pdf",
+   "Service report of the manufacturer",
+   1,
+   "2026-11-23 15:42:00",
+   "2026-11-23 17:20:00",
+   "not stated, perhaps the hall clock",
+   ""
+  ],
+  [
+   "IT/Aenderungen_FLS_2026.xlsx",
+   "Changes to the FLS",
+   3,
+   "2026-10-06 21:50:00",
+   "2026-11-23 22:15:00",
+   "minutes only",
+   "Two entries are older than 16 November"
+  ],
+  [
+   "IT/Rechnerliste_Blech.xlsx",
+   "Computers in the sheet metal hall",
+   5,
+   "2026-11-02 00:00:00",
+   "2026-11-02 00:00:00",
+   "-",
+   "As of 2 November: older than the swap, describes the OLD lift computer"
+  ]
+ ],
+ "trips": [
+  {
+   "id": "TA-47011",
+   "start": "2026-11-16T06:04:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47014",
+   "start": "2026-11-16T06:04:30",
+   "d": 87.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47015",
+   "start": "2026-11-16T06:05:00",
+   "d": 121.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47018",
+   "start": "2026-11-16T06:30:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47021",
+   "start": "2026-11-16T06:33:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47022",
+   "start": "2026-11-16T06:28:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47024",
+   "start": "2026-11-16T06:31:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47025",
+   "start": "2026-11-16T06:31:00",
+   "d": 131.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47028",
+   "start": "2026-11-16T06:33:30",
+   "d": 97.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47031",
+   "start": "2026-11-16T06:59:00",
+   "d": 102.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47032",
+   "start": "2026-11-16T07:01:30",
+   "d": 89.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47035",
+   "start": "2026-11-16T06:54:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47038",
+   "start": "2026-11-16T06:56:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47041",
+   "start": "2026-11-16T06:58:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47043",
+   "start": "2026-11-16T07:01:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47045",
+   "start": "2026-11-16T07:29:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47047",
+   "start": "2026-11-16T07:32:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47048",
+   "start": "2026-11-16T07:19:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47051",
+   "start": "2026-11-16T07:22:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47053",
+   "start": "2026-11-16T07:23:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47055",
+   "start": "2026-11-16T07:25:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47056",
+   "start": "2026-11-16T07:54:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47059",
+   "start": "2026-11-16T07:56:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47060",
+   "start": "2026-11-16T07:44:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47061",
+   "start": "2026-11-16T07:46:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47064",
+   "start": "2026-11-16T07:46:30",
+   "d": 126.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47065",
+   "start": "2026-11-16T07:49:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47068",
+   "start": "2026-11-16T08:23:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47070",
+   "start": "2026-11-16T08:25:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47073",
+   "start": "2026-11-16T08:09:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47075",
+   "start": "2026-11-16T08:12:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47078",
+   "start": "2026-11-16T08:15:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47080",
+   "start": "2026-11-16T08:18:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47082",
+   "start": "2026-11-16T08:34:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47085",
+   "start": "2026-11-16T08:36:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47086",
+   "start": "2026-11-16T08:48:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47087",
+   "start": "2026-11-16T08:51:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47089",
+   "start": "2026-11-16T08:38:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47090",
+   "start": "2026-11-16T08:40:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47092",
+   "start": "2026-11-16T09:02:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47093",
+   "start": "2026-11-16T09:05:00",
+   "d": 80.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47094",
+   "start": "2026-11-16T09:02:30",
+   "d": 113.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47096",
+   "start": "2026-11-16T09:05:00",
+   "d": 136.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47097",
+   "start": "2026-11-16T09:17:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47099",
+   "start": "2026-11-16T09:19:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47102",
+   "start": "2026-11-16T09:27:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47105",
+   "start": "2026-11-16T09:30:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47106",
+   "start": "2026-11-16T09:28:00",
+   "d": 91.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47109",
+   "start": "2026-11-16T09:30:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47112",
+   "start": "2026-11-16T09:43:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47113",
+   "start": "2026-11-16T09:46:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47115",
+   "start": "2026-11-16T09:54:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47118",
+   "start": "2026-11-16T09:56:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47119",
+   "start": "2026-11-16T10:08:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47122",
+   "start": "2026-11-16T10:10:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47124",
+   "start": "2026-11-16T09:55:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47125",
+   "start": "2026-11-16T09:57:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47126",
+   "start": "2026-11-16T10:18:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47128",
+   "start": "2026-11-16T10:20:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47131",
+   "start": "2026-11-16T10:32:00",
+   "d": 43.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47134",
+   "start": "2026-11-16T10:34:30",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47137",
+   "start": "2026-11-16T10:22:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47140",
+   "start": "2026-11-16T10:24:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47141",
+   "start": "2026-11-16T10:55:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47142",
+   "start": "2026-11-16T10:57:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47143",
+   "start": "2026-11-16T10:43:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47145",
+   "start": "2026-11-16T10:45:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47146",
+   "start": "2026-11-16T10:50:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47149",
+   "start": "2026-11-16T10:53:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47150",
+   "start": "2026-11-16T11:07:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47151",
+   "start": "2026-11-16T11:09:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47153",
+   "start": "2026-11-16T11:14:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47156",
+   "start": "2026-11-16T11:16:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47159",
+   "start": "2026-11-16T11:33:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47161",
+   "start": "2026-11-16T11:36:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47163",
+   "start": "2026-11-16T11:52:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47166",
+   "start": "2026-11-16T11:55:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47167",
+   "start": "2026-11-16T11:59:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47168",
+   "start": "2026-11-16T12:01:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47169",
+   "start": "2026-11-16T12:22:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47170",
+   "start": "2026-11-16T12:25:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47172",
+   "start": "2026-11-16T12:12:00",
+   "d": 43.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47173",
+   "start": "2026-11-16T12:14:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47175",
+   "start": "2026-11-16T12:48:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47176",
+   "start": "2026-11-16T12:51:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47179",
+   "start": "2026-11-16T12:40:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47182",
+   "start": "2026-11-16T12:42:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47184",
+   "start": "2026-11-16T12:56:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47185",
+   "start": "2026-11-16T12:58:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47186",
+   "start": "2026-11-16T13:18:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47187",
+   "start": "2026-11-16T13:20:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47190",
+   "start": "2026-11-16T13:04:30",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47192",
+   "start": "2026-11-16T13:07:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47194",
+   "start": "2026-11-16T13:25:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47197",
+   "start": "2026-11-16T13:27:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47200",
+   "start": "2026-11-16T13:28:00",
+   "d": 77.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47203",
+   "start": "2026-11-16T13:30:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47206",
+   "start": "2026-11-16T13:44:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47209",
+   "start": "2026-11-16T13:47:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47211",
+   "start": "2026-11-16T13:48:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47213",
+   "start": "2026-11-16T13:51:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47215",
+   "start": "2026-11-16T14:07:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47218",
+   "start": "2026-11-16T14:09:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47220",
+   "start": "2026-11-16T13:55:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47223",
+   "start": "2026-11-16T13:58:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47224",
+   "start": "2026-11-16T14:13:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47225",
+   "start": "2026-11-16T14:16:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47227",
+   "start": "2026-11-16T14:34:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47228",
+   "start": "2026-11-16T14:36:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47231",
+   "start": "2026-11-16T14:24:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47233",
+   "start": "2026-11-16T14:26:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47236",
+   "start": "2026-11-16T14:43:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47237",
+   "start": "2026-11-16T14:46:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47239",
+   "start": "2026-11-16T14:49:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47241",
+   "start": "2026-11-16T14:51:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47243",
+   "start": "2026-11-16T15:03:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47246",
+   "start": "2026-11-16T15:05:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47247",
+   "start": "2026-11-16T15:08:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47250",
+   "start": "2026-11-16T15:11:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47253",
+   "start": "2026-11-16T15:12:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47256",
+   "start": "2026-11-16T15:15:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47259",
+   "start": "2026-11-16T15:29:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47260",
+   "start": "2026-11-16T15:31:30",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47263",
+   "start": "2026-11-16T15:33:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47266",
+   "start": "2026-11-16T15:35:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47268",
+   "start": "2026-11-16T15:38:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47270",
+   "start": "2026-11-16T15:40:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47272",
+   "start": "2026-11-16T15:56:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47275",
+   "start": "2026-11-16T15:58:30",
+   "d": 84.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47278",
+   "start": "2026-11-16T15:56:00",
+   "d": 115.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47280",
+   "start": "2026-11-16T15:58:30",
+   "d": 144.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47283",
+   "start": "2026-11-16T16:03:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47286",
+   "start": "2026-11-16T16:05:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47287",
+   "start": "2026-11-16T16:21:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47289",
+   "start": "2026-11-16T16:23:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47291",
+   "start": "2026-11-16T16:23:30",
+   "d": 137.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47294",
+   "start": "2026-11-16T16:26:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47296",
+   "start": "2026-11-16T16:26:30",
+   "d": 79.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47299",
+   "start": "2026-11-16T16:29:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47300",
+   "start": "2026-11-16T16:47:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47303",
+   "start": "2026-11-16T16:49:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47304",
+   "start": "2026-11-16T16:50:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47305",
+   "start": "2026-11-16T16:53:00",
+   "d": 98.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47308",
+   "start": "2026-11-16T16:52:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47309",
+   "start": "2026-11-16T16:55:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47311",
+   "start": "2026-11-16T17:17:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47313",
+   "start": "2026-11-16T17:19:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47316",
+   "start": "2026-11-16T17:12:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47317",
+   "start": "2026-11-16T17:15:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47319",
+   "start": "2026-11-16T17:18:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47321",
+   "start": "2026-11-16T17:21:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47324",
+   "start": "2026-11-16T17:45:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47325",
+   "start": "2026-11-16T17:48:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47326",
+   "start": "2026-11-16T17:41:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47328",
+   "start": "2026-11-16T17:43:30",
+   "d": 80.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47329",
+   "start": "2026-11-16T17:43:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47330",
+   "start": "2026-11-16T17:45:30",
+   "d": 115.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47332",
+   "start": "2026-11-16T18:06:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47335",
+   "start": "2026-11-16T18:08:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47337",
+   "start": "2026-11-16T18:11:30",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47339",
+   "start": "2026-11-16T18:14:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47341",
+   "start": "2026-11-16T18:37:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47344",
+   "start": "2026-11-16T18:40:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47345",
+   "start": "2026-11-16T18:29:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47347",
+   "start": "2026-11-16T18:32:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47350",
+   "start": "2026-11-16T19:07:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47352",
+   "start": "2026-11-16T19:10:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47355",
+   "start": "2026-11-16T18:56:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47356",
+   "start": "2026-11-16T18:58:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47359",
+   "start": "2026-11-16T19:05:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47360",
+   "start": "2026-11-16T19:08:00",
+   "d": 92.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47361",
+   "start": "2026-11-16T19:30:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47363",
+   "start": "2026-11-16T19:32:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47366",
+   "start": "2026-11-16T19:33:00",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47368",
+   "start": "2026-11-16T19:35:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47370",
+   "start": "2026-11-16T19:57:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47373",
+   "start": "2026-11-16T20:00:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47375",
+   "start": "2026-11-16T19:49:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47376",
+   "start": "2026-11-16T19:52:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47377",
+   "start": "2026-11-16T20:00:30",
+   "d": 98.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47380",
+   "start": "2026-11-16T20:03:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47383",
+   "start": "2026-11-16T20:25:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47385",
+   "start": "2026-11-16T20:28:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47387",
+   "start": "2026-11-16T20:14:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47388",
+   "start": "2026-11-16T20:17:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47389",
+   "start": "2026-11-16T20:27:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47392",
+   "start": "2026-11-16T20:29:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47394",
+   "start": "2026-11-16T20:50:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47396",
+   "start": "2026-11-16T20:53:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47397",
+   "start": "2026-11-16T20:44:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47398",
+   "start": "2026-11-16T20:46:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47399",
+   "start": "2026-11-16T20:55:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47402",
+   "start": "2026-11-16T20:58:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47405",
+   "start": "2026-11-16T21:18:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47407",
+   "start": "2026-11-16T21:21:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47408",
+   "start": "2026-11-16T21:10:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47411",
+   "start": "2026-11-16T21:12:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47413",
+   "start": "2026-11-16T21:23:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47416",
+   "start": "2026-11-16T21:25:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47417",
+   "start": "2026-11-16T21:31:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47418",
+   "start": "2026-11-16T21:34:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47420",
+   "start": "2026-11-16T21:45:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47421",
+   "start": "2026-11-16T21:48:00",
+   "d": 43.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47422",
+   "start": "2026-11-16T21:50:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47423",
+   "start": "2026-11-16T21:52:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47425",
+   "start": "2026-11-16T21:55:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47427",
+   "start": "2026-11-16T21:57:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47430",
+   "start": "2026-11-17T06:12:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47432",
+   "start": "2026-11-17T06:15:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47433",
+   "start": "2026-11-17T06:15:00",
+   "d": 111.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47434",
+   "start": "2026-11-17T06:17:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47437",
+   "start": "2026-11-17T06:21:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47438",
+   "start": "2026-11-17T06:23:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47439",
+   "start": "2026-11-17T06:41:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47441",
+   "start": "2026-11-17T06:43:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47443",
+   "start": "2026-11-17T06:43:30",
+   "d": 104.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47446",
+   "start": "2026-11-17T06:46:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47449",
+   "start": "2026-11-17T06:48:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47451",
+   "start": "2026-11-17T06:51:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47453",
+   "start": "2026-11-17T07:05:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47455",
+   "start": "2026-11-17T07:07:30",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47456",
+   "start": "2026-11-17T07:07:30",
+   "d": 129.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47457",
+   "start": "2026-11-17T07:10:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47459",
+   "start": "2026-11-17T07:12:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47461",
+   "start": "2026-11-17T07:15:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47464",
+   "start": "2026-11-17T07:32:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47465",
+   "start": "2026-11-17T07:35:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47466",
+   "start": "2026-11-17T07:35:00",
+   "d": 109.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47468",
+   "start": "2026-11-17T07:37:30",
+   "d": 83.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47471",
+   "start": "2026-11-17T07:39:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47473",
+   "start": "2026-11-17T07:41:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47475",
+   "start": "2026-11-17T08:02:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47476",
+   "start": "2026-11-17T08:04:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47479",
+   "start": "2026-11-17T08:00:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47480",
+   "start": "2026-11-17T08:03:00",
+   "d": 79.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47483",
+   "start": "2026-11-17T08:05:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47485",
+   "start": "2026-11-17T08:08:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47486",
+   "start": "2026-11-17T08:25:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47489",
+   "start": "2026-11-17T08:28:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47491",
+   "start": "2026-11-17T08:24:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47493",
+   "start": "2026-11-17T08:26:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47496",
+   "start": "2026-11-17T08:28:00",
+   "d": 140.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47497",
+   "start": "2026-11-17T08:30:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47498",
+   "start": "2026-11-17T08:54:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47500",
+   "start": "2026-11-17T08:56:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47501",
+   "start": "2026-11-17T08:47:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47504",
+   "start": "2026-11-17T08:49:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47505",
+   "start": "2026-11-17T08:52:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47507",
+   "start": "2026-11-17T08:54:30",
+   "d": 96.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47510",
+   "start": "2026-11-17T09:17:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47511",
+   "start": "2026-11-17T09:20:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47512",
+   "start": "2026-11-17T09:15:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47514",
+   "start": "2026-11-17T09:17:30",
+   "d": 114.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47517",
+   "start": "2026-11-17T09:21:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47518",
+   "start": "2026-11-17T09:24:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47520",
+   "start": "2026-11-17T09:44:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47522",
+   "start": "2026-11-17T09:46:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47525",
+   "start": "2026-11-17T09:41:30",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47526",
+   "start": "2026-11-17T09:44:00",
+   "d": 114.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47527",
+   "start": "2026-11-17T09:47:00",
+   "d": 89.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47528",
+   "start": "2026-11-17T09:49:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47531",
+   "start": "2026-11-17T10:07:00",
+   "d": 97.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47532",
+   "start": "2026-11-17T10:09:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47535",
+   "start": "2026-11-17T10:04:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47538",
+   "start": "2026-11-17T10:06:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47540",
+   "start": "2026-11-17T10:10:00",
+   "d": 107.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47541",
+   "start": "2026-11-17T10:12:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47544",
+   "start": "2026-11-17T10:31:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47547",
+   "start": "2026-11-17T10:33:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47550",
+   "start": "2026-11-17T10:27:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47553",
+   "start": "2026-11-17T10:30:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47554",
+   "start": "2026-11-17T10:36:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47557",
+   "start": "2026-11-17T10:38:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47558",
+   "start": "2026-11-17T11:00:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47559",
+   "start": "2026-11-17T11:02:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47561",
+   "start": "2026-11-17T10:55:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47563",
+   "start": "2026-11-17T10:57:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47565",
+   "start": "2026-11-17T10:58:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47567",
+   "start": "2026-11-17T11:01:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47568",
+   "start": "2026-11-17T11:19:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47571",
+   "start": "2026-11-17T11:21:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47572",
+   "start": "2026-11-17T11:26:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47573",
+   "start": "2026-11-17T11:29:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47576",
+   "start": "2026-11-17T11:55:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47577",
+   "start": "2026-11-17T11:58:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47579",
+   "start": "2026-11-17T11:48:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47581",
+   "start": "2026-11-17T11:50:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47582",
+   "start": "2026-11-17T12:22:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47583",
+   "start": "2026-11-17T12:24:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47586",
+   "start": "2026-11-17T12:13:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47589",
+   "start": "2026-11-17T12:15:30",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47592",
+   "start": "2026-11-17T12:48:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47593",
+   "start": "2026-11-17T12:50:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47596",
+   "start": "2026-11-17T12:37:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47598",
+   "start": "2026-11-17T12:40:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47599",
+   "start": "2026-11-17T12:40:00",
+   "d": 120.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47602",
+   "start": "2026-11-17T12:42:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47603",
+   "start": "2026-11-17T13:15:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47605",
+   "start": "2026-11-17T13:17:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47608",
+   "start": "2026-11-17T13:02:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47609",
+   "start": "2026-11-17T13:05:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47611",
+   "start": "2026-11-17T13:05:00",
+   "d": 128.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47612",
+   "start": "2026-11-17T13:07:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47615",
+   "start": "2026-11-17T13:40:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47616",
+   "start": "2026-11-17T13:43:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47619",
+   "start": "2026-11-17T13:27:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47621",
+   "start": "2026-11-17T13:30:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47624",
+   "start": "2026-11-17T13:30:30",
+   "d": 94.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47625",
+   "start": "2026-11-17T13:33:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47627",
+   "start": "2026-11-17T14:05:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47629",
+   "start": "2026-11-17T14:08:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47630",
+   "start": "2026-11-17T13:55:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47632",
+   "start": "2026-11-17T13:57:30",
+   "d": 94.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47633",
+   "start": "2026-11-17T13:57:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47635",
+   "start": "2026-11-17T13:59:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47638",
+   "start": "2026-11-17T14:19:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47639",
+   "start": "2026-11-17T14:21:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47640",
+   "start": "2026-11-17T14:33:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47643",
+   "start": "2026-11-17T14:36:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47644",
+   "start": "2026-11-17T14:24:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47646",
+   "start": "2026-11-17T14:26:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47649",
+   "start": "2026-11-17T14:41:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47650",
+   "start": "2026-11-17T14:43:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47652",
+   "start": "2026-11-17T14:57:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47654",
+   "start": "2026-11-17T15:00:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47655",
+   "start": "2026-11-17T14:50:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47657",
+   "start": "2026-11-17T14:52:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47659",
+   "start": "2026-11-17T15:06:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47660",
+   "start": "2026-11-17T15:08:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47662",
+   "start": "2026-11-17T15:25:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47665",
+   "start": "2026-11-17T15:27:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47668",
+   "start": "2026-11-17T15:17:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47671",
+   "start": "2026-11-17T15:20:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47672",
+   "start": "2026-11-17T15:29:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47675",
+   "start": "2026-11-17T15:32:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47676",
+   "start": "2026-11-17T15:53:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47677",
+   "start": "2026-11-17T15:56:00",
+   "d": 77.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47678",
+   "start": "2026-11-17T15:41:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47679",
+   "start": "2026-11-17T15:43:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47681",
+   "start": "2026-11-17T15:55:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47683",
+   "start": "2026-11-17T15:57:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47684",
+   "start": "2026-11-17T16:07:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47686",
+   "start": "2026-11-17T16:09:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47687",
+   "start": "2026-11-17T16:21:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47689",
+   "start": "2026-11-17T16:23:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47691",
+   "start": "2026-11-17T16:19:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47692",
+   "start": "2026-11-17T16:22:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47693",
+   "start": "2026-11-17T16:28:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47694",
+   "start": "2026-11-17T16:31:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47696",
+   "start": "2026-11-17T16:47:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47697",
+   "start": "2026-11-17T16:50:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47700",
+   "start": "2026-11-17T16:44:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47701",
+   "start": "2026-11-17T16:46:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47704",
+   "start": "2026-11-17T16:57:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47705",
+   "start": "2026-11-17T16:59:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47707",
+   "start": "2026-11-17T17:11:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47708",
+   "start": "2026-11-17T17:14:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47711",
+   "start": "2026-11-17T17:07:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47714",
+   "start": "2026-11-17T17:10:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47716",
+   "start": "2026-11-17T17:19:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47718",
+   "start": "2026-11-17T17:22:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47721",
+   "start": "2026-11-17T17:39:00",
+   "d": 79.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47723",
+   "start": "2026-11-17T17:41:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47726",
+   "start": "2026-11-17T17:36:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47727",
+   "start": "2026-11-17T17:38:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47728",
+   "start": "2026-11-17T17:48:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47729",
+   "start": "2026-11-17T17:50:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47731",
+   "start": "2026-11-17T18:00:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47733",
+   "start": "2026-11-17T18:03:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47736",
+   "start": "2026-11-17T18:11:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47739",
+   "start": "2026-11-17T18:14:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47740",
+   "start": "2026-11-17T18:36:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47743",
+   "start": "2026-11-17T18:39:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47746",
+   "start": "2026-11-17T18:25:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47748",
+   "start": "2026-11-17T18:28:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47750",
+   "start": "2026-11-17T18:48:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47753",
+   "start": "2026-11-17T18:51:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47755",
+   "start": "2026-11-17T19:03:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47757",
+   "start": "2026-11-17T19:06:00",
+   "d": 81.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47758",
+   "start": "2026-11-17T19:05:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47759",
+   "start": "2026-11-17T19:07:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47761",
+   "start": "2026-11-17T19:32:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47763",
+   "start": "2026-11-17T19:34:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47765",
+   "start": "2026-11-17T19:27:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47766",
+   "start": "2026-11-17T19:30:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47769",
+   "start": "2026-11-17T19:39:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47771",
+   "start": "2026-11-17T19:42:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47773",
+   "start": "2026-11-17T19:58:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47774",
+   "start": "2026-11-17T20:00:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47776",
+   "start": "2026-11-17T19:51:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47778",
+   "start": "2026-11-17T19:53:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47781",
+   "start": "2026-11-17T20:07:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47782",
+   "start": "2026-11-17T20:10:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47784",
+   "start": "2026-11-17T20:28:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47787",
+   "start": "2026-11-17T20:30:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47788",
+   "start": "2026-11-17T20:20:00",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47789",
+   "start": "2026-11-17T20:22:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47791",
+   "start": "2026-11-17T20:29:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47793",
+   "start": "2026-11-17T20:31:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47794",
+   "start": "2026-11-17T20:57:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47796",
+   "start": "2026-11-17T20:59:30",
+   "d": 76.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47798",
+   "start": "2026-11-17T20:46:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47801",
+   "start": "2026-11-17T20:49:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47802",
+   "start": "2026-11-17T20:57:00",
+   "d": 118.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47805",
+   "start": "2026-11-17T20:59:30",
+   "d": 135.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47808",
+   "start": "2026-11-17T21:21:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47809",
+   "start": "2026-11-17T21:23:30",
+   "d": 87.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47812",
+   "start": "2026-11-17T21:15:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47813",
+   "start": "2026-11-17T21:17:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47815",
+   "start": "2026-11-17T21:22:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47817",
+   "start": "2026-11-17T21:25:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47818",
+   "start": "2026-11-17T21:48:00",
+   "d": 94.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47820",
+   "start": "2026-11-17T21:50:30",
+   "d": 75.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47822",
+   "start": "2026-11-17T21:38:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47825",
+   "start": "2026-11-17T21:40:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47827",
+   "start": "2026-11-17T21:47:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47829",
+   "start": "2026-11-17T21:50:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47831",
+   "start": "2026-11-18T06:15:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47832",
+   "start": "2026-11-18T06:18:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47835",
+   "start": "2026-11-18T06:04:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47838",
+   "start": "2026-11-18T06:07:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47839",
+   "start": "2026-11-18T06:10:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47841",
+   "start": "2026-11-18T06:12:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47844",
+   "start": "2026-11-18T06:38:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47845",
+   "start": "2026-11-18T06:41:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47848",
+   "start": "2026-11-18T06:28:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47851",
+   "start": "2026-11-18T06:30:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47853",
+   "start": "2026-11-18T06:37:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47856",
+   "start": "2026-11-18T06:40:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47859",
+   "start": "2026-11-18T07:03:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47860",
+   "start": "2026-11-18T07:06:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47862",
+   "start": "2026-11-18T06:51:30",
+   "d": 43.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47864",
+   "start": "2026-11-18T06:54:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47867",
+   "start": "2026-11-18T07:01:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47868",
+   "start": "2026-11-18T07:03:30",
+   "d": 126.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47870",
+   "start": "2026-11-18T07:15:30",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47872",
+   "start": "2026-11-18T07:18:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47873",
+   "start": "2026-11-18T07:31:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47875",
+   "start": "2026-11-18T07:34:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47878",
+   "start": "2026-11-18T07:23:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47880",
+   "start": "2026-11-18T07:25:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47883",
+   "start": "2026-11-18T07:38:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47885",
+   "start": "2026-11-18T07:41:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47886",
+   "start": "2026-11-18T07:56:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47888",
+   "start": "2026-11-18T07:58:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47890",
+   "start": "2026-11-18T07:46:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47892",
+   "start": "2026-11-18T07:49:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47893",
+   "start": "2026-11-18T08:01:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47895",
+   "start": "2026-11-18T08:04:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47896",
+   "start": "2026-11-18T08:07:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47899",
+   "start": "2026-11-18T08:09:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47900",
+   "start": "2026-11-18T08:25:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47903",
+   "start": "2026-11-18T08:28:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47906",
+   "start": "2026-11-18T08:27:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47908",
+   "start": "2026-11-18T08:29:30",
+   "d": 100.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47911",
+   "start": "2026-11-18T08:28:00",
+   "d": 126.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47912",
+   "start": "2026-11-18T08:30:30",
+   "d": 98.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47913",
+   "start": "2026-11-18T08:54:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47915",
+   "start": "2026-11-18T08:57:00",
+   "d": 106.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47916",
+   "start": "2026-11-18T08:53:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47919",
+   "start": "2026-11-18T08:56:00",
+   "d": 100.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47920",
+   "start": "2026-11-18T08:55:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47923",
+   "start": "2026-11-18T08:58:00",
+   "d": 107.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47925",
+   "start": "2026-11-18T09:19:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47926",
+   "start": "2026-11-18T09:21:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47929",
+   "start": "2026-11-18T09:20:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47932",
+   "start": "2026-11-18T09:22:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47935",
+   "start": "2026-11-18T09:25:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47937",
+   "start": "2026-11-18T09:28:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47939",
+   "start": "2026-11-18T09:44:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47942",
+   "start": "2026-11-18T09:46:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47943",
+   "start": "2026-11-18T09:46:30",
+   "d": 111.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47946",
+   "start": "2026-11-18T09:49:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47948",
+   "start": "2026-11-18T09:54:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47951",
+   "start": "2026-11-18T09:56:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47953",
+   "start": "2026-11-18T10:09:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47954",
+   "start": "2026-11-18T10:11:30",
+   "d": 1435.0,
+   "res": "late: fault on 18 Nov"
+  },
+  {
+   "id": "TA-47956",
+   "start": "2026-11-18T10:12:00",
+   "d": 1460.0,
+   "res": "late: fault on 18 Nov"
+  },
+  {
+   "id": "TA-47959",
+   "start": "2026-11-18T10:14:30",
+   "d": 1373.0,
+   "res": "late: fault on 18 Nov"
+  },
+  {
+   "id": "TA-47961",
+   "start": "2026-11-18T10:16:30",
+   "d": 1312.0,
+   "res": "late: fault on 18 Nov"
+  },
+  {
+   "id": "TA-47963",
+   "start": "2026-11-18T10:19:00",
+   "d": 1228.0,
+   "res": "late: fault on 18 Nov"
+  },
+  {
+   "id": "TA-47966",
+   "start": "2026-11-18T10:57:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47969",
+   "start": "2026-11-18T11:00:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47972",
+   "start": "2026-11-18T10:57:30",
+   "d": 123.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47975",
+   "start": "2026-11-18T11:00:00",
+   "d": 130.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47976",
+   "start": "2026-11-18T11:01:00",
+   "d": 128.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47977",
+   "start": "2026-11-18T11:03:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47980",
+   "start": "2026-11-18T11:21:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47982",
+   "start": "2026-11-18T11:23:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47983",
+   "start": "2026-11-18T11:28:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47985",
+   "start": "2026-11-18T11:31:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47987",
+   "start": "2026-11-18T11:49:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47990",
+   "start": "2026-11-18T11:52:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47992",
+   "start": "2026-11-18T11:54:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47993",
+   "start": "2026-11-18T11:56:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47996",
+   "start": "2026-11-18T12:19:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-47999",
+   "start": "2026-11-18T12:21:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48001",
+   "start": "2026-11-18T12:19:30",
+   "d": 80.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48003",
+   "start": "2026-11-18T12:22:00",
+   "d": 83.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48004",
+   "start": "2026-11-18T12:46:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48007",
+   "start": "2026-11-18T12:49:00",
+   "d": 95.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48008",
+   "start": "2026-11-18T12:46:30",
+   "d": 119.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48010",
+   "start": "2026-11-18T12:49:00",
+   "d": 150.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48013",
+   "start": "2026-11-18T12:48:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48014",
+   "start": "2026-11-18T12:51:00",
+   "d": 86.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48016",
+   "start": "2026-11-18T13:10:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48017",
+   "start": "2026-11-18T13:12:30",
+   "d": 79.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48019",
+   "start": "2026-11-18T13:10:30",
+   "d": 91.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48022",
+   "start": "2026-11-18T13:13:00",
+   "d": 108.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48023",
+   "start": "2026-11-18T13:11:30",
+   "d": 84.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48026",
+   "start": "2026-11-18T13:14:00",
+   "d": 104.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48027",
+   "start": "2026-11-18T13:33:00",
+   "d": 99.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48029",
+   "start": "2026-11-18T13:35:30",
+   "d": 141.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48032",
+   "start": "2026-11-18T13:32:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48034",
+   "start": "2026-11-18T13:35:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48035",
+   "start": "2026-11-18T13:35:00",
+   "d": 109.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48037",
+   "start": "2026-11-18T13:37:30",
+   "d": 86.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48038",
+   "start": "2026-11-18T14:00:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48039",
+   "start": "2026-11-18T14:02:30",
+   "d": 81.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48040",
+   "start": "2026-11-18T13:57:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48041",
+   "start": "2026-11-18T14:00:00",
+   "d": 118.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48042",
+   "start": "2026-11-18T14:00:30",
+   "d": 145.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48044",
+   "start": "2026-11-18T14:03:00",
+   "d": 108.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48045",
+   "start": "2026-11-18T14:24:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48047",
+   "start": "2026-11-18T14:27:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48049",
+   "start": "2026-11-18T14:26:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48051",
+   "start": "2026-11-18T14:28:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48052",
+   "start": "2026-11-18T14:28:30",
+   "d": 121.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48055",
+   "start": "2026-11-18T14:31:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48057",
+   "start": "2026-11-18T14:52:30",
+   "d": 76.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48060",
+   "start": "2026-11-18T14:55:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48061",
+   "start": "2026-11-18T14:49:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48064",
+   "start": "2026-11-18T14:51:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48065",
+   "start": "2026-11-18T14:50:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48066",
+   "start": "2026-11-18T14:53:00",
+   "d": 106.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48069",
+   "start": "2026-11-18T15:20:30",
+   "d": 108.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48070",
+   "start": "2026-11-18T15:23:00",
+   "d": 100.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48071",
+   "start": "2026-11-18T15:17:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48072",
+   "start": "2026-11-18T15:19:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48075",
+   "start": "2026-11-18T15:20:00",
+   "d": 83.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48076",
+   "start": "2026-11-18T15:22:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48079",
+   "start": "2026-11-18T15:44:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48080",
+   "start": "2026-11-18T15:46:30",
+   "d": 125.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48083",
+   "start": "2026-11-18T15:43:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48085",
+   "start": "2026-11-18T15:45:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48088",
+   "start": "2026-11-18T15:45:30",
+   "d": 123.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48090",
+   "start": "2026-11-18T15:48:00",
+   "d": 99.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48092",
+   "start": "2026-11-18T16:11:30",
+   "d": 90.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48094",
+   "start": "2026-11-18T16:14:00",
+   "d": 123.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48096",
+   "start": "2026-11-18T16:11:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48098",
+   "start": "2026-11-18T16:13:30",
+   "d": 90.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48100",
+   "start": "2026-11-18T16:12:30",
+   "d": 89.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48102",
+   "start": "2026-11-18T16:15:00",
+   "d": 120.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48105",
+   "start": "2026-11-18T16:38:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48106",
+   "start": "2026-11-18T16:40:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48108",
+   "start": "2026-11-18T16:33:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48109",
+   "start": "2026-11-18T16:36:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48111",
+   "start": "2026-11-18T16:41:00",
+   "d": 76.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48114",
+   "start": "2026-11-18T16:43:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48116",
+   "start": "2026-11-18T17:03:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48118",
+   "start": "2026-11-18T17:06:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48119",
+   "start": "2026-11-18T16:59:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48121",
+   "start": "2026-11-18T17:02:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48123",
+   "start": "2026-11-18T17:06:00",
+   "d": 123.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48124",
+   "start": "2026-11-18T17:08:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48127",
+   "start": "2026-11-18T17:30:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48129",
+   "start": "2026-11-18T17:33:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48130",
+   "start": "2026-11-18T17:23:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48133",
+   "start": "2026-11-18T17:25:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48135",
+   "start": "2026-11-18T17:33:30",
+   "d": 97.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48138",
+   "start": "2026-11-18T17:36:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48141",
+   "start": "2026-11-18T17:44:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48144",
+   "start": "2026-11-18T17:47:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48147",
+   "start": "2026-11-18T18:00:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48148",
+   "start": "2026-11-18T18:02:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48151",
+   "start": "2026-11-18T17:56:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48153",
+   "start": "2026-11-18T17:59:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48154",
+   "start": "2026-11-18T18:11:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48157",
+   "start": "2026-11-18T18:14:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48158",
+   "start": "2026-11-18T18:24:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48161",
+   "start": "2026-11-18T18:26:30",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48162",
+   "start": "2026-11-18T18:40:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48164",
+   "start": "2026-11-18T18:42:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48165",
+   "start": "2026-11-18T18:55:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48168",
+   "start": "2026-11-18T18:57:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48171",
+   "start": "2026-11-18T19:21:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48172",
+   "start": "2026-11-18T19:24:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48174",
+   "start": "2026-11-18T19:21:30",
+   "d": 107.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48175",
+   "start": "2026-11-18T19:24:00",
+   "d": 120.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48177",
+   "start": "2026-11-18T19:48:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48179",
+   "start": "2026-11-18T19:51:00",
+   "d": 78.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48181",
+   "start": "2026-11-18T19:38:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48182",
+   "start": "2026-11-18T19:41:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48184",
+   "start": "2026-11-18T19:50:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48185",
+   "start": "2026-11-18T19:52:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48188",
+   "start": "2026-11-18T20:13:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48189",
+   "start": "2026-11-18T20:16:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48191",
+   "start": "2026-11-18T20:02:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48193",
+   "start": "2026-11-18T20:04:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48195",
+   "start": "2026-11-18T20:16:00",
+   "d": 116.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48197",
+   "start": "2026-11-18T20:18:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48199",
+   "start": "2026-11-18T20:28:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48200",
+   "start": "2026-11-18T20:30:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48203",
+   "start": "2026-11-18T20:43:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48206",
+   "start": "2026-11-18T20:45:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48207",
+   "start": "2026-11-18T20:39:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48208",
+   "start": "2026-11-18T20:42:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48210",
+   "start": "2026-11-18T20:53:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48213",
+   "start": "2026-11-18T20:56:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48216",
+   "start": "2026-11-18T21:11:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48219",
+   "start": "2026-11-18T21:13:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48222",
+   "start": "2026-11-18T21:06:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48225",
+   "start": "2026-11-18T21:09:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48226",
+   "start": "2026-11-18T21:22:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48227",
+   "start": "2026-11-18T21:24:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48228",
+   "start": "2026-11-18T21:39:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48229",
+   "start": "2026-11-18T21:42:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48231",
+   "start": "2026-11-18T21:29:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48234",
+   "start": "2026-11-18T21:31:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48237",
+   "start": "2026-11-18T21:45:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48238",
+   "start": "2026-11-18T21:48:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48241",
+   "start": "2026-11-19T06:03:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48244",
+   "start": "2026-11-19T06:05:30",
+   "d": 43.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48245",
+   "start": "2026-11-18T21:56:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48248",
+   "start": "2026-11-18T21:59:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48249",
+   "start": "2026-11-19T06:11:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48250",
+   "start": "2026-11-19T06:13:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48253",
+   "start": "2026-11-19T06:27:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48255",
+   "start": "2026-11-19T06:29:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48258",
+   "start": "2026-11-19T06:23:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48259",
+   "start": "2026-11-19T06:26:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48260",
+   "start": "2026-11-19T06:32:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48262",
+   "start": "2026-11-19T06:34:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48263",
+   "start": "2026-11-19T06:52:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48265",
+   "start": "2026-11-19T06:54:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48268",
+   "start": "2026-11-19T06:49:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48269",
+   "start": "2026-11-19T06:51:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48272",
+   "start": "2026-11-19T06:55:00",
+   "d": 91.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48275",
+   "start": "2026-11-19T06:57:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48277",
+   "start": "2026-11-19T07:18:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48278",
+   "start": "2026-11-19T07:21:00",
+   "d": 101.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48279",
+   "start": "2026-11-19T07:16:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48281",
+   "start": "2026-11-19T07:18:30",
+   "d": 135.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48283",
+   "start": "2026-11-19T07:17:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48285",
+   "start": "2026-11-19T07:20:00",
+   "d": 105.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48288",
+   "start": "2026-11-19T07:41:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48290",
+   "start": "2026-11-19T07:43:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48292",
+   "start": "2026-11-19T07:45:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48295",
+   "start": "2026-11-19T07:47:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48298",
+   "start": "2026-11-19T07:45:30",
+   "d": 100.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48299",
+   "start": "2026-11-19T07:48:00",
+   "d": 85.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48301",
+   "start": "2026-11-19T08:06:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48303",
+   "start": "2026-11-19T08:09:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48305",
+   "start": "2026-11-19T08:12:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48306",
+   "start": "2026-11-19T08:14:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48308",
+   "start": "2026-11-19T08:13:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48310",
+   "start": "2026-11-19T08:16:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48313",
+   "start": "2026-11-19T08:36:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48315",
+   "start": "2026-11-19T08:39:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48317",
+   "start": "2026-11-19T08:36:30",
+   "d": 126.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48319",
+   "start": "2026-11-19T08:39:00",
+   "d": 107.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48321",
+   "start": "2026-11-19T08:40:00",
+   "d": 111.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48324",
+   "start": "2026-11-19T08:42:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48325",
+   "start": "2026-11-19T08:59:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48327",
+   "start": "2026-11-19T09:02:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48330",
+   "start": "2026-11-19T09:04:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48332",
+   "start": "2026-11-19T09:06:30",
+   "d": 89.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48334",
+   "start": "2026-11-19T09:06:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48335",
+   "start": "2026-11-19T09:08:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48337",
+   "start": "2026-11-19T09:23:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48340",
+   "start": "2026-11-19T09:26:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48343",
+   "start": "2026-11-19T09:28:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48344",
+   "start": "2026-11-19T09:31:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48346",
+   "start": "2026-11-19T09:32:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48348",
+   "start": "2026-11-19T09:35:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48350",
+   "start": "2026-11-19T09:46:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48351",
+   "start": "2026-11-19T09:49:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48354",
+   "start": "2026-11-19T09:51:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48356",
+   "start": "2026-11-19T09:54:00",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48357",
+   "start": "2026-11-19T09:58:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48360",
+   "start": "2026-11-19T10:01:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48363",
+   "start": "2026-11-19T10:12:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48365",
+   "start": "2026-11-19T10:14:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48367",
+   "start": "2026-11-19T10:18:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48369",
+   "start": "2026-11-19T10:20:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48371",
+   "start": "2026-11-19T10:23:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48374",
+   "start": "2026-11-19T10:26:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48375",
+   "start": "2026-11-19T10:41:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48377",
+   "start": "2026-11-19T10:43:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48380",
+   "start": "2026-11-19T10:44:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48381",
+   "start": "2026-11-19T10:47:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48384",
+   "start": "2026-11-19T10:48:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48385",
+   "start": "2026-11-19T10:50:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48386",
+   "start": "2026-11-19T11:07:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48387",
+   "start": "2026-11-19T11:10:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48389",
+   "start": "2026-11-19T11:12:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48391",
+   "start": "2026-11-19T11:14:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48393",
+   "start": "2026-11-19T11:35:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48395",
+   "start": "2026-11-19T11:38:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48398",
+   "start": "2026-11-19T11:29:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48400",
+   "start": "2026-11-19T11:32:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48402",
+   "start": "2026-11-19T11:41:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48405",
+   "start": "2026-11-19T11:43:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48407",
+   "start": "2026-11-19T12:04:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48410",
+   "start": "2026-11-19T12:07:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48412",
+   "start": "2026-11-19T12:29:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48414",
+   "start": "2026-11-19T12:31:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48415",
+   "start": "2026-11-19T12:25:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48416",
+   "start": "2026-11-19T12:28:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48418",
+   "start": "2026-11-19T12:33:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48420",
+   "start": "2026-11-19T12:35:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48423",
+   "start": "2026-11-19T12:56:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48426",
+   "start": "2026-11-19T12:59:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48427",
+   "start": "2026-11-19T12:49:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48429",
+   "start": "2026-11-19T12:52:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48432",
+   "start": "2026-11-19T12:59:00",
+   "d": 120.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48434",
+   "start": "2026-11-19T13:01:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48436",
+   "start": "2026-11-19T13:18:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48438",
+   "start": "2026-11-19T13:21:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48440",
+   "start": "2026-11-19T13:17:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48442",
+   "start": "2026-11-19T13:20:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48444",
+   "start": "2026-11-19T13:21:30",
+   "d": 101.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48447",
+   "start": "2026-11-19T13:24:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48449",
+   "start": "2026-11-19T13:42:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48450",
+   "start": "2026-11-19T13:45:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48453",
+   "start": "2026-11-19T13:40:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48456",
+   "start": "2026-11-19T13:43:00",
+   "d": 88.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48457",
+   "start": "2026-11-19T13:47:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48460",
+   "start": "2026-11-19T13:50:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48461",
+   "start": "2026-11-19T14:12:30",
+   "d": 87.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48464",
+   "start": "2026-11-19T14:15:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48467",
+   "start": "2026-11-19T14:03:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48468",
+   "start": "2026-11-19T14:05:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48469",
+   "start": "2026-11-19T14:09:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48470",
+   "start": "2026-11-19T14:12:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48473",
+   "start": "2026-11-19T14:40:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48476",
+   "start": "2026-11-19T14:43:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48477",
+   "start": "2026-11-19T14:27:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48479",
+   "start": "2026-11-19T14:29:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48482",
+   "start": "2026-11-19T14:32:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48485",
+   "start": "2026-11-19T14:34:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48488",
+   "start": "2026-11-19T14:53:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48489",
+   "start": "2026-11-19T14:55:30",
+   "d": 97.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48490",
+   "start": "2026-11-19T15:07:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48491",
+   "start": "2026-11-19T15:10:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48492",
+   "start": "2026-11-19T14:55:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48493",
+   "start": "2026-11-19T14:57:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48495",
+   "start": "2026-11-19T15:17:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48497",
+   "start": "2026-11-19T15:20:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48498",
+   "start": "2026-11-19T15:31:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48499",
+   "start": "2026-11-19T15:33:30",
+   "d": 75.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48500",
+   "start": "2026-11-19T15:18:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48502",
+   "start": "2026-11-19T15:21:00",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48503",
+   "start": "2026-11-19T15:55:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48505",
+   "start": "2026-11-19T15:57:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48506",
+   "start": "2026-11-19T15:42:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48507",
+   "start": "2026-11-19T15:44:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48510",
+   "start": "2026-11-19T15:45:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48511",
+   "start": "2026-11-19T15:48:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48512",
+   "start": "2026-11-19T16:06:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48514",
+   "start": "2026-11-19T16:08:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48517",
+   "start": "2026-11-19T16:24:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48519",
+   "start": "2026-11-19T16:26:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48522",
+   "start": "2026-11-19T16:10:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48523",
+   "start": "2026-11-19T16:13:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48524",
+   "start": "2026-11-19T16:33:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48526",
+   "start": "2026-11-19T16:36:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48528",
+   "start": "2026-11-19T16:47:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48529",
+   "start": "2026-11-19T16:50:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48531",
+   "start": "2026-11-19T16:39:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48534",
+   "start": "2026-11-19T16:41:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48535",
+   "start": "2026-11-19T16:56:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48538",
+   "start": "2026-11-19T16:58:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48540",
+   "start": "2026-11-19T17:14:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48543",
+   "start": "2026-11-19T17:16:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48545",
+   "start": "2026-11-19T17:06:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48547",
+   "start": "2026-11-19T17:09:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48548",
+   "start": "2026-11-19T17:22:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48550",
+   "start": "2026-11-19T17:24:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48552",
+   "start": "2026-11-19T17:42:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48553",
+   "start": "2026-11-19T17:45:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48555",
+   "start": "2026-11-19T17:35:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48556",
+   "start": "2026-11-19T17:38:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48559",
+   "start": "2026-11-19T17:49:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48560",
+   "start": "2026-11-19T17:52:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48563",
+   "start": "2026-11-19T18:02:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48565",
+   "start": "2026-11-19T18:05:00",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48567",
+   "start": "2026-11-19T18:13:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48568",
+   "start": "2026-11-19T18:15:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48571",
+   "start": "2026-11-19T18:38:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48572",
+   "start": "2026-11-19T18:40:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48574",
+   "start": "2026-11-19T18:30:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48577",
+   "start": "2026-11-19T18:33:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48580",
+   "start": "2026-11-19T19:05:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48581",
+   "start": "2026-11-19T19:07:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48582",
+   "start": "2026-11-19T18:55:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48583",
+   "start": "2026-11-19T18:57:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48584",
+   "start": "2026-11-19T19:08:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48587",
+   "start": "2026-11-19T19:11:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48590",
+   "start": "2026-11-19T19:33:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48593",
+   "start": "2026-11-19T19:35:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48595",
+   "start": "2026-11-19T19:31:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48598",
+   "start": "2026-11-19T19:33:30",
+   "d": 107.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48600",
+   "start": "2026-11-19T19:55:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48603",
+   "start": "2026-11-19T19:58:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48605",
+   "start": "2026-11-19T19:48:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48607",
+   "start": "2026-11-19T19:51:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48608",
+   "start": "2026-11-19T19:56:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48610",
+   "start": "2026-11-19T19:59:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48613",
+   "start": "2026-11-19T20:20:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48615",
+   "start": "2026-11-19T20:22:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48618",
+   "start": "2026-11-19T20:15:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48620",
+   "start": "2026-11-19T20:17:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48623",
+   "start": "2026-11-19T20:24:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48626",
+   "start": "2026-11-19T20:27:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48629",
+   "start": "2026-11-19T20:49:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48632",
+   "start": "2026-11-19T20:51:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48634",
+   "start": "2026-11-19T20:44:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48635",
+   "start": "2026-11-19T20:46:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48638",
+   "start": "2026-11-19T20:52:00",
+   "d": 91.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48640",
+   "start": "2026-11-19T20:54:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48641",
+   "start": "2026-11-19T21:17:30",
+   "d": 85.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48642",
+   "start": "2026-11-19T21:20:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48645",
+   "start": "2026-11-19T21:07:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48646",
+   "start": "2026-11-19T21:10:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48647",
+   "start": "2026-11-19T21:14:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48650",
+   "start": "2026-11-19T21:17:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48653",
+   "start": "2026-11-19T21:31:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48654",
+   "start": "2026-11-19T21:33:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48655",
+   "start": "2026-11-19T21:46:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48658",
+   "start": "2026-11-19T21:48:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48659",
+   "start": "2026-11-19T21:42:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48660",
+   "start": "2026-11-19T21:44:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48661",
+   "start": "2026-11-19T21:56:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48664",
+   "start": "2026-11-19T21:58:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48665",
+   "start": "2026-11-20T06:15:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48667",
+   "start": "2026-11-20T06:18:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48669",
+   "start": "2026-11-20T06:04:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48670",
+   "start": "2026-11-20T06:07:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48671",
+   "start": "2026-11-20T06:23:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48674",
+   "start": "2026-11-20T06:26:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48677",
+   "start": "2026-11-20T06:37:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48679",
+   "start": "2026-11-20T06:40:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48681",
+   "start": "2026-11-20T06:28:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48682",
+   "start": "2026-11-20T06:31:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48683",
+   "start": "2026-11-20T06:45:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48685",
+   "start": "2026-11-20T06:47:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48688",
+   "start": "2026-11-20T07:04:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48689",
+   "start": "2026-11-20T07:06:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48690",
+   "start": "2026-11-20T06:52:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48692",
+   "start": "2026-11-20T06:54:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48695",
+   "start": "2026-11-20T07:13:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48696",
+   "start": "2026-11-20T07:15:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48699",
+   "start": "2026-11-20T07:29:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48700",
+   "start": "2026-11-20T07:32:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48701",
+   "start": "2026-11-20T07:18:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48702",
+   "start": "2026-11-20T07:20:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48705",
+   "start": "2026-11-20T07:38:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48708",
+   "start": "2026-11-20T07:40:30",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48709",
+   "start": "2026-11-20T07:43:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48710",
+   "start": "2026-11-20T07:45:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48713",
+   "start": "2026-11-20T07:58:00",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48714",
+   "start": "2026-11-20T08:00:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48715",
+   "start": "2026-11-20T08:02:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48718",
+   "start": "2026-11-20T08:04:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48719",
+   "start": "2026-11-20T08:22:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48722",
+   "start": "2026-11-20T08:25:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48725",
+   "start": "2026-11-20T08:11:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48728",
+   "start": "2026-11-20T08:14:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48731",
+   "start": "2026-11-20T08:23:00",
+   "d": 78.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48734",
+   "start": "2026-11-20T08:25:30",
+   "d": 83.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48736",
+   "start": "2026-11-20T08:47:30",
+   "d": 115.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48739",
+   "start": "2026-11-20T08:50:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48741",
+   "start": "2026-11-20T08:38:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48744",
+   "start": "2026-11-20T08:40:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48747",
+   "start": "2026-11-20T08:44:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48750",
+   "start": "2026-11-20T08:47:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48753",
+   "start": "2026-11-20T09:11:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48756",
+   "start": "2026-11-20T09:13:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48757",
+   "start": "2026-11-20T09:06:00",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48760",
+   "start": "2026-11-20T09:08:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48763",
+   "start": "2026-11-20T09:09:00",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48764",
+   "start": "2026-11-20T09:11:30",
+   "d": 90.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48767",
+   "start": "2026-11-20T09:34:00",
+   "d": 84.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48770",
+   "start": "2026-11-20T09:36:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48773",
+   "start": "2026-11-20T09:31:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48776",
+   "start": "2026-11-20T09:33:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48779",
+   "start": "2026-11-20T09:37:00",
+   "d": 106.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48780",
+   "start": "2026-11-20T09:39:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48781",
+   "start": "2026-11-20T10:00:00",
+   "d": 98.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48783",
+   "start": "2026-11-20T10:02:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48786",
+   "start": "2026-11-20T09:57:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48789",
+   "start": "2026-11-20T09:59:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48792",
+   "start": "2026-11-20T10:04:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48793",
+   "start": "2026-11-20T10:06:30",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48796",
+   "start": "2026-11-20T10:24:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48798",
+   "start": "2026-11-20T10:26:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48800",
+   "start": "2026-11-20T10:22:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48802",
+   "start": "2026-11-20T10:25:00",
+   "d": 80.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48804",
+   "start": "2026-11-20T10:31:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48806",
+   "start": "2026-11-20T10:33:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48809",
+   "start": "2026-11-20T10:51:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48812",
+   "start": "2026-11-20T10:54:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48815",
+   "start": "2026-11-20T10:50:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48818",
+   "start": "2026-11-20T10:53:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48820",
+   "start": "2026-11-20T10:54:00",
+   "d": 139.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48822",
+   "start": "2026-11-20T10:56:30",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48823",
+   "start": "2026-11-20T11:16:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48824",
+   "start": "2026-11-20T11:18:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48827",
+   "start": "2026-11-20T11:20:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48828",
+   "start": "2026-11-20T11:23:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48831",
+   "start": "2026-11-20T11:44:00",
+   "d": 86.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48834",
+   "start": "2026-11-20T11:46:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48835",
+   "start": "2026-11-20T11:41:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48837",
+   "start": "2026-11-20T11:43:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48838",
+   "start": "2026-11-20T12:11:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48839",
+   "start": "2026-11-20T12:13:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48842",
+   "start": "2026-11-20T12:11:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48845",
+   "start": "2026-11-20T12:14:00",
+   "d": 96.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48847",
+   "start": "2026-11-20T12:41:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48849",
+   "start": "2026-11-20T12:43:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48851",
+   "start": "2026-11-20T12:36:00",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48852",
+   "start": "2026-11-20T12:38:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48854",
+   "start": "2026-11-20T12:36:00",
+   "d": 123.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48856",
+   "start": "2026-11-20T12:38:30",
+   "d": 111.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48858",
+   "start": "2026-11-20T13:10:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48860",
+   "start": "2026-11-20T13:13:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48863",
+   "start": "2026-11-20T13:01:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48866",
+   "start": "2026-11-20T13:03:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48869",
+   "start": "2026-11-20T13:01:30",
+   "d": 75.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48872",
+   "start": "2026-11-20T13:04:00",
+   "d": 77.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48874",
+   "start": "2026-11-20T13:37:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48876",
+   "start": "2026-11-20T13:40:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48879",
+   "start": "2026-11-20T13:28:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48880",
+   "start": "2026-11-20T13:31:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48883",
+   "start": "2026-11-20T13:29:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48885",
+   "start": "2026-11-20T13:32:00",
+   "d": 77.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48888",
+   "start": "2026-11-20T14:01:30",
+   "d": 104.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48891",
+   "start": "2026-11-20T14:04:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48893",
+   "start": "2026-11-20T13:56:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48895",
+   "start": "2026-11-20T13:58:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48898",
+   "start": "2026-11-20T13:58:30",
+   "d": 111.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48899",
+   "start": "2026-11-20T14:01:00",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48901",
+   "start": "2026-11-20T14:24:30",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48904",
+   "start": "2026-11-20T14:27:00",
+   "d": 92.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48907",
+   "start": "2026-11-20T14:22:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48909",
+   "start": "2026-11-20T14:24:30",
+   "d": 130.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48911",
+   "start": "2026-11-20T14:23:30",
+   "d": 75.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48912",
+   "start": "2026-11-20T14:26:00",
+   "d": 92.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48913",
+   "start": "2026-11-20T14:53:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48915",
+   "start": "2026-11-20T14:56:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48916",
+   "start": "2026-11-20T14:47:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48919",
+   "start": "2026-11-20T14:49:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48921",
+   "start": "2026-11-20T14:47:30",
+   "d": 97.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48924",
+   "start": "2026-11-20T14:50:00",
+   "d": 90.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48926",
+   "start": "2026-11-20T15:15:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48927",
+   "start": "2026-11-20T15:18:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48928",
+   "start": "2026-11-20T15:10:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48931",
+   "start": "2026-11-20T15:13:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48933",
+   "start": "2026-11-20T15:12:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48936",
+   "start": "2026-11-20T15:14:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48938",
+   "start": "2026-11-20T15:42:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48939",
+   "start": "2026-11-20T15:45:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48941",
+   "start": "2026-11-20T15:34:00",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48943",
+   "start": "2026-11-20T15:36:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48945",
+   "start": "2026-11-20T15:39:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48948",
+   "start": "2026-11-20T15:41:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48951",
+   "start": "2026-11-20T16:09:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48953",
+   "start": "2026-11-20T16:12:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48955",
+   "start": "2026-11-20T16:00:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48956",
+   "start": "2026-11-20T16:03:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48958",
+   "start": "2026-11-20T16:01:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48961",
+   "start": "2026-11-20T16:04:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48963",
+   "start": "2026-11-20T16:38:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48966",
+   "start": "2026-11-20T16:41:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48967",
+   "start": "2026-11-20T16:27:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48969",
+   "start": "2026-11-20T16:30:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48972",
+   "start": "2026-11-20T16:28:00",
+   "d": 79.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48974",
+   "start": "2026-11-20T16:30:30",
+   "d": 82.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48975",
+   "start": "2026-11-20T17:05:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48977",
+   "start": "2026-11-20T17:07:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48978",
+   "start": "2026-11-20T16:52:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48980",
+   "start": "2026-11-20T16:54:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48981",
+   "start": "2026-11-20T16:56:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48984",
+   "start": "2026-11-20T16:59:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48987",
+   "start": "2026-11-20T17:12:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48989",
+   "start": "2026-11-20T17:15:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48992",
+   "start": "2026-11-20T17:28:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48993",
+   "start": "2026-11-20T17:30:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48996",
+   "start": "2026-11-20T17:23:00",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48997",
+   "start": "2026-11-20T17:25:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-48998",
+   "start": "2026-11-20T17:34:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49000",
+   "start": "2026-11-20T17:36:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49002",
+   "start": "2026-11-20T17:50:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49004",
+   "start": "2026-11-20T17:53:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49005",
+   "start": "2026-11-20T17:48:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49007",
+   "start": "2026-11-20T17:50:30",
+   "d": 111.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49008",
+   "start": "2026-11-20T18:00:00",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49011",
+   "start": "2026-11-20T18:02:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49014",
+   "start": "2026-11-20T18:14:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49017",
+   "start": "2026-11-20T18:17:00",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49019",
+   "start": "2026-11-20T18:29:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49022",
+   "start": "2026-11-20T18:31:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49024",
+   "start": "2026-11-20T18:44:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49027",
+   "start": "2026-11-20T18:46:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49028",
+   "start": "2026-11-20T18:55:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49030",
+   "start": "2026-11-20T18:57:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49033",
+   "start": "2026-11-20T19:11:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49036",
+   "start": "2026-11-20T19:14:00",
+   "d": 71.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49039",
+   "start": "2026-11-20T19:09:30",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49042",
+   "start": "2026-11-20T19:12:00",
+   "d": 81.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49044",
+   "start": "2026-11-20T19:36:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49047",
+   "start": "2026-11-20T19:38:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49048",
+   "start": "2026-11-20T19:36:00",
+   "d": 109.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49051",
+   "start": "2026-11-20T19:38:30",
+   "d": 113.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49053",
+   "start": "2026-11-20T20:04:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49054",
+   "start": "2026-11-20T20:06:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49056",
+   "start": "2026-11-20T19:50:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49057",
+   "start": "2026-11-20T19:53:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49058",
+   "start": "2026-11-20T20:02:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49060",
+   "start": "2026-11-20T20:05:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49061",
+   "start": "2026-11-20T20:17:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49064",
+   "start": "2026-11-20T20:20:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49065",
+   "start": "2026-11-20T20:32:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49068",
+   "start": "2026-11-20T20:34:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49071",
+   "start": "2026-11-20T20:27:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49072",
+   "start": "2026-11-20T20:29:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49075",
+   "start": "2026-11-20T20:54:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49077",
+   "start": "2026-11-20T20:57:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49078",
+   "start": "2026-11-20T20:46:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49080",
+   "start": "2026-11-20T20:49:00",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49081",
+   "start": "2026-11-20T20:51:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49082",
+   "start": "2026-11-20T20:53:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49084",
+   "start": "2026-11-20T21:22:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49087",
+   "start": "2026-11-20T21:24:30",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49090",
+   "start": "2026-11-20T21:12:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49091",
+   "start": "2026-11-20T21:15:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49094",
+   "start": "2026-11-20T21:16:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49096",
+   "start": "2026-11-20T21:18:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49099",
+   "start": "2026-11-20T21:45:30",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49102",
+   "start": "2026-11-20T21:48:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49103",
+   "start": "2026-11-20T21:35:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49104",
+   "start": "2026-11-20T21:37:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49107",
+   "start": "2026-11-20T21:43:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49110",
+   "start": "2026-11-20T21:45:30",
+   "d": 127.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49111",
+   "start": "2026-11-23T06:14:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49112",
+   "start": "2026-11-23T06:16:30",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49114",
+   "start": "2026-11-23T06:02:30",
+   "d": 47.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49116",
+   "start": "2026-11-23T06:05:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49117",
+   "start": "2026-11-23T06:09:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49120",
+   "start": "2026-11-23T06:12:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49122",
+   "start": "2026-11-23T06:38:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49124",
+   "start": "2026-11-23T06:40:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49126",
+   "start": "2026-11-23T06:29:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49127",
+   "start": "2026-11-23T06:32:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49129",
+   "start": "2026-11-23T06:33:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49131",
+   "start": "2026-11-23T06:35:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49132",
+   "start": "2026-11-23T07:01:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49135",
+   "start": "2026-11-23T07:04:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49136",
+   "start": "2026-11-23T06:52:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49138",
+   "start": "2026-11-23T06:55:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49141",
+   "start": "2026-11-23T07:01:30",
+   "d": 132.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49142",
+   "start": "2026-11-23T07:04:00",
+   "d": 126.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49143",
+   "start": "2026-11-23T07:26:00",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49144",
+   "start": "2026-11-23T07:28:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49145",
+   "start": "2026-11-23T07:18:30",
+   "d": 58.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49148",
+   "start": "2026-11-23T07:21:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49150",
+   "start": "2026-11-23T07:26:00",
+   "d": 112.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49151",
+   "start": "2026-11-23T07:28:30",
+   "d": 120.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49154",
+   "start": "2026-11-23T07:53:30",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49155",
+   "start": "2026-11-23T07:56:00",
+   "d": 62.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49157",
+   "start": "2026-11-23T07:47:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49159",
+   "start": "2026-11-23T07:49:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49161",
+   "start": "2026-11-23T07:48:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49162",
+   "start": "2026-11-23T07:50:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49164",
+   "start": "2026-11-23T08:20:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49167",
+   "start": "2026-11-23T08:23:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49168",
+   "start": "2026-11-23T08:11:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49170",
+   "start": "2026-11-23T08:13:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49171",
+   "start": "2026-11-23T08:15:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49173",
+   "start": "2026-11-23T08:17:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49175",
+   "start": "2026-11-23T08:43:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49177",
+   "start": "2026-11-23T08:46:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49180",
+   "start": "2026-11-23T08:36:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49183",
+   "start": "2026-11-23T08:39:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49186",
+   "start": "2026-11-23T08:37:00",
+   "d": 98.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49188",
+   "start": "2026-11-23T08:39:30",
+   "d": 78.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49191",
+   "start": "2026-11-23T09:08:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49193",
+   "start": "2026-11-23T09:11:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49194",
+   "start": "2026-11-23T08:59:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49197",
+   "start": "2026-11-23T09:01:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49199",
+   "start": "2026-11-23T09:04:00",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49200",
+   "start": "2026-11-23T09:06:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49203",
+   "start": "2026-11-23T09:32:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49204",
+   "start": "2026-11-23T09:34:30",
+   "d": 72.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49206",
+   "start": "2026-11-23T09:21:30",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49207",
+   "start": "2026-11-23T09:24:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49209",
+   "start": "2026-11-23T09:27:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49211",
+   "start": "2026-11-23T09:29:30",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49212",
+   "start": "2026-11-23T09:58:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49215",
+   "start": "2026-11-23T10:00:30",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49217",
+   "start": "2026-11-23T09:47:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49218",
+   "start": "2026-11-23T09:50:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49219",
+   "start": "2026-11-23T09:50:30",
+   "d": 90.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49222",
+   "start": "2026-11-23T09:53:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49224",
+   "start": "2026-11-23T10:21:30",
+   "d": 92.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49225",
+   "start": "2026-11-23T10:24:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49228",
+   "start": "2026-11-23T10:15:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49231",
+   "start": "2026-11-23T10:18:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49233",
+   "start": "2026-11-23T10:18:30",
+   "d": 86.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49235",
+   "start": "2026-11-23T10:21:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49238",
+   "start": "2026-11-23T10:44:00",
+   "d": 85.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49240",
+   "start": "2026-11-23T10:46:30",
+   "d": 99.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49241",
+   "start": "2026-11-23T10:42:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49243",
+   "start": "2026-11-23T10:44:30",
+   "d": 108.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49245",
+   "start": "2026-11-23T10:43:30",
+   "d": 57.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49248",
+   "start": "2026-11-23T10:46:00",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49251",
+   "start": "2026-11-23T11:05:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49252",
+   "start": "2026-11-23T11:07:30",
+   "d": 67.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49254",
+   "start": "2026-11-23T11:11:00",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49255",
+   "start": "2026-11-23T11:13:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49257",
+   "start": "2026-11-23T11:43:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49258",
+   "start": "2026-11-23T11:46:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49259",
+   "start": "2026-11-23T11:32:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49261",
+   "start": "2026-11-23T11:35:00",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49264",
+   "start": "2026-11-23T12:09:30",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49265",
+   "start": "2026-11-23T12:12:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49268",
+   "start": "2026-11-23T11:59:30",
+   "d": 54.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49271",
+   "start": "2026-11-23T12:02:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49273",
+   "start": "2026-11-23T12:07:30",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49274",
+   "start": "2026-11-23T12:10:00",
+   "d": 70.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49276",
+   "start": "2026-11-23T12:35:30",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49278",
+   "start": "2026-11-23T12:38:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49280",
+   "start": "2026-11-23T12:36:00",
+   "d": 82.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49283",
+   "start": "2026-11-23T12:38:30",
+   "d": 74.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49284",
+   "start": "2026-11-23T13:05:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49285",
+   "start": "2026-11-23T13:07:30",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49286",
+   "start": "2026-11-23T12:54:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49288",
+   "start": "2026-11-23T12:57:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49290",
+   "start": "2026-11-23T12:59:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49293",
+   "start": "2026-11-23T13:02:00",
+   "d": 45.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49296",
+   "start": "2026-11-23T13:20:30",
+   "d": 52.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49297",
+   "start": "2026-11-23T13:23:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49298",
+   "start": "2026-11-23T13:21:00",
+   "d": 78.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49299",
+   "start": "2026-11-23T13:23:30",
+   "d": 106.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49301",
+   "start": "2026-11-23T13:35:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49303",
+   "start": "2026-11-23T13:37:30",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49305",
+   "start": "2026-11-23T14:02:30",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49306",
+   "start": "2026-11-23T14:05:00",
+   "d": 69.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49309",
+   "start": "2026-11-23T13:50:30",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49310",
+   "start": "2026-11-23T13:53:00",
+   "d": 60.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49313",
+   "start": "2026-11-23T13:50:30",
+   "d": 118.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49314",
+   "start": "2026-11-23T13:53:00",
+   "d": 131.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49317",
+   "start": "2026-11-23T14:13:00",
+   "d": 50.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49320",
+   "start": "2026-11-23T14:15:30",
+   "d": 44.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49323",
+   "start": "2026-11-23T14:29:00",
+   "d": 53.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49324",
+   "start": "2026-11-23T14:31:30",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49327",
+   "start": "2026-11-23T14:17:00",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49329",
+   "start": "2026-11-23T14:19:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49330",
+   "start": "2026-11-23T14:36:30",
+   "d": 46.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49331",
+   "start": "2026-11-23T14:39:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49332",
+   "start": "2026-11-23T14:57:30",
+   "d": 55.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49334",
+   "start": "2026-11-23T15:00:00",
+   "d": 56.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49336",
+   "start": "2026-11-23T14:46:00",
+   "d": 68.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49337",
+   "start": "2026-11-23T14:48:30",
+   "d": 51.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49339",
+   "start": "2026-11-23T15:00:30",
+   "d": 78.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49342",
+   "start": "2026-11-23T15:03:00",
+   "d": 48.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49343",
+   "start": "2026-11-23T15:20:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49346",
+   "start": "2026-11-23T15:23:00",
+   "d": 65.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49347",
+   "start": "2026-11-23T15:11:00",
+   "d": 61.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49348",
+   "start": "2026-11-23T15:13:30",
+   "d": 64.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49349",
+   "start": "2026-11-23T15:24:00",
+   "d": 66.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49350",
+   "start": "2026-11-23T15:26:30",
+   "d": 73.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49351",
+   "start": "2026-11-23T15:45:00",
+   "d": 49.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49352",
+   "start": "2026-11-23T15:47:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49354",
+   "start": "2026-11-23T15:39:00",
+   "d": 63.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49355",
+   "start": "2026-11-23T15:41:30",
+   "d": 59.0,
+   "res": "fits"
+  },
+  {
+   "id": "TA-49356",
+   "start": "2026-11-23T17:06:30",
+   "d": 300.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49357",
+   "start": "2026-11-23T17:09:00",
+   "d": 324.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49360",
+   "start": "2026-11-23T17:07:00",
+   "d": 339.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49363",
+   "start": "2026-11-23T17:09:30",
+   "d": 362.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49366",
+   "start": "2026-11-23T17:07:00",
+   "d": 389.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49367",
+   "start": "2026-11-23T17:09:30",
+   "d": 426.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49368",
+   "start": "2026-11-23T17:36:30",
+   "d": 313.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49369",
+   "start": "2026-11-23T17:39:00",
+   "d": 334.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49372",
+   "start": "2026-11-23T17:34:00",
+   "d": 297.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49373",
+   "start": "2026-11-23T17:36:30",
+   "d": 366.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49374",
+   "start": "2026-11-23T17:34:30",
+   "d": 327.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49377",
+   "start": "2026-11-23T17:37:00",
+   "d": 388.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49380",
+   "start": "2026-11-23T18:04:00",
+   "d": 309.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49383",
+   "start": "2026-11-23T18:06:30",
+   "d": 309.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49384",
+   "start": "2026-11-23T18:09:30",
+   "d": 319.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49386",
+   "start": "2026-11-23T18:12:00",
+   "d": 308.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49388",
+   "start": "2026-11-23T18:33:00",
+   "d": 305.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49389",
+   "start": "2026-11-23T18:35:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49390",
+   "start": "2026-11-23T18:40:30",
+   "d": 308.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49393",
+   "start": "2026-11-23T18:43:00",
+   "d": 319.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49396",
+   "start": "2026-11-23T19:03:30",
+   "d": 308.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49397",
+   "start": "2026-11-23T19:06:00",
+   "d": 319.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49399",
+   "start": "2026-11-23T19:02:00",
+   "d": 294.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49401",
+   "start": "2026-11-23T19:04:30",
+   "d": 304.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49403",
+   "start": "2026-11-23T19:33:30",
+   "d": 313.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49406",
+   "start": "2026-11-23T19:36:00",
+   "d": 343.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49409",
+   "start": "2026-11-23T19:34:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49412",
+   "start": "2026-11-23T19:37:00",
+   "d": 351.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49415",
+   "start": "2026-11-23T19:35:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49416",
+   "start": "2026-11-23T19:38:00",
+   "d": 342.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49418",
+   "start": "2026-11-23T20:08:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49420",
+   "start": "2026-11-23T20:11:00",
+   "d": 317.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49423",
+   "start": "2026-11-23T20:02:00",
+   "d": 307.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49425",
+   "start": "2026-11-23T20:04:30",
+   "d": 325.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49427",
+   "start": "2026-11-23T20:03:30",
+   "d": 320.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49429",
+   "start": "2026-11-23T20:06:00",
+   "d": 303.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49432",
+   "start": "2026-11-23T20:37:30",
+   "d": 363.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49435",
+   "start": "2026-11-23T20:40:00",
+   "d": 346.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49437",
+   "start": "2026-11-23T20:34:00",
+   "d": 301.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49439",
+   "start": "2026-11-23T20:36:30",
+   "d": 298.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49441",
+   "start": "2026-11-23T20:36:30",
+   "d": 359.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49442",
+   "start": "2026-11-23T20:39:00",
+   "d": 345.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49445",
+   "start": "2026-11-23T21:04:30",
+   "d": 302.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49448",
+   "start": "2026-11-23T21:07:00",
+   "d": 316.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49449",
+   "start": "2026-11-23T21:05:00",
+   "d": 330.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49450",
+   "start": "2026-11-23T21:07:30",
+   "d": 355.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49453",
+   "start": "2026-11-23T21:05:00",
+   "d": 383.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49455",
+   "start": "2026-11-23T21:07:30",
+   "d": 429.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49457",
+   "start": "2026-11-23T21:37:30",
+   "d": 330.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49460",
+   "start": "2026-11-23T21:40:00",
+   "d": 307.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49463",
+   "start": "2026-11-23T21:34:30",
+   "d": 300.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49464",
+   "start": "2026-11-23T21:37:00",
+   "d": 298.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49466",
+   "start": "2026-11-23T21:38:00",
+   "d": 360.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49469",
+   "start": "2026-11-23T21:40:30",
+   "d": 343.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49470",
+   "start": "2026-11-24T06:04:30",
+   "d": 309.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49471",
+   "start": "2026-11-24T06:07:00",
+   "d": 337.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49474",
+   "start": "2026-11-24T06:06:30",
+   "d": 299.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49476",
+   "start": "2026-11-24T06:09:00",
+   "d": 349.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49479",
+   "start": "2026-11-24T06:07:30",
+   "d": 372.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49482",
+   "start": "2026-11-24T06:10:00",
+   "d": 343.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49484",
+   "start": "2026-11-24T06:32:00",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49487",
+   "start": "2026-11-24T06:34:30",
+   "d": 311.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49489",
+   "start": "2026-11-24T06:33:00",
+   "d": 308.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49490",
+   "start": "2026-11-24T06:35:30",
+   "d": 306.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49493",
+   "start": "2026-11-24T06:40:30",
+   "d": 314.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49496",
+   "start": "2026-11-24T06:43:00",
+   "d": 304.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49497",
+   "start": "2026-11-24T07:06:00",
+   "d": 345.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49500",
+   "start": "2026-11-24T07:08:30",
+   "d": 345.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49502",
+   "start": "2026-11-24T07:02:00",
+   "d": 307.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49505",
+   "start": "2026-11-24T07:04:30",
+   "d": 314.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49506",
+   "start": "2026-11-24T07:05:30",
+   "d": 314.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49508",
+   "start": "2026-11-24T07:08:00",
+   "d": 313.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49510",
+   "start": "2026-11-24T07:39:30",
+   "d": 311.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49512",
+   "start": "2026-11-24T07:42:00",
+   "d": 300.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49513",
+   "start": "2026-11-24T07:28:30",
+   "d": 300.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49514",
+   "start": "2026-11-24T07:31:00",
+   "d": 307.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49515",
+   "start": "2026-11-24T07:34:30",
+   "d": 314.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49517",
+   "start": "2026-11-24T07:37:00",
+   "d": 304.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49519",
+   "start": "2026-11-24T07:57:00",
+   "d": 303.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49522",
+   "start": "2026-11-24T07:59:30",
+   "d": 309.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49523",
+   "start": "2026-11-24T08:12:30",
+   "d": 309.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49526",
+   "start": "2026-11-24T08:15:00",
+   "d": 302.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49529",
+   "start": "2026-11-24T08:03:00",
+   "d": 316.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49531",
+   "start": "2026-11-24T08:05:30",
+   "d": 320.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49534",
+   "start": "2026-11-24T08:23:30",
+   "d": 304.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49535",
+   "start": "2026-11-24T08:26:00",
+   "d": 316.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49538",
+   "start": "2026-11-24T08:46:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49540",
+   "start": "2026-11-24T08:49:00",
+   "d": 296.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49541",
+   "start": "2026-11-24T08:34:30",
+   "d": 319.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49543",
+   "start": "2026-11-24T08:37:00",
+   "d": 311.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49545",
+   "start": "2026-11-24T08:56:00",
+   "d": 297.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49547",
+   "start": "2026-11-24T08:58:30",
+   "d": 310.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49548",
+   "start": "2026-11-24T09:03:00",
+   "d": 317.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49549",
+   "start": "2026-11-24T09:05:30",
+   "d": 306.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49552",
+   "start": "2026-11-24T09:20:00",
+   "d": 305.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49553",
+   "start": "2026-11-24T09:22:30",
+   "d": 323.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49556",
+   "start": "2026-11-24T09:22:30",
+   "d": 380.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49557",
+   "start": "2026-11-24T09:25:00",
+   "d": 319.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49560",
+   "start": "2026-11-24T09:30:30",
+   "d": 314.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49562",
+   "start": "2026-11-24T09:33:00",
+   "d": 327.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49564",
+   "start": "2026-11-24T09:51:30",
+   "d": 303.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49566",
+   "start": "2026-11-24T09:54:00",
+   "d": 317.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49569",
+   "start": "2026-11-24T09:49:00",
+   "d": 295.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49570",
+   "start": "2026-11-24T09:51:30",
+   "d": 357.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49572",
+   "start": "2026-11-24T10:01:00",
+   "d": 307.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49575",
+   "start": "2026-11-24T10:03:30",
+   "d": 306.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49576",
+   "start": "2026-11-24T10:19:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49579",
+   "start": "2026-11-24T10:22:00",
+   "d": 303.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49582",
+   "start": "2026-11-24T10:16:00",
+   "d": 304.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49584",
+   "start": "2026-11-24T10:18:30",
+   "d": 320.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49585",
+   "start": "2026-11-24T10:32:00",
+   "d": 315.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49586",
+   "start": "2026-11-24T10:34:30",
+   "d": 306.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49588",
+   "start": "2026-11-24T10:53:30",
+   "d": 305.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49589",
+   "start": "2026-11-24T10:56:00",
+   "d": 298.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49592",
+   "start": "2026-11-24T10:48:00",
+   "d": 301.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49594",
+   "start": "2026-11-24T10:50:30",
+   "d": 304.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49597",
+   "start": "2026-11-24T11:04:00",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49598",
+   "start": "2026-11-24T11:06:30",
+   "d": 310.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49601",
+   "start": "2026-11-24T11:17:00",
+   "d": 300.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49603",
+   "start": "2026-11-24T11:19:30",
+   "d": 307.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49604",
+   "start": "2026-11-24T11:30:30",
+   "d": 314.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49606",
+   "start": "2026-11-24T11:33:00",
+   "d": 302.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49608",
+   "start": "2026-11-24T11:57:00",
+   "d": 311.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49611",
+   "start": "2026-11-24T11:59:30",
+   "d": 317.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49612",
+   "start": "2026-11-24T12:25:30",
+   "d": 305.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49614",
+   "start": "2026-11-24T12:28:00",
+   "d": 299.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49617",
+   "start": "2026-11-24T12:16:30",
+   "d": 305.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49618",
+   "start": "2026-11-24T12:19:00",
+   "d": 309.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49620",
+   "start": "2026-11-24T12:32:00",
+   "d": 308.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49623",
+   "start": "2026-11-24T12:34:30",
+   "d": 312.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49624",
+   "start": "2026-11-24T12:54:30",
+   "d": 302.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49626",
+   "start": "2026-11-24T12:57:00",
+   "d": 321.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49627",
+   "start": "2026-11-24T12:45:00",
+   "d": 300.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49630",
+   "start": "2026-11-24T12:47:30",
+   "d": 320.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49632",
+   "start": "2026-11-24T13:03:30",
+   "d": 318.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49635",
+   "start": "2026-11-24T13:06:00",
+   "d": 313.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49640",
+   "start": "2026-11-24T13:17:00",
+   "d": 306.0,
+   "res": "late: since the computer swap"
+  },
+  {
+   "id": "TA-49642",
+   "start": "2026-11-24T13:19:30",
+   "d": 296.0,
+   "res": "late: since the computer swap"
+  }
+ ],
+ "cls": {
+  "results": {
+   "fits": 1172,
+   "late: fault on 18 Nov": 5,
+   "late: since the computer swap": 138,
+   "open: files end": 2
+  }
+ }
+}

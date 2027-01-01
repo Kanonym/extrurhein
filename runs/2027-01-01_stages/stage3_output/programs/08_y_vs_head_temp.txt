@@ -1,0 +1,78 @@
+no log for DH-3433 05.10.2026 08:42
+104 BAZ3 measurements joined, incl. the 2 protocols with swapped digits that the report holds out
+before service 47 parts; head 22.9..28.1 mean 26.7; flow 20.4..21.6; Y mean 0.0009 sd 0.0049 max 0.013; X mean 0.0016 sd 0.0042; corr(Y,head) 0.09 corr(X,head) 0.16; line k,c,s [0.0004, -0.0101, 0.005]
+after service 57 parts; head 23.8..33.0 mean 29.3; flow 10.6..17.7; Y mean 0.0183 sd 0.0118 max 0.043; X mean 0.0019 sd 0.0036; corr(Y,head) 0.89 corr(X,head) -0.13; line k,c,s [0.005, -0.1281, 0.0055]
+
+after the service, sorted by head temperature
+WK-4484  first end Wed 04.11. 06:41 head 23.8 flow 14.8  Y  0.002  ok
+DH-3499  first end Fri 06.11. 06:56 head 24.0 flow 13.4  Y  0.000  ok
+DH-3515  first end Tue 17.11. 07:00 head 24.8 flow 11.4  Y  0.005  ok
+DH-3487  first end Mon 02.11. 08:10 head 26.0 flow 16.4  Y  0.010  ok
+WK-4630  NA    end Mon 16.11. 07:20 head 26.2 flow 11.7  Y  0.000  ok
+DH-3494  first end Thu 05.11. 07:31 head 26.2 flow 14.2  Y  0.002  ok
+DH-3489  first end Tue 03.11. 07:54 head 26.3 flow 15.4  Y  0.006  ok
+WK-4628  first end Fri 13.11. 07:40 head 26.8 flow 11.8  Y  0.000  ok
+DH-3368  first end Thu 19.11. 07:50 head 26.9 flow 11.3  Y  0.007  ok
+WK-4623  NA    end Tue 10.11. 07:56 head 27.1 flow 12.7  Y -0.006  ok
+DH-3485  first end Thu 29.10. 19:52 head 27.5 flow 17.7  Y  0.002  ok
+WK-4607  first end Fri 30.10. 08:54 head 27.6 flow 17.7  Y  0.008  ok
+DH-3510  first end Wed 11.11. 08:38 head 27.7 flow 12.2  Y  0.003  ok
+DH-3358  first end Mon 02.11. 19:22 head 27.9 flow 15.8  Y  0.011  ok
+WK-4611  first end Mon 02.11. 14:38 head 28.5 flow 16.1  Y  0.017  ok
+DH-3491  first end Wed 04.11. 17:16 head 28.5 flow 14.4  Y  0.017  ok
+WK-4634  NA    end Wed 18.11. 08:09 head 28.5 flow 10.7  Y  0.005  ok
+WK-4608  first end Fri 30.10. 13:45 head 28.6 flow 17.2  Y  0.007  ok
+WK-4627  NA    end Fri 13.11. 09:31 head 28.7 flow 11.6  Y  0.009  ok
+DH-3503  first end Fri 06.11. 11:37 head 28.7 flow 13.3  Y  0.014  ok
+DH-3519  NA    end Thu 19.11. 09:44 head 28.7 flow 11.3  Y  0.015  ok
+DH-3490  first end Tue 03.11. 17:25 head 28.7 flow 14.9  Y  0.015  ok
+DH-3367  NA    end Tue 10.11. 15:17 head 28.9 flow 12.5  Y  0.014  ok
+WK-4609  first end Fri 30.10. 20:01 head 28.9 flow 16.9  Y  0.017  ok
+DH-3508  first end Tue 10.11. 13:24 head 29.2 flow 12.6  Y  0.022  ok
+DH-3504  first end Fri 06.11. 16:02 head 29.2 flow 13.0  Y  0.009  ok
+DH-3361  first end Thu 05.11. 12:36 head 29.3 flow 13.9  Y  0.014  ok
+DH-3496  first end Thu 05.11. 19:21 head 29.4 flow 13.8  Y  0.015  ok
+WK-4616  first end Wed 04.11. 11:30 head 29.4 flow 14.6  Y  0.018  ok
+WK-4614  first end Tue 03.11. 12:58 head 29.4 flow 15.0  Y  0.013  ok
+DH-3511  first end Wed 11.11. 13:31 head 29.6 flow 12.2  Y  0.019  ok
+DH-3365  first end Mon 09.11. 16:02 head 29.9 flow 12.6  Y  0.025  ok
+WK-4631  NA    end Tue 17.11. 09:37 head 30.0 flow 11.5  Y  0.025  ok
+DH-3367  first end Mon 09.11. 21:41 head 30.0 flow 12.5  Y  0.029  NOT OK
+DH-3512  first end Wed 11.11. 20:43 head 30.1 flow 12.0  Y  0.024  ok
+DH-3514  first end Fri 13.11. 21:02 head 30.3 flow 11.5  Y  0.026  NOT OK
+DH-3514  NA    end Mon 16.11. 18:51 head 30.4 flow 11.5  Y  0.019  ok
+WK-4623  first end Mon 09.11. 11:22 head 30.4 flow 12.7  Y  0.026  NOT OK
+WK-4625  NA    end Wed 11.11. 16:07 head 30.5 flow 12.1  Y  0.029  NOT OK
+WK-4619  first end Fri 06.11. 21:25 head 30.6 flow 12.8  Y  0.024  ok
+WK-4625  first end Tue 10.11. 20:37 head 30.7 flow 12.4  Y  0.030  NOT OK
+WK-4486  first end Thu 12.11. 10:46 head 30.9 flow 11.8  Y  0.030  NOT OK
+WK-4625  NA2   end Thu 12.11. 13:09 head 31.1 flow 11.8  Y  0.027  NOT OK
+WK-4630  first end Fri 13.11. 14:35 head 31.1 flow 11.6  Y  0.035  NOT OK
+WK-4486  NA2   end Fri 13.11. 17:38 head 31.1 flow 11.6  Y  0.034  NOT OK
+WK-4638  NA    end Thu 19.11. 12:37 head 31.1 flow 11.2  Y  0.029  NOT OK
+DH-3516  first end Tue 17.11. 21:51 head 31.1 flow 11.3  Y  0.024  ok
+WK-4486  NA    end Thu 12.11. 19:54 head 31.3 flow 11.8  Y  0.029  NOT OK
+WK-4635  NA    end Wed 18.11. 10:27 head 31.4 flow 10.6  Y  0.017  ok
+DH-3519  first end Wed 18.11. 14:02 head 31.5 flow 10.7  Y  0.028  NOT OK
+WK-4631  first end Mon 16.11. 16:37 head 31.5 flow 11.5  Y  0.040  NOT OK
+WK-4627  first end Thu 12.11. 17:16 head 31.6 flow 11.9  Y  0.032  NOT OK
+WK-4638  NA2   end Thu 19.11. 20:30 head 31.7 flow 11.2  Y  0.031  NOT OK
+WK-4635  first end Tue 17.11. 17:50 head 31.8 flow 11.3  Y  0.034  NOT OK
+WK-4634  first end Tue 17.11. 15:06 head 32.0 flow 11.3  Y  0.036  NOT OK
+WK-4488  first end Thu 19.11. 18:02 head 32.1 flow 11.2  Y  0.029  NOT OK
+WK-4638  first end Wed 18.11. 19:31 head 33.0 flow 10.6  Y  0.043  NOT OK
+
+pass rate by head temperature, after the service
+ 0 to <27 degC:  9 parts,  9 ok,  0 not ok
+27 to <28 degC:  5 parts,  5 ok,  0 not ok
+28 to <29 degC: 10 parts, 10 ok,  0 not ok
+29 to <30 degC:  8 parts,  8 ok,  0 not ok
+30 to <31 degC: 10 parts,  4 ok,  6 not ok
+31 to <40 degC: 15 parts,  2 ok, 13 not ok
+cut 28.5: below 16/16 ok, at or above 22/41 ok
+cut 29.0: below 24/24 ok, at or above 14/33 ok
+cut 29.5: below 30/30 ok, at or above 8/27 ok
+cut 30.0: below 32/32 ok, at or above 6/25 ok
+
+since 9 Nov: below 29: 10/10 ok; 29 and more: 8/27 ok
+before the service, hottest head at the end of a program: 28.1

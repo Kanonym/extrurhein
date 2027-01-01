@@ -1,0 +1,1527 @@
+{
+ "stages": [
+  "Stage 1 - IT only",
+  "Stage 2 - IT and factory management",
+  "Stage 3 - All departments"
+ ],
+ "files": [
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW41.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW42.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW43.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW44.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW45.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW46.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/BAZ3_LOG_2026_KW47.csv",
+   "Minute by minute: program, speed, load, temperatures and coolant flow of CNC 3, one file a week"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/Signalliste_BAZ3.csv",
+   "What the channels of the log mean"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/MELDUNGEN_BAZ3_EXPORT.txt",
+   "Messages that CNC 3 has stored"
+  ],
+  [
+   1,
+   "IT",
+   "Machine data/MELDUNGEN_BAZ1_EXPORT.txt",
+   "Messages that CNC 1 has stored"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/FLS_Buchungen_20261005_20261120_ohne_Personal.csv",
+   "Start and end of every job at every station, booked at the terminals. Personnel numbers taken out"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/FLS_Arbeitspakete.csv",
+   "Which job has which drawing and which stations"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261005.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261008.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261015.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261022.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261028.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261103.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261109.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261116.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "MES (FLS)/Import/Import_20261120.log",
+   "What the nightly import wrote down"
+  ],
+  [
+   1,
+   "IT",
+   "Stationen_und_Anlagen_2026.xlsx",
+   "All stations and machines, and where their clocks get the time from"
+  ],
+  [
+   1,
+   "IT",
+   "20261026_Zeitumstellung.eml",
+   "Mail of IT about the change to winter time"
+  ],
+  [
+   2,
+   "Factory management",
+   "Tagesbericht_Mechanik_2026.xlsx",
+   "Output of the three machines by day and week, against the plan, with running time, targets and standard times"
+  ],
+  [
+   2,
+   "Factory management",
+   "Ausbeute_Mechanik_2026.xlsx",
+   "Yield at the first try by week, and the list of repaired and blocked parts"
+  ],
+  [
+   2,
+   "Factory management",
+   "Stillstaende_Mechanik_2026.xlsx",
+   "Stops over 15 minutes, as reported by the shift leaders"
+  ],
+  [
+   2,
+   "Factory management",
+   "Feinplan_KW47.xlsx",
+   "Plan of this week by machine and day"
+  ],
+  [
+   2,
+   "Factory management",
+   "Shopfloor_KW47.pdf",
+   "Slide of the weekly round"
+  ],
+  [
+   2,
+   "Factory management",
+   "SAP/COOIS_FAUF_EXPORT.csv",
+   "All work orders with due dates"
+  ],
+  [
+   2,
+   "Factory management",
+   "SAP/CO_Rueckmeldungen.csv",
+   "Work reported as done, good or to be repaired, by day"
+  ],
+  [
+   2,
+   "Factory management",
+   "20261120_Linien_26-111_und_26-112.eml",
+   "Mail of the planners about the two lines that wait"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261005_DH-3433.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261005_KF-2128.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261005_WK-4470.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261005_WK-4569.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261006_WK-4572.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261006_WK-4574.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261007_DH-3336.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261007_DH-3435.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261007_KF-2132.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261007_WK-4575.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261008_DH-3439.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261008_WK-4577.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261008_WK-4581.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261009_DH-3337.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261009_WK-4472.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261009_WK-4583.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261012_DH-3441.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261012_DH-3445.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261013_DH-3449.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261013_KF-2135.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261013_KF-2191.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261013_WK-4586.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261014_DH-3338.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261014_DH-3342.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261014_KF-2139.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261014_WK-4476.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261015_DH-3450.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261015_DH-3453.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261016_DH-3364.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261016_DH-3454.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261016_DH-3455.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261016_KF-2145.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261019_WK-4589.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261020_DH-3458.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261020_KF-2141.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261021_DH-3347.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261021_DH-3460.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261021_WK-4592.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261022_DH-3350.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261022_DH-3463.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261022_DH-3465.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261022_WK-4595.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261023_DH-3468.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261023_WK-4478.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261023_WK-4599.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261026_DH-3353.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261026_DH-3472.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261026_DH-3476.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261026_KF-2148.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261026_KF-2149.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261027_DH-3477.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261027_KF-2195.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261027_KF-2198.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261027_WK-4602.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261027_WK-4606.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261028_DH-3354.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261028_DH-3478.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261028_DH-3481.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261029_KF-2152.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261029_KF-2154.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261029_WK-4481.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261030_DH-3485.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261030_WK-4607.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261030_WK-4608.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261102_DH-3487.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261102_WK-4609.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261102_WK-4611.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261103_DH-3358.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261103_DH-3489.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261103_WK-4614.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261104_DH-3490.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261104_KF-2157.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261104_WK-4484.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261104_WK-4616.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261105_DH-3361.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261105_DH-3491.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261105_DH-3494.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261105_KF-2155.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261106_DH-3496.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261106_DH-3499.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261106_DH-3503.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261106_DH-3504.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261109_WK-4619.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261109_WK-4623.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_DH-3365.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_DH-3367.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_DH-3367_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_DH-3508.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_KF-2160.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_KF-2200.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261110_WK-4623_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261111_DH-3510.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261111_DH-3511.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261111_KF-2158.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261111_WK-4625.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261111_WK-4625_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261112_DH-3512.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261112_WK-4486.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261112_WK-4625_NA2.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261113_KF-2203.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261113_WK-4486_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261113_WK-4627.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261113_WK-4627_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261113_WK-4630.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261113_WK-4682.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261116_DH-3514.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261116_WK-4486_NA2.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261116_WK-4630_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261117_DH-3514_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261117_DH-3515.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261117_WK-4631.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261117_WK-4631_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261117_WK-4634.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_DH-3516.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_DH-3519.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_KF-2163.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_KF-2205.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_WK-4634_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_WK-4635.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261118_WK-4635_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261119_DH-3368.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261119_DH-3519_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261119_KF-2167.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261119_KF-2206.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261119_WK-4638.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261119_WK-4638_NA.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261120_WK-4488.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Measuring room",
+   "20261120_WK-4638_NA2.pdf",
+   "Measuring report of one part: position of the hole in X and Y"
+  ],
+  [
+   3,
+   "Quality",
+   "QM-Meldungen_2026.xlsx",
+   "All defects since September, with the deviation"
+  ],
+  [
+   3,
+   "Quality",
+   "8D-2024-017_Werkzeugkopf_Bohrungslage.docx",
+   "Report on a similar case in 2024"
+  ],
+  [
+   3,
+   "Quality",
+   "Qualitaetsrunde_KW47.pdf",
+   "Slides of the quality round of 17 November"
+  ],
+  [
+   3,
+   "Quality",
+   "20261110_Bohrungslage_Charge_gesperrt.eml",
+   "Mail: the new lot of steel is blocked"
+  ],
+  [
+   3,
+   "Quality",
+   "20261112_Auswertung_Bohrungslage.eml",
+   "Mail: no analysis by person without the works council"
+  ],
+  [
+   3,
+   "Quality",
+   "20261116_Charge_wieder_frei.eml",
+   "Mail: the lot is free again"
+  ],
+  [
+   3,
+   "Maintenance",
+   "Wartungsliste_2026.xlsx",
+   "Everything that was repaired or serviced"
+  ],
+  [
+   3,
+   "Maintenance",
+   "BAZ3_Betriebsanleitung_Kap5-7_Auszug.pdf",
+   "Pages from the manual of CNC 3"
+  ],
+  [
+   3,
+   "Maintenance",
+   "BAZ1_Betriebsanleitung_Kap9_Auszug.pdf",
+   "Pages from the manual of CNC 1"
+  ],
+  [
+   3,
+   "Maintenance",
+   "20261026_Kleinteile_KW44.eml",
+   "Mail from Purchasing about small parts"
+  ],
+  [
+   3,
+   "Logistics",
+   "MB51_Materialbelege.csv",
+   "Everything that went into or out of the store"
+  ],
+  [
+   3,
+   "Logistics",
+   "Stellplaetze_Teilelager.xlsx",
+   "Which line has which parts"
+  ],
+  [
+   3,
+   "Logistics",
+   "Wareneingang_2026.xlsx",
+   "Goods received"
+  ],
+  [
+   3,
+   "Manufacturing",
+   "Teams-Export_Schichtuebergabe_Mechanik.txt",
+   "Chat of the shift leaders"
+  ],
+  [
+   3,
+   "Manufacturing",
+   "Schichtplan_KW47.xlsx",
+   "People on each shift, as numbers"
+  ],
+  [
+   3,
+   "Purchasing",
+   "20261110_Charge_S-2611_Haertewerte.eml",
+   "Mail to the forge, asking for the hardness"
+  ],
+  [
+   3,
+   "Purchasing",
+   "20261116_AW_Charge_S-2611.eml",
+   "Answer of the forge"
+  ],
+  [
+   3,
+   "Engineering",
+   "WK-4486.pdf",
+   "Drawing with the tolerance of the hole"
+  ],
+  [
+   3,
+   "Engineering",
+   "Messplan_WK-4486.pdf",
+   "What has to be measured"
+  ],
+  [
+   3,
+   "Engineering",
+   "DH-3365.pdf",
+   "Drawing with the tolerance of the hole"
+  ],
+  [
+   3,
+   "Engineering",
+   "Messplan_DH-3365.pdf",
+   "What has to be measured"
+  ],
+  [
+   3,
+   "Engineering",
+   "DH-3367.pdf",
+   "Drawing with the tolerance of the hole"
+  ],
+  [
+   3,
+   "Engineering",
+   "Messplan_DH-3367.pdf",
+   "What has to be measured"
+  ],
+  [
+   3,
+   "Engineering",
+   "WK-4488.pdf",
+   "Drawing with the tolerance of the hole"
+  ],
+  [
+   3,
+   "Engineering",
+   "Messplan_WK-4488.pdf",
+   "What has to be measured"
+  ],
+  [
+   3,
+   "Engineering",
+   "DH-3368.pdf",
+   "Drawing with the tolerance of the hole"
+  ],
+  [
+   3,
+   "Engineering",
+   "Messplan_DH-3368.pdf",
+   "What has to be measured"
+  ],
+  [
+   3,
+   "Engineering",
+   "DH-3370.pdf",
+   "Drawing with the tolerance of the hole"
+  ],
+  [
+   3,
+   "Engineering",
+   "Messplan_DH-3370.pdf",
+   "What has to be measured"
+  ],
+  [
+   3,
+   "Sales",
+   "26-111_Auftragsblatt.xlsx",
+   "Order sheet with the dates promised to the customer"
+  ],
+  [
+   3,
+   "Sales",
+   "26-112_Auftragsblatt.xlsx",
+   "Order sheet with the dates promised to the customer"
+  ],
+  [
+   3,
+   "Assembly",
+   "20261118_Probelauf_3_12.eml",
+   "Mail: the customer wants to book flights for the test run"
+  ],
+  [
+   3,
+   "Assembly",
+   "20261119_WK-4486_wann_frei.eml",
+   "Mail: when is the blocked part free?"
+  ],
+  [
+   3,
+   "Finance",
+   "Maschinenstundensaetze_2026_Mechanik.xlsx",
+   "Cost of an hour at each machine"
+  ],
+  [
+   3,
+   "Finance",
+   "Standardkosten_Mechanik_2026.csv",
+   "Cost of a part"
+  ]
+ ],
+ "stops": [
+  [
+   "14.10.2026",
+   "DZ2",
+   "09:30",
+   "12:00",
+   150,
+   "Wartung",
+   "Dichtsatz Spannzylinder"
+  ],
+  [
+   "19.10.2026",
+   "BAZ1",
+   "08:35",
+   "10:40",
+   125,
+   "Wartung",
+   "Jahreswartung Kühlaggregat"
+  ],
+  [
+   "29.10.2026",
+   "BAZ3",
+   "10:10",
+   "12:20",
+   130,
+   "Wartung",
+   "Jahreswartung Kühlaggregat"
+  ],
+  [
+   "05.11.2026",
+   "BAZ1",
+   "14:25",
+   "15:55",
+   90,
+   "Störung",
+   "Werkstückspannung nicht bestätigt"
+  ],
+  [
+   "10.11.2026",
+   "BAZ1",
+   "14:30",
+   "16:05",
+   95,
+   "Störung",
+   "Werkstückspannung nicht bestätigt"
+  ],
+  [
+   "13.11.2026",
+   "BAZ1",
+   "09:45",
+   "11:30",
+   105,
+   "Störung",
+   "Werkstückspannung nicht bestätigt"
+  ],
+  [
+   "19.11.2026",
+   "BAZ1",
+   "08:15",
+   "09:40",
+   85,
+   "Störung",
+   "Werkstückspannung nicht bestätigt"
+  ]
+ ],
+ "numbers": {
+  "weeks": {
+   "41": {
+    "BAZ1": {
+     "new": 3,
+     "again": 0,
+     "hours": 18.2,
+     "seen": 3,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "DZ2": {
+     "new": 4,
+     "again": 0,
+     "hours": 80.0,
+     "seen": 4,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "BAZ3": {
+     "new": 14,
+     "again": 0,
+     "hours": 71.7,
+     "seen": 14,
+     "bad": 0,
+     "yield_pct": 100
+    }
+   },
+   "42": {
+    "BAZ1": {
+     "new": 9,
+     "again": 0,
+     "hours": 58.7,
+     "seen": 9,
+     "bad": 1,
+     "yield_pct": 89
+    },
+    "DZ2": {
+     "new": 5,
+     "again": 0,
+     "hours": 80.0,
+     "seen": 5,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "BAZ3": {
+     "new": 12,
+     "again": 0,
+     "hours": 57.5,
+     "seen": 12,
+     "bad": 0,
+     "yield_pct": 100
+    }
+   },
+   "43": {
+    "BAZ1": {
+     "new": 3,
+     "again": 0,
+     "hours": 27.7,
+     "seen": 3,
+     "bad": 1,
+     "yield_pct": 67
+    },
+    "DZ2": {
+     "new": 5,
+     "again": 0,
+     "hours": 80.0,
+     "seen": 5,
+     "bad": 1,
+     "yield_pct": 80
+    },
+    "BAZ3": {
+     "new": 12,
+     "again": 0,
+     "hours": 56.9,
+     "seen": 12,
+     "bad": 0,
+     "yield_pct": 100
+    }
+   },
+   "44": {
+    "BAZ1": {
+     "new": 10,
+     "again": 0,
+     "hours": 49.0,
+     "seen": 10,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "DZ2": {
+     "new": 4,
+     "again": 0,
+     "hours": 80.0,
+     "seen": 4,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "BAZ3": {
+     "new": 13,
+     "again": 0,
+     "hours": 62.9,
+     "seen": 13,
+     "bad": 0,
+     "yield_pct": 100
+    }
+   },
+   "45": {
+    "BAZ1": {
+     "new": 6,
+     "again": 0,
+     "hours": 37.5,
+     "seen": 6,
+     "bad": 2,
+     "yield_pct": 67
+    },
+    "DZ2": {
+     "new": 5,
+     "again": 0,
+     "hours": 80.0,
+     "seen": 5,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "BAZ3": {
+     "new": 16,
+     "again": 0,
+     "hours": 72.2,
+     "seen": 16,
+     "bad": 0,
+     "yield_pct": 100
+    }
+   },
+   "46": {
+    "BAZ1": {
+     "new": 7,
+     "again": 0,
+     "hours": 43.1,
+     "seen": 7,
+     "bad": 1,
+     "yield_pct": 86
+    },
+    "DZ2": {
+     "new": 4,
+     "again": 0,
+     "hours": 80.0,
+     "seen": 4,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "BAZ3": {
+     "new": 13,
+     "again": 7,
+     "hours": 80.0,
+     "seen": 13,
+     "bad": 6,
+     "yield_pct": 54
+    }
+   },
+   "47": {
+    "BAZ1": {
+     "new": 6,
+     "again": 0,
+     "hours": 40.0,
+     "seen": 6,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "DZ2": {
+     "new": 5,
+     "again": 0,
+     "hours": 72.0,
+     "seen": 5,
+     "bad": 0,
+     "yield_pct": 100
+    },
+    "BAZ3": {
+     "new": 10,
+     "again": 9,
+     "hours": 71.7,
+     "seen": 10,
+     "bad": 7,
+     "yield_pct": 30
+    }
+   }
+  },
+  "monday_to_thursday": {
+   "KW46": {
+    "BAZ1": {
+     "new": 5,
+     "again": 0,
+     "hours": 30.9
+    },
+    "DZ2": {
+     "new": 4,
+     "again": 0,
+     "hours": 64.0
+    },
+    "BAZ3": {
+     "new": 10,
+     "again": 5,
+     "hours": 64.0,
+     "seen": 10,
+     "bad": 4
+    }
+   },
+   "KW47": {
+    "BAZ1": {
+     "new": 5,
+     "again": 0,
+     "hours": 32.1
+    },
+    "DZ2": {
+     "new": 4,
+     "again": 0,
+     "hours": 64.0
+    },
+    "BAZ3": {
+     "new": 9,
+     "again": 8,
+     "hours": 63.7,
+     "seen": 9,
+     "bad": 6
+    }
+   }
+  },
+  "flow": {
+   "5 Oct": 21.1,
+   "28 Oct": 20.6,
+   "30 Oct": 17.3,
+   "9 Nov": 12.6,
+   "19 Nov": 11.3
+  },
+  "coolest_that_failed": 30.1,
+  "hottest_that_passed": 31.3,
+  "warm_limit_30": {
+   "above, failed": 19,
+   "above, passed": 4,
+   "below, failed": 0,
+   "below, passed since 9 Nov": 14
+  },
+  "new_parts_failed": 13,
+  "blocked": [
+   "FA-205432 WK-4625 (E-3438)",
+   "FA-204762 WK-4486 (26-111)",
+   "FA-205489 WK-4638 (E-3457)"
+  ],
+  "repairs": 16,
+  "repair_hours": 36.9,
+  "repair_eur": 6580,
+  "repairs_by_week": {
+   "46": {
+    "runs": 7,
+    "hours": 16.4,
+    "eur": 2698
+   },
+   "47": {
+    "runs": 9,
+    "hours": 20.5,
+    "eur": 3388
+   }
+  },
+  "new_parts_by_kind_47": {
+   "die": 5,
+   "mandrel": 5
+  },
+  "failed_by_lot": {
+   "S-2588": "5 of 9",
+   "S-2611": "8 of 14"
+  },
+  "repairs_mon_thu": 8,
+  "repair_hours_mon_thu": 18.4,
+  "repair_eur_mon_thu": 3028,
+  "cnc1_stops_mon_thu": [
+   [
+    "19.11.2026 08:12:36",
+    "19.11.2026 09:41:08"
+   ]
+  ],
+  "files": [
+   23,
+   31,
+   194
+  ],
+  "departments": [
+   1,
+   2,
+   12
+  ]
+ }
+}

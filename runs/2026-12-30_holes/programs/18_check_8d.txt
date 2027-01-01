@@ -1,0 +1,12 @@
+1. Form: ['8D-Report 8D-2026-___  (draft)', 'D1 Team', 'D2 Problem', 'D3 Sofortmaßnahme (containment)', 'D4 Ursache (cause)', 'D5 Abstellmaßnahme (corrective action)', 'D6 Einführung (put in place and proven)', 'D7 Vorbeugung (so that it cannot come back)', 'D8 Abschluss (closure)']
+2. Source table: quotes found again 42, computed lines found in the printouts 20, not found 0, searched or by message 9 | numbers without a gap: True, same in text and table: True
+3. Flow l/min: hour before 21.0, hour after 18.2, 20 Nov 11.2 | October days 20.1 to 21.5
+4. Holes before 47, since 57 | head at the end of a run 22.9 to 28.1 and 23.8 to 33.0
+5. Correlation Y with head before 0.09, since 0.89, X since -0.13
+6. Outside since: 19, coolest 30.03 | at that temperature or above: 24 | not above October's maximum: 14, Y -0.006 to 0.011
+7. Control limits Y: -0.0136 to +0.0155, centre +0.0009 from 47 parts | beyond since: 23 of 42, first WK-4609
+7. Control limits X: -0.0102 to +0.0134, centre +0.0016 from 47 parts | beyond since: 1 of 42, first WK-4634
+8. Repairs: good 9 at 28.9, outside 6 at 31.1 degrees
+9. Measured from 9 Nov, by lot: {'S-2588': '5 of 9', 'S-2611': '8 of 14'}
+10. Filter elements booked: [['19.10.2026', '201', 'FLT-3105-25', 'Filterelement 25 µm', '1,000-'], ['28.10.2026', '101', 'FLT-4711-10', 'Filterelement 10 µm', '2,000'], ['29.10.2026', '201', 'FLT-4711-10', 'Filterelement 10 µm', '1,000-']]
+11. Note 7041: 96 times | head flanges in the log: 0

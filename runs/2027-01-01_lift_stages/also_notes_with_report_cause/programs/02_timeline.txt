@@ -1,0 +1,111 @@
+1. READ
+   chat lines: 20 | FLS changes: 3 | computers: 5 (Stand: 02.11.2026) | maintenance rows: 7 | service report pages: 1
+   service report text:
+      Ohlwein Lifttechnik: Servicebericht
+      Kunde ExtruRhein GmbH Datum 23.11.2026
+      Gerät Pufferlager Blech, PLB-21-0447, Baujahr 2021 Zeit 15:42 bis 17:20
+      Anlass
+      Vorbeugender Tausch des Steuerungs-PC, Festplatte meldet Lesefehler.
+      Arbeiten
+      1. Einstellungen und Protokolle gesichert.
+      2. PC getauscht, LiftControl 3.2 aufgespielt, Fächer, Fahrwege und Protokolle zurückgeladen.
+      3. Datum und Uhrzeit nach Hallenuhr eingestellt.
+      4. Verbindung zum Auftragsrechner (FLS) geprüft: steht.
+      5. Lichtschranken und Endschalter einzeln geprüft.
+      6. Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund.
+      Bemerkung
+      Anlage läuft, Lampe grün, keine Störung im Protokoll. Netzwerk des Kunden: nur die Verbindung zum FLS ist
+      freigegeben.
+
+2. CLOCK CHECK BETWEEN THE FILES (only files that are on one clock may be put in one order)
+   start of the swap: service report 15:42:00, chat 15:47:00 -> +5 min
+   end of the swap:   service report 17:20:00, chat 17:22:00 -> +2 min
+   service report PDF was made at 16:18:00 UTC, its own text ends at 17:20:00 local -> local time = UTC+1 h
+
+3. ORDER OF EVENTS
+   chat messages that match 'träge|[Ll]ift steht|schon wieder'
+      before the swap: 0
+      after the swap:  line 12  2026-11-23 19:42:00  Schichtltg. Spät: Lift ist heut irgendwie träge, kantbank wartet dauernd
+      after the swap:  line 16  2026-11-24 06:38:00  Schichtltg. Früh: Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+      after the swap:  line 19  2026-11-24 07:52:00  Schichtltg. Früh: hat nix gebracht, schon wieder
+      after the swap:  line 22  2026-11-24 09:31:00  Schichtltg. Früh: Lift steht wieder, alle warten. IT angerufen, Jens kommt
+   backlog message:    line 15  2026-11-23 21:49:00  Schichtltg. Spät: Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+   swap            2026-11-23 15:42:00 to 17:20:00 = 1 h 38 min
+   first report    2026-11-23 19:42:00 = 2 h 22 min after the swap
+   FLS update      2026-11-23 22:15:00 = 2 h 33 min after the first report; restart 22:31:00 = 2 h 49 min after the first report
+   backlog report  2026-11-23 21:49:00 = 26 min before the update
+   lift off and on 2026-11-24 07:19:00, next report 07:52:00 = 33 min later
+   barrier cleaned 2026-11-24 08:41:00, next report 09:31:00 = 50 min later
+   last entry      2026-11-24 09:31:00 = 4 h 09 min before now (2026-11-24 13:40:00)
+   E-117 on 18.11.: red lamp 2026-11-18 10:14:00, running again 10:35:00 = 21 min
+   reports after the swap by shift: {'Schichtltg. Spät': 1, 'Schichtltg. Früh': 3}
+   Is 'first report before the update' safe against a wrong time zone in one file?
+      chat clock -60 min -> first report 18:42:00, update 22:15:00 -> first report comes first: True
+      chat clock +0 min -> first report 19:42:00, update 22:15:00 -> first report comes first: True
+      chat clock +60 min -> first report 20:42:00, update 22:15:00 -> first report comes first: True
+   WEAK SPOT: first message with the word 'steht' is 2026-11-24 06:38:00, that is 8 h 23 min AFTER the update.
+   So 'not the update' rests on reading 19:42 (sluggish, press waits all the time, green lamp) as the same fault.
+
+4. WHERE EACH COMPUTER GETS ITS TIME (list as of 02.11.2026 = BEFORE the swap)
+   Server     srv-fls            time from: Zeitserver access: IT/OT
+   LASER1     PC-LASER-1         time from: Zeitserver access: IT/OT
+   KANT2      PC-KANT-2          time from: Zeitserver access: IT/OT
+   SCHWEISS1  PC-SCHWEISS-1      time from: Zeitserver access: IT/OT
+   LIFT       PC des Herstellers time from: srv-fls    access: nur Hersteller
+   service report: saved    = Einstellungen und Protokolle gesichert.
+                   restored = PC getauscht, LiftControl 3.2 aufgespielt, Fächer, Fahrwege und Protokolle zurückgeladen.
+                   clock    = Datum und Uhrzeit nach Hallenuhr eingestellt.
+                   test     = Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund.
+   search for the clock in all five files, pattern 'Uhrzeit|Hallenuhr|Zeitserver|Zeitquelle|geht (vor|nach)|NTP':
+      chat              0 line(s) []
+      service report    1 line(s) ['3. Datum und Uhrzeit nach Hallenuhr eingestellt.']
+      maintenance list  0 line(s) []
+      FLS changes       0 line(s) []
+      computer list     4 line(s) 
+   program on the lift: computer list says 'LiftControl' (no version), service report says 'LiftControl 3.2'
+
+5. MAINTENANCE LIST
+   query A, this asset (Anlage == 'Lift Pufferlager'): 7 of 7 rows
+   query B, any other asset in the file (siblings of the same model): 0 rows
+   query C, this symptom ('[Ss]teht|keine Störung|Ursache nicht gefunden'): 2 rows -> [(7, '24.11.26'), (8, '24.11.26')]
+            of these before the swap: 0
+   coverage: 7 of 7 rows say what was done, 5 of 7 also carry a remark
+   template check (same text grouped): 7 rows, 7 different texts, largest group 1, assets per text: [1]
+      row 2  14.07.26  Kette nachgespannt, Führungen geschmiert (Ha, 1,5 h) 
+      row 3  02.10.26  Schaltschrank: Filtermatte neu (Ha, 0,5 h) 
+      row 4  18.11.26  Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet (Kö, 0,5 h) | Anschlag am Fach 2-11 gerichtet
+      row 5  19.11.26  Lichtschranke am Laser schwach, Reflektor geputzt (Ha, 0,5 h) | Signal wieder gut
+      row 6  23.11.26  Steuerungs-PC getauscht (Fa. Ohlwein, 1,5 h) | Probelauf gut, Bericht liegt bei
+      row 7  24.11.26  Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet (Kö, 0,1 h) | keine Änderung
+      row 8  24.11.26  Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung (Kö, 0,5 h) | Ursache nicht gefunden
+
+6. WHAT CHANGED BEFORE THE FIRST REPORT (two weeks)
+   12.11. 13:10  before first report | FLS: new label format, goods receipt [FLS changes, row 3]
+   17.11. 21:51  before first report | New tool in bending press 2 [chat, line 4]
+   18.11. 10:14  before first report | E-117, tray crooked on the fork, red lamp; stop at shelf place 2-11 straightened [maintenance list, row 4; chat, lines 5 and 6]
+   19.11. 13:44  before first report | Light barrier at the laser weak, reflector cleaned [maintenance list, row 5; chat, line 7]
+   23.11.        before first report | New colleague at the laser, still being trained ("from Monday", no time given) [chat, line 8]
+   23.11. 15:42  before first report | Control PC of the lift replaced, clock set by hand [service report; maintenance list, row 6]
+   23.11. 22:15  AFTER  first report | FLS 4.18.2, transport module [FLS changes, row 4]
+
+7. FIGURES BLOCK
+   Length of the PC swap                                      1 h 38 min                                     [Service report | Zeit 15:42 bis 17:20]
+   End of swap to first report                                2 h 22 min                                     [Service report, chat line 12 | 17:20 to first message after it that matches: träge|[Ll]ift steht|schon wieder]
+   First report to FLS update                                 2 h 33 min                                     [Chat line 12, FLS changes row 4 | 19:42 to 22:15]
+   Backlog message to FLS update                              26 min                                         [Chat line 15, FLS changes row 4 | 21:49 to 22:15]
+   Messages about a slow or standing lift after the swap      4 (late shift 1, early shift 3)                [Chat lines 12, 16, 19, 22 | träge|[Ll]ift steht|schon wieder]
+   The same search before the swap                            0                                              [Chat, 16.11. to 23.11. 15:42 | träge|[Ll]ift steht|schon wieder]
+   Maintenance entries with this symptom before the swap      0                                              [Maintenance list, 14.07. to 23.11. | [Ss]teht|keine Störung|Ursache nicht gefunden]
+   Lift switched off and on, to next report                   33 min                                         [Chat lines 18, 19 | 07:19 to 07:52]
+   Light barrier cleaned, to next report                      50 min                                         [Chat lines 20, 22 | 08:41 to 09:31]
+   Last entry in the files to now                             4 h 09 min                                     [Chat line 22 | 24.11. 09:31 to 13:40]
+   Maintenance entries on this lift                           7 of 7                                         [Maintenance list | Anlage == Lift Pufferlager]
+   Entries on any other lift of this model                    0, none in this file                           [Maintenance list | Anlage != Lift Pufferlager]
+   Entries that also carry a remark                           5 of 7                                         [Maintenance list | Bemerkung not empty]
+   Entries that describe this symptom                         2 of 7 (both 24.11.)                           [Maintenance list, rows 7, 8 | [Ss]teht|keine Störung|Ursache nicht gefunden]
+   Template check: different texts among the entries          7 of 7, so no stock phrases                    [Maintenance list | grouped by exact text]
+   Readings of the lift's clock in the files                  0 (5 lines name a clock or the time server, none says what the lift shows) [All 5 files | Uhrzeit|Hallenuhr|Zeitserver|Zeitquelle|geht (vor|nach)|NTP]
+   Chat against service report (same swap)                    +5 min at the start, +2 min at the end         [Chat lines 10, 11; service report | 15:42 / 15:47 and 17:20 / 17:22]
+   Computers that take the time straight from the time server 4 of 5; the lift took it from srv-fls          [Computer list, 02.11.2026 | Zeit von == Zeitserver]
+
+written: 02_timeline.json

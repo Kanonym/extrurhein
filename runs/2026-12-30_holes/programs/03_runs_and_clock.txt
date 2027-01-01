@@ -1,0 +1,263 @@
+rows: 32978 | in time order: True
+
+Day | first row | last row | rows | gaps longer than 1 minute
+Mon 05.10. 06:07 22:06 960 []
+Tue 06.10. 06:07 22:06 960 []
+Wed 07.10. 06:07 22:06 960 []
+Thu 08.10. 06:07 22:06 960 []
+Fri 09.10. 06:07 22:06 960 []
+Mon 12.10. 06:07 22:06 960 []
+Tue 13.10. 06:07 22:06 960 []
+Wed 14.10. 06:07 22:06 960 []
+Thu 15.10. 06:07 22:06 960 []
+Fri 16.10. 06:07 22:06 960 []
+Mon 19.10. 06:07 22:06 960 []
+Tue 20.10. 06:07 22:06 960 []
+Wed 21.10. 06:07 22:06 960 []
+Thu 22.10. 06:07 22:06 960 []
+Fri 23.10. 06:07 22:06 960 []
+Mon 26.10. 07:07 23:06 960 []
+Tue 27.10. 07:07 23:06 960 []
+Wed 28.10. 07:07 23:06 960 []
+Thu 29.10. 07:07 23:06 960 []
+Fri 30.10. 07:07 23:06 960 []
+Mon 02.11. 07:07 23:06 960 []
+Tue 03.11. 07:07 23:06 960 []
+Wed 04.11. 07:07 23:06 960 []
+Thu 05.11. 07:07 23:06 818 [('10:18', '12:41', 143)]
+Fri 06.11. 07:07 23:06 960 []
+Mon 09.11. 07:07 23:06 960 []
+Tue 10.11. 07:07 23:06 960 []
+Wed 11.11. 07:07 23:06 960 []
+Thu 12.11. 07:07 23:06 960 []
+Fri 13.11. 07:07 23:06 960 []
+Mon 16.11. 07:07 23:06 960 []
+Tue 17.11. 07:07 23:06 960 []
+Wed 18.11. 07:07 23:06 960 []
+Thu 19.11. 07:07 23:06 960 []
+Fri 20.11. 07:07 15:06 480 []
+
+different program names: 105
+ending of program names: {'OP20': 91, '(empty)': 112, 'NA': 16}
+status values: {'2': 26298, '1': 6550, '9': 130}
+
+Runs in order (machine clock)
+  WK4470_OP20    05.10. 06:07 -> 05.10. 08:38  rows  152  running  152  status {'2': 152}
+  (empty)        05.10. 08:39 -> 05.10. 08:52  rows   14  running    0  status {'1': 14}
+  WK4569_OP20    05.10. 08:53 -> 05.10. 15:21  rows  389  running  389  status {'2': 389}
+  (empty)        05.10. 15:22 -> 05.10. 19:24  rows  243  running    0  status {'1': 243}
+  WK4572_OP20    05.10. 19:25 -> 06.10. 08:37  rows  313  running  313  status {'2': 313}
+  (empty)        06.10. 08:38 -> 06.10. 09:23  rows   46  running    0  status {'1': 46}
+  WK4574_OP20    06.10. 09:24 -> 06.10. 15:16  rows  353  running  353  status {'2': 353}
+  (empty)        06.10. 15:17 -> 06.10. 15:27  rows   11  running    0  status {'1': 11}
+  WK4575_OP20    06.10. 15:28 -> 06.10. 20:27  rows  300  running  300  status {'2': 300}
+  (empty)        06.10. 20:28 -> 06.10. 20:45  rows   18  running    0  status {'1': 18}
+  DH3336_OP20    06.10. 20:46 -> 07.10. 08:52  rows  247  running  247  status {'2': 247}
+  (empty)        07.10. 08:53 -> 07.10. 09:15  rows   23  running    0  status {'1': 23}
+  DH3435_OP20    07.10. 09:16 -> 07.10. 14:02  rows  287  running  287  status {'2': 287}
+  (empty)        07.10. 14:03 -> 07.10. 14:19  rows   17  running    0  status {'1': 17}
+  WK4577_OP20    07.10. 14:20 -> 07.10. 19:40  rows  321  running  321  status {'2': 321}
+  (empty)        07.10. 19:41 -> 07.10. 19:59  rows   19  running    0  status {'1': 19}
+  WK4581_OP20    07.10. 20:00 -> 08.10. 09:12  rows  313  running  313  status {'2': 313}
+  (empty)        08.10. 09:13 -> 08.10. 09:39  rows   27  running    0  status {'1': 27}
+  DH3439_OP20    08.10. 09:40 -> 08.10. 13:39  rows  240  running  240  status {'2': 240}
+  (empty)        08.10. 13:40 -> 08.10. 13:59  rows   20  running    0  status {'1': 20}
+  WK4472_OP20    08.10. 14:00 -> 08.10. 18:38  rows  279  running  279  status {'2': 279}
+  (empty)        08.10. 18:39 -> 08.10. 19:03  rows   25  running    0  status {'1': 25}
+  DH3337_OP20    08.10. 19:04 -> 09.10. 07:18  rows  255  running  255  status {'2': 255}
+  (empty)        09.10. 07:19 -> 09.10. 07:44  rows   26  running    0  status {'1': 26}
+  WK4583_OP20    09.10. 07:45 -> 09.10. 13:08  rows  324  running  324  status {'2': 324}
+  (empty)        09.10. 13:09 -> 09.10. 13:19  rows   11  running    0  status {'1': 11}
+  DH3441_OP20    09.10. 13:20 -> 09.10. 17:29  rows  250  running  250  status {'2': 250}
+  (empty)        09.10. 17:30 -> 09.10. 21:44  rows  255  running    0  status {'1': 255}
+  DH3445_OP20    09.10. 21:45 -> 12.10. 11:04  rows  320  running  320  status {'2': 320}
+  (empty)        12.10. 11:05 -> 12.10. 11:23  rows   19  running    0  status {'1': 19}
+  DH3449_OP20    12.10. 11:24 -> 12.10. 16:51  rows  328  running  328  status {'2': 328}
+  (empty)        12.10. 16:52 -> 12.10. 22:06  rows  315  running    0  status {'1': 315}
+  (empty)        13.10. 06:07 -> 13.10. 08:37  rows  151  running    0  status {'1': 151}
+  WK4586_OP20    13.10. 08:38 -> 13.10. 14:12  rows  335  running  335  status {'2': 335}
+  (empty)        13.10. 14:13 -> 13.10. 15:44  rows   92  running    0  status {'1': 92}
+  DH3342_OP20    13.10. 15:45 -> 13.10. 19:56  rows  252  running  252  status {'2': 252}
+  (empty)        13.10. 19:57 -> 13.10. 20:15  rows   19  running    0  status {'1': 19}
+  DH3338_OP20    13.10. 20:16 -> 14.10. 08:42  rows  267  running  267  status {'2': 267}
+  (empty)        14.10. 08:43 -> 14.10. 08:58  rows   16  running    0  status {'1': 16}
+  WK4476_OP20    14.10. 08:59 -> 14.10. 13:15  rows  257  running  257  status {'2': 257}
+  (empty)        14.10. 13:16 -> 14.10. 13:35  rows   20  running    0  status {'1': 20}
+  DH3450_OP20    14.10. 13:36 -> 14.10. 18:13  rows  278  running  278  status {'2': 278}
+  (empty)        14.10. 18:14 -> 14.10. 22:06  rows  233  running    0  status {'1': 233}
+  (empty)        15.10. 06:07 -> 15.10. 11:03  rows  297  running    0  status {'1': 297}
+  DH3453_OP20    15.10. 11:04 -> 15.10. 14:36  rows  213  running  213  status {'2': 213}
+  (empty)        15.10. 14:37 -> 15.10. 14:51  rows   15  running    0  status {'1': 15}
+  DH3454_OP20    15.10. 14:52 -> 15.10. 18:22  rows  211  running  211  status {'2': 211}
+  (empty)        15.10. 18:23 -> 15.10. 20:08  rows  106  running    0  status {'1': 106}
+  DH3455_OP20    15.10. 20:09 -> 16.10. 07:51  rows  223  running  223  status {'2': 223}
+  (empty)        16.10. 07:52 -> 16.10. 08:48  rows   57  running    0  status {'1': 57}
+  DH3346_OP20    16.10. 08:49 -> 16.10. 12:54  rows  246  running  246  status {'2': 246}
+  (empty)        16.10. 12:55 -> 16.10. 13:19  rows   25  running    0  status {'1': 25}
+  WK4589_OP20    16.10. 13:20 -> 16.10. 18:53  rows  334  running  334  status {'2': 334}
+  (empty)        16.10. 18:54 -> 16.10. 22:06  rows  193  running    0  status {'1': 193}
+  (empty)        19.10. 06:07 -> 19.10. 21:59  rows  953  running    0  status {'1': 953}
+  DH3458_OP20    19.10. 22:00 -> 20.10. 09:38  rows  219  running  219  status {'2': 219}
+  (empty)        20.10. 09:39 -> 20.10. 14:08  rows  270  running    0  status {'1': 270}
+  WK4592_OP20    20.10. 14:09 -> 20.10. 21:03  rows  415  running  415  status {'2': 415}
+  (empty)        20.10. 21:04 -> 20.10. 21:21  rows   18  running    0  status {'1': 18}
+  DH3347_OP20    20.10. 21:22 -> 21.10. 08:36  rows  195  running  195  status {'2': 195}
+  (empty)        21.10. 08:37 -> 21.10. 08:53  rows   17  running    0  status {'1': 17}
+  DH3460_OP20    21.10. 08:54 -> 21.10. 13:30  rows  277  running  277  status {'2': 277}
+  (empty)        21.10. 13:31 -> 21.10. 13:46  rows   16  running    0  status {'1': 16}
+  DH3350_OP20    21.10. 13:47 -> 21.10. 16:27  rows  161  running  161  status {'2': 161}
+  (empty)        21.10. 16:28 -> 21.10. 16:50  rows   23  running    0  status {'1': 23}
+  WK4595_OP20    21.10. 16:51 -> 22.10. 06:41  rows  351  running  351  status {'2': 351}
+  (empty)        22.10. 06:42 -> 22.10. 07:08  rows   27  running    0  status {'1': 27}
+  DH3463_OP20    22.10. 07:09 -> 22.10. 11:12  rows  244  running  244  status {'2': 244}
+  (empty)        22.10. 11:13 -> 22.10. 11:25  rows   13  running    0  status {'1': 13}
+  DH3465_OP20    22.10. 11:26 -> 22.10. 15:53  rows  268  running  268  status {'2': 268}
+  (empty)        22.10. 15:54 -> 22.10. 17:08  rows   75  running    0  status {'1': 75}
+  WK4599_OP20    22.10. 17:09 -> 22.10. 20:30  rows  202  running  202  status {'2': 202}
+  (empty)        22.10. 20:31 -> 22.10. 20:42  rows   12  running    0  status {'1': 12}
+  WK4478_OP20    22.10. 20:43 -> 23.10. 10:53  rows  371  running  371  status {'2': 371}
+  (empty)        23.10. 10:54 -> 23.10. 11:09  rows   16  running    0  status {'1': 16}
+  DH3468_OP20    23.10. 11:10 -> 23.10. 13:55  rows  166  running  166  status {'2': 166}
+  (empty)        23.10. 13:56 -> 23.10. 14:16  rows   21  running    0  status {'1': 21}
+  DH3472_OP20    23.10. 14:17 -> 23.10. 18:23  rows  247  running  247  status {'2': 247}
+  (empty)        23.10. 18:24 -> 23.10. 20:56  rows  153  running    0  status {'1': 153}
+  DH3476_OP20    23.10. 20:57 -> 26.10. 09:08  rows  192  running  192  status {'2': 192}
+  (empty)        26.10. 09:09 -> 26.10. 09:25  rows   17  running    0  status {'1': 17}
+  DH3353_OP20    26.10. 09:26 -> 26.10. 13:58  rows  273  running  273  status {'2': 273}
+  (empty)        26.10. 13:59 -> 26.10. 14:18  rows   20  running    0  status {'1': 20}
+  WK4602_OP20    26.10. 14:19 -> 26.10. 19:46  rows  328  running  328  status {'2': 328}
+  (empty)        26.10. 19:47 -> 26.10. 20:00  rows   14  running    0  status {'1': 14}
+  DH3477_OP20    26.10. 20:01 -> 27.10. 07:39  rows  219  running  219  status {'2': 219}
+  (empty)        27.10. 07:40 -> 27.10. 07:58  rows   19  running    0  status {'1': 19}
+  WK4606_OP20    27.10. 07:59 -> 27.10. 13:39  rows  341  running  341  status {'2': 341}
+  (empty)        27.10. 13:40 -> 27.10. 20:00  rows  381  running    0  status {'1': 381}
+  DH3478_OP20    27.10. 20:01 -> 28.10. 08:27  rows  267  running  267  status {'2': 267}
+  (empty)        28.10. 08:28 -> 28.10. 08:50  rows   23  running    0  status {'1': 23}
+  DH3354_OP20    28.10. 08:51 -> 28.10. 12:57  rows  247  running  247  status {'2': 247}
+  (empty)        28.10. 12:58 -> 28.10. 13:15  rows   18  running    0  status {'1': 18}
+  DH3481_OP20    28.10. 13:16 -> 28.10. 16:48  rows  213  running  213  status {'2': 213}
+  (empty)        28.10. 16:49 -> 28.10. 17:15  rows   27  running    0  status {'1': 27}
+  WK4481_OP20    28.10. 17:16 -> 28.10. 21:52  rows  277  running  277  status {'2': 277}
+  (empty)        28.10. 21:53 -> 28.10. 23:06  rows   74  running    0  status {'1': 74}
+  (empty)        29.10. 07:07 -> 29.10. 17:17  rows  611  running    0  status {'1': 481, '9': 130}
+  DH3485_OP20    29.10. 17:18 -> 29.10. 20:59  rows  222  running  222  status {'2': 222}
+  (empty)        29.10. 21:00 -> 29.10. 21:13  rows   14  running    0  status {'1': 14}
+  WK4607_OP20    29.10. 21:14 -> 30.10. 10:01  rows  288  running  288  status {'2': 288}
+  (empty)        30.10. 10:02 -> 30.10. 10:16  rows   15  running    0  status {'1': 15}
+  WK4608_OP20    30.10. 10:17 -> 30.10. 14:52  rows  276  running  276  status {'2': 276}
+  (empty)        30.10. 14:53 -> 30.10. 15:06  rows   14  running    0  status {'1': 14}
+  WK4609_OP20    30.10. 15:07 -> 30.10. 21:08  rows  362  running  362  status {'2': 362}
+  (empty)        30.10. 21:09 -> 30.10. 21:26  rows   18  running    0  status {'1': 18}
+  DH3487_OP20    30.10. 21:27 -> 02.11. 09:17  rows  231  running  231  status {'2': 231}
+  (empty)        02.11. 09:18 -> 02.11. 11:19  rows  122  running    0  status {'1': 122}
+  WK4611_OP20    02.11. 11:20 -> 02.11. 15:45  rows  266  running  266  status {'2': 266}
+  (empty)        02.11. 15:46 -> 02.11. 15:59  rows   14  running    0  status {'1': 14}
+  DH3358_OP20    02.11. 16:00 -> 02.11. 20:29  rows  270  running  270  status {'2': 270}
+  (empty)        02.11. 20:30 -> 02.11. 20:50  rows   21  running    0  status {'1': 21}
+  DH3489_OP20    02.11. 20:51 -> 03.11. 09:01  rows  251  running  251  status {'2': 251}
+  (empty)        03.11. 09:02 -> 03.11. 09:20  rows   19  running    0  status {'1': 19}
+  WK4614_OP20    03.11. 09:21 -> 03.11. 14:05  rows  285  running  285  status {'2': 285}
+  (empty)        03.11. 14:06 -> 03.11. 14:26  rows   21  running    0  status {'1': 21}
+  DH3490_OP20    03.11. 14:27 -> 03.11. 18:32  rows  246  running  246  status {'2': 246}
+  (empty)        03.11. 18:33 -> 03.11. 18:58  rows   26  running    0  status {'1': 26}
+  WK4484_OP20    03.11. 18:59 -> 04.11. 07:48  rows  290  running  290  status {'2': 290}
+  (empty)        04.11. 07:49 -> 04.11. 08:07  rows   19  running    0  status {'1': 19}
+  WK4616_OP20    04.11. 08:08 -> 04.11. 12:37  rows  270  running  270  status {'2': 270}
+  (empty)        04.11. 12:38 -> 04.11. 14:32  rows  115  running    0  status {'1': 115}
+  DH3491_OP20    04.11. 14:33 -> 04.11. 18:23  rows  231  running  231  status {'2': 231}
+  (empty)        04.11. 18:24 -> 04.11. 21:07  rows  164  running    0  status {'1': 164}
+  DH3494_OP20    04.11. 21:08 -> 05.11. 08:38  rows  211  running  211  status {'2': 211}
+  (empty)        05.11. 08:39 -> 05.11. 09:02  rows   24  running    0  status {'1': 24}
+  DH3361_OP20    05.11. 09:03 -> 05.11. 13:43  rows  139  running  139  status {'2': 139}
+  (empty)        05.11. 13:44 -> 05.11. 16:02  rows  139  running    0  status {'1': 139}
+  DH3496_OP20    05.11. 16:03 -> 05.11. 20:28  rows  266  running  266  status {'2': 266}
+  (empty)        05.11. 20:29 -> 05.11. 20:49  rows   21  running    0  status {'1': 21}
+  DH3499_OP20    05.11. 20:50 -> 06.11. 08:03  rows  194  running  194  status {'2': 194}
+  (empty)        06.11. 08:04 -> 06.11. 08:28  rows   25  running    0  status {'1': 25}
+  DH3503_OP20    06.11. 08:29 -> 06.11. 12:44  rows  256  running  256  status {'2': 256}
+  (empty)        06.11. 12:45 -> 06.11. 12:56  rows   12  running    0  status {'1': 12}
+  DH3504_OP20    06.11. 12:57 -> 06.11. 17:09  rows  253  running  253  status {'2': 253}
+  (empty)        06.11. 17:10 -> 06.11. 17:20  rows   11  running    0  status {'1': 11}
+  WK4619_OP20    06.11. 17:21 -> 06.11. 22:32  rows  312  running  312  status {'2': 312}
+  (empty)        06.11. 22:33 -> 06.11. 22:56  rows   24  running    0  status {'1': 24}
+  WK4623_OP20    06.11. 22:57 -> 09.11. 12:29  rows  333  running  333  status {'2': 333}
+  (empty)        09.11. 12:30 -> 09.11. 12:46  rows   17  running    0  status {'1': 17}
+  DH3365_OP20    09.11. 12:47 -> 09.11. 17:09  rows  263  running  263  status {'2': 263}
+  (empty)        09.11. 17:10 -> 09.11. 17:36  rows   27  running    0  status {'1': 27}
+  DH3367_OP20    09.11. 17:37 -> 09.11. 22:48  rows  312  running  312  status {'2': 312}
+  (empty)        09.11. 22:49 -> 09.11. 23:06  rows   18  running    0  status {'1': 18}
+  (empty)        10.11. 07:07 -> 10.11. 07:11  rows    5  running    0  status {'1': 5}
+  WK4623_NA      10.11. 07:12 -> 10.11. 09:03  rows  112  running  112  status {'2': 112}
+  (empty)        10.11. 09:04 -> 10.11. 09:19  rows   16  running    0  status {'1': 16}
+  DH3508_OP20    10.11. 09:20 -> 10.11. 14:31  rows  312  running  312  status {'2': 312}
+  (empty)        10.11. 14:32 -> 10.11. 14:47  rows   16  running    0  status {'1': 16}
+  DH3367_NA      10.11. 14:48 -> 10.11. 16:24  rows   97  running   97  status {'2': 97}
+  (empty)        10.11. 16:25 -> 10.11. 16:36  rows   12  running    0  status {'1': 12}
+  WK4625_OP20    10.11. 16:37 -> 10.11. 21:44  rows  308  running  308  status {'2': 308}
+  (empty)        10.11. 21:45 -> 10.11. 22:02  rows   18  running    0  status {'1': 18}
+  DH3510_OP20    10.11. 22:03 -> 11.11. 09:45  rows  223  running  223  status {'2': 223}
+  (empty)        11.11. 09:46 -> 11.11. 09:59  rows   14  running    0  status {'1': 14}
+  DH3511_OP20    11.11. 10:00 -> 11.11. 14:38  rows  279  running  279  status {'2': 279}
+  (empty)        11.11. 14:39 -> 11.11. 14:55  rows   17  running    0  status {'1': 17}
+  WK4625_NA      11.11. 14:56 -> 11.11. 17:14  rows  139  running  139  status {'2': 139}
+  (empty)        11.11. 17:15 -> 11.11. 17:31  rows   17  running    0  status {'1': 17}
+  DH3512_OP20    11.11. 17:32 -> 11.11. 21:50  rows  259  running  259  status {'2': 259}
+  (empty)        11.11. 21:51 -> 11.11. 22:08  rows   18  running    0  status {'1': 18}
+  WK4486_OP20    11.11. 22:09 -> 12.11. 11:53  rows  345  running  345  status {'2': 345}
+  (empty)        12.11. 11:54 -> 12.11. 12:08  rows   15  running    0  status {'1': 15}
+  WK4625_NA      12.11. 12:09 -> 12.11. 14:16  rows  128  running  128  status {'2': 128}
+  (empty)        12.11. 14:17 -> 12.11. 14:32  rows   16  running    0  status {'1': 16}
+  WK4627_OP20    12.11. 14:33 -> 12.11. 18:23  rows  231  running  231  status {'2': 231}
+  (empty)        12.11. 18:24 -> 12.11. 18:46  rows   23  running    0  status {'1': 23}
+  WK4486_NA      12.11. 18:47 -> 12.11. 21:01  rows  135  running  135  status {'2': 135}
+  (empty)        12.11. 21:02 -> 12.11. 21:27  rows   26  running    0  status {'1': 26}
+  WK4628_OP20    12.11. 21:28 -> 13.11. 08:47  rows  200  running  200  status {'2': 200}
+  (empty)        13.11. 08:48 -> 13.11. 09:11  rows   24  running    0  status {'1': 24}
+  WK4627_NA      13.11. 09:12 -> 13.11. 10:38  rows   87  running   87  status {'2': 87}
+  (empty)        13.11. 10:39 -> 13.11. 10:57  rows   19  running    0  status {'1': 19}
+  WK4630_OP20    13.11. 10:58 -> 13.11. 15:42  rows  285  running  285  status {'2': 285}
+  (empty)        13.11. 15:43 -> 13.11. 15:59  rows   17  running    0  status {'1': 17}
+  WK4486_NA      13.11. 16:00 -> 13.11. 18:45  rows  166  running  166  status {'2': 166}
+  (empty)        13.11. 18:46 -> 13.11. 18:56  rows   11  running    0  status {'1': 11}
+  DH3514_OP20    13.11. 18:57 -> 13.11. 22:09  rows  193  running  193  status {'2': 193}
+  (empty)        13.11. 22:10 -> 13.11. 22:26  rows   17  running    0  status {'1': 17}
+  WK4630_NA      13.11. 22:27 -> 16.11. 08:27  rows  121  running  121  status {'2': 121}
+  (empty)        16.11. 08:28 -> 16.11. 08:41  rows   14  running    0  status {'1': 14}
+  WK4631_OP20    16.11. 08:42 -> 16.11. 17:44  rows  543  running  543  status {'2': 543}
+  (empty)        16.11. 17:45 -> 16.11. 18:06  rows   22  running    0  status {'1': 22}
+  DH3514_NA      16.11. 18:07 -> 16.11. 19:58  rows  112  running  112  status {'2': 112}
+  (empty)        16.11. 19:59 -> 16.11. 20:09  rows   11  running    0  status {'1': 11}
+  DH3515_OP20    16.11. 20:10 -> 17.11. 08:07  rows  238  running  238  status {'2': 238}
+  (empty)        17.11. 08:08 -> 17.11. 08:23  rows   16  running    0  status {'1': 16}
+  WK4631_NA      17.11. 08:24 -> 17.11. 10:44  rows  141  running  141  status {'2': 141}
+  (empty)        17.11. 10:45 -> 17.11. 10:57  rows   13  running    0  status {'1': 13}
+  WK4634_OP20    17.11. 10:58 -> 17.11. 16:13  rows  316  running  316  status {'2': 316}
+  (empty)        17.11. 16:14 -> 17.11. 16:33  rows   20  running    0  status {'1': 20}
+  WK4635_OP20    17.11. 16:34 -> 17.11. 18:57  rows  144  running  144  status {'2': 144}
+  (empty)        17.11. 18:58 -> 17.11. 19:13  rows   16  running    0  status {'1': 16}
+  DH3516_OP20    17.11. 19:14 -> 17.11. 22:58  rows  225  running  225  status {'2': 225}
+  (empty)        17.11. 22:59 -> 17.11. 23:06  rows    8  running    0  status {'1': 8}
+  (empty)        18.11. 07:07 -> 18.11. 07:25  rows   19  running    0  status {'1': 19}
+  WK4634_NA      18.11. 07:26 -> 18.11. 09:16  rows  111  running  111  status {'2': 111}
+  (empty)        18.11. 09:17 -> 18.11. 09:27  rows   11  running    0  status {'1': 11}
+  WK4635_NA      18.11. 09:28 -> 18.11. 11:34  rows  127  running  127  status {'2': 127}
+  (empty)        18.11. 11:35 -> 18.11. 11:52  rows   18  running    0  status {'1': 18}
+  DH3519_OP20    18.11. 11:53 -> 18.11. 15:09  rows  197  running  197  status {'2': 197}
+  (empty)        18.11. 15:10 -> 18.11. 15:50  rows   41  running    0  status {'1': 41}
+  WK4638_OP20    18.11. 15:51 -> 18.11. 20:38  rows  288  running  288  status {'2': 288}
+  (empty)        18.11. 20:39 -> 18.11. 21:01  rows   23  running    0  status {'1': 23}
+  DH3368_OP20    18.11. 21:02 -> 19.11. 08:57  rows  236  running  236  status {'2': 236}
+  (empty)        19.11. 08:58 -> 19.11. 09:16  rows   19  running    0  status {'1': 19}
+  DH3519_NA      19.11. 09:17 -> 19.11. 10:51  rows   95  running   95  status {'2': 95}
+  (empty)        19.11. 10:52 -> 19.11. 11:06  rows   15  running    0  status {'1': 15}
+  WK4638_NA      19.11. 11:07 -> 19.11. 13:44  rows  158  running  158  status {'2': 158}
+  (empty)        19.11. 13:45 -> 19.11. 13:55  rows   11  running    0  status {'1': 11}
+  WK4488_OP20    19.11. 13:56 -> 19.11. 19:09  rows  314  running  314  status {'2': 314}
+  (empty)        19.11. 19:10 -> 19.11. 19:29  rows   20  running    0  status {'1': 20}
+  WK4638_NA      19.11. 19:30 -> 19.11. 21:37  rows  128  running  128  status {'2': 128}
+  (empty)        19.11. 21:38 -> 19.11. 21:52  rows   15  running    0  status {'1': 15}
+  DH3370_OP20    19.11. 21:53 -> 20.11. 09:39  rows  227  running  227  status {'2': 227}
+  (empty)        20.11. 09:40 -> 20.11. 09:53  rows   14  running    0  status {'1': 14}
+  WK4488_NA      20.11. 09:54 -> 20.11. 11:42  rows  109  running  109  status {'2': 109}
+  (empty)        20.11. 11:43 -> 20.11. 12:04  rows   22  running    0  status {'1': 22}
+  WK4639_OP20    20.11. 12:05 -> 20.11. 15:06  rows  182  running  182  status {'2': 182}

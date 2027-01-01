@@ -1,0 +1,75 @@
+orders accepted (AUFTRAG_EIN): 1317 | without AUFTRAG_EIN line in the files: []
+
+A. Lead = START minus arrival, per kind of order, before and after the service stop (min:s)
+kind               phase       n      min   median      max
+bring to ST01      after      22     7:52    21:08    21:09
+bring to ST01      before    190     0:56    16:58    16:59
+bring to ST02      after      24     7:25     7:36     7:51
+bring to ST02      before    197     0:58     3:29     3:43
+bring to ST03      after      23     7:22     7:40     7:51
+bring to ST03      before    200     0:46     3:26     3:43
+fetch from ST01    after      22     5:23    18:39    18:40
+fetch from ST01    before    189    14:28    14:29    14:30
+fetch from ST02    after      24     4:55     5:07     5:21
+fetch from ST02    before    196     0:43     1:01     1:14
+fetch from ST03    after      23     4:55     5:11     5:22
+fetch from ST03    before    199     0:43     0:57     1:14
+left out above: 8 orders with a start on the next working day
+    2026-11-16 21:58:00  47430  ST01 -> 1-01  START 2026-11-17 06:12:30
+    2026-11-16 21:58:01  47432  2-04 -> ST01  START 2026-11-17 06:15:00
+    2026-11-18 21:48:31  48241  ST01 -> 4-05  START 2026-11-19 06:03:00
+    2026-11-18 21:48:33  48244  1-04 -> ST01  START 2026-11-19 06:05:30
+    2026-11-20 21:59:30  49111  ST01 -> 3-09  START 2026-11-23 06:14:00
+    2026-11-20 21:59:33  49112  2-12 -> ST01  START 2026-11-23 06:16:30
+    2026-11-23 21:45:50  49470  ST01 -> 4-11  START 2026-11-24 06:04:30
+    2026-11-23 21:45:51  49471  4-08 -> ST01  START 2026-11-24 06:07:00
+
+B. Shift of the lead, after minus before
+bring to ST01      by minimum 6:56 | by median 4:10 | by maximum 4:10
+bring to ST02      by minimum 6:27 | by median 4:06 | by maximum 4:08
+bring to ST03      by minimum 6:36 | by median 4:14 | by maximum 4:08
+fetch from ST01    by minimum -9:05 | by median 4:10 | by maximum 4:10
+fetch from ST02    by minimum 4:12 | by median 4:06 | by maximum 4:07
+fetch from ST03    by minimum 4:12 | by median 4:14 | by maximum 4:08
+
+C. The sending beat: second of arrival, modulo 30 s, of the planned ST01 orders
+    before {0: 66, 1: 134, 2: 113, 3: 71, 4: 1} n = 385
+    after {7: 1, 8: 1, 20: 5, 21: 18, 22: 16, 23: 5} n = 46
+
+D. Offset per half day, from the planned ST01 orders. START is on the beat and the plan is a fixed number of
+   half minutes ahead, so offset = lead minus the planned lead (14:30 fetch, 17:00 bring). 0 = clocks agree.
+    2026-11-16 am before n= 35  min -964 s  median   -1.0 s  max    0 s
+    2026-11-16 pm before n= 32  min   -3 s  median   -1.0 s  max    0 s
+    2026-11-17 am before n= 34  min   -3 s  median   -1.5 s  max    0 s
+    2026-11-17 pm before n= 32  min   -3 s  median   -1.0 s  max    0 s
+    2026-11-18 am before n= 34  min   -3 s  median   -1.0 s  max    0 s
+    2026-11-18 pm before n= 32  min   -3 s  median   -2.0 s  max    0 s
+    2026-11-19 am before n= 36  min   -3 s  median   -1.0 s  max    0 s
+    2026-11-19 pm before n= 32  min   -3 s  median   -2.0 s  max    0 s
+    2026-11-20 am before n= 36  min   -3 s  median   -2.0 s  max    0 s
+    2026-11-20 pm before n= 34  min   -3 s  median   -1.5 s  max    0 s
+    2026-11-23 am before n= 34  min   -3 s  median   -2.0 s  max    0 s
+    2026-11-23 pm before n=  8  min   -3 s  median   -1.0 s  max   -1 s
+    2026-11-23 pm after  n= 18  min -548 s  median  248.0 s  max  250 s
+    2026-11-24 am after  n= 26  min  247 s  median  249.0 s  max  250 s
+    BEFORE: n=379 min -964 median -1.0 max 0 | AFTER: n=44 min -548 median 248.0 max 250 | step by median 249.0 s, by min 416 s, by max 250 s
+
+E. Last orders before and first orders after the service stop
+    before line  931  2026-11-23 15:30:31  ID 49351  ST01  -> 3-04  START 15:45:00  lead 14:29
+    before line  932  2026-11-23 15:30:32  ID 49352  1-09  -> ST01  START 15:47:30  lead 16:58
+    before line  934  2026-11-23 15:37:56  ID 49354  ST03  -> 2-04  START 15:39:00  lead 1:04
+    before line  935  2026-11-23 15:37:58  ID 49355  2-06  -> ST03  START 15:41:30  lead 3:32
+    after line  973  2026-11-23 17:01:32  ID 49356  ST02  -> 2-10  START 17:06:30  lead 4:58
+    after line  974  2026-11-23 17:01:34  ID 49357  1-05  -> ST02  START 17:09:00  lead 7:26
+    after line  975  2026-11-23 17:01:37  ID 49360  ST01  -> 2-09  START 17:07:00  lead 5:23
+    after line  976  2026-11-23 17:01:38  ID 49363  3-12  -> ST01  START 17:09:30  lead 7:52
+    after line  977  2026-11-23 17:01:39  ID 49366  ST03  -> 3-08  START 17:07:00  lead 5:21
+    after line  978  2026-11-23 17:01:41  ID 49367  3-01  -> ST03  START 17:09:30  lead 7:49
+
+F. Is it a step or a drift? Straight line through the offset, seconds per day
+    before n=379  over 7.4 days  slope +1.75 s per day
+    after  n=44  over 0.8 days  slope +171.91 s per day
+
+G. Did the restart this morning (07:10 to 07:13) change anything?
+    after stop, before restart  n=22  min -548  median 248.0  max 250 s
+    after restart               n=22  min 247  median 249.0  max 250 s

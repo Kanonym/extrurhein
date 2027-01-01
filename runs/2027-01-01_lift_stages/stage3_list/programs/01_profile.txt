@@ -1,0 +1,116 @@
+=== 1. Transport orders sent by the server (FLS)
+Transportauftraege_KW47.csv rows 1047
+Transportauftraege_KW48.csv rows 270
+columns ['Auftrag', 'Kassette', 'Von', 'Nach', 'Start ab', 'Gesendet', 'Angenommen', 'Fertig gemeldet', 'Meldung']
+orders 1317 distinct numbers 1317 used twice []
+number pattern Counter({'TA-99999': 1317})
+tray pattern Counter({'K999': 1317})
+trays ['K101', 'K102', 'K103', 'K104', 'K105', 'K106', 'K107', 'K108', 'K109', 'K110', 'K111', 'K112', 'K113', 'K114', 'K115', 'K116', 'K117', 'K118', 'K119', 'K120', 'K121', 'K122', 'K123', 'K124']
+from>to Counter({('PUFFER', 'SCHWEISS1'): 223, ('SCHWEISS1', 'PUFFER'): 222, ('PUFFER', 'KANT2'): 221, ('KANT2', 'PUFFER'): 220, ('PUFFER', 'LASER1'): 216, ('LASER1', 'PUFFER'): 215})
+Meldung Counter({'': 1312, 'ueberfaellig': 5})
+Start ab filled 1317 empty 0 min 2026-11-16 06:04:00 max 2026-11-24 13:28:00
+Gesendet filled 1317 empty 0 min 2026-11-16 06:03:14 max 2026-11-24 13:15:53
+Angenommen filled 1317 empty 0 min 2026-11-16 06:03:14 max 2026-11-24 13:15:54
+Fertig gemeldet filled 1315 empty 2 min 2026-11-16 06:05:00 max 2026-11-24 13:24:26
+rows where a time is empty or there is a remark:
+   Transportauftraege_KW47.csv 478 ['TA-47954', 'K113', 'PUFFER', 'LASER1', '18.11.2026 10:11:30', '18.11.2026 09:54:31', '18.11.2026 09:54:32', '18.11.2026 10:35:25', 'ueberfaellig']
+   Transportauftraege_KW47.csv 479 ['TA-47956', 'K121', 'KANT2', 'PUFFER', '18.11.2026 10:12:00', '18.11.2026 10:11:15', '18.11.2026 10:11:17', '18.11.2026 10:36:20', 'ueberfaellig']
+   Transportauftraege_KW47.csv 480 ['TA-47959', 'K124', 'PUFFER', 'KANT2', '18.11.2026 10:14:30', '18.11.2026 10:11:16', '18.11.2026 10:11:17', '18.11.2026 10:37:23', 'ueberfaellig']
+   Transportauftraege_KW47.csv 481 ['TA-47961', 'K104', 'SCHWEISS1', 'PUFFER', '18.11.2026 10:16:30', '18.11.2026 10:15:43', '18.11.2026 10:15:43', '18.11.2026 10:38:22', 'ueberfaellig']
+   Transportauftraege_KW47.csv 482 ['TA-47963', 'K107', 'PUFFER', 'SCHWEISS1', '18.11.2026 10:19:00', '18.11.2026 10:15:44', '18.11.2026 10:15:44', '18.11.2026 10:39:28', 'ueberfaellig']
+   Transportauftraege_KW48.csv 268 ['TA-49636', 'K117', 'LASER1', 'PUFFER', '24.11.2026 13:25:30', '24.11.2026 13:11:00', '24.11.2026 13:11:01', '', '']
+   Transportauftraege_KW48.csv 269 ['TA-49637', 'K113', 'PUFFER', 'LASER1', '24.11.2026 13:28:00', '24.11.2026 13:11:01', '24.11.2026 13:11:02', '', '']
+sent not in rising order: 0
+
+=== 2. Lift logs
+LiftControl_20261116.log rows 1513 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+LiftControl_20261117.log rows 1520 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+LiftControl_20261118.log rows 1463 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+LiftControl_20261119.log rows 1545 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+LiftControl_20261120.log rows 1519 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+LiftControl_20261123.log rows 1344 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+LiftControl_20261124.log rows 619 header lines 2 ['# Ohlwein Lifttechnik, LiftControl 3.2, Geraet PLB-21-0447', 'Zeit;Ereignis;Auftrag;Ladungstraeger;Angaben']
+events Counter({'AUFTRAG_EIN': 1317, 'FAHRT_START': 1316, 'LHM_AUF': 1315, 'LHM_AB': 1315, 'FERTIG': 1315, 'PLATZ_FREI': 1314, 'GRUNDSTELLUNG': 959, 'PLATZ_BELEGT': 655, 'BETRIEBSART': 6, 'FAHRT_HAND': 5, 'PROGRAMMENDE': 2, 'PROGRAMMSTART': 2, 'STOERUNG': 1, 'QUITTIERT': 1})
+field count Counter({5: 9523})
+events by file
+   LiftControl_20261116.log {'AUFTRAG_EIN': 209, 'FAHRT_START': 207, 'LHM_AUF': 207, 'LHM_AB': 207, 'FERTIG': 207, 'PLATZ_FREI': 207, 'GRUNDSTELLUNG': 167, 'PLATZ_BELEGT': 102}
+   LiftControl_20261117.log {'PLATZ_BELEGT': 105, 'FAHRT_START': 210, 'LHM_AUF': 210, 'PLATZ_FREI': 210, 'LHM_AB': 210, 'FERTIG': 210, 'GRUNDSTELLUNG': 157, 'AUFTRAG_EIN': 208}
+   LiftControl_20261118.log {'AUFTRAG_EIN': 208, 'PLATZ_BELEGT': 103, 'FAHRT_START': 206, 'LHM_AUF': 206, 'PLATZ_FREI': 205, 'LHM_AB': 206, 'FERTIG': 206, 'GRUNDSTELLUNG': 119, 'STOERUNG': 1, 'BETRIEBSART': 2, 'QUITTIERT': 1}
+   LiftControl_20261119.log {'PLATZ_FREI': 213, 'GRUNDSTELLUNG': 168, 'PLATZ_BELEGT': 106, 'FAHRT_START': 212, 'LHM_AUF': 212, 'LHM_AB': 212, 'FERTIG': 212, 'AUFTRAG_EIN': 210}
+   LiftControl_20261120.log {'AUFTRAG_EIN': 212, 'PLATZ_BELEGT': 105, 'FAHRT_START': 210, 'LHM_AUF': 210, 'PLATZ_FREI': 210, 'LHM_AB': 210, 'FERTIG': 210, 'GRUNDSTELLUNG': 152}
+   LiftControl_20261123.log {'PLATZ_BELEGT': 91, 'AUFTRAG_EIN': 186, 'FAHRT_START': 186, 'LHM_AUF': 186, 'PLATZ_FREI': 186, 'LHM_AB': 186, 'FERTIG': 186, 'GRUNDSTELLUNG': 127, 'BETRIEBSART': 3, 'PROGRAMMENDE': 1, 'PROGRAMMSTART': 1, 'FAHRT_HAND': 5}
+   LiftControl_20261124.log {'PLATZ_BELEGT': 43, 'AUFTRAG_EIN': 84, 'FAHRT_START': 85, 'LHM_AUF': 84, 'PLATZ_FREI': 83, 'LHM_AB': 84, 'FERTIG': 84, 'GRUNDSTELLUNG': 69, 'PROGRAMMENDE': 1, 'PROGRAMMSTART': 1, 'BETRIEBSART': 1}
+Auftrag pattern Counter({('AUFTRAG_EIN', 'ID=99999'): 1317, ('FAHRT_START', 'ID=99999'): 1316, ('LHM_AUF', 'ID=99999'): 1315, ('LHM_AB', 'ID=99999'): 1315, ('FERTIG', 'ID=99999'): 1315, ('PLATZ_FREI', ''): 1314, ('GRUNDSTELLUNG', ''): 959, ('PLATZ_BELEGT', ''): 655, ('BETRIEBSART', ''): 6, ('FAHRT_HAND', ''): 5, ('PROGRAMMENDE', ''): 2, ('PROGRAMMSTART', ''): 2, ('STOERUNG', ''): 1, ('QUITTIERT', ''): 1})
+LHM pattern Counter({('AUFTRAG_EIN', 'LHM=9999'): 1317, ('FAHRT_START', 'LHM=9999'): 1316, ('LHM_AUF', 'LHM=9999'): 1315, ('LHM_AB', 'LHM=9999'): 1315, ('FERTIG', 'LHM=9999'): 1315, ('PLATZ_FREI', 'LHM=9999'): 1314, ('GRUNDSTELLUNG', ''): 959, ('PLATZ_BELEGT', 'LHM=9999'): 655, ('BETRIEBSART', ''): 6, ('FAHRT_HAND', ''): 5, ('PROGRAMMENDE', ''): 2, ('PROGRAMMSTART', ''): 2, ('STOERUNG', ''): 1, ('QUITTIERT', ''): 1})
+Angaben pattern
+   1316 ('FAHRT_START', '')
+   1315 ('FERTIG', '')
+   1314 ('PLATZ_FREI', 'ST99')
+   959 ('GRUNDSTELLUNG', '9-99')
+   660 ('AUFTRAG_EIN', 'Q=9-99 Z=ST99 START=99.99.9999 99:99:99')
+   659 ('LHM_AUF', '9-99')
+   659 ('LHM_AB', 'ST99')
+   657 ('AUFTRAG_EIN', 'Q=ST99 Z=9-99 START=99.99.9999 99:99:99')
+   656 ('LHM_AUF', 'ST99')
+   656 ('LHM_AB', '9-99')
+   655 ('PLATZ_BELEGT', 'ST99')
+   3 ('BETRIEBSART', 'Automatik')
+   3 ('FAHRT_HAND', 'nach ST99')
+   2 ('BETRIEBSART', 'Hand')
+   2 ('PROGRAMMENDE', '')
+   2 ('PROGRAMMSTART', 'LiftControl 9.9')
+   2 ('FAHRT_HAND', 'nach 9-99')
+   1 ('STOERUNG', 'E-999 Kassette schief auf Gabel, Lampe rot')
+   1 ('QUITTIERT', 'E-999')
+   1 ('BETRIEBSART', 'Service')
+times going back inside a file:
+rare events: {'FAHRT_HAND', 'PROGRAMMENDE', 'STOERUNG', 'QUITTIERT', 'PROGRAMMSTART', 'BETRIEBSART'}
+   LiftControl_20261118.log 433 18.11.2026 10:12:07 STOERUNG   E-117 Kassette schief auf Gabel, Lampe rot
+   LiftControl_20261118.log 437 18.11.2026 10:27:32 BETRIEBSART   Hand
+   LiftControl_20261118.log 438 18.11.2026 10:34:24 QUITTIERT   E-117
+   LiftControl_20261118.log 439 18.11.2026 10:34:45 BETRIEBSART   Automatik
+   LiftControl_20261123.log 962 23.11.2026 15:49:10 BETRIEBSART   Service
+   LiftControl_20261123.log 963 23.11.2026 15:50:25 PROGRAMMENDE   
+   LiftControl_20261123.log 964 23.11.2026 16:48:10 PROGRAMMSTART   LiftControl 3.2
+   LiftControl_20261123.log 965 23.11.2026 16:48:18 BETRIEBSART   Hand
+   LiftControl_20261123.log 966 23.11.2026 16:51:47 FAHRT_HAND   nach 1-01
+   LiftControl_20261123.log 967 23.11.2026 16:52:57 FAHRT_HAND   nach 4-12
+   LiftControl_20261123.log 968 23.11.2026 16:53:59 FAHRT_HAND   nach ST01
+   LiftControl_20261123.log 969 23.11.2026 16:55:15 FAHRT_HAND   nach ST02
+   LiftControl_20261123.log 970 23.11.2026 16:56:27 FAHRT_HAND   nach ST03
+   LiftControl_20261123.log 971 23.11.2026 17:00:20 BETRIEBSART   Automatik
+   LiftControl_20261124.log 123 24.11.2026 07:10:10 PROGRAMMENDE   
+   LiftControl_20261124.log 124 24.11.2026 07:12:55 PROGRAMMSTART   LiftControl 3.2
+   LiftControl_20261124.log 125 24.11.2026 07:13:03 BETRIEBSART   Automatik
+
+=== 3. Workplaces
+KANT2_KW47.csv rows 872 first 16.11.2026 06:06:07 last 20.11.2026 21:39:05
+   Platz Counter({'KANT2': 872})
+   Meldung Counter({'Kassette eingezogen': 175, 'Start FA-999999': 175, 'Fertig FA-999999': 174, 'Kassette ausgeschoben': 174, 'Platz frei': 174})
+   Kassette pattern Counter({'999': 872})
+   times going back: []
+KANT2_KW48.csv rows 230 first 23.11.2026 06:01:30 last 24.11.2026 13:25:24
+   Platz Counter({'KANT2': 230})
+   Meldung Counter({'Fertig FA-999999': 46, 'Kassette ausgeschoben': 46, 'Platz frei': 46, 'Kassette eingezogen': 46, 'Start FA-999999': 46})
+   Kassette pattern Counter({'999': 230})
+   times going back: []
+LASER1_KW47.csv rows 852 first 16.11.2026 06:07:13 last 20.11.2026 21:49:49
+   Platz Counter({'LASER1': 852})
+   Meldung Counter({'Kassette eingezogen': 171, 'Start FA-999999': 171, 'Fertig FA-999999': 170, 'Kassette ausgeschoben': 170, 'Platz frei': 170})
+   Kassette pattern Counter({'999': 852})
+   times going back: []
+LASER1_KW48.csv rows 222 first 23.11.2026 06:13:19 last 24.11.2026 13:25:06
+   Platz Counter({'LASER1': 222})
+   Meldung Counter({'Fertig FA-999999': 45, 'Kassette ausgeschoben': 45, 'Platz frei': 44, 'Kassette eingezogen': 44, 'Start FA-999999': 44})
+   Kassette pattern Counter({'999': 222})
+   times going back: []
+SCHWEISS1_KW47.csv rows 887 first 16.11.2026 06:05:19 last 20.11.2026 21:48:40
+   Platz Counter({'SCHWEISS1': 887})
+   Meldung Counter({'Kassette eingezogen': 178, 'Start FA-999999': 178, 'Fertig FA-999999': 177, 'Kassette ausgeschoben': 177, 'Platz frei': 177})
+   Kassette pattern Counter({'999': 887})
+   times going back: []
+SCHWEISS1_KW48.csv rows 225 first 23.11.2026 06:08:10 last 24.11.2026 13:12:30
+   Platz Counter({'SCHWEISS1': 225})
+   Meldung Counter({'Fertig FA-999999': 45, 'Kassette ausgeschoben': 45, 'Platz frei': 45, 'Kassette eingezogen': 45, 'Start FA-999999': 45})
+   Kassette pattern Counter({'999': 225})
+   times going back: []

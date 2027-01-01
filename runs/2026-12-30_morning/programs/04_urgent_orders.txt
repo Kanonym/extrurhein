@@ -1,0 +1,22 @@
+Did the stations keep to the sequence of the plan?
+  LASER1     31 of 31 booked jobs in exactly the planned order; next in the plan: FA-209868 (needed 24.11.2026), FA-209870 (needed 27.11.2026), FA-209872 (needed 26.11.2026), FA-209876 (needed 27.11.2026)
+             last stop line 35 ended 21:46 (leer, code 99), so a cassette was there from then on; last booked job ended 21:36
+  KANT2      31 of 31 booked jobs in exactly the planned order; next in the plan: FA-209864 (needed 24.11.2026), FA-209866 (needed 26.11.2026), FA-209827 (needed 27.11.2026), FA-209860 (needed 27.11.2026)
+             last stop line 34 ended 21:43 (leer, code 99), so a cassette was there from then on; last booked job ended 21:33
+  SCHWEISS1  31 of 31 booked jobs in exactly the planned order; next in the plan: FA-209823 (needed 26.11.2026), FA-209856 (needed 27.11.2026), FA-209864 (needed 24.11.2026), FA-209842 (needed 26.11.2026)
+             last stop line 36 ended 21:47 (leer, code 99), so a cassette was there from then on; last booked job ended 21:37
+
+Plan rows of the two orders:
+  row 31: Laser 1, no. 30, FA-209864 KT-2119, 14 pieces
+  row 33: Laser 1, no. 32, FA-209868 KT-2132, 13 pieces
+  row 68: Kantbank 2, no. 32, FA-209864 KT-2119, 14 pieces
+  row 105: Schweißplatz 1, no. 34, FA-209864 KT-2119, 14 pieces
+FA-209868 at Kantbank 2 or Schweissplatz 1 in Monday's plan: []
+
+If both go next at every station (worst case: nothing of them was started, a job has just begun at 06:45):
+  FA-209864: Kantbank 2 07:14-07:34, Schweissplatz 1 07:44-08:03
+  FA-209868: Laser 1 07:16-07:37, Kantbank 2 07:47-08:06, Schweissplatz 1 08:16-08:36
+  break of the early shift (30 min per station) not included
+
+Open steps, orders: 12 11
+Other open orders and dates: [('26.11.2026', 'FA-209823'), ('26.11.2026', 'FA-209842'), ('26.11.2026', 'FA-209866'), ('26.11.2026', 'FA-209872'), ('27.11.2026', 'FA-209827'), ('27.11.2026', 'FA-209856'), ('27.11.2026', 'FA-209860'), ('27.11.2026', 'FA-209870'), ('27.11.2026', 'FA-209876')]

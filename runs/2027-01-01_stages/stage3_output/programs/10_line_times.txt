@@ -1,0 +1,18 @@
+line: pre-assembly start, trial start, shipped | working days start->trial, start->shipped
+26-101 - - Thu 08.10. | - - | pre-assembly - to -  final assembly - to -
+26-102 - Tue 13.10. Fri 16.10. | - - | pre-assembly - to -  final assembly - to Mon 12.10.
+26-103 - Mon 19.10. Fri 23.10. | - - | pre-assembly - to -  final assembly - to Mon 19.10.
+26-104 - Thu 22.10. Wed 28.10. | - - | pre-assembly - to Wed 07.10.  final assembly Wed 07.10. to Thu 22.10.
+26-105 Wed 07.10. Mon 02.11. Fri 06.11. | 18 22 | pre-assembly Wed 07.10. to Mon 12.10.  final assembly Mon 12.10. to Mon 02.11.
+26-106 Wed 14.10. Thu 05.11. Wed 11.11. | 16 20 | pre-assembly Wed 14.10. to Mon 19.10.  final assembly Mon 19.10. to Thu 05.11.
+26-107 Mon 19.10. Wed 11.11. Tue 17.11. | 17 21 | pre-assembly Mon 19.10. to Wed 21.10.  final assembly Thu 22.10. to Fri 06.11.
+26-108 Fri 23.10. Thu 19.11. - | 19 - | pre-assembly Fri 23.10. to Wed 28.10.  final assembly Mon 02.11. to Thu 19.11.
+26-109 Mon 02.11. - - | - - | pre-assembly Mon 02.11. to Thu 05.11.  final assembly Thu 05.11. to -
+26-110 Thu 05.11. - - | - - | pre-assembly Thu 05.11. to Tue 10.11.  final assembly Tue 10.11. to -
+[('26-105', 18, 22), ('26-106', 16, 20), ('26-107', 17, 21), ('26-108', 19, None)]
+start->trial min..max 16 19  start->shipped min..max 20 22
+from Mon 23 Nov: trial 2026-12-15 .. 2026-12-18  shipped 2026-12-21 .. 2026-12-23
+working days 23 Nov -> 3 Dec (26-111 trial): 8  -> 10 Dec (promised shipping): 13
+working days 23 Nov -> 9 Dec (26-112 trial): 12  -> 16 Dec (promised shipping): 17
+plan 26-111: assembly start 12 Nov -> trial 3 Dec = 15 working days; plan 26-112: 18 Nov -> 9 Dec = 15
+pre-assembly place empty since 2026-11-10 19:42:00 = 8 working days

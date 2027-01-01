@@ -1,0 +1,37 @@
+written: /srv/desk/j/Factory_files/results/Lift_report_24_Nov_2026.html 88333 characters | 442 dots | 635 moves | 7 one-sided lines
+   An order for a pick-up at ST01 arrives before its planned start by | 14:28 to 14:30<br><small>189 orders</small> | 18:38 to 18:40<br><small>21 orders</small> | +4:10
+   An order for a pick-up at ST02 or ST03 arrives before its planned start by | 0:43 to 1:14<br><small>395 orders</small> | 4:55 to 5:22<br><small>47 orders</small> | +4:10
+   A tray waits at ST01 until the lift picks it up (median) | 0:58 | 5:12 | +4:14
+   A tray waits at ST02 until the lift picks it up (median) | 1:30 | 5:34 | +4:04
+   A tray waits at ST03 until the lift picks it up (median) | 1:32 | 5:49 | +4:17
+   Time of one trip (median) | 57 s | 57.5 s | the same
+   18 Nov: red lamp | 10:12:07 | 10:14 | 2 to 3 min | –
+   18 Nov: works again | 10:34:45 | 10:35 | 0 to 1 min | –
+   24 Nov: tray at the laser, then the lift does move (order 49484) | 06:32:00 | 06:38 | 6 to 7 min | 2 to 3 min
+   24 Nov: switched off and on | 07:13:03 | 07:19 | 6 to 7 min | 2 to 3 min
+   24 Nov: lift stands still again (order 49560, tray waits from 09:25:07 to 09:30:30) | 09:30:30 | 09:31 | after the tray's waiting was over | in the middle of its waiting (09:29:17 to 09:34:40)
+   Outside the days of the logs (class 7) | 2 | maintenance entries of 14 July and 2 October | 0. No fix needed.
+   Only on one side (class 6) | 7 | light barrier at the laser on 19 November: in the chat and in the maintenance list, not in the log | 0. No automatic fix, these are notes and not errors.
+   No partner at all (class 1) | 0 | every trip has its order, every light barrier line has its transport | –
+   Different spelling, lost zeros, version letters, spaces (classes 2 to 5) | does not apply | order numbers and tray numbers are only in the lift log, so there is no second spelling to compare | –
+   The same number twice (class 8) | 0 | no order number has the same step twice | –
+   Clock (not one of the eight classes) | 140 transports | order 49552, see above | 140, if you say yes
+   Log lines read | 9,523 | seven logs, without the two header lines of each
+   Log lines that could not be read | 0 | lines that do not have five fields
+   Transports in the list | 1,317 | different order numbers (ID=) in the logs
+   = finished + under way + waiting | 1,315 + 1 + 1 | line FERTIG; line FAHRT_START without FERTIG; neither
+   = before the swap + since the swap | 1,177 + 140 | order arrived before 23.11. 15:50:25, after 16:48:10
+   = fits + fits, red lamp + clock + open and clock | 1,172 + 5 + 138 + 2 | column Result of the list
+   = picked up at a station + brought to a station | 657 + 660 | Q= or Z= starts with ST
+   Light barrier lines | 1,969 | PLATZ_BELEGT and PLATZ_FREI
+   Light barrier lines with a transport | 1,969 | same station, same tray, next to the lift's own line
+   Trips started | 1,316 | line FAHRT_START
+   = at planned start + after the trip before + on its way to base + after the red lamp | 1,033 + 235 + 44 + 4 | 0 trips are left without a reason
+   Step of the clock | 4:10 (250 s) | difference of the two medians for ST01; the same for ST02 and ST03
+   Orders with the old distance again, if 4:10 is added | 136 of 138 | orders since the swap with planned start on the same day; with nothing added: 0; every other number of seconds gives fewer
+   Times that a yes would touch | 897 in 140 transports | times of the new PC in the list, without the planned start
+   Moves of trays from station to station | 635 of 635 | ST01 → ST02 → ST03 → ST01
+   Lines of the other files | 46 | chat 20, maintenance list 7, service report 10, manual 9
+   Order numbers from 47011 to 49642 that are not in the logs | 1,315 | what they are cannot be seen in these files
+   Log times that run backwards | 0 | each line against the line before
+   Log times after 24 November, 13:40 | 0 | all log lines

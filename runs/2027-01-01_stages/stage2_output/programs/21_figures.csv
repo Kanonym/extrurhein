@@ -1,0 +1,182 @@
+id,figure,value,unit,source,filter
+out.BAZ1,CNC 1: new parts finished this week,6,parts,"Tagesbericht, sheet Wochen",KW 47
+plan.BAZ1,CNC 1: plan for the whole week,7,parts,"Tagesbericht, sheet Wochen","Soll Neuteile, KW 47"
+plan_now.BAZ1,CNC 1: plan up to Friday 14:00,6.3,parts,"Tagesbericht, sheet Wochen",Soll x 72 / 80 hours
+prev_sum.BAZ1,"CNC 1: new parts, six weeks before",38,parts,"Tagesbericht, sheet Wochen",KW 41 to 46
+prev_plan.BAZ1,"CNC 1: plan, six weeks before",42,parts,"Tagesbericht, sheet Wochen",KW 41 to 46
+prev_mean.BAZ1,"CNC 1: new parts per full week, six weeks before",6.3,parts,"Tagesbericht, sheet Wochen",mean KW 41 to 46
+prev_f14.BAZ1,"CNC 1: new parts up to Friday 14:00, mean of six weeks before",5.5,parts,FLS bookings,"KW 41 to 46: [3, 7, 3, 10, 5, 5]"
+run.BAZ1,CNC 1: hours with a job on the machine this week,40.1,h,"Tagesbericht, sheet Wochen","Laufzeit h, KW 47"
+idle.BAZ1,CNC 1: hours without a job this week,31.9,h,"Tagesbericht, sheet Wochen","Belegungszeit - Laufzeit, KW 47"
+out.DZ2,CNC 2: new parts finished this week,5,parts,"Tagesbericht, sheet Wochen",KW 47
+plan.DZ2,CNC 2: plan for the whole week,5,parts,"Tagesbericht, sheet Wochen","Soll Neuteile, KW 47"
+plan_now.DZ2,CNC 2: plan up to Friday 14:00,4.5,parts,"Tagesbericht, sheet Wochen",Soll x 72 / 80 hours
+prev_sum.DZ2,"CNC 2: new parts, six weeks before",27,parts,"Tagesbericht, sheet Wochen",KW 41 to 46
+prev_plan.DZ2,"CNC 2: plan, six weeks before",30,parts,"Tagesbericht, sheet Wochen",KW 41 to 46
+prev_mean.DZ2,"CNC 2: new parts per full week, six weeks before",4.5,parts,"Tagesbericht, sheet Wochen",mean KW 41 to 46
+prev_f14.DZ2,"CNC 2: new parts up to Friday 14:00, mean of six weeks before",4.2,parts,FLS bookings,"KW 41 to 46: [4, 4, 5, 4, 4, 4]"
+run.DZ2,CNC 2: hours with a job on the machine this week,72.0,h,"Tagesbericht, sheet Wochen","Laufzeit h, KW 47"
+idle.DZ2,CNC 2: hours without a job this week,0.0,h,"Tagesbericht, sheet Wochen","Belegungszeit - Laufzeit, KW 47"
+out.BAZ3,CNC 3: new parts finished this week,10,parts,"Tagesbericht, sheet Wochen",KW 47
+plan.BAZ3,CNC 3: plan for the whole week,14,parts,"Tagesbericht, sheet Wochen","Soll Neuteile, KW 47"
+plan_now.BAZ3,CNC 3: plan up to Friday 14:00,12.6,parts,"Tagesbericht, sheet Wochen",Soll x 72 / 80 hours
+prev_sum.BAZ3,"CNC 3: new parts, six weeks before",80,parts,"Tagesbericht, sheet Wochen",KW 41 to 46
+prev_plan.BAZ3,"CNC 3: plan, six weeks before",84,parts,"Tagesbericht, sheet Wochen",KW 41 to 46
+prev_mean.BAZ3,"CNC 3: new parts per full week, six weeks before",13.3,parts,"Tagesbericht, sheet Wochen",mean KW 41 to 46
+prev_f14.BAZ3,"CNC 3: new parts up to Friday 14:00, mean of six weeks before",11.8,parts,FLS bookings,"KW 41 to 46: [13, 11, 10, 12, 14, 11]"
+run.BAZ3,CNC 3: hours with a job on the machine this week,71.7,h,"Tagesbericht, sheet Wochen","Laufzeit h, KW 47"
+idle.BAZ3,CNC 3: hours without a job this week,0.3,h,"Tagesbericht, sheet Wochen","Belegungszeit - Laufzeit, KW 47"
+hours,Shift hours this week so far,72,h,"Tagesbericht, sheet Wochen","Belegungszeit, KW 47"
+short.BAZ3,CNC 3: parts missing to the week plan,4,parts,"Tagesbericht, sheet Wochen","Soll - Ist, KW 47"
+first.BAZ1,CNC 1: parts checked for the first time this week,6,parts,"Ausbeute, sheet Wochen",KW 47
+good.BAZ1,CNC 1: of these right first time,6,parts,"Ausbeute, sheet Wochen",KW 47
+fpy.BAZ1,CNC 1: right first time this week,100.0,%,"Ausbeute, sheet Wochen",KW 47
+prev_first.BAZ1,"CNC 1: first checks, six weeks before",38,parts,"Ausbeute, sheet Wochen",KW 41 to 46
+prev_good.BAZ1,"CNC 1: right first time, six weeks before",33,parts,"Ausbeute, sheet Wochen",KW 41 to 46
+prev_fpy.BAZ1,"CNC 1: right first time, six weeks before",87.0,%,"Ausbeute, sheet Wochen",KW 41 to 46
+first.DZ2,CNC 2: parts checked for the first time this week,5,parts,"Ausbeute, sheet Wochen",KW 47
+good.DZ2,CNC 2: of these right first time,5,parts,"Ausbeute, sheet Wochen",KW 47
+fpy.DZ2,CNC 2: right first time this week,100.0,%,"Ausbeute, sheet Wochen",KW 47
+prev_first.DZ2,"CNC 2: first checks, six weeks before",27,parts,"Ausbeute, sheet Wochen",KW 41 to 46
+prev_good.DZ2,"CNC 2: right first time, six weeks before",26,parts,"Ausbeute, sheet Wochen",KW 41 to 46
+prev_fpy.DZ2,"CNC 2: right first time, six weeks before",96.0,%,"Ausbeute, sheet Wochen",KW 41 to 46
+first.BAZ3,CNC 3: parts checked for the first time this week,10,parts,"Ausbeute, sheet Wochen",KW 47
+good.BAZ3,CNC 3: of these right first time,3,parts,"Ausbeute, sheet Wochen",KW 47
+fpy.BAZ3,CNC 3: right first time this week,30.0,%,"Ausbeute, sheet Wochen",KW 47
+prev_first.BAZ3,"CNC 3: first checks, six weeks before",80,parts,"Ausbeute, sheet Wochen",KW 41 to 46
+prev_good.BAZ3,"CNC 3: right first time, six weeks before",74,parts,"Ausbeute, sheet Wochen",KW 41 to 46
+prev_fpy.BAZ3,"CNC 3: right first time, six weeks before",93.0,%,"Ausbeute, sheet Wochen",KW 41 to 46
+first.BAZ3.to45,CNC 3: first checks KW 41 to 45,67,parts,"Ausbeute, sheet Wochen",KW 41 to 45
+good.BAZ3.to45,CNC 3: right first time KW 41 to 45,67,parts,"Ausbeute, sheet Wochen",KW 41 to 45
+first.BAZ3.46,CNC 3: first checks last week,13,parts,"Ausbeute, sheet Wochen",KW 46
+good.BAZ3.46,CNC 3: right first time last week,7,parts,"Ausbeute, sheet Wochen",KW 46
+now.Werkzeugkopf,CNC 3: tool heads first checked this week,5,parts,FLS bookings + yield list,KW 47
+now_good.Werkzeugkopf,CNC 3: tool heads right first time this week,0,parts,FLS bookings + yield list,KW 47
+s9.Werkzeugkopf,CNC 3: tool heads first checked since 9 Nov,12,parts,FLS bookings + yield list,since 9 Nov
+s9_good.Werkzeugkopf,CNC 3: tool heads right first time since 9 Nov,2,parts,FLS bookings + yield list,since 9 Nov
+now.Dornhalter,CNC 3: die holders first checked this week,5,parts,FLS bookings + yield list,KW 47
+now_good.Dornhalter,CNC 3: die holders right first time this week,3,parts,FLS bookings + yield list,KW 47
+s9.Dornhalter,CNC 3: die holders first checked since 9 Nov,11,parts,FLS bookings + yield list,since 9 Nov
+s9_good.Dornhalter,CNC 3: die holders right first time since 9 Nov,8,parts,FLS bookings + yield list,since 9 Nov
+blocked,Blocked tool heads,3,parts,"Ausbeute, sheet Nacharbeit und Sperre BAZ3",Stand = gesperrt
+usable.47,CNC 3: parts that passed measuring this week (first time or after rework),9,parts,FLS bookings + yield list,"last measuring in KW 47, not blocked, not waiting"
+stop_n.47,"Fault stops this week, all on CNC 1",1,stops,Stillstaende,"Grund = Störung, KW 47"
+stop_min.47,Minutes of fault stops this week,85,min,Stillstaende,"Grund = Störung, KW 47"
+stop_n.46,"Fault stops last week, all on CNC 1",2,stops,Stillstaende,"Grund = Störung, KW 46"
+stop_min.46,Minutes of fault stops last week,200,min,Stillstaende,"Grund = Störung, KW 46"
+stop_n.45,"Fault stops the week before last, all on CNC 1",1,stops,Stillstaende,"Grund = Störung, KW 45"
+stop_min.45,Minutes of fault stops the week before last,90,min,Stillstaende,"Grund = Störung, KW 45"
+stop_n.prev,"Fault stops in the six weeks before, all on CNC 1",3,stops,Stillstaende,"Grund = Störung, KW 41 to 46"
+stop_min.prev,Minutes of fault stops in the six weeks before,290,min,Stillstaende,"Grund = Störung, KW 41 to 46"
+stop_n.all,Fault stops since 5 Nov,4,stops,Stillstaende,Grund = Störung
+stop_min.all,Minutes of fault stops since 5 Nov,375,min,Stillstaende,Grund = Störung
+alarm_n.before,CNC 1 clamping alarms before 5 Nov,8,alarms,BAZ1 messages,"number 4417, 5 Oct to 4 Nov"
+alarm_med.before,Typical length before 5 Nov,2.0,min,BAZ1 messages,median
+alarm_n.since,CNC 1 clamping alarms since 5 Nov,4,alarms,BAZ1 messages,"number 4417, since 5 Nov"
+alarm_min_since,Shortest and longest since 5 Nov,89 to 103,min,BAZ1 messages,since 5 Nov
+stop.unlisted,"Stop missing in the stop list: CNC 1, 20 Oct 21:07 to 21 Oct 07:03, shift time",117,min,BAZ1 messages,inside 06:00 to 22:00: 52.7 + 63.8
+warn.all,"CNC 3 warnings ""spindle coolant flow low"" since 2 Nov",96,warnings,BAZ3 messages,number 7041
+warn.47,"CNC 3 warnings ""spindle coolant flow low"" this week",31,warnings,BAZ3 messages,"number 7041, KW 47"
+warn.before,"CNC 3 warnings ""spindle coolant flow low"" before 2 Nov",0,warnings,BAZ3 messages,"number 7041, 5 Oct to 1 Nov"
+rew_n.47,CNC 3: reworks finished this week,9,reworks,"Tagesbericht, sheet Wochen",KW 47
+rew_h.47,"CNC 3: hours of rework this week, with set-up",19.6,h,FLS bookings,"second and later sign-ons of a part, KW 47"
+rew_pct.47,CNC 3: share of the shift hours,27.0,%,FLS bookings,rework hours / 72
+rew_parts.47,New parts that fit into these hours,4.0,parts,FLS bookings + standard times,mean of 330 and 260 min
+rew_n.46,CNC 3: reworks finished last week,7,reworks,"Tagesbericht, sheet Wochen",KW 46
+rew_h.46,"CNC 3: hours of rework last week, with set-up",16.7,h,FLS bookings,KW 46
+blocked_h,CNC 3 hours already in the three blocked tool heads,32.0,h,FLS bookings,first run and two reworks each
+remake_h,CNC 3 hours to make the three again,16.5,h,"Tagesbericht, sheet Regeln",3 x 330 min
+stop_h.47,CNC 1: hours lost to the stop this week,1.4,h,Stillstaende,KW 47
+remeasure.47,Repeat measurements this week,9,measurements,FLS bookings,"second and later sign-ons in the measuring room, KW 47"
+oee.avail.BAZ1,CNC 1: availability this week,53.7,%,computed,KW 47
+oee.perf.BAZ1,CNC 1: performance this week,88.8,%,computed,KW 47
+oee.qual.BAZ1,CNC 1: quality this week,100.0,%,computed,KW 47
+oee.oee.BAZ1,CNC 1: OEE this week,47.7,%,computed,KW 47
+oee6.avail.BAZ1,"CNC 1: avail six weeks before, pooled",48.0,%,computed,KW 41 to 46
+oee6.perf.BAZ1,"CNC 1: perf six weeks before, pooled",96.0,%,computed,KW 41 to 46
+oee6.qual.BAZ1,"CNC 1: qual six weeks before, pooled",86.8,%,computed,KW 41 to 46
+oee6.oee.BAZ1,"CNC 1: oee six weeks before, pooled",40.0,%,computed,KW 41 to 46
+oee.avail.DZ2,CNC 2: availability this week,100.0,%,computed,KW 47
+oee.perf.DZ2,CNC 2: performance this week,117.4,%,computed,KW 47
+oee.qual.DZ2,CNC 2: quality this week,100.0,%,computed,KW 47
+oee.oee.DZ2,CNC 2: OEE this week,117.4,%,computed,KW 47
+oee6.avail.DZ2,"CNC 2: avail six weeks before, pooled",100.0,%,computed,KW 41 to 46
+oee6.perf.DZ2,"CNC 2: perf six weeks before, pooled",101.8,%,computed,KW 41 to 46
+oee6.qual.DZ2,"CNC 2: qual six weeks before, pooled",96.3,%,computed,KW 41 to 46
+oee6.oee.DZ2,"CNC 2: oee six weeks before, pooled",98.1,%,computed,KW 41 to 46
+oee.avail.BAZ3,CNC 3: availability this week,99.6,%,computed,KW 47
+oee.perf.BAZ3,CNC 3: performance this week,68.6,%,computed,KW 47
+oee.qual.BAZ3,CNC 3: quality this week,30.0,%,computed,KW 47
+oee.oee.BAZ3,CNC 3: OEE this week,20.5,%,computed,KW 47
+oee6.avail.BAZ3,"CNC 3: avail six weeks before, pooled",83.9,%,computed,KW 41 to 46
+oee6.perf.BAZ3,"CNC 3: perf six weeks before, pooled",96.1,%,computed,KW 41 to 46
+oee6.qual.BAZ3,"CNC 3: qual six weeks before, pooled",92.5,%,computed,KW 41 to 46
+oee6.oee.BAZ3,"CNC 3: oee six weeks before, pooled",74.6,%,computed,KW 41 to 46
+flow.before,Spindle coolant flow before the service on 29 Oct,20.8,l/min,BAZ3 log,"median, program running, 5 to 29 Oct"
+flow.after,Spindle coolant flow right after the service,17.7,l/min,BAZ3 log,"median, program running, 29 Oct after 12:20"
+flow.now,Spindle coolant flow today,11.2,l/min,BAZ3 log,"median, program running, 20 Nov"
+flow.pct,Change in flow since before the service,-46.0,%,BAZ3 log,today / before
+head.before,Spindle head temperature before the service,26.7,°C,BAZ3 log,"median, program running"
+head.now,Spindle head temperature this week,30.7,°C,BAZ3 log,"median, program running, KW 47"
+head.1400,Spindle head temperature at 14:00 today,32.7,°C,BAZ3 log,"last row, WK-4639 running"
+runs.all,"CNC 3 runs measured since 9 Nov, first runs and reworks",38,runs,BAZ3 log + FLS bookings,result known
+runs.cool,"of these, ended below 30 °C",14,runs,BAZ3 log,mean of the last 20 program minutes
+runs.cool_ok,and were good,14,runs,BAZ3 log + FLS bookings,
+runs.hot,"of these, ended at 30 °C or more",24,runs,BAZ3 log,mean of the last 20 program minutes
+runs.hot_ok,and were good,5,runs,BAZ3 log + FLS bookings,
+rew.cool,Reworks that ended below 30 °C,7,runs,BAZ3 log,
+rew.cool_ok,and were good,7,runs,BAZ3 log + FLS bookings,
+rew.hot,Reworks that ended at 30 °C or more,8,runs,BAZ3 log,
+rew.hot_ok,and were good,2,runs,BAZ3 log + FLS bookings,
+rew.blocked_min,Coolest of the six reworks on the three blocked heads,30.5,°C,BAZ3 log,end of program
+th.cool,Tool head runs that ended below 30 °C,6,runs,BAZ3 log,
+th.cool_ok,and were good,6,runs,BAZ3 log,
+th.hot,Tool head runs that ended at 30 °C or more,18,runs,BAZ3 log,
+th.hot_ok,and were good,2,runs,BAZ3 log,
+end.DH-3370,DH-3370 (being measured): end of program,28.8,°C,BAZ3 log,
+end.WK-4488,WK-4488 (to be measured again): end of rework,31.0,°C,BAZ3 log,
+end.max_before,Hottest end of program before these runs,29.5,°C,BAZ3 log,"first runs, 5 Oct to 6 Nov 16:00"
+asm.min,"Working days from pre-assembly to shipping, shortest of lines 26-105, 26-106, 26-107",20,working days,FLS bookings,"[22, 20, 21]"
+asm.max,"the same, longest",22,working days,FLS bookings,"[22, 20, 21]"
+line.26-111.start,Line 26-111: planned start of pre-assembly,12 Nov,,SAP order list (COOIS),"Extrusionslinie, Eckstarttermin"
+line.26-111.end,Line 26-111: planned end,10 Dec,,SAP order list (COOIS),"Extrusionslinie, Eckendtermin"
+line.26-111.late_now,Line 26-111: working days late today,6,working days,SAP order list (COOIS),
+line.26-111.late_mon,Line 26-111: working days late if it starts on Monday 23 Nov,7,working days,SAP order list (COOIS),
+line.26-111.from,Line 26-111: earliest end if it starts on Monday 23 Nov,21 Dec,,SAP order list (COOIS) + FLS bookings,23 Nov + 20 working days
+line.26-111.to,Line 26-111: latest end if it starts on Monday 23 Nov,23 Dec,,SAP order list (COOIS) + FLS bookings,23 Nov + 22 working days
+line.26-112.start,Line 26-112: planned start of pre-assembly,18 Nov,,SAP order list (COOIS),"Extrusionslinie, Eckstarttermin"
+line.26-112.end,Line 26-112: planned end,16 Dec,,SAP order list (COOIS),"Extrusionslinie, Eckendtermin"
+line.26-112.late_now,Line 26-112: working days late today,2,working days,SAP order list (COOIS),
+line.26-112.late_mon,Line 26-112: working days late if it starts on Monday 23 Nov,3,working days,SAP order list (COOIS),
+line.26-112.from,Line 26-112: earliest end if it starts on Monday 23 Nov,21 Dec,,SAP order list (COOIS) + FLS bookings,23 Nov + 20 working days
+line.26-112.to,Line 26-112: latest end if it starts on Monday 23 Nov,23 Dec,,SAP order list (COOIS) + FLS bookings,23 Nov + 22 working days
+next.n,"CNC 3 parts for line 26-113, due 24 Nov, none started",3,parts,SAP order list (COOIS) + FLS bookings,no booking
+next.h,their time on CNC 3 at standard,14.2,h,"Tagesbericht, sheet Regeln",330 + 2 x 260 min
+ready.n,"Orders ready for CNC 3 tonight (through goods receipt, not started)",3,orders,SAP order list (COOIS) + FLS bookings,"DH-3520, DH-3524, WK-4643"
+ready.due,Earliest due date among them,09 Dec,,SAP order list (COOIS),Eckendtermin
+peak.before,Hottest spindle on days with 16.0 h of work before the service,28.3,°C,BAZ3 log + Tagesbericht,4 days
+peak.now_min,"Same, this week, lowest day",32.4,°C,BAZ3 log,full days of KW 47
+peak.now_max,"Same, this week, highest day",32.6,°C,BAZ3 log,full days of KW 47
+mix.Grundrahmen,CNC 1: Grundrahmen finished this week,2,parts,FLS bookings,KW 47
+mix.Kopfflansch,CNC 1: Kopfflansch finished this week,4,parts,FLS bookings,KW 47
+mix.Dornhalter,CNC 3: Dornhalter finished this week,5,parts,FLS bookings,KW 47
+mix.Werkzeugkopf,CNC 3: Werkzeugkopf finished this week,5,parts,FLS bookings,KW 47
+mix.Schnecke,CNC 2: Schnecke finished this week,1,parts,FLS bookings,KW 47
+mix.Zylinder,CNC 2: Zylinder finished this week,4,parts,FLS bookings,KW 47
+f14_46.BAZ1,CNC 1: new parts last week up to Friday 14:00,5,parts,FLS bookings,KW 46
+f14_46.DZ2,CNC 2: new parts last week up to Friday 14:00,4,parts,FLS bookings,KW 46
+f14_46.BAZ3,CNC 3: new parts last week up to Friday 14:00,11,parts,FLS bookings,KW 46
+onmach.WK-4639,WK-4639 on CNC 3 since,11:02,,FLS bookings,sign-on 20 Nov
+due.WK-4639,WK-4639 due,08 Dec,,SAP order list (COOIS),Eckendtermin
+due.WK-4625,WK-4625 due,27 Nov,,SAP order list (COOIS),Eckendtermin
+due.WK-4638,WK-4638 due,08 Dec,,SAP order list (COOIS),Eckendtermin
+mess12.n,CNC 1 and CNC 2 parts finished this week,11,parts,FLS bookings,KW 47
+mess12.ok,of these good in the measuring room,11,parts,SAP confirmations,"MESSR, Gutmenge 1"
+mess12.bad,of these with rework from the measuring room,0,parts,SAP confirmations,"MESSR, Nacharbeit 1"
+sap.new,SAP postings of new parts on BAZ3 this week,11,postings,SAP confirmations,"by posting date, KW 47"
+sap.rew,SAP postings of reworks on BAZ3 this week,10,postings,SAP confirmations,"by posting date, KW 47"
+book.jobs,Jobs on the three machines in seven weeks,185,jobs,FLS bookings,sign-ons
+book.late,signed off only after the next job had started,40,jobs,FLS bookings,
+book.none,never signed off,8,jobs,FLS bookings,
+clock.before,CNC 3 clock ahead of plant time before 25 Oct,7,min,BAZ3 log,first and last minute of the day against the shift
+clock.now,CNC 3 clock ahead of plant time now,67,min,BAZ3 log + Stillstaende,"service on 29 Oct: log 11:17, list 10:10"

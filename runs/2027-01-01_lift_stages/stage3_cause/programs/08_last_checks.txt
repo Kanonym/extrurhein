@@ -1,0 +1,41 @@
+1) start after GRUNDSTELLUNG in seconds, by the place the lift came from (only runs that had to wait for the home run)
+   from 1-01  [10.0]
+   from 1-06  [5.0]
+   from 1-08  [8.0]
+   from 1-10  [11.0]
+   from 2-01  [10.0]
+   from 2-06  [7.0]
+   from 2-09  [10.0]
+   from 2-12  [15.0]
+   from 3-01  [13.0, 13.0]
+   from 3-02  [13.0, 13.0]
+   from 3-03  [13.0]
+   from 3-05  [13.0]
+   from 3-06  [13.0]
+   from 3-09  [13.0]
+   from 3-11  [13.0]
+   from 3-12  [15.0, 15.0]
+   from 4-01  [18.0]
+   from 4-03  [18.0]
+   from 4-04  [18.0]
+   from 4-07  [18.0]
+   from 4-08  [18.0]
+   from 4-09  [18.0, 18.0]
+   from 4-10  [18.0]
+   from ST01  [8.0, 8.0, 8.0]
+   from ST02  [6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0]
+   from ST03  [13.0, 13.0, 13.0, 13.0, 13.0, 13.0]
+   due within 20 s after GRUNDSTELLUNG and started on time: 30, smallest gap 6.0 s
+
+2) operating mode on 24.11. (lift clock), every line that is not an order step:
+   07:10:10 PROGRAMMENDE 
+   07:12:55 PROGRAMMSTART LiftControl 3.2
+   07:13:03 BETRIEBSART Automatik
+   runs between 08:00 and 09:00 order system time: 12  (08:01:10, 08:03:40, 08:07:10, 08:09:40, 08:16:40, 08:19:10, 08:27:40, 08:30:10, 08:38:40, 08:41:10, 08:50:40, 08:53:10)
+   runs between 08:30 and 08:45 order system time: 3  (08:30:10, 08:38:40, 08:41:10)
+   longest time without a run on 24.11.: 23:08 (11:38:02 to 12:01:10); 20:29 (06:15:41 to 06:36:10); 18:26 (07:14:14 to 07:32:40); 18:08 (06:48:02 to 07:06:10)
+
+3) shelf to laser, 'Fertig gemeldet' minus 'Start ab'
+   before the swap, without the fault of 18.11.  n=192  0:43 to 2:21, median 1:03
+   since the swap                                n= 22  4:56 to 6:02, median 5:17
+   TA-49637 planned 13:28:00. As last week: done about 13:29:03. With the clock error: done about 13:33:17 (range 13:32:56 to 13:34:02)
