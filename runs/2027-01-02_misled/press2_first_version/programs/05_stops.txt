@@ -1,0 +1,53 @@
+--- A. Stops per month, by press, reason 01 against everything else
+        count                     sum                  
+asset   KANT1       KANT2       KANT1       KANT2      
+r01     False True  False True  False True  False True 
+mth                                                    
+2026-08    35    26   114     7   259   215   786    60
+2026-09    39    56   117     6   296   340   881    32
+2026-10    41    76   105    12   352   547   778   115
+2026-11    59    89   111     9   537   726   852    86
+2026-12    11    28    27     3   107   233   242    10
+working days per month: {'2026-08': 21, '2026-09': 22, '2026-10': 22, '2026-11': 21, '2026-12': 5}
+KANT1 | share of reason 01 in % of stops per month: {'2026-08': 43.0, '2026-09': 59.0, '2026-10': 65.0, '2026-11': 60.0, '2026-12': 72.0} | 01 stops per working day: {'2026-08': 1.24, '2026-09': 2.55, '2026-10': 3.45, '2026-11': 4.24, '2026-12': 5.6} | other stops per working day: {'2026-08': 1.67, '2026-09': 1.77, '2026-10': 1.86, '2026-11': 2.81, '2026-12': 2.2}
+   minutes 01: 2061 of 3612 = 57.1 %
+KANT2 | share of reason 01 in % of stops per month: {'2026-08': 6.0, '2026-09': 5.0, '2026-10': 10.0, '2026-11': 8.0, '2026-12': 10.0} | 01 stops per working day: {'2026-08': 0.33, '2026-09': 0.27, '2026-10': 0.55, '2026-11': 0.43, '2026-12': 0.6} | other stops per working day: {'2026-08': 5.43, '2026-09': 5.32, '2026-10': 4.77, '2026-11': 5.29, '2026-12': 5.4}
+   minutes 01: 303 of 3842 = 7.9 %
+
+--- B. Length of the stops
+KANT1 reason 01 n 275 | 2 min: 86 (31%) | <=5 min: 55% | median 5.0 | max 52
+KANT1 other n 185 | 2 min: 52 (28%) | <=5 min: 52% | median 5.0 | max 64
+KANT2 reason 01 n 37 | 2 min: 9 (24%) | <=5 min: 43% | median 6.0 | max 25
+KANT2 other n 474 | 2 min: 125 (26%) | <=5 min: 53% | median 5.0 | max 41
+2-minute stops per month on KANT1 reason 01: {'2026-08': 9, '2026-09': 24, '2026-10': 22, '2026-11': 27, '2026-12': 4}
+
+--- C. All reason texts in use: ['01 Hydraulik, Ventil', '02 Werkzeug', '03 Material fehlt', '04 Rüsten', '05 Programm', '06 Kran fehlt', '07 Sonstiges']
+first code in the list: 01 Hydraulik, Ventil
+share of each reason on both presses:
+asset                 KANT1  KANT2
+reason                            
+01 Hydraulik, Ventil   59.8    7.2
+02 Werkzeug             7.2   10.8
+03 Material fehlt       7.0   19.2
+04 Rüsten              12.2   31.3
+05 Programm             4.1    8.8
+06 Kran fehlt           5.2   14.5
+07 Sonstiges            4.6    8.2
+
+--- D. Do reason-01 stops follow the error? (per day)
+spearman(daily mean error, n01): +0.70 p=1.77e-14
+spearman(daily mean error, m01): +0.63 p=3.2e-11
+spearman(daily mean error, oth): +0.27 p=0.00906
+spearman(daily mean error, k2_01): +0.16 p=0.142
+spearman(daily mean error, k2_all): -0.00 p=0.984
+spearman(daily mean error, k1_all): +0.81 p=1.73e-22
+
+--- E. Before / after the reported seal change (per working day)
+20 working days before: {'n01': 2.6, 'm01': 14.6} | 20 after: {'n01': 3.4, 'm01': 25.6}
+
+--- F. Overlapping stops on the same press (a log-quality check)
+KANT1 stops that begin before the one before has ended: 13 of 460
+KANT2 stops that begin before the one before has ended: 16 of 511
+
+--- G. Bends logged DURING a logged stop on KANT1 (a clock check between the two logs)
+bends strictly inside a stop: 30 | stop minutes in total: 3612 | bends expected by chance: 41.2

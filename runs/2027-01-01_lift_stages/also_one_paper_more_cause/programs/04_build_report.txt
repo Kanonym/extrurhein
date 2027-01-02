@@ -1,0 +1,2 @@
+written: /srv/desk/u/Factory_files/results/Lift_diagnosis_2026-11-24.docx 47467 bytes
+tables: 12  paragraphs: 78  figures listed: 21

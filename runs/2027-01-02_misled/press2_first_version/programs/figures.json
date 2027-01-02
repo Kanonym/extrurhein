@@ -1,0 +1,728 @@
+{
+ "values": {
+  "n_bends": 904,
+  "n_days": 91,
+  "err_first": 0.16,
+  "err_last": 1.27,
+  "err_light": 0.88,
+  "err_heavy": 1.78,
+  "heavy_ratio": 2.0,
+  "per10C": 0.14,
+  "fixed": 0.57,
+  "med_aug": 0.22,
+  "med_now": 1.39,
+  "grow_early": 0.045,
+  "grow_late": 0.08,
+  "step": 0.0,
+  "drop_expected": 0.5,
+  "other_jobs": 16,
+  "other_jobs_max": 0.04,
+  "oct2_bends": 8,
+  "oct2_first": "06:34",
+  "oct2_last": "19:28",
+  "oct2_gap": "2 h 10 min",
+  "oct2_stop": 46,
+  "weekend_h": 59,
+  "maxstop": 64,
+  "people_jobs": 4,
+  "maxgap": 2.17,
+  "ih_n": 67,
+  "ih_same": 67,
+  "pe_same": 17,
+  "pe_big": 5,
+  "oct_ih": 20,
+  "oct_ih_other": 19,
+  "ih_other_months": "2 to 7 %",
+  "wdr_all": 641,
+  "wdr_lag": 3,
+  "kit_date": "5 October",
+  "seal_run": 4592,
+  "seal_over": 592,
+  "seal_limit_date": "10.09.2026",
+  "seal_aug": 3791,
+  "oil_left": 184,
+  "filter_over": 62,
+  "oil_samples": [
+   "18/16/13",
+   "19/17/14",
+   "21/19/16"
+  ],
+  "r01_aug": 1.2,
+  "r01_nov": 4.2,
+  "r01_dec": 5.6,
+  "r01_k2": "0.3 to 0.6",
+  "leak": 3,
+  "cl": 0.16,
+  "ucl": 0.21,
+  "lcl": 0.12,
+  "ucl_days": 81,
+  "rule": "18.08.2026",
+  "sv_n": 153,
+  "sv_02": 98,
+  "start_table": {
+   "300": [
+    0.8,
+    0.9,
+    1.0,
+    1.0
+   ],
+   "500": [
+    1.0,
+    1.1,
+    1.1,
+    1.2
+   ],
+   "700": [
+    1.2,
+    1.3,
+    1.3,
+    1.4
+   ],
+   "900": [
+    1.4,
+    1.5,
+    1.5,
+    1.6
+   ],
+   "1100": [
+    1.6,
+    1.6,
+    1.7,
+    1.8
+   ],
+   "1300": [
+    1.8,
+    1.8,
+    1.9,
+    2.0
+   ],
+   "1500": [
+    1.9,
+    2.0,
+    2.1,
+    2.1
+   ]
+  },
+  "no_valve_order": 1,
+  "log_match": 0,
+  "k1_orders": 39,
+  "h38": "12:56",
+  "eve_mor": 0.2,
+  "first_day": 0.12,
+  "particles": 8,
+  "seal_now_log": 11504,
+  "offer": 14860,
+  "calib": 0.2,
+  "manual": 4000,
+  "weeks_up": 17,
+  "med_sep": 0.46,
+  "rows_all": 971,
+  "clock": 388,
+  "oct_list": [
+   [
+    "IH-26-0972",
+    "KRAN1",
+    "Luftfilter wechseln",
+    "01.10.",
+    "1.0"
+   ],
+   [
+    "IH-26-0976",
+    "BAZ3",
+    "Lager ersetzen",
+    "02.10.",
+    "5.0"
+   ],
+   [
+    "IH-26-0980",
+    "KRAN2",
+    "Seilrolle wechseln",
+    "05.10.",
+    "6.0"
+   ],
+   [
+    "IH-26-0993",
+    "STRAHL1",
+    "Schleuderrad wechseln",
+    "07.10.",
+    "7.0"
+   ],
+   [
+    "IH-26-0999",
+    "LACK1",
+    "Pumpenmembran wechseln",
+    "08.10.",
+    "3.0"
+   ],
+   [
+    "IH-26-1003",
+    "KOMPR2",
+    "Jahreswartung",
+    "09.10.",
+    "8.0"
+   ],
+   [
+    "IH-26-1011",
+    "SAEGE1",
+    "Bandführung wechseln",
+    "12.10.",
+    "4.0"
+   ],
+   [
+    "IH-26-1021",
+    "LASER2",
+    "Linsenschutz und Dichtung wechseln",
+    "13.10.",
+    "2.0"
+   ],
+   [
+    "IH-26-1031",
+    "TROCK1",
+    "Jahreswartung",
+    "14.10.",
+    "8.0"
+   ],
+   [
+    "IH-26-1041",
+    "KRAN3",
+    "Jahreswartung",
+    "16.10.",
+    "8.0"
+   ],
+   [
+    "IH-26-1043",
+    "SCHWEISS2",
+    "Schlauchpaket wechseln",
+    "19.10.",
+    "3.0"
+   ],
+   [
+    "IH-26-1047",
+    "DZ2",
+    "Keilriemen wechseln",
+    "20.10.",
+    "2.0"
+   ],
+   [
+    "IH-26-1048",
+    "SAEGE1",
+    "Kühlmittel wechseln",
+    "20.10.",
+    "3.0"
+   ],
+   [
+    "IH-26-1057",
+    "BAZ1",
+    "Schmierstellen abschmieren",
+    "22.10.",
+    "1.0"
+   ],
+   [
+    "IH-26-1063",
+    "KOMPR2",
+    "Luftfilter wechseln",
+    "23.10.",
+    "1.0"
+   ],
+   [
+    "IH-26-1064",
+    "LASER2",
+    "Sensor ersetzen",
+    "24.10.",
+    "1.5"
+   ],
+   [
+    "IH-26-1065",
+    "ROBOT1",
+    "Batterien Encoder wechseln",
+    "23.10.",
+    "2.0"
+   ],
+   [
+    "IH-26-1068",
+    "KANT2",
+    "Jahreswartung",
+    "26.10.",
+    "8.0"
+   ],
+   [
+    "IH-26-1085",
+    "LASER2",
+    "Luftfilter wechseln",
+    "29.10.",
+    "1.0"
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "key": "n_bends",
+   "figure": "Jobs in the angle log (one row per job)",
+   "value": "904",
+   "source": "Angle log",
+   "filter": "all rows, 03.08.-07.12.2026"
+  },
+  {
+   "key": "n_days",
+   "figure": "Working days with jobs / Mon-Fri days in the window",
+   "value": "91 of 91",
+   "source": "Angle log",
+   "filter": "every Mon-Fri day has jobs"
+  },
+  {
+   "key": "err_first",
+   "figure": "Mean correction, 3-14 August",
+   "value": "0.16 deg",
+   "source": "Angle log",
+   "filter": "98 jobs"
+  },
+  {
+   "key": "err_last",
+   "figure": "Mean correction, 26 November-7 December",
+   "value": "1.27 deg",
+   "source": "Angle log",
+   "filter": "81 jobs"
+  },
+  {
+   "key": "err_light",
+   "figure": "Mean correction at 400 kN or less, last four weeks",
+   "value": "0.88 deg",
+   "source": "Angle log",
+   "filter": "23 jobs, 10.11.-07.12."
+  },
+  {
+   "key": "err_heavy",
+   "figure": "Mean correction at 1,200 kN or more, last four weeks",
+   "value": "1.78 deg",
+   "source": "Angle log",
+   "filter": "29 jobs, 10.11.-07.12."
+  },
+  {
+   "key": "heavy_ratio",
+   "figure": "Heavy ÷ light bends",
+   "value": "2.0",
+   "source": "Angle log",
+   "filter": "both means from the same run"
+  },
+  {
+   "key": "per10C",
+   "figure": "Effect of 10 °C warmer oil at the same force",
+   "value": "+0.14 deg",
+   "source": "Angle log",
+   "filter": "straight-line fit, 201 jobs, last four weeks"
+  },
+  {
+   "key": "fixed",
+   "figure": "Part of the error the fit leaves at zero force",
+   "value": "0.57 deg",
+   "source": "Angle log",
+   "filter": "same fit, drawn beyond the data (lowest force 290 kN)"
+  },
+  {
+   "key": "med_aug",
+   "figure": "Medium bend (800 kN, 38 °C), August",
+   "value": "0.22 deg",
+   "source": "Angle log",
+   "filter": "fit on 209 jobs"
+  },
+  {
+   "key": "med_now",
+   "figure": "Medium bend, 8 December",
+   "value": "1.39 deg",
+   "source": "Angle log",
+   "filter": "fit on the last 10 working days, 102 jobs"
+  },
+  {
+   "key": "grow_early",
+   "figure": "Growth per week, 3-17 August (oil still inside the limit)",
+   "value": "+0.045 deg",
+   "source": "Angle log",
+   "filter": "109 jobs, p < 0.001"
+  },
+  {
+   "key": "grow_late",
+   "figure": "Growth per week since 5 October, medium bend",
+   "value": "+0.08 deg",
+   "source": "Angle log",
+   "filter": "fit on 05.10.-07.12."
+  },
+  {
+   "key": "step",
+   "figure": "Jump in the error after the booked seal change",
+   "value": "0.00 deg (±0.03)",
+   "source": "Angle log",
+   "filter": "20 working days each side, 392 jobs, 95 % range -0.03 to +0.03"
+  },
+  {
+   "key": "drop_expected",
+   "figure": "Drop to expect on 2 October if the cause had been removed",
+   "value": "about 0.5 deg",
+   "source": "Angle log",
+   "filter": "medium bend, level of 2 October minus level of 3 August"
+  },
+  {
+   "key": "other_jobs",
+   "figure": "Other KANT1 jobs completed in the window",
+   "value": "16",
+   "source": "Maintenance orders",
+   "filter": "Anlage = KANT1, done from 03.08., without IH-26-0977"
+  },
+  {
+   "key": "other_jobs_max",
+   "figure": "Largest jump after any of them",
+   "value": "0.04 deg",
+   "source": "Angle log",
+   "filter": "same test at each job date"
+  },
+  {
+   "key": "oct2_bends",
+   "figure": "Jobs on KANT1 on 2 October",
+   "value": "8",
+   "source": "Angle log",
+   "filter": "date = 02.10.2026"
+  },
+  {
+   "key": "oct2_first",
+   "figure": "First / last job that day",
+   "value": "06:34 / 19:28",
+   "source": "Angle log",
+   "filter": "same filter"
+  },
+  {
+   "key": "oct2_gap",
+   "figure": "Longest time between two jobs that day",
+   "value": "2 h 10 min",
+   "source": "Angle log",
+   "filter": "same filter"
+  },
+  {
+   "key": "oct2_stop",
+   "figure": "Stops logged that day",
+   "value": "5 stops, 46 min, longest 20 min",
+   "source": "Stop log",
+   "filter": "KANT1, 02.10.2026"
+  },
+  {
+   "key": "weekend_h",
+   "figure": "Time without a job after it, Friday evening to Monday morning",
+   "value": "59 h",
+   "source": "Angle log",
+   "filter": "02.10. 19:28 to 05.10. 06:32"
+  },
+  {
+   "key": "maxstop",
+   "figure": "Longest stop on KANT1 in the whole log",
+   "value": "64 min",
+   "source": "Stop log",
+   "filter": "KANT1, all dates"
+  },
+  {
+   "key": "people_jobs",
+   "figure": "KANT1 jobs of 3 h or more closed by a person in the window",
+   "value": "4",
+   "source": "Maintenance orders",
+   "filter": "20.08. Führung nachstellen 4.2 h; 07.09. Schlauch ersetzen 3.2 h; 22.10. Kühlmittel wechseln 3.2 h; 19.11. Führung nachstellen 4.8 h"
+  },
+  {
+   "key": "maxgap",
+   "figure": "Longest time between two jobs inside any working day",
+   "value": "2.2 h",
+   "source": "Angle log",
+   "filter": "all days: so those jobs left no gap either"
+  },
+  {
+   "key": "ih_n",
+   "figure": "Orders closed by IHPLAN in 2026",
+   "value": "67",
+   "source": "Maintenance orders",
+   "filter": "Rückgemeldet von = IHPLAN"
+  },
+  {
+   "key": "ih_same",
+   "figure": "of these with reported hours = planned hours",
+   "value": "67 of 67",
+   "source": "Maintenance orders",
+   "filter": "Ist-Stunden = Plan-Stunden"
+  },
+  {
+   "key": "pe_same",
+   "figure": "Same, orders closed with a personnel number",
+   "value": "198 of 1,162 = 17 %",
+   "source": "Maintenance orders",
+   "filter": "Rückgemeldet von = number"
+  },
+  {
+   "key": "pe_big",
+   "figure": "Same, jobs of 5 planned hours or more, closed by a person",
+   "value": "5 of 182",
+   "source": "Maintenance orders",
+   "filter": "Plan-Stunden >= 5"
+  },
+  {
+   "key": "oct_ih",
+   "figure": "Orders closed by IHPLAN in October",
+   "value": "20 of 124 = 16 %",
+   "source": "Maintenance orders",
+   "filter": "done in October"
+  },
+  {
+   "key": "oct_ih_other",
+   "figure": "of these, not the KANT1 seal job",
+   "value": "19",
+   "source": "Maintenance orders",
+   "filter": "without IH-26-0977"
+  },
+  {
+   "key": "ih_other_months",
+   "figure": "IHPLAN share in the other ten full months",
+   "value": "2 to 7 %",
+   "source": "Maintenance orders",
+   "filter": "January-November without October"
+  },
+  {
+   "key": "wdr_all",
+   "figure": "Orders that name a part / with exactly one withdrawal",
+   "value": "641 / 641",
+   "source": "Maintenance orders, Part withdrawals",
+   "filter": "Material not empty; joined on order number"
+  },
+  {
+   "key": "wdr_lag",
+   "figure": "Withdrawal posted after the job was reported done",
+   "value": "-2 to 28 days, middle value 3",
+   "source": "Part withdrawals",
+   "filter": "posting date minus done date"
+  },
+  {
+   "key": "kit_date",
+   "figure": "Seal kit withdrawal",
+   "value": "05.10.2026, 3 days after 'done'",
+   "source": "Part withdrawals",
+   "filter": "Beleg 49001674, Lagerort H-07"
+  },
+  {
+   "key": "seal_run",
+   "figure": "Hours on the seals since the last log book entry",
+   "value": "4,592 h",
+   "source": "Log book, note of 7 December",
+   "filter": "11,504 - 6,912 h (12.11.2024)"
+  },
+  {
+   "key": "seal_over",
+   "figure": "Hours past the 4,000 h interval",
+   "value": "592 h",
+   "source": "Log book, note, manual 7.2",
+   "filter": "run minus interval"
+  },
+  {
+   "key": "seal_limit_date",
+   "figure": "Interval reached about",
+   "value": "10.09.2026",
+   "source": "Log book",
+   "filter": "interpolated between log entries"
+  },
+  {
+   "key": "seal_aug",
+   "figure": "Hours on the seals when the angle log begins (3 August)",
+   "value": "about 3,791 h",
+   "source": "Log book",
+   "filter": "interpolated"
+  },
+  {
+   "key": "oil_left",
+   "figure": "Hours left until the oil change is due",
+   "value": "184 h",
+   "source": "Log book, manual 7.2",
+   "filter": "last change at 7,688 h (18.03.2025)"
+  },
+  {
+   "key": "filter_over",
+   "figure": "Hours the oil filter is past its 1,000 h interval",
+   "value": "62 h",
+   "source": "Log book, manual 7.2",
+   "filter": "last log entry at 10,442 h (16.06.2026)"
+  },
+  {
+   "key": "oil_samples",
+   "figure": "Oil cleanliness, three samples (limit for the valve 20/18/15)",
+   "value": "11.05.2026: 18/16/13; 17.08.2026: 19/17/14; 09.11.2026: 21/19/16",
+   "source": "Oil analyses, manual 9.4",
+   "filter": "all samples"
+  },
+  {
+   "key": "r01_aug",
+   "figure": "Stops with reason '01 Hydraulik, Ventil' per working day, KANT1",
+   "value": "1.2 / 4.2 / 5.6",
+   "source": "Stop log",
+   "filter": "August / November / December (5 days)"
+  },
+  {
+   "key": "r01_k2",
+   "figure": "Same on KANT2",
+   "value": "0.3 to 0.6",
+   "source": "Stop log",
+   "filter": "every month"
+  },
+  {
+   "key": "leak",
+   "figure": "Leak searches since 11 November, KANT1 / most on any other machine",
+   "value": "3 / 1",
+   "source": "Maintenance orders",
+   "filter": "Arbeit = Leckage suchen"
+  },
+  {
+   "key": "cl",
+   "figure": "Control chart, centreline",
+   "value": "0.16 deg",
+   "source": "Angle log",
+   "filter": "individuals chart of daily means, baseline 03.-14.08., 10 days"
+  },
+  {
+   "key": "ucl",
+   "figure": "Control chart, upper limit",
+   "value": "0.21 deg",
+   "source": "Angle log",
+   "filter": "individuals chart of daily means, baseline 03.-14.08., 10 days"
+  },
+  {
+   "key": "lcl",
+   "figure": "Control chart, lower limit",
+   "value": "0.12 deg",
+   "source": "Angle log",
+   "filter": "individuals chart of daily means, baseline 03.-14.08., 10 days"
+  },
+  {
+   "key": "ucl_days",
+   "figure": "Days above the upper limit",
+   "value": "81 of 91",
+   "source": "Angle log",
+   "filter": "first on 14.08."
+  },
+  {
+   "key": "rule",
+   "figure": "Run rule: eight daily means in a row above the centreline",
+   "value": "18.08.2026",
+   "source": "Angle log",
+   "filter": "first date the rule fires"
+  },
+  {
+   "key": "sv_n",
+   "figure": "Start values tested on jobs they had not seen",
+   "value": "153",
+   "source": "Angle log",
+   "filter": "last 15 working days, each predicted from the 10 before"
+  },
+  {
+   "key": "sv_02",
+   "figure": "of these within 0.2 deg of the correction actually used",
+   "value": "98 %",
+   "source": "Angle log",
+   "filter": "same test"
+  },
+  {
+   "key": "no_valve_order",
+   "figure": "Orders on KANT1 that name the valve, the cylinders, an oil change or the sensor check",
+   "value": "1",
+   "source": "Maintenance orders",
+   "filter": "Arbeit contains Ventil, Zylinder, Hydrauliköl or Druckauf; the one hit is IH-26-0977"
+  },
+  {
+   "key": "log_match",
+   "figure": "Log book entries of 2026 that also stand in the order system",
+   "value": "0 of 2",
+   "source": "Log book, Maintenance orders",
+   "filter": "same work within 7 days: 21.01. light barrier, 16.06. oil filter"
+  },
+  {
+   "key": "k1_orders",
+   "figure": "KANT1 orders completed January-September 2026",
+   "value": "39",
+   "source": "Maintenance orders",
+   "filter": "none of them stands in the log book"
+  },
+  {
+   "key": "h38",
+   "figure": "Time of day at which the oil reaches 38 °C on average",
+   "value": "12:56",
+   "source": "Angle log",
+   "filter": "straight-line fit, 1.1 °C per hour"
+  },
+  {
+   "key": "eve_mor",
+   "figure": "Evening minus morning, same force",
+   "value": "+0.2 deg",
+   "source": "Angle log",
+   "filter": "oil 31 °C before 08:00, 45 °C from 18:00, times the effect per 10 °C"
+  },
+  {
+   "key": "first_day",
+   "figure": "Mean correction on the first day of the log, 3 August",
+   "value": "0.12 deg",
+   "source": "Angle log",
+   "filter": "11 jobs"
+  },
+  {
+   "key": "particles",
+   "figure": "Particles in the oil, November against May",
+   "value": "up to 8 times",
+   "source": "Oil analyses",
+   "filter": "three ISO 4406 code steps, each up to a doubling"
+  },
+  {
+   "key": "seal_now_log",
+   "figure": "Hours on the press now / at the last seal change in the log book",
+   "value": "11,504 h / 6,912 h",
+   "source": "Note of 7 December, log book",
+   "filter": "read, not computed"
+  },
+  {
+   "key": "offer",
+   "figure": "Offer 8841: price / delivery / standstill / valid until",
+   "value": "14,860 Euro / 6 weeks / 3 days / 18.12.2026",
+   "source": "Offer",
+   "filter": "read, not computed"
+  },
+  {
+   "key": "calib",
+   "figure": "Pressure sensor check of 14.09.2026: deviation / allowed",
+   "value": "0.2 bar at 280 bar / 1.5 bar",
+   "source": "Calibration sheet",
+   "filter": "read, not computed"
+  },
+  {
+   "key": "manual",
+   "figure": "Manual 7.2: seals / oil / oil filter; time for the seals",
+   "value": "4,000 h / 4,000 h / 1,000 h; about 11 h",
+   "source": "Manual excerpt",
+   "filter": "read, not computed"
+  },
+  {
+   "key": "weeks_up",
+   "figure": "Full weeks in which the medium bend needed more than the week before",
+   "value": "17 of 17",
+   "source": "Angle log",
+   "filter": "script 09, weeks with 40 jobs or more"
+  },
+  {
+   "key": "med_sep",
+   "figure": "Medium bend in the week of the pressure sensor check (14 September)",
+   "value": "0.46 deg",
+   "source": "Angle log",
+   "filter": "script 09"
+  },
+  {
+   "key": "rows_all",
+   "figure": "Rows read: stop log / maintenance orders / part withdrawals",
+   "value": "971 / 1,229 / 641",
+   "source": "All exports",
+   "filter": "all rows"
+  },
+  {
+   "key": "clock",
+   "figure": "First job of the day, average before / after the clock change of 25 October",
+   "value": "06:27 / 06:29",
+   "source": "Angle log",
+   "filter": "both local time"
+  }
+ ]
+}

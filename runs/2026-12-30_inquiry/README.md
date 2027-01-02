@@ -4,7 +4,7 @@ S. Adler, Sales. Thursday, 9:00. 11 files, 25 minutes, Claude Opus 5.6 with the 
 
 The screws in this story are nearly three metres long. They turn in a steel tube, the barrel, and push melted plastic into the shape of a pipe. A customer needs new ones.
 
-**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#inquiry)** · [the folder](../../out/cases/inquiry) · [the folder as a zip](../../start/Inquiry_Brabant.zip) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results)
+**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#inquiry)** · [the folder](../../tests/5_Six_everyday_questions/Customer_inquiry_11_files) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results)
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|

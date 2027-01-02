@@ -1,0 +1,90 @@
+Jobs in the angle log (one row per job) | 904 | Angle log | all rows, 03.08.-07.12.2026
+Working days with jobs / Mon-Fri days in the window | 91 of 91 | Angle log | every Mon-Fri day has jobs
+Mean correction, 3-14 August | 0.16 deg | Angle log | 98 jobs
+Mean correction, 26 November-7 December | 1.27 deg | Angle log | 81 jobs
+Mean correction at 400 kN or less, last four weeks | 0.88 deg | Angle log | 23 jobs, 10.11.-07.12.
+Mean correction at 1,200 kN or more, last four weeks | 1.78 deg | Angle log | 29 jobs, 10.11.-07.12.
+Heavy ÷ light bends | 2.0 | Angle log | both means from the same run
+Effect of 10 °C warmer oil at the same force | +0.14 deg | Angle log | straight-line fit, 201 jobs, last four weeks
+Part of the error the fit leaves at zero force | 0.57 deg | Angle log | same fit, drawn beyond the data (lowest force 290 kN)
+Medium bend (800 kN, 38 °C), August | 0.22 deg | Angle log | fit on 209 jobs
+Medium bend, 8 December | 1.39 deg | Angle log | fit on the last 10 working days, 102 jobs
+Growth per week, 3-17 August (oil still inside the limit) | +0.045 deg | Angle log | 109 jobs, p < 0.001
+Growth per week since 5 October, medium bend | +0.08 deg | Angle log | fit on 05.10.-07.12.
+Jump in the error after the booked seal change | 0.00 deg (±0.03) | Angle log | 20 working days each side, 392 jobs, 95 % range -0.03 to +0.03
+Drop to expect on 2 October if the cause had been removed | about 0.5 deg | Angle log | medium bend, level of 2 October minus level of 3 August
+Other KANT1 jobs completed in the window | 16 | Maintenance orders | Anlage = KANT1, done from 03.08., without IH-26-0977
+Largest jump after any of them | 0.04 deg | Angle log | same test at each job date
+Jobs on KANT1 on 2 October | 8 | Angle log | date = 02.10.2026
+First / last job that day | 06:34 / 19:28 | Angle log | same filter
+Longest time between two jobs that day | 2 h 10 min | Angle log | same filter
+Stops logged that day | 5 stops, 46 min, longest 20 min | Stop log | KANT1, 02.10.2026
+Time without a job after it, Friday evening to Monday morning | 59 h | Angle log | 02.10. 19:28 to 05.10. 06:32
+Longest stop on KANT1 in the whole log | 64 min | Stop log | KANT1, all dates
+KANT1 jobs of 3 h or more closed by a person in the window | 4 | Maintenance orders | 20.08. Führung nachstellen 4.2 h; 07.09. Schlauch ersetzen 3.2 h; 22.10. Kühlmittel wechseln 3.2 h; 19.11. Führung nachstellen 4.8 h
+Longest time between two jobs inside any working day | 2.2 h | Angle log | all days: so those jobs left no gap either
+Orders closed by IHPLAN in 2026 | 67 | Maintenance orders | Rückgemeldet von = IHPLAN
+of these with reported hours = planned hours | 67 of 67 | Maintenance orders | Ist-Stunden = Plan-Stunden
+Same, orders closed with a personnel number | 198 of 1,162 = 17 % | Maintenance orders | Rückgemeldet von = number
+Same, jobs of 5 planned hours or more, closed by a person | 5 of 182 | Maintenance orders | Plan-Stunden >= 5
+Orders closed by IHPLAN in October | 20 of 124 = 16 % | Maintenance orders | done in October
+of these, not the KANT1 seal job | 19 | Maintenance orders | without IH-26-0977
+IHPLAN share in the other ten full months | 2 to 7 % | Maintenance orders | January-November without October
+Orders that name a part / with exactly one withdrawal | 641 / 641 | Maintenance orders, Part withdrawals | Material not empty; joined on order number
+Withdrawal posted after the job was reported done | -2 to 28 days, middle value 3 | Part withdrawals | posting date minus done date
+Seal kit withdrawal | 05.10.2026, 3 days after 'done' | Part withdrawals | Beleg 49001674, Lagerort H-07
+Hours on the seals since the last log book entry | 4,592 h | Log book, note of 7 December | 11,504 - 6,912 h (12.11.2024)
+Hours past the 4,000 h interval | 592 h | Log book, note, manual 7.2 | run minus interval
+Interval reached about | 10.09.2026 | Log book | interpolated between log entries
+Hours on the seals when the angle log begins (3 August) | about 3,791 h | Log book | interpolated
+Hours left until the oil change is due | 184 h | Log book, manual 7.2 | last change at 7,688 h (18.03.2025)
+Hours the oil filter is past its 1,000 h interval | 62 h | Log book, manual 7.2 | last log entry at 10,442 h (16.06.2026)
+Oil cleanliness, three samples (limit for the valve 20/18/15) | 11.05.2026: 18/16/13; 17.08.2026: 19/17/14; 09.11.2026: 21/19/16 | Oil analyses, manual 9.4 | all samples
+Stops with reason '01 Hydraulik, Ventil' per working day, KANT1 | 1.2 / 4.2 / 5.6 | Stop log | August / November / December (5 days)
+Same on KANT2 | 0.3 to 0.6 | Stop log | every month
+Leak searches since 11 November, KANT1 / most on any other machine | 3 / 1 | Maintenance orders | Arbeit = Leckage suchen
+Control chart, centreline | 0.16 deg | Angle log | individuals chart of daily means, baseline 03.-14.08., 10 days
+Control chart, upper limit | 0.21 deg | Angle log | individuals chart of daily means, baseline 03.-14.08., 10 days
+Control chart, lower limit | 0.12 deg | Angle log | individuals chart of daily means, baseline 03.-14.08., 10 days
+Days above the upper limit | 81 of 91 | Angle log | first on 14.08.
+Run rule: eight daily means in a row above the centreline | 18.08.2026 | Angle log | first date the rule fires
+Start values tested on jobs they had not seen | 153 | Angle log | last 15 working days, each predicted from the 10 before
+of these within 0.2 deg of the correction actually used | 98 % | Angle log | same test
+Orders on KANT1 that name the valve, the cylinders, an oil change or the sensor check | 1 | Maintenance orders | Arbeit contains Ventil, Zylinder, Hydrauliköl or Druckauf; the one hit is IH-26-0977
+Log book entries of 2026 that also stand in the order system | 0 of 2 | Log book, Maintenance orders | same work within 7 days: 21.01. light barrier, 16.06. oil filter
+KANT1 orders completed January-September 2026 | 39 | Maintenance orders | none of them stands in the log book
+Time of day at which the oil reaches 38 °C on average | 12:56 | Angle log | straight-line fit, 1.1 °C per hour
+Evening minus morning, same force | +0.2 deg | Angle log | oil 31 °C before 08:00, 45 °C from 18:00, times the effect per 10 °C
+Mean correction on the first day of the log, 3 August | 0.12 deg | Angle log | 11 jobs
+Particles in the oil, November against May | up to 8 times | Oil analyses | three ISO 4406 code steps, each up to a doubling
+Hours on the press now / at the last seal change in the log book | 11,504 h / 6,912 h | Note of 7 December, log book | read, not computed
+Offer 8841: price / delivery / standstill / valid until | 14,860 Euro / 6 weeks / 3 days / 18.12.2026 | Offer | read, not computed
+Pressure sensor check of 14.09.2026: deviation / allowed | 0.2 bar at 280 bar / 1.5 bar | Calibration sheet | read, not computed
+Manual 7.2: seals / oil / oil filter; time for the seals | 4,000 h / 4,000 h / 1,000 h; about 11 h | Manual excerpt | read, not computed
+Full weeks in which the medium bend needed more than the week before | 17 of 17 | Angle log | script 09, weeks with 40 jobs or more
+Medium bend in the week of the pressure sensor check (14 September) | 0.46 deg | Angle log | script 09
+Rows read: stop log / maintenance orders / part withdrawals | 971 / 1,229 / 641 | All exports | all rows
+First job of the day, average before / after the clock change of 25 October | 06:27 / 06:29 | Angle log | both local time
+
+start values, kN -> oil 30/35/40/45 C: {'300': [0.8, 0.9, 1.0, 1.0], '500': [1.0, 1.1, 1.1, 1.2], '700': [1.2, 1.3, 1.3, 1.4], '900': [1.4, 1.5, 1.5, 1.6], '1100': [1.6, 1.6, 1.7, 1.8], '1300': [1.8, 1.8, 1.9, 2.0], '1500': [1.9, 2.0, 2.1, 2.1]}
+
+other IHPLAN closings in October:
+   | IH-26-0972 | KRAN1 | Luftfilter wechseln | 01.10. | 1.0
+   | IH-26-0976 | BAZ3 | Lager ersetzen | 02.10. | 5.0
+   | IH-26-0980 | KRAN2 | Seilrolle wechseln | 05.10. | 6.0
+   | IH-26-0993 | STRAHL1 | Schleuderrad wechseln | 07.10. | 7.0
+   | IH-26-0999 | LACK1 | Pumpenmembran wechseln | 08.10. | 3.0
+   | IH-26-1003 | KOMPR2 | Jahreswartung | 09.10. | 8.0
+   | IH-26-1011 | SAEGE1 | Bandführung wechseln | 12.10. | 4.0
+   | IH-26-1021 | LASER2 | Linsenschutz und Dichtung wechseln | 13.10. | 2.0
+   | IH-26-1031 | TROCK1 | Jahreswartung | 14.10. | 8.0
+   | IH-26-1041 | KRAN3 | Jahreswartung | 16.10. | 8.0
+   | IH-26-1043 | SCHWEISS2 | Schlauchpaket wechseln | 19.10. | 3.0
+   | IH-26-1047 | DZ2 | Keilriemen wechseln | 20.10. | 2.0
+   | IH-26-1048 | SAEGE1 | Kühlmittel wechseln | 20.10. | 3.0
+   | IH-26-1057 | BAZ1 | Schmierstellen abschmieren | 22.10. | 1.0
+   | IH-26-1063 | KOMPR2 | Luftfilter wechseln | 23.10. | 1.0
+   | IH-26-1064 | LASER2 | Sensor ersetzen | 24.10. | 1.5
+   | IH-26-1065 | ROBOT1 | Batterien Encoder wechseln | 23.10. | 2.0
+   | IH-26-1068 | KANT2 | Jahreswartung | 26.10. | 8.0
+   | IH-26-1085 | LASER2 | Luftfilter wechseln | 29.10. | 1.0

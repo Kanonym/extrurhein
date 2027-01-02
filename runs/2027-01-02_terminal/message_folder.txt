@@ -1,0 +1,5 @@
+/claude-for-manufacturing:custom-connector Today is Friday, 27 November 2026, 10:00. I am Jens, IT.
+
+How do I get these lists into one folder every hour, with what we have? At most 80 words here. The plan names those who have to say yes. At the end of the plan put a table: each statement, the file it comes from, and the words or numbers that stand there.
+
+First make the plan as one HTML page, report.html, in this folder, in English: on top an overview that I understand at a glance, with charts from the files, the details below. Then give me your answer here. I am not at my desk until you are done, so do not wait for me.

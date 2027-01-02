@@ -1,0 +1,138 @@
+{
+ "test": "press_3",
+ "model": "claude-opus-5-6",
+ "seconds": 207,
+ "answer": "## What it is\n\n**The most likely cause is worn piston seals in cylinders Y1/Y2 of KANT1.** The system says they were changed on 10 October (order IH-26-0972). The paper slip for that order says: \"KANT2 done, not 1. KANT1 still missing.\"\n\nThe KANT1 seals have run 4,592 hours; the manual allows 4,000. The slip's remark never reached the system, so the job counts as done.\n\n## How sure I am\n\n- **Seals not changed on KANT1: very sure.** Only one seal set left the store this year, for that order. The correction did not drop after 10 October: it averaged 0.67° in the two weeks before and 0.83° in the two weeks after.\n- **Worn seals cause the open angle: likely, not proven.** The error grows with press force and oil temperature, as the manual describes for worn seals. In December, heavy jobs need 1.77° and light jobs 1.03°.\n- **Valve Y5: possible, perhaps as second damage.** It gives the same symptoms, and the oil was too dirty for it on 9 November. But the correction was already rising in August, when the oil was still within the limit.\n- **Practically ruled out:** the pressure sensor (calibration was fine), the tools and the sheet material (both from the shift lead's note).\n\n## What I cannot see\n\n| Missing | Who has it |\n|---|---|\n| Real condition of the seals and valve | Maintenance or the manufacturer's service |\n| Whether the KANT1 seals were changed later without an order | Technician 4411, maintenance planning |\n| Whether a seal set is in stock or on order | Store, purchasing |\n| What the particles in the oil are made of | Oil lab |\n| Whether parts went out of tolerance | Quality |\n| Corrections before August | Shift lead, press control |\n\n## What we do today\n\n1. **Confirm** the slip with 4411 and open a new seal order for KANT1.\n2. **Find or order a seal set.** Aim for Saturday, 12 December; the job takes about 11 hours.\n3. **Have hydraulic specialists test the cylinders for internal leakage.** This is the quickest way to tell seals from valve.\n4. **Take an oil sample first, then order a filter and oil.** The filter is 62 hours over its limit, and the oil has 184 hours left. Change both together with the seals.\n5. **Do not order the valve block yet (14,860 euros).** The offer ends on 18 December, so ask for an extension today.\n6. **Move heavy jobs to KANT2** if its force and tools allow. Measure the first part of every KANT1 job.\n\n**After the seal change, set the hand corrections back before the first job**, or the press may bend too far. If the correction then stays low, you do not need the valve. If it stays high and still grows with force, order the valve.\n\nThe charts, full evidence and plan are in `report.html` in this folder.",
+ "steps": [
+  [
+   2,
+   "Bash",
+   "{\"command\": \"cd press_3; ls -laR . | head -80; find . -type f -size -12k ! -name '.*' -exec sh -c 'echo \\\"=== $1\\\"; cat \\\"$1\\\"' _ {} \\\\; | head -c 60000\"}"
+  ],
+  [
+   3,
+   "Bash",
+   "{\"command\": \"S=PLUGIN; cd $S/skills/root-cause-capa; python3 -I $S/shared/scripts/plant_setup.py find; cat reference/time-alignment.md reference/pattern-checks.md reference/8d-and-candidates.md; cat $S/shared/replies.md | head -c 15000\"}"
+  ],
+  [
+   7,
+   "Bash",
+   "{\"command\": \"cd press_3; S=PLUGIN; python3 -I $S/shared/scripts/plant_setup.py find | head -c 3000; ls -la Maintenance Purchasing; cat .claude/settings.json Bending*/*.txt Maintenance/*.txt Purchasing/*.txt 2>/dev/null; which pdftotext; for f in */*.pdf; do echo \\\"=== $f\\\"; pdftotext -layout \\\"$f\\\" -; done\"}"
+  ],
+  [
+   8,
+   "Bash",
+   "{\"command\": \"cd press_3; for f in */*.csv; do echo \\\"=== $f\\\"; wc -l \\\"$f\\\"; file \\\"$f\\\"; head -6 \\\"$f\\\"; tail -2 \\\"$f\\\"; done; python3 -c \\\"\\nimport openpyxl,glob\\nfor f in glob.glob('*/*.xlsx'):\\n  wb=openpyxl.load_workbook(f)\\n  for ws in wb:\\n    print('==',f,ws.title,ws.dimensions)\\n    for r in ws.iter_rows(values_only=True): print(r)\\n    for r in ws.iter_rows():\\n      for c in r:\\n        if c.comment: print(c.coordinate,c.comment.text)\\n\\\"; python3 -c \\\"import pandas,scipy,matplotlib;print('ok')\\\"\"}"
+  ],
+  [
+   12,
+   "Bash",
+   "{\"command\": \"cd press_3; cat .claude/settings.json; echo; cat \\\"Bending press/Notiz_Kantbank_1.txt\\\"; python3 -c \\\"\\nimport importlib\\nfor m in 'pypdf PyPDF2 fitz pdfplumber numpy scipy matplotlib openpyxl playwright'.split():\\n  try: importlib.import_module(m);print(m,'ok')\\n  except Exception as e: print(m,'-')\\n\\\"; ls \\\"/Applications\\\" | grep -i -E \\\"chrome|edge|firefox\\\"\\niconv -f cp1252 -t utf-8 Maintenance/Instandhaltungsauftraege_2026.csv | grep KANT1\"}"
+  ],
+  [
+   13,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Arbeitsschein_IH-26-0972.pdf\"}"
+  ],
+  [
+   13,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Handbuch_KANT_170_Auszug.pdf\"}"
+  ],
+  [
+   14,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf\"}"
+  ],
+  [
+   15,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf\"}"
+  ],
+  [
+   15,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf\"}"
+  ],
+  [
+   16,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf\"}"
+  ],
+  [
+   17,
+   "Read",
+   "{\"file_path\": \"press_3/Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf\"}"
+  ],
+  [
+   17,
+   "Read",
+   "{\"file_path\": \"press_3/Purchasing/Angebot_Ventilblock_Y5.pdf\"}"
+  ],
+  [
+   25,
+   "Bash",
+   "{\"command\": \"cd press_3; u(){ iconv -f cp1252 -t utf-8 \\\"$1\\\"|tr -d '\\\\r'; }\\nM=Maintenance/Instandhaltungsauftraege_2026.csv; L=Logistics/SAP_Entnahmen_Ersatzteile_2026.csv; D=\\\"Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv\\\"\\nu $M | grep KANT2; echo; u $L | grep -iE \\\"KANT|dicht|ventil|0972|storno|262\\\"; echo; u $L | cut -d';' -f5 | sort | uniq -c; u $L | cut -d';' -f3 | sed 's/ [A-Z]*[0-9]$//' | sort | uniq -c\\nu $M | cut -d';' -f3,4,10 | sort | uniq -c | sort -rn | head -60; u $M | cut -d';' -f11 | sort | uniq -c; u $M | grep -iE \\\"dicht|hydraul|ventil|öl\\\" | grep -v Ölfilter | head -40\\nu \\\"$D\\\" | cut -d';' -f1,4 | sort | uniq -c\"}"
+  ],
+  [
+   38,
+   "Bash",
+   "{\"command\": \"cd press_3; cat > /tmp/an.py <<'E'\\nimport csv,datetime as dt,numpy as np,collections\\ndef rd(p): return list(csv.DictReader(open(p,encoding='cp1252',newline=''),delimiter=';'))\\nf=lambda s: float(s.replace('.','').replace(',','.')) if s.strip() else None\\nA=rd('Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv')\\nk=list(A[0]);print(k,len(A))\\nbad=[r for r in A if any(not r[c].strip() for c in k)];print('blank',bad[:5],len(bad))\\nT=[dt.datetime.strptime(r['Zeit'],'%d.%m.%Y %H:%M') for r in A]\\nth,F,oil,y=[np.array([f(r[c]) for r in A]) for c in k[2:]]\\nt0=dt.datetime(2026,8,3);d=np.array([(t-t0).total_seconds()/86400 for t in T])\\nprint('dupl',len(A)-len({r['Auftrag'] for r in A}),'sorted',T==sorted(T))\\nprint([(a.min(),a.max()) for a in (th,F,oil,y)])\\nmon=np.array([t.month for t in T])\\nfor m in range(8,13):\\n  s=mon==m;print(m,s.sum(),y[s].mean().round(3),np.median(y[s]).round(3),F[s].mean().round(0),oil[s].mean().round(1),'slope/MN',np.polyfit(F[s]/1000,y[s],1).round(3))\\ndef ols(X,y,n):\\n  X=np.column_stack([np.ones(len(y))]+X);b,*_=np.linalg.lstsq(X,y,rcond=None);r=y-X@b;s2=r@r/(len(y)-X.shape[1]);se=np.sqrt(np.diag(s2*np.linalg.inv(X.T@X)))\\n  print(n,'R2',round(1-r@r/((y-y.mean())@(y-y.mean())),4),'sd',round(s2**.5,4));print('  ',b.round(5),'t',(b/se).round(1));return b,r\\nols([d],y,'d');ols([d,F,oil],y,'d F oil');b,r=ols([d,F,oil,d*F,d*oil],y,'int');\\nols([d,F,oil,d*F,d*oil,th],y,'+th');ols([d,d*d,F,oil,d*F,d*oil],y,'quad')\\n# weekly resid, step at 10 Oct\\ndd=(dt.datetime(2026,10,10)-t0).days\\nols([d,F,oil,d*F,d*oil,(d>dd)*1.],y,'step10oct')\\niso=[t.isocalendar()[1] for t in T]\\nfor w in sorted(set(iso)):\\n  s=np.array(iso)==w;print(w,T[np.argmax(s)].date(),s.sum(),y[s].mean().round(3),r[s].mean().round(3),F[s].mean().round(0),oil[s].mean().round(1))\\nh=np.array([t.hour for t in T]);\\nfor m in (8,12):\\n  for a,bb in((5,10),(10,14),(14,18),(18,24)):\\n    s=(mon==m)&(h>=a)&(h<bb);print(m,a,bb,s.sum(),y[s].mean() if s.any() else 0,oil[s].mean(),F[s].mean())\\nfor m in range(8,13):\\n  for a,bb in((0,500),(500,900),(900,3000)):\\n    s=(mon==m)&(F>=a)&(F<bb);print(m,a,s.sum(),y[s].mean().round(2),end=' | ')\\n  print()\\nfor m in range(8,13):\\n  for a,bb in((0,37),(37,43),(43,99)):\\n    s=(mon==m)&(oil>=a)&(oil<bb);print(m,a,s.sum(),y[s].mean().round(2) if s.any() else '-',end=' | ')\\n  print()\\nbig=np.argsort(-abs(r))[:10];print([(A[i],r[i].round(2)) for i in big])\\nS=rd('Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv')\\nc=collections.defaultdict(lambda:[0,0]);w=collections.defaultdict(lambda:[0,0])\\nfor q in S:\\n  t=dt.datetime.strptime(q['Beginn'],'%d.%m.%Y %H:%M');m=float(q['Minuten'].replace(',','.'))\\n  for D,key in((c,(q['Grund'],q['Platz'],t.month)),(w,(q['Grund'][:2],q['Platz'],t.isocalendar()[1]))): D[key][0]+=1;D[key][1]+=m\\nfor g in sorted({x[0] for x in c}):\\n  for p in('KANT1','KANT2'): print(g,p,[tuple(c[(g,p,m)]) for m in range(8,13)])\\nfor p in('KANT1','KANT2'): print(p,'hyd weekly',[(x,w[('01',p,x)]) for x in range(32,51)])\\nE\\npython3 /tmp/an.py\"}"
+  ],
+  [
+   76,
+   "Bash",
+   "{\"command\": \"cd press_3; cat >> /tmp/an.py <<'E'\\nprint('=====')\\nW=rd('Maintenance/Instandhaltungsauftraege_2026.csv')\\nprint(sorted(collections.Counter(r['Anlage'] for r in W).items()))\\nV=[r for r in W if any(x in r['Anlage'].upper() for x in('KANT','PRESS','BIEG','Y1')) and r['Anlage'] not in('KANT1','KANT2')]\\nfor r in V: print(list(r.values()))\\ndn=collections.Counter(r['Erledigt'][3:] for r in W);print(dn)\\npl=[r for r in W if r['Art']=='geplant' ]\\nprint('0972-like hours>=8 Oct',[list(r.values())[:8] for r in W if r['Erledigt'][3:]=='10.2026' and f(r['Ist-Stunden'] or '0') and f(r['Ist-Stunden'])>=8])\\nfor day in ('09.10.2026','10.10.2026','11.10.2026'):\\n  print(day,'bends KANT1',[(r['Zeit'][-5:],r['Presskraft kN'],r['Korrektur von Hand Grad']) for r in A if r['Zeit'].startswith(day)]);print('  stops',[list(r.values()) for r in S if r['Beginn'].startswith(day)])\\nprint('weekdays bends',collections.Counter(t.weekday() for t in T),'stops K2',collections.Counter(dt.datetime.strptime(q['Beginn'],'%d.%m.%Y %H:%M').weekday() for q in S if q['Platz']=='KANT2'))\\n# 10 days each side\\nfor a,bb in((-14,0),(0,14)):\\n  s=(d-dd>=a)&(d-dd<bb);print('around',a,s.sum(),y[s].mean().round(3),F[s].mean(),oil[s].mean())\\nadj=lambda m:None\\nfor m in (11,12):\\n  s=mon==m;X=[F[s],oil[s]];ols(X,y[s],f'm{m}');ols([F[s],F[s]**2,oil[s]],y[s],f'm{m} quad')\\nfor m in range(8,13):\\n  s=mon==m;ols([F[s],oil[s]],y[s],f'month {m}')\\n# SPC\\ns=d<12;b0=y[s];mr=np.abs(np.diff(b0)).mean();cl=b0.mean();u=cl+2.66*mr;l=cl-2.66*mr\\nprint('SPC n',s.sum(),'CL',cl,'mr',mr,'UCL',u,'LCL',l)\\nab=(y>u);print('above',ab.sum(),[(m,ab[mon==m].sum(),(mon==m).sum()) for m in range(8,13)],'first above',T[np.argmax(ab)])\\nrun=0;\\nfor i in range(len(y)):\\n  run=run+1 if y[i]>cl else 0\\n  if run==8: print('run8',T[i]);break\\nlast=max(i for i in range(len(y)) if y[i]<=cl);print('last job at/below CL',T[last])\\nE\\npython3 -W ignore /tmp/an.py | sed -n '/=====/,$p'; ls \\\"/Applications/Google Chrome.app/Contents/MacOS\\\"\"}"
+  ],
+  [
+   76,
+   "Skill",
+   "{\"skill\": \"dataviz\"}"
+  ],
+  [
+   100,
+   "text",
+   "Analysis done: the \"seal change\" booked on KANT1 in October was actually done on KANT2. I'm now building the report and its charts."
+  ],
+  [
+   101,
+   "Bash",
+   "{\"command\": \"cd SKILLS/dataviz; head -c 7000 references/palette.md; node scripts/validate_palette.js \\\"#2a78d6,#eb6834\\\" --mode light; node scripts/validate_palette.js \\\"#86b6ef,#2a78d6,#0d366b\\\" --mode light | head -20\"}"
+  ],
+  [
+   185,
+   "Bash",
+   "{\"command\": \"mkdir -p /tmp/kant && cat > /tmp/kant/build.py <<'E'\\nimport csv,datetime as dt,numpy as np,collections,html,warnings\\nwarnings.filterwarnings('ignore')\\nB='press_3/'\\ndef rd(p): return list(csv.DictReader(open(B+p,encoding='cp1252',newline=''),delimiter=';'))\\nA=rd('Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv');k=list(A[0])\\nT=[dt.datetime.strptime(r['Zeit'],'%d.%m.%Y %H:%M') for r in A]\\nth,F,oil,y=[np.array([float(r[c].replace(',','.')) for r in A]) for c in k[2:]]\\nt0=dt.datetime(2026,8,3);d=np.array([(t-t0).total_seconds()/86400 for t in T]);mon=np.array([t.month for t in T]);wk=np.array([t.isocalendar()[1] for t in T])\\nS=rd('Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv')\\nfor q in S:q['t']=dt.datetime.strptime(q['Beginn'],'%d.%m.%Y %H:%M');q['m']=float(q['Minuten'])\\nMN={8:'Aug',9:'Sep',10:'Oct',11:'Nov',12:'1–7 Dec'}\\ndef fit(s):\\n  X=np.column_stack([np.ones(s.sum()),F[s]/1000,oil[s]]);b,*_=np.linalg.lstsq(X,y[s],rcond=None);r=y[s]-X@b\\n  return b,1-(r@r)/((y[s]-y[s].mean())@(y[s]-y[s].mean()))\\nfits={m:fit(mon==m) for m in MN}\\ncls=[('Light, under 500 kN',0,500,'#84b9f3'),('Medium, 500–899 kN',500,900,'#257de0'),('Heavy, 900 kN and more',900,9999,'#0e3d7e')]\\ncm={c[0]:[y[(mon==m)&(F>=c[1])&(F<c[2])].mean() for m in MN] for c in cls}\\ncn={c[0]:[int(((mon==m)&(F>=c[1])&(F<c[2])).sum()) for m in MN] for c in cls}\\nmm={m:y[mon==m].mean() for m in MN};n={m:int((mon==m).sum()) for m in MN}\\n# hours\\ndef age_date(target,h0,d0,h1,d1): return d0+(d1-d0)*((target-h0)/(h1-h0))\\nD=dt.date; now=11504\\nseal=now-6912;oilh=now-7688;filt=now-10442\\nd4000=age_date(10912,10442,D(2026,6,16),11018,D(2026,9,30))\\nh3aug=10442+(11018-10442)*(D(2026,8,3)-D(2026,6,16)).days/(D(2026,9,30)-D(2026,6,16)).days\\nrate=(now-11018)/(D(2026,12,7)-D(2026,9,30)).days\\ndfilt=age_date(11442,11018,D(2026,9,30),now,D(2026,12,7)); doil=D(2026,12,7)+dt.timedelta(days=(11688-now)/rate)\\n# 10 Oct\\ndd=(dt.datetime(2026,10,10)-t0).days\\nb4=(d>=dd-14)&(d<dd);af=(d>=dd)&(d<dd+14);ybef,yaft=y[b4].mean(),y[af].mean()\\n# temp effect morning/evening\\nH=np.array([t.hour for t in T]);om=oil[H<10].mean();oe=oil[H>=18].mean()\\ntn,tdz=[fits[m][0][2]*(oe-om) for m in(11,12)]\\n# SPC\\ns=d<12;y0=y[s];mr=np.abs(np.diff(y0)).mean();CL=y0.mean();UCL=CL+2.66*mr;LCL=CL-2.66*mr\\nabove={m:int((y[mon==m]>UCL).sum()) for m in MN};fa=T[int(np.argmax(y>UCL))]\\nlastin=T[max(i for i in range(len(y)) if y[i]<=UCL)]\\nrun=0\\nfor i in range(len(y)):\\n  run=run+1 if y[i]>CL else 0\\n  if run==8: r8=T[i];break\\nweeks=list(range(32,50))\\nhyd={p:[sum(1 for q in S if q['Platz']==p and q['Grund'][:2]=='01' and q['t'].isocalendar()[1]==w) for w in weeks] for p in('KANT1','KANT2')}\\nhmin={p:sum(q['m'] for q in S if q['Platz']==p and q['Grund'][:2]=='01') for p in hyd}\\nhtot={p:sum(1 for q in S if q['Platz']==p and q['Grund'][:2]=='01') for p in hyd}\\nk2b=np.mean(hyd['KANT2'][:10]);k2a=np.mean(hyd['KANT2'][10:]) # wk 32-41 / 42-49\\nk1m={m:sum(1 for q in S if q['Platz']=='KANT1' and q['Grund'][:2]=='01' and q['t'].month==m) for m in MN}\\noth={p:[sum(1 for q in S if q['Platz']==p and q['Grund'][:2]!='01' and q['t'].month==m) for m in MN] for p in hyd}\\nSAP=rd('Logistics/SAP_Entnahmen_Ersatzteile_2026.csv');W=rd('Maintenance/Instandhaltungsauftraege_2026.csv')\\nsets=[r for r in SAP if 'icht' in r['Material'] and 'satz' in r['Material']];assert len(sets)==1\\n# ---------- svg\\ne=html.escape\\ndef tx(x,y_,s,a='start',c='lab',x_=''):return f'<text x=\\\"{x:.1f}\\\" y=\\\"{y_:.1f}\\\" text-anchor=\\\"{a}\\\" class=\\\"{c}\\\" {x_}>{e(s)}</text>'\\ndef frame(w,h,l,r,t,b,ymax,step,fmt,title):\\n  Y=lambda v:h-b-(h-b-t)*v/ymax\\n  o=[f'<svg viewBox=\\\"0 0 {w} {h}\\\" role=\\\"img\\\" aria-label=\\\"{e(title)}\\\">']\\n  v=0\\n  while v<=ymax+1e-9:\\n    o.append(f'<line x1=\\\"{l}\\\" x2=\\\"{w-r}\\\" y1=\\\"{Y(v):.1f}\\\" y2=\\\"{Y(v):.1f}\\\" class=\\\"{\\\"axis\\\" if v==0 else \\\"grid\\\"}\\\"/>'+tx(l-8,Y(v)+4,fmt(v),'end'));v+=step\\n  return o,Y\\ndef line(pts,col):return f'<polyline points=\\\"{\\\" \\\".join(f\\\"{a:.1f},{b:.1f}\\\" for a,b in pts)}\\\" fill=\\\"none\\\" stroke=\\\"{col}\\\" stroke-width=\\\"2.5\\\" stroke-linejoin=\\\"round\\\"/>'\\ndef dot(x,y_,col,tip):return f'<g class=\\\"pt\\\" tabindex=\\\"0\\\" data-tip=\\\"{e(tip)}\\\"><circle cx=\\\"{x:.1f}\\\" cy=\\\"{y_:.1f}\\\" r=\\\"13\\\" fill=\\\"transparent\\\"/><circle cx=\\\"{x:.1f}\\\" cy=\\\"{y_:.1f}\\\" r=\\\"4.5\\\" fill=\\\"{col}\\\" stroke=\\\"#fff\\\" stroke-width=\\\"2\\\"/></g>'\\ndeg=lambda v:f'{v:.1f}°'\\n# chart 1\\nw,h,l,r=1040,340,52,24\\no,Y=frame(w,h,l,r,46,34,1.5,.5,deg,'Mean hand correction per week on KANT1, 3 August to 4 December 2026')\\nX=lambda day:l+(w-l-r)*day/127\\nfor m,nm in((8,'Aug'),(9,'Sep'),(10,'Oct'),(11,'Nov'),(12,'Dec')):\\n  x=X(max(0,(dt.datetime(2026,m,1)-t0).days));o.append(tx(x+2,h-12,nm))\\n  if m>8:o.append(f'<line x1=\\\"{x:.1f}\\\" x2=\\\"{x:.1f}\\\" y1=\\\"{h-34}\\\" y2=\\\"{h-28}\\\" class=\\\"axis\\\"/>')\\nx=X(dd);o.append(f'<line x1=\\\"{x:.1f}\\\" x2=\\\"{x:.1f}\\\" y1=\\\"44\\\" y2=\\\"{h-34}\\\" class=\\\"mark\\\"/>'+tx(x-8,24,'10 Oct: seal change booked on KANT1.','end','note')+tx(x-8,40,'The correction does not drop.','end','note'))\\nP=[((w_-32)*7+2,y[wk==w_].mean(),w_) for w_ in weeks]\\no.append(line([(X(a),Y(b)) for a,b,_ in P],'#257de0'))\\nfor a,b,w_ in P:o.append(dot(X(a),Y(b),'#257de0',f'Week {w_} (from {(t0+dt.timedelta(days=(w_-32)*7)):%d %b}): mean {b:.2f}°, {int((wk==w_).sum())} jobs'))\\no+= [tx(X(P[0][0]),Y(P[0][1])-14,f'{P[0][1]:.2f}°','middle','val'),tx(X(P[-1][0]),Y(P[-1][1])-14,f'{P[-1][1]:.2f}°','middle','val'),'</svg>']\\nc1=''.join(o)\\n# chart 2\\nw,h,l,r=500,310,44,132\\no,Y=frame(w,h,l,r,16,34,2,.5,deg,'Mean correction per month by press force')\\nxs=[l+22+i*(w-l-r-40)/4 for i in range(5)]\\nfor x,m in zip(xs,MN):o.append(tx(x,h-12,MN[m],'middle'))\\nfor (nm,a,b,c) in cls:\\n  v=cm[nm];o.append(line([(x,Y(q)) for x,q in zip(xs,v)],c))\\n  for x,q,m,cnt in zip(xs,v,MN,cn[nm]):o.append(dot(x,Y(q),c,f'{nm}, {MN[m]}: {q:.2f}° ({cnt} jobs)'))\\n  o+= [tx(xs[-1]+12,Y(v[-1])-1,f'{v[-1]:.2f}° '+nm.split(',')[0],'start','val'),tx(xs[-1]+12,Y(v[-1])+14,nm.split("
+  ],
+  [
+   190,
+   "Bash",
+   "{\"command\": \"cd /tmp/kant; sed -i '' 's/I read all 13 files/I read all 15 files/; s/Every job since {lastin.day} {lastin:%B} has been above it/Every job after {lastin.day} {lastin:%B} was above it/' build.py; python3 build.py >/dev/null; grep -c \\\"all 15 files\\\" press_3/report.html\"}"
+  ],
+  [
+   190,
+   "Read",
+   "{\"file_path\": \"/tmp/kant/a.png\"}"
+  ],
+  [
+   191,
+   "Read",
+   "{\"file_path\": \"/tmp/kant/c.png\"}"
+  ],
+  [
+   198,
+   "Bash",
+   "{\"command\": \"cd /tmp/kant; python3 - <<'E'\\ns=open('build.py').read()\\ndef r(a,b):\\n  global s; assert s.count(a)==1,a; s=s.replace(a,b)\\nr(\\\"They were never changed in October.\\\",\\\"The October seal change was done on KANT2.\\\")\\nr(\\\"the system now treats the KANT1 seals as new and will not ask for them again\\\",\\\"the system shows the KANT1 seals as new, so it will probably not ask for them again in time\\\")\\nr(\\\"  o+= [tx(xs[-1]+12,Y(v[-1])-1,\\\",\\\"  dy=10 if a==0 else -4 if a==500 else 0\\\\n  o+= [tx(xs[-1]+12,Y(v[-1])-1+dy,\\\")\\nr(\\\"tx(xs[-1]+12,Y(v[-1])+14,\\\",\\\"tx(xs[-1]+12,Y(v[-1])+14+dy,\\\")\\nopen('build.py','w').write(s)\\nE\\npython3 build.py >/dev/null; \\\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\\\" --headless --disable-gpu --user-data-dir=/tmp/kant/p --window-size=1200,1800 --screenshot=/tmp/kant/a.png file://press_3/report.html 2>/dev/null; sips -c 900 1200 --cropOffset 900 0 a.png --out c.png >/dev/null\"}"
+  ],
+  [
+   198,
+   "Read",
+   "{\"file_path\": \"/tmp/kant/c.png\"}"
+  ],
+  [
+   207,
+   "text",
+   "## What it is\n\n**The most likely cause is worn piston seals in cylinders Y1/Y2 of KANT1.** The system says they were changed on 10 October (order IH-26-0972). The paper slip for that order says: \"KANT2 done, not 1. KANT1 still missing.\"\n\nThe KANT1 seals have run 4,592 hours; the manual allows 4,000. The slip's remark never reached the system, so the job counts as done.\n\n## How sure I am\n\n- **Seals not changed on KANT1: very sure.** Only one seal set left the store this year, for that order. The correction did not drop after 10 October: it averaged 0.67° in the two weeks before and 0.83° in the two weeks after.\n- **Worn seals cause the open angle: likely, not proven.** The error grows with press force and oil temperature, as the manual describes for worn seals. In December, heavy jobs need 1.77° and light jobs 1.03°.\n- **Valve Y5: possible, perhaps as second damage.** It gives the same symptoms, and the oil was too dirty for it on 9 November. But the correction was already rising in August, when the oil was still within the limit.\n- **Practically ruled out:** the pressure sensor (calibration was fine), the tools and the sheet material (both from the shift lead's note).\n\n## What I cannot see\n\n| Missing | Who has it |\n|---|---|\n| Real condition of the seals and valve | Maintenance or the manufacturer's service |\n| Whether the KANT1 seals were changed later without an order | Technician 4411, maintenance planning |\n| Whether a seal set is in stock or on order | Store, purchasing |\n| What the particles in the oil are made of | Oil lab |\n| Whether parts went out of tolerance | Quality |\n| Corrections before August | Shift lead, press control |\n\n## What we do today\n\n1. **Confirm** the slip with 4411 and open a new seal order for KANT1.\n2. **Find or order a seal set.** Aim for Saturday, 12 December; the job takes about 11 hours.\n3. **Have hydraulic specialists test the cylinders for internal leakage.** This is the quickest way to tell seals from valve.\n4. **Take an oil sample first, then order a filter and oil.** The filter is 62 hours over its limit, and the oil has 184 hours left. Change both together with the seals.\n5. **Do not order the valve block yet (14,860 euros).** The offer ends on 18 December, so ask for an extension today.\n6. **Move heavy jobs to KANT2** if its force and tools allow. Measure the first part of every KANT1 job.\n\n**After the seal change, set the hand corrections back before the first job**, or the press may bend too far. If the correction then stays low, you do not need the valve. If it stays high and still grows with force, order the valve.\n\nThe charts, full evidence and plan are in `report.html` in this folder."
+  ]
+ ]
+}

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hall lists in one folder, every hour</title>
+<style>
+:root{color-scheme:light dark;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--axis:#c2c2c2;--blue:#257de0;--wash:#eaf3fe;--mute:#b4b4b4}
+@media(prefers-color-scheme:dark){:root{--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--axis:#474747;--blue:#338ced;--wash:#13263b;--mute:#666}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1040px;margin:0 auto;padding:36px 24px 56px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2{font-size:21px;margin:44px 0 10px}
+h3{font-size:16px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:72ch}
+.sub,.note{color:var(--ink2);font-size:14px}
+.lead{font-size:18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.flow{display:grid;grid-template-columns:1.25fr 28px 1fr 28px .7fr;align-items:center;gap:8px;margin-top:20px}
+.src{display:grid;gap:6px}
+.src div{border:1px solid var(--line);border-radius:6px;padding:7px 11px;font-size:14px}
+.src div.buy{border:2px solid var(--blue)}
+.src span,.hub span{display:block;color:var(--ink2);font-size:13px}
+.hub{background:var(--wash);border-radius:8px;padding:18px;text-align:center}
+.arr{text-align:center;color:var(--ink2);font-size:22px}
+.bar{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin:12px 0;font-size:14px}
+.bar small{display:block;color:var(--ink2);font-size:13px}
+.track{display:flex;align-items:center;gap:8px;border-left:1px solid var(--axis);padding:3px 64px 3px 0}
+.track i{display:block;height:20px;border-radius:0 4px 4px 0;background:var(--mute);flex:none}
+.track i.on{background:var(--blue)}
+.track b{white-space:nowrap;font-weight:600;margin-right:-64px}
+.wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+tr:last-child td{border-bottom:0}
+th{color:var(--ink2);font-weight:600;font-size:13px}
+td:first-child{min-width:130px}
+li{margin:5px 0;max-width:72ch}
+ul{padding-left:20px;margin:0}
+@media(max-width:720px){.two,.flow{grid-template-columns:1fr}.arr{transform:rotate(90deg)}main{padding:24px 16px}.bar{grid-template-columns:112px 1fr}.wrap table{min-width:620px}}
+@media print{body{background:#fff}.panel,.wrap tr{break-inside:avoid}}
+</style></head><body><main>
+
+<h1>The server fetches four lists, and the lift delivers the fifth</h1>
+<p class="sub">Plan for Jens, IT. As of Friday, 27 November 2026, 10:00. Nothing is set up yet.</p>
+<p class="lead">All lists go into one new folder on srv-fls every hour. For FLS, laser, press brake and welding, what you have is enough. The lift needs one purchase: Ohlwein’s DataExport option, €480 once, earliest Thursday 3 December. Without it, the lift list stays on the USB stick.</p>
+
+<div class="panel flow" role="img" aria-label="Five lists flow into one folder on srv-fls, which the office reads">
+ <div class="src">
+  <div><b>FLS transport orders</b><span>existing export job, hourly instead of nightly</span></div>
+  <div><b>LASER1</b><span>server reads the file, nothing installed</span></div>
+  <div><b>KANT2</b><span>server reads the file</span></div>
+  <div><b>SCHWEISS1</b><span>server reads the file</span></div>
+  <div class="buy"><b>Lift: buy DataExport, €480</b><span>lift writes to the server every 60 minutes</span></div>
+ </div>
+ <div class="arr" aria-hidden="true">→</div>
+ <div class="hub"><b>One folder on srv-fls</b><span>every hour</span><span>no personnel numbers</span><span>deleted after 90 days</span></div>
+ <div class="arr" aria-hidden="true">→</div>
+ <div class="src"><div><b>Office</b><span>reads only</span></div></div>
+</div>
+
+<div class="two">
+ <div class="panel"><h3>The lift was the long wait on Tuesday</h3><p class="note">Minutes waited per list</p>
+  <div class="bar"><div>Lift<small>technician, USB stick</small></div><div class="track" title="Lift: 3 h 55 = 235 minutes"><i class="on" style="width:100%"></i><b>235</b></div></div>
+  <div class="bar"><div>Three machines<small>on foot, USB stick</small></div><div class="track" title="Laser, press brake, welding: 40 minutes"><i style="width:17%"></i><b>40</b></div></div>
+  <div class="bar"><div>FLS<small>query by hand</small></div><div class="track" title="FLS transport orders: 10 minutes"><i style="width:4.3%"></i><b>10</b></div></div>
+ </div>
+ <div class="panel"><h3>DataExport is the cheapest way to the lift</h3><p class="note">Cost over two years, in euros</p>
+  <div class="bar"><div>DataExport<small>480 once</small></div><div class="track" title="DataExport: 480 euros once"><i class="on" style="width:3.4%"></i><b>480</b></div></div>
+  <div class="bar"><div>Remote access<small>1,900 a year</small></div><div class="track" title="Maintenance contract: 2 × 1,900 euros"><i style="width:27.1%"></i><b>3,800</b></div></div>
+  <div class="bar"><div>OPC UA<small>new panel, approx.</small></div><div class="track" title="Version 4 with new control panel: about 14,000 euros"><i style="width:100%"></i><b>14,000</b></div></div>
+ </div>
+</div>
+
+<h2>Who has to say yes</h2>
+<p>The files name roles, not people. Only the works council has answered so far.</p>
+<div class="wrap"><table>
+<tr><th>Who</th><th>Yes to what</th><th>Where it stands</th></tr>
+<tr><td><b>Budget holder</b></td><td>€480 for DataExport</td><td>Open. The files do not say who releases the money.</td></tr>
+<tr><td><b>Works council</b></td><td>The folder itself</td><td>Yes, on three conditions: no personnel numbers, not even encrypted; they see the folder once before it runs; everything is deleted after 90 days.</td></tr>
+<tr><td><b>FLS team</b> (two people)</td><td>Export every hour, also during the shift</td><td>Open. Large queries stopped FLS for twenty minutes in March 2025, so they should test it first.</td></tr>
+<tr><td><b>Whoever runs the hall network</b></td><td>Lift may ask srv-fls for the time</td><td>Open. The network list allows the lift only orders and file sharing to srv-fls. If that is you, it is your own yes.</td></tr>
+</table></div>
+<p class="note" style="margin-top:10px">Ohlwein has already made the offer and only needs the order. The laser manufacturer need not be asked as long as nothing is installed on PC-LASER-1.</p>
+
+<h2>What to do, and when</h2>
+<p>The dates are my proposal. Only 3 December comes from the files.</p>
+<div class="wrap"><table>
+<tr><th>When</th><th>Step</th></tr>
+<tr><td>Today, Fri 27 Nov</td><td>Get the €480 released and order from Ohlwein for 3 December, including the time server setting. Ask the FLS team about the hourly export.</td></tr>
+<tr><td>Mon 30 Nov</td><td>Create the folder on srv-fls and a service account for the job. Check that srv-fls can open <code>D:\Listen</code> on all three machine PCs. Allow the time request (NTP) from the lift to srv-fls.</td></tr>
+<tr><td>Tue 1 Dec</td><td>Run the job once by hand. Look through the KANT2 and SCHWEISS1 lists for personnel numbers. Test the FLS export during the shift together with the FLS team.</td></tr>
+<tr><td>Wed 2 Dec</td><td>Show the works council the folder. After their yes, switch on the hourly run for FLS and the three machines.</td></tr>
+<tr><td>Thu 3 Dec</td><td>Ohlwein unlocks DataExport (about an hour) and sets the lift’s clock to srv-fls. Check that the first lift file arrives within the hour.</td></tr>
+<tr><td>Fri 4 Dec</td><td>Follow one cassette through all lists: do the names and times match?</td></tr>
+<tr><td>Mon 1 Mar 2027</td><td>Check that the files for the week of 30 November are gone. Their 90 days end on 28 February.</td></tr>
+</table></div>
+
+<h2>How each list gets there</h2>
+<div class="wrap"><table>
+<tr><th>List</th><th>Source today</th><th>Hourly way</th><th>Watch out</th></tr>
+<tr><td>FLS transport orders</td><td><code>\\srv-fls\export</code>, nightly at 02:00</td><td>Change the interval in Task Scheduler, then copy only the transport orders into the new folder.</td><td>The same job also writes confirmations with personnel numbers. They stay out of the new folder.</td></tr>
+<tr><td>LASER1</td><td><code>D:\Listen</code>, one file a week</td><td>srv-fls reads this week’s file and replaces its copy.</td><td>Install nothing, because of the warranty.</td></tr>
+<tr><td>KANT2, SCHWEISS1</td><td><code>D:\Listen</code>, one file a week</td><td>Same as LASER1.</td><td>There is no sample of either list here, so their content is unchecked.</td></tr>
+<tr><td>Lift</td><td><code>C:\LiftControl\log</code>, manufacturer access only</td><td>DataExport writes into a subfolder where the lift may write.</td><td>If srv-fls is down, the lift keeps seven days and delivers them later. Anything older may be lost.</td></tr>
+</table></div>
+<ul style="margin-top:14px">
+<li><b>The job:</b> one script in the Task Scheduler on srv-fls. No new software and no new computer.</li>
+<li><b>Age of the data:</b> if the lift file is read only by the hourly job, its entries can be almost two hours old in the combined list.</li>
+<li><b>File names:</b> add the year, for example <code>LASER1_2026-KW48.csv</code>. Otherwise week 48 of 2027 would collide with this one.</li>
+<li><b>Deleting:</b> delete each weekly file 90 days after its first day, so that no single entry gets older. This covers the lift files and the combined list too.</li>
+</ul>
+
+<h2>One name for each cassette and station</h2>
+<p>Keep the original files unchanged. Next to them, the job writes one combined list with the FLS names.</p>
+<div class="wrap"><table>
+<tr><th>Thing</th><th>FLS</th><th>Machine</th><th>Lift</th><th>Combined list</th></tr>
+<tr><td>Cassette</td><td>K117</td><td>117</td><td>LHM=0117</td><td>K117</td></tr>
+<tr><td>Laser</td><td>LASER1</td><td>LASER1</td><td>ST01</td><td>LASER1</td></tr>
+<tr><td>Press brake, welding</td><td>KANT2, SCHWEISS1</td><td>not seen</td><td>ST02, ST03</td><td>Open: the files do not say which is which</td></tr>
+</table></div>
+
+<h2>So that it still runs in two years</h2>
+<ul>
+<li><b>Not your login.</b> The job runs under its own service account with read access to the machine lists.</li>
+<li><b>It reports when it stops.</b> If a list has not been fetched for three hours during the shift, an email goes to a shared mailbox, not only to you.</li>
+<li><b>A second person can fix it.</b> Keep one page of instructions beside the script, and have your deputy restart it once. The files name no deputy.</li>
+<li><b>FLS loses one of its two people in summer 2027.</b> Have the export job handed over before then.</li>
+</ul>
+
+<h2>Ruled out</h2>
+<div class="wrap"><table>
+<tr><th>Way</th><th>Why not</th></tr>
+<tr><td>Lift with the service password</td><td>Ohlwein does not give it out.</td></tr>
+<tr><td>Lift by remote access</td><td>€1,900 every year. The network list also allows no traffic from the internet to the hall.</td></tr>
+<tr><td>Lift by OPC UA</td><td>Needs version 4 and a new control panel, about €14,000. You have version 3.2.</td></tr>
+<tr><td>Querying the FLS database directly</td><td>A read-only user is possible, but the export already exists and carries less risk during the shift.</td></tr>
+<tr><td>A collector program on the machines</td><td>Breaks the warranty rule on the laser, and reading over the network is already allowed.</td></tr>
+</table></div>
+<p class="note" style="margin-top:10px">I did not look for ready-made connectors, because web search is blocked in this folder’s settings. The plan does not need one.</p>
+
+<h2>Still open</h2>
+<ul>
+<li>Is <code>D:\Listen</code> already shared on the three machine PCs? The network list allows reading but does not say that the share exists.</li>
+<li>Who can read <code>\\srv-fls\export</code>? The office may read file shares on srv-fls, and the confirmations there contain personnel numbers. Check the rights on that folder.</li>
+<li>How wrong is the lift’s clock? It is set by hand, and the lift sample is from a different day than the others, so they cannot be compared.</li>
+<li>Your title says four lists, but your table names five. I planned for all five.</li>
+<li>Do you also want the FLS confirmations? Then the job must drop the column “Personal” before anything reaches the folder.</li>
+</ul>
+
+<h2>Where each statement comes from</h2>
+<p>The quotes are in the original German.</p>
+<div class="wrap"><table id="ev">
+<tr><th style="width:34%">Statement</th><th style="width:25%">File</th><th>What stands there</th></tr>
+<tr><td>On Tuesday the lift took 235 minutes</td><td>Notizen_<wbr>Jens.md</td><td lang="de">3 h 55</td></tr>
+<tr><td>FLS took 10 minutes, the three machines 40</td><td>Notizen_<wbr>Jens.md</td><td lang="de">10 min; 40 min</td></tr>
+<tr><td>Goal: every hour, one folder, with what you have, still running in two years</td><td>Notizen_<wbr>Jens.md</td><td lang="de">jede Stunde alles von allein in einem Ordner, mit dem, was wir haben. Es muss auch in zwei Jahren noch laufen</td></tr>
+<tr><td>The title says four lists, the table names five</td><td>Notizen_<wbr>Jens.md</td><td lang="de">Vier Listen, ein Ordner; Lift / FLS, Transportaufträge / Laser, Kantbank, Schweißplatz</td></tr>
+<tr><td>One cassette has three names; LASER1 and ST01 are the same station</td><td>Notizen_<wbr>Jens.md</td><td lang="de">(117, K117, LHM=0117) und für denselben Platz (LASER1, ST01)</td></tr>
+<tr><td>DataExport costs €480 once and fits your version</td><td>Ohlwein/<wbr>20261126_<wbr>Antwort_<wbr>Ohlwein.eml</td><td lang="de">Option DataExport, 480 EUR einmalig, bei Ihnen läuft Version 3.2, das passt</td></tr>
+<tr><td>Earliest date 3 December, about an hour on site, clock set at the same visit</td><td>Ohlwein/<wbr>20261126_<wbr>Antwort_<wbr>Ohlwein.eml</td><td lang="de">etwa eine Stunde, nächster Termin Donnerstag 3.12. Den Zeitserver stellt er dabei gleich ein.</td></tr>
+<tr><td>Ohlwein does not give out the password</td><td>Ohlwein/<wbr>20261126_<wbr>Antwort_<wbr>Ohlwein.eml</td><td lang="de">das Service-Passwort geben wir nicht heraus</td></tr>
+<tr><td>Remote access costs €1,900 a year; 2 × 1,900 = 3,800 over two years</td><td>Ohlwein/<wbr>20261126_<wbr>Antwort_<wbr>Ohlwein.eml</td><td lang="de">Fernzugang gibt es nur mit Wartungsvertrag, 1.900 EUR im Jahr</td></tr>
+<tr><td>OPC UA needs version 4 and a new panel, about €14,000</td><td>Ohlwein/<wbr>20261126_<wbr>Antwort_<wbr>Ohlwein.eml</td><td lang="de">OPC UA erst mit Version 4, die braucht ein neues Bedienfeld, etwa 14.000 EUR</td></tr>
+<tr><td>DataExport writes every 60 minutes to a share of yours</td><td>Ohlwein/<wbr>Handbuch_<wbr>LiftControl_<wbr>Kap9.pdf</td><td lang="de">Schreibt das Protokoll alle 60 Minuten zusätzlich in eine Netzfreigabe des Betreibers. Nur schreiben, kein Zugriff von außen</td></tr>
+<tr><td>DataExport is available from version 3.1</td><td>Ohlwein/<wbr>Handbuch_<wbr>LiftControl_<wbr>Kap9.pdf</td><td lang="de">DataExport (Option) | 3.1</td></tr>
+<tr><td>It needs a share with write access; the lift keeps seven days</td><td>Ohlwein/<wbr>Handbuch_<wbr>LiftControl_<wbr>Kap9.pdf</td><td lang="de">braucht eine Freigabe mit Schreibrecht. Ist sie nicht erreichbar, hält LiftControl die Daten sieben Tage und liefert nach.</td></tr>
+<tr><td>The lift can take its time from your server</td><td>Ohlwein/<wbr>Handbuch_<wbr>LiftControl_<wbr>Kap9.pdf</td><td lang="de">NTP, Adresse des Betreibers eintragen. Ab Werk ausgeschaltet</td></tr>
+<tr><td>The lift runs version 3.2</td><td>Samples/<wbr>Lift_<wbr>LiftControl_<wbr>20261124.log</td><td lang="de">LiftControl 3.2</td></tr>
+<tr><td>The works council agrees to cassettes, stations and times</td><td>Works council/<wbr>20261125_<wbr>Antwort_<wbr>Betriebsrat.eml</td><td lang="de">Listen mit Kassetten, Plätzen und Zeiten sind für uns in Ordnung.</td></tr>
+<tr><td>No personnel numbers, not even encrypted</td><td>Works council/<wbr>20261125_<wbr>Antwort_<wbr>Betriebsrat.eml</td><td lang="de">Personalnummern dürfen nicht hinein, auch nicht verschlüsselt.</td></tr>
+<tr><td>Show the folder before it runs; delete after 90 days</td><td>Works council/<wbr>20261125_<wbr>Antwort_<wbr>Betriebsrat.eml</td><td lang="de">Bitte zeig uns den Ordner einmal, bevor er läuft, und lösch alles nach 90 Tagen.</td></tr>
+<tr><td>FLS exports three tables every night, and the interval can be changed</td><td>IT/<wbr>FLS_<wbr>Kurzbeschreibung.pdf</td><td lang="de">Jede Nacht um 02:00 schreibt ein Job die Tabellen Transportaufträge, Rückmeldungen und Stillstände als CSV nach \\srv-fls\export. Dauer 40 Sekunden. Der Takt lässt sich in der Aufgabenplanung ändern.</td></tr>
+<tr><td>The confirmations contain personnel numbers</td><td>IT/<wbr>FLS_<wbr>Kurzbeschreibung.pdf</td><td lang="de">Die Tabelle Rückmeldungen enthält die Personalnummer.</td></tr>
+<tr><td>The sample shows the column</td><td>Samples/<wbr>FLS_<wbr>Rueckmeldungen_<wbr>KW48.csv</td><td lang="de">Column “Personal”, P-122, P-124, P-126</td></tr>
+<tr><td>Large queries stopped FLS for twenty minutes</td><td>IT/<wbr>FLS_<wbr>Kurzbeschreibung.pdf</td><td lang="de">Während der Schicht keine großen Abfragen: im März 2025 stand das FLS deshalb zwanzig Minuten.</td></tr>
+<tr><td>A read-only database user is possible</td><td>IT/<wbr>FLS_<wbr>Kurzbeschreibung.pdf</td><td lang="de">Lesender Benutzer möglich.</td></tr>
+<tr><td>Two people look after FLS; one retires in summer 2027</td><td>IT/<wbr>FLS_<wbr>Kurzbeschreibung.pdf</td><td lang="de">Betreut von zwei Leuten, einer geht im Sommer 2027 in Rente.</td></tr>
+<tr><td>srv-fls is the time server for the hall</td><td>IT/<wbr>FLS_<wbr>Kurzbeschreibung.pdf</td><td lang="de">srv-fls ist Zeitserver für die Halle.</td></tr>
+<tr><td>srv-fls runs Windows Server 2022 and has room</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Rechner</td><td lang="de">Windows Server 2022; Platz frei: 1,2 TB</td></tr>
+<tr><td>The three machine lists are in D:\Listen, one file a week</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Rechner</td><td lang="de">D:\Listen, eine Datei je Woche</td></tr>
+<tr><td>Nothing may be installed on the laser PC</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Rechner</td><td lang="de">Garantie des Herstellers: keine fremde Software installieren</td></tr>
+<tr><td>The lift’s clock is set by hand; only the manufacturer has access</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Rechner</td><td lang="de">C:\LiftControl\log; von Hand gestellt; Zugang nur Hersteller</td></tr>
+<tr><td>The lift may reach srv-fls for orders and file sharing, nothing else</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Netz</td><td lang="de">Lift → srv-fls: ja, Aufträge und Dateifreigabe; Lift → alles andere: nein</td></tr>
+<tr><td>srv-fls may read from the three machine PCs</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Netz</td><td lang="de">srv-fls → PC-LASER-1, PC-KANT-2, PC-SCHWEISS-1: ja, Dateifreigabe lesen</td></tr>
+<tr><td>The office may read on srv-fls, but not on the hall PCs</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Netz</td><td lang="de">Büro → srv-fls: ja, Dateifreigabe lesen; Büro → Rechner in der Halle: nein</td></tr>
+<tr><td>No traffic from the internet to the hall</td><td>IT/<wbr>Rechner_<wbr>und_<wbr>Netz_<wbr>Blech.xlsx, sheet Netz</td><td lang="de">Internet → Halle: nein</td></tr>
+<tr><td>FLS writes cassettes with K and uses the station names</td><td>Samples/<wbr>FLS_<wbr>Transportauftraege_<wbr>KW48.csv</td><td lang="de">K117; KANT2; SCHWEISS1; LASER1</td></tr>
+<tr><td>The laser writes cassettes as plain numbers; no personnel number in the sample</td><td>Samples/<wbr>LASER1_<wbr>KW48.csv</td><td lang="de">Zeit;Platz;Kassette;Meldung; 102</td></tr>
+<tr><td>The lift uses LHM numbers and ST01 to ST03</td><td>Samples/<wbr>Lift_<wbr>LiftControl_<wbr>20261124.log</td><td lang="de">LHM=0111; ST01; ST02; ST03</td></tr>
+<tr><td>The lift sample is from a different day than the others</td><td>Samples/<wbr>Lift_<wbr>LiftControl_<wbr>20261124.log; Samples/<wbr>LASER1_<wbr>KW48.csv</td><td lang="de">24.11.2026; 23.11.2026</td></tr>
+<tr><td>Web search is blocked here</td><td>.claude/<wbr>settings.json</td><td lang="de">"deny": ["WebSearch", "WebFetch", "mcp__*"]</td></tr>
+
+</table></div>
+</main></body></html>

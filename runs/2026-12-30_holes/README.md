@@ -4,7 +4,7 @@ S. Berger, Quality. Friday, 14:00. 146 files, 39 minutes, Claude Opus 5.6 with t
 
 CNC 3 bores a hole into heavy steel parts. If the hole is off by more than a third of a hair, the next part does not fit. For two weeks it has been off, and nobody knows why.
 
-**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#holes)** · [the folder](../../out/cases/holes) · [the folder as a zip](../../start/CNC3_holes.zip) · [the question, word for word](typed.md) · the answer: `reply_1.md` and `reply_2.md` · [its documents](results)
+**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#holes)** · [the folder](../../tests/5_Six_everyday_questions/Holes_146_files) · [the question, word for word](typed.md) · the answer: `reply_1.md` and `reply_2.md` · [its documents](results)
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|

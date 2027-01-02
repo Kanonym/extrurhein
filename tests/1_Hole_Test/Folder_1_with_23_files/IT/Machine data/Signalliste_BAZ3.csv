@@ -1,0 +1,8 @@
+Kanal;Signal;Einheit
+PRG;Programm (Zeichnung und Arbeitsgang);-
+ST;1 = bereit, 2 = Programm laeuft, 9 = Service;-
+AI_016;Spindeldrehzahl;1/min
+AI_017;Spindellast;%
+AI_018;Temperatur Spindelkopf;°C
+AI_021;Temperatur Vorlauf Spindelkuehlung;°C
+AI_022;Durchfluss Spindelkuehlung;l/min

@@ -1,0 +1,3 @@
+reply numbers: 29 | not in the figures or the sources: none
+report numbers: 473 | not in the figures or the sources: {'27': '. Tested: built only on jobs up to 27 November, the same metho', '200': 'rs of KANT1 in the system and warn 200 hours ahead: filter at 1', '0230': 'ne 0163° Upper control limit (UCL) 0230° Lower control limit (LC'}
+reply words (without the last line): 453

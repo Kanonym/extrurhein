@@ -67,7 +67,7 @@ DOCS = dict(
 TALK = dict(by="We invented the factory, its files and the faults. The AI’s answers are real and recorded. " + BY, host=HOST, h="Two ways to start with AI", sub="Same invented factory, Friday, 20 November, same AI: Claude for Manufacturing. Here the quality manager asks. We recorded what Claude did, on 27 December: other runs than on the start page.",
             l="The usual way", r="One fault first",
             note="One run each: examples, not statistics. We wrote the faults and filled the small folder. That firms often start the usual way is experience, not a survey.",
-            doh="Do it yourself", plan=PLAN, need=NEED, dl=[["The_lift.zip", "The lift", "zip, 0.2 MB: 22 files for one question. Five more folders: Try it yourself"], ["ExtruRhein_one_fault.zip", "One fault, the folder filled", "zip, 0.6 MB: 158 files, 144 of this case, an old case, notes"], ["One_fault_empty.zip", "The same folder, empty", "zip, for your own plant"]])
+            doh="Do it yourself", plan=PLAN, need=NEED, dl=[["https://github.com/Kanonym/extrurhein/tree/main/tests", "The folders of the tests", "on GitHub, to look at or to take along"], ["https://github.com/Kanonym/extrurhein/blob/main/start/ExtruRhein_one_fault.zip", "One fault, the folder filled", "a zip on GitHub: 158 files, 144 of this case, an old case, notes"], ["https://github.com/Kanonym/extrurhein/blob/main/start/One_fault_empty.zip", "The same folder, empty", "a zip on GitHub, for your own plant"]])
 
 
 def check(html):

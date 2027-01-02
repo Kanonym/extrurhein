@@ -1,0 +1,369 @@
+orders (1224, 11) | withdrawals (609, 7)
+['Auftrag', 'Anlage', 'Arbeit', 'Art', 'Geplant', 'Erledigt', 'Plan-Stunden', 'Ist-Stunden', 'Material', 'Status', 'Rückgemeldet von']
+['Beleg', 'Datum', 'Material', 'Menge', 'Bewegung', 'Auftrag', 'Lagerort']
+
+-- Anlage values as written
+Anlage
+DREH4           71
+KANT1           68
+SAEGE1          68
+KRAN3           65
+DZ2             63
+KOMPR1          61
+KRAN1           61
+BAZ1            59
+KANT2           57
+SCHWEISS2       55
+STRAHL1         53
+LIFT1           51
+KRAN2           48
+LASER2          48
+KOMPR2          48
+TROCK1          45
+LASER1          43
+SCHWEISS1       43
+ROBOT1          38
+BAZ3            36
+LACK1           31
+BAZ 3           19
+LASER 2         19
+Kran2           17
+SCHW1           16
+Laser 1         14
+Kompressor 2    14
+LACKIER1        13
+
+-- Status
+Status
+erledigt    1224
+
+-- Art
+Art
+geplant    741
+Störung    483
+
+-- Rückgemeldet von
+Rückgemeldet von
+4402      254
+4420      244
+4416      234
+4405      221
+4411      214
+IHPLAN     57
+
+-- Arbeit
+Arbeit
+Luftfilter wechseln                      108
+Not-Halt prüfen                          106
+Endschalter tauschen                     103
+Lichtschranke prüfen                     103
+Schmierstellen abschmieren                94
+Schlauch ersetzen                         90
+Lager ersetzen                            89
+Leckage suchen                            87
+Führung nachstellen                       81
+Ölfilter wechseln                         78
+Kühlmittel wechseln                       76
+Keilriemen wechseln                       71
+Jahreswartung                             68
+Sensor ersetzen                           68
+Lichtschranke ersetzen                     1
+Dichtungssatz Zylinder Y1/Y2 wechseln      1
+
+-- Material
+Material
+                          615
+Luftfilter                108
+Endschalter               103
+Hydraulikschlauch          90
+Rillenkugellager           89
+Ölfilter                   78
+Keilriemen                 71
+Näherungsschalter          68
+Lichtschranke 30 mm         1
+Dichtungssatz KANT 170      1
+
+-- all orders on any bending press: 125
+         Auftrag Anlage                                 Arbeit      Art     Geplant    Erledigt Plan-Stunden Ist-Stunden                Material    Status Rückgemeldet von
+1     IH-26-0002  KANT1                    Luftfilter wechseln  Störung  05.01.2026  10.01.2026          1,0         1,0              Luftfilter  erledigt           IHPLAN
+10    IH-26-0011  KANT1                   Lichtschranke prüfen  geplant  07.01.2026  10.01.2026          0,5         0,5                          erledigt             4416
+20    IH-26-0021  KANT2                    Luftfilter wechseln  Störung  09.01.2026  10.01.2026          1,0         1,8              Luftfilter  erledigt             4416
+25    IH-26-0026  KANT1                   Endschalter tauschen  geplant  12.01.2026  17.01.2026          1,0                         Endschalter  erledigt             4416
+30    IH-26-0031  KANT2                   Endschalter tauschen  geplant  13.01.2026  17.01.2026          1,0         1,0             Endschalter  erledigt             4402
+35    IH-26-0036  KANT1                   Endschalter tauschen  geplant  14.01.2026  17.01.2026          1,0         1,0             Endschalter  erledigt             4411
+39    IH-26-0040  KANT1                    Luftfilter wechseln  Störung  15.01.2026  17.01.2026          1,0         0,8              Luftfilter  erledigt             4405
+44    IH-26-0045  KANT1                   Lichtschranke prüfen  geplant  19.01.2026  24.01.2026          0,5         0,5                          erledigt             4420
+51    IH-26-0052  KANT1                   Lichtschranke prüfen  geplant  20.01.2026  24.01.2026          0,5         0,5                          erledigt           IHPLAN
+57    IH-26-0058  KANT1                 Lichtschranke ersetzen  Störung  21.01.2026  21.01.2026          2,0         1,8     Lichtschranke 30 mm  erledigt             4405
+58    IH-26-0059  KANT2                    Luftfilter wechseln  geplant  21.01.2026  24.01.2026          1,0         0,8              Luftfilter  erledigt             4405
+62    IH-26-0063  KANT1                        Not-Halt prüfen  Störung  22.01.2026  24.01.2026          0,5         0,5                          erledigt             4402
+65    IH-26-0066  KANT2                    Luftfilter wechseln  geplant  23.01.2026  24.01.2026          1,0         0,5              Luftfilter  erledigt             4402
+83    IH-26-0084  KANT1                   Lichtschranke prüfen  geplant  30.01.2026  31.01.2026          0,5         0,8                          erledigt             4420
+90    IH-26-0091  KANT2             Schmierstellen abschmieren  geplant  02.02.2026  07.02.2026          1,0         1,0                          erledigt             4420
+96    IH-26-0097  KANT2             Schmierstellen abschmieren  geplant  03.02.2026  07.02.2026          1,0         0,5                          erledigt             4416
+105   IH-26-0106  KANT2                    Luftfilter wechseln  Störung  05.02.2026  07.02.2026          1,0         0,8              Luftfilter  erledigt             4416
+112   IH-26-0113  KANT1                   Lichtschranke prüfen  geplant  06.02.2026  07.02.2026          0,5         0,5                          erledigt             4420
+159   IH-26-0160  KANT1                   Endschalter tauschen  Störung  20.02.2026  21.02.2026          1,0         0,8             Endschalter  erledigt             4402
+166   IH-26-0167  KANT2                    Luftfilter wechseln  geplant  24.02.2026  28.02.2026          1,0         0,8              Luftfilter  erledigt             4420
+175   IH-26-0176  KANT1                   Lichtschranke prüfen  Störung  26.02.2026  28.02.2026          0,5         0,5                          erledigt             4411
+201   IH-26-0202  KANT1             Schmierstellen abschmieren  Störung  04.03.2026  07.03.2026          1,0         1,2                          erledigt             4416
+210   IH-26-0211  KANT2                   Endschalter tauschen  geplant  06.03.2026  07.03.2026          1,0         1,0             Endschalter  erledigt           IHPLAN
+211   IH-26-0212  KANT2                    Luftfilter wechseln  geplant  06.03.2026  07.03.2026          1,0         1,0              Luftfilter  erledigt           IHPLAN
+220   IH-26-0221  KANT2                   Lichtschranke prüfen  Störung  10.03.2026  14.03.2026          0,5         0,5                          erledigt             4416
+232   IH-26-0233  KANT1                   Lichtschranke prüfen  geplant  12.03.2026  14.03.2026          0,5         0,5                          erledigt             4405
+241   IH-26-0242  KANT1                   Lichtschranke prüfen  geplant  13.03.2026  14.03.2026          0,5         0,5                          erledigt             4411
+250   IH-26-0251  KANT1                        Not-Halt prüfen  geplant  18.03.2026  21.03.2026          0,5         0,5                          erledigt             4402
+268   IH-26-0269  KANT1                        Not-Halt prüfen  geplant  20.03.2026  21.03.2026          0,5         0,5                          erledigt             4420
+273   IH-26-0274  KANT2                   Endschalter tauschen  Störung  23.03.2026  28.03.2026          1,0         1,0             Endschalter  erledigt             4402
+283   IH-26-0284  KANT1             Schmierstellen abschmieren  Störung  25.03.2026  28.03.2026          1,0         1,2                          erledigt             4402
+286   IH-26-0287  KANT2                        Not-Halt prüfen  Störung  26.03.2026  28.03.2026          0,5         0,8                          erledigt             4416
+287   IH-26-0288  KANT2                        Not-Halt prüfen  geplant  26.03.2026  28.03.2026          0,5         0,5                          erledigt             4402
+313   IH-26-0314  KANT1                    Luftfilter wechseln  geplant  31.03.2026  04.04.2026          1,0         0,8              Luftfilter  erledigt             4420
+319   IH-26-0320  KANT1                   Endschalter tauschen  geplant  01.04.2026  04.04.2026          1,0         0,8             Endschalter  erledigt             4416
+322   IH-26-0323  KANT2                   Lichtschranke prüfen  geplant  02.04.2026  04.04.2026          0,5         0,5                          erledigt             4411
+330   IH-26-0331  KANT2             Schmierstellen abschmieren  Störung  06.04.2026  11.04.2026          1,0         1,0                          erledigt             4411
+335   IH-26-0336  KANT2                   Endschalter tauschen  geplant  08.04.2026  11.04.2026          1,0         0,8             Endschalter  erledigt             4416
+366   IH-26-0367  KANT1                   Endschalter tauschen  geplant  20.04.2026  25.04.2026          1,0         1,0             Endschalter  erledigt             4402
+375   IH-26-0376  KANT1                   Endschalter tauschen  Störung  22.04.2026  25.04.2026          1,0         1,2             Endschalter  erledigt             4416
+376   IH-26-0377  KANT2                   Endschalter tauschen  geplant  22.04.2026  25.04.2026          1,0         1,0             Endschalter  erledigt           IHPLAN
+377   IH-26-0378  KANT2                    Luftfilter wechseln  Störung  22.04.2026  25.04.2026          1,0         1,2              Luftfilter  erledigt             4416
+378   IH-26-0379  KANT2                        Not-Halt prüfen  Störung  22.04.2026  25.04.2026          0,5         0,8                          erledigt             4416
+406   IH-26-0407  KANT1                    Luftfilter wechseln  geplant  30.04.2026  02.05.2026          1,0         1,0              Luftfilter  erledigt             4402
+407   IH-26-0408  KANT1                    Luftfilter wechseln  geplant  30.04.2026  02.05.2026          1,0         1,8              Luftfilter  erledigt             4402
+409   IH-26-0410  KANT1                        Not-Halt prüfen  geplant  01.05.2026  02.05.2026          0,5         1,0                          erledigt             4420
+421   IH-26-0422  KANT1                   Endschalter tauschen  geplant  06.05.2026  09.05.2026          1,0         1,2             Endschalter  erledigt             4420
+422   IH-26-0423  KANT1                   Lichtschranke prüfen  geplant  06.05.2026  09.05.2026          0,5         0,5                          erledigt             4411
+430   IH-26-0431  KANT2                   Lichtschranke prüfen  Störung  08.05.2026  09.05.2026          0,5         0,5                          erledigt             4402
+448   IH-26-0449  KANT2                    Luftfilter wechseln  geplant  14.05.2026  16.05.2026          1,0         1,8              Luftfilter  erledigt             4405
+453   IH-26-0454  KANT2                        Not-Halt prüfen  Störung  15.05.2026  16.05.2026          0,5                                      erledigt             4411
+460   IH-26-0461  KANT1                   Lichtschranke prüfen  geplant  18.05.2026  23.05.2026          0,5         0,8                          erledigt             4420
+461   IH-26-0462  KANT1             Schmierstellen abschmieren  geplant  18.05.2026  23.05.2026          1,0         1,2                          erledigt             4416
+472   IH-26-0473  KANT1                   Lichtschranke prüfen  geplant  20.05.2026  23.05.2026          0,5         0,8                          erledigt             4416
+503   IH-26-0504  KANT2                    Luftfilter wechseln  geplant  01.06.2026  06.06.2026          1,0         1,0              Luftfilter  erledigt           IHPLAN
+509   IH-26-0510  KANT2                        Not-Halt prüfen  geplant  03.06.2026  06.06.2026          0,5         0,5                          erledigt             4416
+516   IH-26-0517  KANT2             Schmierstellen abschmieren  Störung  04.06.2026  06.06.2026          1,0         1,5                          erledigt             4420
+522   IH-26-0523  KANT2                    Luftfilter wechseln  Störung  05.06.2026  06.06.2026          1,0         1,5              Luftfilter  erledigt             4405
+527   IH-26-0528  KANT1                   Endschalter tauschen  Störung  09.06.2026  13.06.2026          1,0         1,8             Endschalter  erledigt             4420
+528   IH-26-0529  KANT2                    Luftfilter wechseln  geplant  09.06.2026  13.06.2026          1,0         1,5              Luftfilter  erledigt             4411
+536   IH-26-0537  KANT1                   Lichtschranke prüfen  geplant  10.06.2026  13.06.2026          0,5         0,5                          erledigt             4402
+549   IH-26-0550  KANT1                    Luftfilter wechseln  geplant  15.06.2026  20.06.2026          1,0         1,8              Luftfilter  erledigt             4405
+554   IH-26-0555  KANT1                      Ölfilter wechseln  geplant  16.06.2026  16.06.2026          1,5         1,5                Ölfilter  erledigt             4402
+566   IH-26-0567  KANT1                   Endschalter tauschen  geplant  18.06.2026  20.06.2026          1,0         1,0             Endschalter  erledigt             4405
+567   IH-26-0568  KANT1             Schmierstellen abschmieren  geplant  18.06.2026  20.06.2026          1,0         1,2                          erledigt             4420
+580   IH-26-0581  KANT2                   Endschalter tauschen  Störung  22.06.2026  27.06.2026          1,0         1,0             Endschalter  erledigt             4411
+595   IH-26-0596  KANT1                   Endschalter tauschen  geplant  26.06.2026  27.06.2026          1,0         1,0             Endschalter  erledigt             4416
+628   IH-26-0629  KANT1                    Luftfilter wechseln  geplant  06.07.2026  11.07.2026          1,0         0,5              Luftfilter  erledigt             4411
+648   IH-26-0649  KANT2                        Not-Halt prüfen  geplant  09.07.2026  11.07.2026          0,5         1,0                          erledigt             4420
+670   IH-26-0671  KANT2             Schmierstellen abschmieren  Störung  16.07.2026  18.07.2026          1,0         1,0                          erledigt             4420
+700   IH-26-0701  KANT1                   Endschalter tauschen  geplant  23.07.2026  25.07.2026          1,0         0,8             Endschalter  erledigt             4405
+726   IH-26-0727  KANT2                        Not-Halt prüfen  geplant  30.07.2026  01.08.2026          0,5         0,8                          erledigt             4402
+754   IH-26-0755  KANT1                   Lichtschranke prüfen  geplant  06.08.2026  08.08.2026          0,5         0,5                          erledigt             4411
+766   IH-26-0767  KANT2                    Luftfilter wechseln  geplant  10.08.2026  15.08.2026          1,0         1,8              Luftfilter  erledigt             4402
+773   IH-26-0774  KANT1                    Luftfilter wechseln  Störung  11.08.2026  15.08.2026          1,0         1,8              Luftfilter  erledigt             4411
+780   IH-26-0781  KANT2                    Luftfilter wechseln  Störung  12.08.2026  15.08.2026          1,0         1,2              Luftfilter  erledigt             4405
+785   IH-26-0786  KANT1             Schmierstellen abschmieren  geplant  13.08.2026  15.08.2026          1,0         1,0                          erledigt           IHPLAN
+788   IH-26-0789  KANT1                    Luftfilter wechseln  Störung  14.08.2026  15.08.2026          1,0         1,0              Luftfilter  erledigt             4405
+789   IH-26-0790  KANT2                   Lichtschranke prüfen  geplant  14.08.2026  15.08.2026          0,5         0,8                          erledigt             4411
+796   IH-26-0797  KANT1                   Lichtschranke prüfen  geplant  18.08.2026  22.08.2026          0,5         0,5                          erledigt             4416
+822   IH-26-0823  KANT1                    Luftfilter wechseln  Störung  24.08.2026  29.08.2026          1,0         1,8              Luftfilter  erledigt             4411
+825   IH-26-0826  KANT1                        Not-Halt prüfen  geplant  25.08.2026  29.08.2026          0,5         0,5                          erledigt             4416
+837   IH-26-0838  KANT2                   Endschalter tauschen  geplant  27.08.2026  29.08.2026          1,0                         Endschalter  erledigt             4420
+846   IH-26-0847  KANT2                    Luftfilter wechseln  Störung  31.08.2026  05.09.2026          1,0         1,8              Luftfilter  erledigt             4402
+858   IH-26-0859  KANT1                    Luftfilter wechseln  geplant  03.09.2026  05.09.2026          1,0         1,2              Luftfilter  erledigt             4416
+866   IH-26-0867  KANT1             Schmierstellen abschmieren  geplant  04.09.2026  05.09.2026          1,0         1,8                          erledigt             4411
+873   IH-26-0874  KANT2             Schmierstellen abschmieren  geplant  07.09.2026  12.09.2026          1,0         1,5                          erledigt             4402
+877   IH-26-0878  KANT1                    Luftfilter wechseln  Störung  08.09.2026  12.09.2026          1,0         0,5              Luftfilter  erledigt             4411
+890   IH-26-0891  KANT1                   Lichtschranke prüfen  geplant  11.09.2026  12.09.2026          0,5         0,8                          erledigt             4416
+891   IH-26-0892  KANT1             Schmierstellen abschmieren  Störung  11.09.2026  12.09.2026          1,0         1,5                          erledigt             4416
+918   IH-26-0919  KANT2                   Lichtschranke prüfen  Störung  18.09.2026  19.09.2026          0,5         0,5                          erledigt             4402
+922   IH-26-0923  KANT1             Schmierstellen abschmieren  geplant  21.09.2026  26.09.2026          1,0         1,5                          erledigt             4402
+932   IH-26-0933  KANT2                   Lichtschranke prüfen  geplant  22.09.2026  26.09.2026          0,5         0,8                          erledigt             4405
+947   IH-26-0948  KANT1                        Not-Halt prüfen  geplant  28.09.2026  03.10.2026          0,5         0,5                          erledigt             4402
+951   IH-26-0952  KANT1                        Not-Halt prüfen  geplant  29.09.2026  03.10.2026          0,5         0,8                          erledigt             4420
+952   IH-26-0953  KANT2             Schmierstellen abschmieren  geplant  29.09.2026  03.10.2026          1,0                                      erledigt             4402
+953   IH-26-0954  KANT2             Schmierstellen abschmieren  geplant  29.09.2026  03.10.2026          1,0         1,0                          erledigt             4402
+968   IH-26-0969  KANT2                    Luftfilter wechseln  geplant  02.10.2026  03.10.2026          1,0         1,0              Luftfilter  erledigt             4411
+971   IH-26-0972  KANT1  Dichtungssatz Zylinder Y1/Y2 wechseln  geplant  05.10.2026  10.10.2026         11,0        10,5  Dichtungssatz KANT 170  erledigt             4411
+991   IH-26-0992  KANT2             Schmierstellen abschmieren  geplant  08.10.2026  10.10.2026          1,0         0,8                          erledigt             4402
+995   IH-26-0996  KANT2                        Not-Halt prüfen  geplant  09.10.2026  10.10.2026          0,5         0,8                          erledigt             4405
+996   IH-26-0997  KANT2             Schmierstellen abschmieren  geplant  09.10.2026  10.10.2026          1,0         0,5                          erledigt             4405
+1000  IH-26-1001  KANT2                    Luftfilter wechseln  Störung  12.10.2026  17.10.2026          1,0         1,0              Luftfilter  erledigt             4420
+1011  IH-26-1012  KANT1                        Not-Halt prüfen  Störung  14.10.2026  17.10.2026          0,5         0,8                          erledigt             4420
+1012  IH-26-1013  KANT2             Schmierstellen abschmieren  geplant  14.10.2026  17.10.2026          1,0         0,8                          erledigt             4416
+1017  IH-26-1018  KANT2                   Lichtschranke prüfen  Störung  15.10.2026  17.10.2026          0,5         0,8                          erledigt             4402
+1023  IH-26-1024  KANT1                    Luftfilter wechseln  Störung  16.10.2026  17.10.2026          1,0         1,5              Luftfilter  erledigt             4405
+1036  IH-26-1037  KANT1             Schmierstellen abschmieren  Störung  20.10.2026  24.10.2026          1,0         1,2                          erledigt             4402
+1049  IH-26-1050  KANT1             Schmierstellen abschmieren  Störung  22.10.2026  24.10.2026          1,0         1,0                          erledigt             4402
+1053  IH-26-1054  KANT1                        Not-Halt prüfen  geplant  23.10.2026  24.10.2026          0,5         0,5                          erledigt             4411
+1062  IH-26-1063  KANT2                   Lichtschranke prüfen  Störung  27.10.2026  31.10.2026          0,5         0,8                          erledigt             4402
+1078  IH-26-1079  KANT2                   Endschalter tauschen  Störung  30.10.2026  31.10.2026          1,0         1,2             Endschalter  erledigt             4416
+1106  IH-26-1107  KANT2             Schmierstellen abschmieren  geplant  10.11.2026  14.11.2026          1,0                                      erledigt             4405
+1124  IH-26-1125  KANT1                    Luftfilter wechseln  geplant  16.11.2026  21.11.2026          1,0         1,2              Luftfilter  erledigt             4402
+1125  IH-26-1126  KANT2                        Not-Halt prüfen  Störung  16.11.2026  21.11.2026          0,5         0,8                          erledigt             4416
+1139  IH-26-1140  KANT2                   Lichtschranke prüfen  geplant  18.11.2026  21.11.2026          0,5         0,5                          erledigt             4416
+1140  IH-26-1141  KANT2                   Lichtschranke prüfen  Störung  18.11.2026  21.11.2026          0,5         0,5                          erledigt             4402
+1160  IH-26-1161  KANT1                   Lichtschranke prüfen  geplant  24.11.2026  28.11.2026          0,5         0,5                          erledigt             4411
+1161  IH-26-1162  KANT1                    Luftfilter wechseln  geplant  24.11.2026  28.11.2026          1,0         1,8              Luftfilter  erledigt             4405
+1171  IH-26-1172  KANT2                    Luftfilter wechseln  Störung  25.11.2026  28.11.2026          1,0         1,8              Luftfilter  erledigt             4416
+1190  IH-26-1191  KANT1                   Endschalter tauschen  geplant  30.11.2026  05.12.2026          1,0         1,8             Endschalter  erledigt             4416
+1191  IH-26-1192  KANT1                   Endschalter tauschen  Störung  30.11.2026  05.12.2026          1,0         1,8             Endschalter  erledigt             4411
+1201  IH-26-1202  KANT1             Schmierstellen abschmieren  geplant  02.12.2026  05.12.2026          1,0         1,8                          erledigt             4416
+1202  IH-26-1203  KANT2                    Luftfilter wechseln  Störung  02.12.2026  05.12.2026          1,0         0,5              Luftfilter  erledigt             4416
+1217  IH-26-1218  KANT1                   Lichtschranke prüfen  Störung  04.12.2026  05.12.2026          0,5         0,5                          erledigt             4405
+
+
+-- withdrawals: Bewegung
+Bewegung
+261 Entnahme für Auftrag    609
+
+-- withdrawals: Menge
+Menge
+1    609
+
+-- withdrawals: Lagerort
+Lagerort
+H-08    135
+H-09    135
+H-07    116
+H-11    115
+H-10    108
+
+-- withdrawals: Material
+Material
+Luftfilter KANT2               18
+Luftfilter KANT1               15
+Endschalter KANT1              13
+Hydraulikschlauch SCHWEISS1     9
+Endschalter KANT2               8
+Rillenkugellager SAEGE1         8
+Ölfilter KRAN1                  8
+Luftfilter BAZ1                 8
+Hydraulikschlauch SAEGE1        8
+Rillenkugellager KRAN3          8
+Ölfilter LASER2                 7
+Hydraulikschlauch KRAN2         7
+Rillenkugellager BAZ1           7
+Näherungsschalter KRAN3         7
+Endschalter LASER2              7
+Keilriemen KRAN2                7
+Rillenkugellager STRAHL1        7
+Hydraulikschlauch DREH4         7
+Hydraulikschlauch LASER1        7
+Näherungsschalter DREH4         7
+Luftfilter KRAN3                7
+Ölfilter SCHWEISS2              7
+Rillenkugellager KRAN2          6
+Luftfilter BAZ3                 6
+Hydraulikschlauch KOMPR1        6
+Keilriemen SCHWEISS2            6
+Hydraulikschlauch SCHWEISS2     6
+Rillenkugellager KRAN1          6
+Rillenkugellager DZ2            6
+Endschalter SAEGE1              6
+Endschalter DZ2                 6
+Endschalter BAZ1                6
+Näherungsschalter KRAN2         6
+Ölfilter SCHWEISS1              6
+Luftfilter DZ2                  6
+Endschalter LIFT1               6
+Endschalter KRAN2               6
+Rillenkugellager DREH4          5
+Hydraulikschlauch BAZ1          5
+Hydraulikschlauch KRAN1         5
+Rillenkugellager LASER1         5
+Hydraulikschlauch BAZ3          5
+Rillenkugellager KOMPR2         5
+Ölfilter BAZ1                   5
+Keilriemen SCHWEISS1            5
+Rillenkugellager KOMPR1         5
+Endschalter TROCK1              5
+Ölfilter KOMPR1                 5
+Keilriemen KOMPR2               5
+Endschalter LACK1               5
+Rillenkugellager TROCK1         5
+Endschalter SCHWEISS1           5
+Näherungsschalter SCHWEISS2     5
+Endschalter BAZ3                5
+Luftfilter LASER2               5
+Luftfilter KRAN1                5
+Ölfilter DZ2                    5
+Endschalter DREH4               5
+Näherungsschalter BAZ3          5
+Rillenkugellager LIFT1          5
+Keilriemen TROCK1               5
+Endschalter KRAN3               4
+Luftfilter LASER1               4
+Luftfilter KOMPR1               4
+Ölfilter LIFT1                  4
+Näherungsschalter KOMPR2        4
+Hydraulikschlauch KOMPR2        4
+Luftfilter STRAHL1              4
+Keilriemen DZ2                  4
+Näherungsschalter LASER2        4
+Ölfilter TROCK1                 4
+Näherungsschalter KOMPR1        4
+Näherungsschalter SAEGE1        4
+Ölfilter BAZ3                   4
+Luftfilter ROBOT1               4
+Ölfilter DREH4                  4
+Luftfilter SCHWEISS1            4
+Luftfilter KRAN2                4
+Rillenkugellager LACK1          4
+Keilriemen KRAN1                4
+Endschalter KOMPR2              4
+Hydraulikschlauch DZ2           4
+Keilriemen LIFT1                4
+Näherungsschalter LACK1         4
+Keilriemen DREH4                3
+Endschalter KOMPR1              3
+Rillenkugellager BAZ3           3
+Hydraulikschlauch ROBOT1        3
+Endschalter STRAHL1             3
+Näherungsschalter KRAN1         3
+Näherungsschalter LASER1        3
+Hydraulikschlauch LIFT1         3
+Ölfilter KRAN2                  3
+Hydraulikschlauch LACK1         3
+Luftfilter KOMPR2               3
+Keilriemen SAEGE1               3
+Keilriemen BAZ1                 3
+Keilriemen BAZ3                 3
+Keilriemen LACK1                3
+Hydraulikschlauch STRAHL1       3
+Luftfilter SAEGE1               3
+Keilriemen ROBOT1               3
+Ölfilter SAEGE1                 3
+Endschalter KRAN1               3
+Keilriemen STRAHL1              3
+Ölfilter KOMPR2                 3
+Keilriemen KOMPR1               3
+Keilriemen LASER1               3
+Ölfilter KRAN3                  2
+Ölfilter LACK1                  2
+Hydraulikschlauch LASER2        2
+Luftfilter LACK1                2
+Keilriemen KRAN3                2
+Näherungsschalter LIFT1         2
+Ölfilter LASER1                 2
+Näherungsschalter STRAHL1       2
+Näherungsschalter DZ2           2
+Rillenkugellager LASER2         2
+Endschalter LASER1              2
+Hydraulikschlauch TROCK1        2
+Keilriemen LASER2               2
+Luftfilter DREH4                2
+Luftfilter LIFT1                2
+Luftfilter TROCK1               2
+Ölfilter STRAHL1                2
+Näherungsschalter SCHWEISS1     2
+Näherungsschalter TROCK1        2
+Lichtschranke 30 mm             1
+Endschalter ROBOT1              1
+Hydraulikschlauch KRAN3         1
+Ölfilter KANT1                  1
+Rillenkugellager SCHWEISS1      1
+Näherungsschalter BAZ1          1
+Näherungsschalter ROBOT1        1
+Rillenkugellager SCHWEISS2      1
+Dichtungssatz KANT 170          1
+Ölfilter ROBOT1                 1

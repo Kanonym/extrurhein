@@ -1,0 +1,15 @@
+Teams > Fertigung Blech > Schichtübergabe (Export)
+
+[16.11.2026 13:46] Schichtltg. Früh: Laser läuft, Tafeln für morgen liegen bereit
+[17.11.2026 21:51] Schichtltg. Spät: kantbank 2 hat neues werkzeug drin, passt
+[18.11.2026 10:14] Schichtltg. Früh: Lift rot!! Kassette hängt schief. Instandhaltung kommt
+[18.11.2026 10:35] Schichtltg. Früh: geht wieder
+[19.11.2026 13:44] Schichtltg. Früh: Lichtschranke am Laser war dreckig, ist geputzt
+[20.11.2026 13:50] Schichtltg. Früh: ab Montag neuer Kollege am Laser, wird noch eingewiesen
+[23.11.2026 13:48] Schichtltg. Früh: heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+[23.11.2026 15:47] Schichtltg. Spät: Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+[23.11.2026 17:22] Schichtltg. Spät: lift läuft wieder, Techniker ist weg
+[23.11.2026 19:42] Schichtltg. Spät: Lift ist heut irgendwie träge, kantbank wartet dauernd
+[23.11.2026 19:44] Instandhaltung: rote Lampe?
+[23.11.2026 19:44] Schichtltg. Spät: ne, grün
+[23.11.2026 21:49] Schichtltg. Spät: Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte

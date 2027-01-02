@@ -1,0 +1,70 @@
+n           | Jobs in the list | 904 | correction list | all rows
+days        | Working days covered, none missing | 91 | correction list | distinct dates, Monday to Friday, 3 Aug to 7 Dec 2026
+m8          | Average correction, August | 0.22 | correction list | month = 8, 209 jobs
+m9          | Average correction, September | 0.46 | correction list | month = 9, 216 jobs
+m10         | Average correction, October | 0.82 | correction list | month = 10, 215 jobs
+m11         | Average correction, November | 1.13 | correction list | month = 11, 213 jobs
+m12         | Average correction, 1 to 7 December | 1.31 | correction list | month = 12, 51 jobs
+n4          | Jobs in the last four weeks | 201 | correction list | 10 Nov to 7 Dec 2026
+lo4         | Average correction, jobs up to 500 kN, last four weeks | 0.91 | correction list | 10 Nov to 7 Dec 2026, 54 jobs
+hi4         | Average correction, jobs above 1,100 kN, last four weeks | 1.73 | correction list | 10 Nov to 7 Dec 2026, 35 jobs
+ratio4      | Heavy jobs / light jobs | 1.9 | correction list | the two rows above
+slopeF      | Extra correction per 100 kN, last four weeks | 0.087 (95% range 0.084 to 0.090) | correction list | regression on date, force, oil temperature; a sensor offset would give 0
+b           | Error grows with press force, percent per 100 kN | 6.7 | correction list | one level per week, times (1 + force + oil temperature); standard error 0.1
+c           | Error grows with oil temperature, percent per 10 C | 10.3 | correction list | same model; standard error 0.6
+sd          | Usual scatter of one job around the model (1 sd), degrees | 0.077 | correction list | same model
+pH          | Time of day, once oil temperature is known: p value | 0.41 | correction list | same model plus hour; above 0.05 = no effect found
+pmm         | Sheet thickness, once press force is known: p value | 0.45 | correction list | same model plus one level per thickness
+oil1        | Oil temperature at the first job of the day, average °C | 31 | correction list | first row per day
+oil9        | Oil temperature at the last job of the day, average °C | 46 | correction list | last row per day
+last        | Average correction on 7 December | 1.08 | correction list | 10 jobs, only 492 kN on average
+w1          | Average correction in the first week | 0.14 | correction list | 3 to 7 Aug 2026, 52 jobs
+top         | Highest correction of any job | 2.07 | correction list | 1550 kN
+s1          | Growth per week until 13 September, degrees | 0.05 | correction list | adjusted to 800 kN and 38 C
+s2          | Growth per week since 14 September, degrees | 0.08 | correction list | adjusted to 800 kN and 38 C
+eq7         | At equal load: 7 December / the week before | 1.33 / 1.35 | correction list | adjusted to 800 kN and 38 C
+speed       | Growth speeds up: gradual or sudden? | gradual | correction list | fit score (BIC, lower is better): gradual −4559, best sudden bend −4549
+start       | First four weeks drawn back to zero error | 10 Jul (range 29 Jun to 17 Jul 2026) | correction list | outside the list, estimate only
+drop        | Largest drop that could hide at any weekend since October, degrees | 0.08 | correction list | line 3 weeks before and after each weekend, 9 weekends, lower 95% bound
+fall        | Days after which the next 5 days were better than the 5 days before | 0 | correction list | 82 comparisons, adjusted daily means
+gap         | Longest break between two jobs on a working day, hours | 2.2 | correction list | all 91 days; the seal kit takes about 11 h
+cl          | Control chart: centreline | 0.163 | correction list | average of the first 10 working days
+ucl         | Control chart: upper control limit (UCL) | 0.23 | correction list | centreline + 3 sd / root(9.8 jobs a day)
+lcl         | Control chart: lower control limit (LCL) | 0.096 | correction list | centreline - 3 sd / root(9.8 jobs a day)
+basis       | Control chart: basis | X-bar chart, 91 daily averages; limits from 3 to 14 Aug 2026, 98 jobs, sd within a day 0.070 | correction list | the reference days already carry the start of the fault
+rule        | Control chart: run rule | 8 days in a row above the centreline: yes, first on 18 Aug 2026; longest run 87 days | correction list | daily averages
+alarm       | Weeks from the first alarm to today | 16 | correction list | 18 Aug to 8 Dec 2026
+over        | Control chart: days above the UCL | 79 of 91, first 18 Aug, every day since 21 Aug 2026 | correction list | UCL of each day
+kNdrift     | Press force readings at equal thickness, change August to December | +1.7 % (range -2.0 to +5.7) | correction list | no drift found
+oildrift    | Oil temperature at the same hour, change August to December | -0.2 C (range -0.7 to +0.2) | correction list | no change found
+clock       | First job of the day, before / after the clock change of 25 October | 06:28 / 06:30 | correction list | local time, no jump
+bt          | Test of the start values on jobs from 30 Nov on, built on earlier jobs only | average miss -0.00, 61 of 62 jobs within 0.15 degrees | correction list | 30 Nov to 7 Dec 2026
+lv          | Error on 8 December at 800 kN and 38 C, degrees | 1.41 | correction list | line through the last 8 weeks, drawn one day ahead
+sw          | Growth per week, last 8 weeks, degrees | 0.08 | correction list | same line
+warm        | Same job, last of the day against first of the day, degrees more | 0.2 | correction list | level of 8 December, oil 46 C against 31 C
+now         | Operating hours on 7 Dec 2026 | 11504 | shift leader's note | line 'Betriebsstunden heute'
+sealage     | Seal kit Y1/Y2, hours since the last recorded change | 4592 | machine book, note | 11,504 h minus 6,912 h (12 Nov 2024)
+sealover    | Seal kit, hours over the limit of 4,000 | 592 | machine book, manual excerpt | on 30 Sep 2026: 106 h over
+fltage      | Oil filter, hours since the last recorded change | 1062 | machine book, note | 11,504 h minus 10,442 h (16 Jun 2026)
+fltover     | Oil filter, hours over the limit of 1,000 | 62 | machine book, manual excerpt | manual 7.2
+fltold      | Hours on the filter before that | 2754 | machine book | 18 Mar 2025 (7,688 h) to 16 Jun 2026 (10,442 h)
+fltoldover  | That filter, hours over the limit | 1754 | machine book, manual excerpt | manual 7.2
+oilage      | Hydraulic oil, hours since the last recorded change | 3816 | machine book, note | 11,504 h minus 7,688 h (18 Mar 2025)
+oilleft     | Hydraulic oil, hours left to the limit of 4,000 | 184 | machine book, manual excerpt | manual 7.2
+rate        | Running hours per working day since 30 September | 10.1 | machine book, note | 486 h in 48 weekdays
+oilwd       | Oil change due in working days | 18 | machine book, note | hours left / hours per working day
+sealdue     | Seal kit reached 4,000 h | between 10 Sep and 15 Sep 2026 | machine book | at 10,912 h; line between book entries, and counted back from 30 September
+sealaug     | Seal kit age on 3 Aug 2026, hours | 3,670 to 3,790 | machine book | same two ways of counting
+cal         | Entries on calibrating the pressure sensor | 0 | machine book | search 'kalibr', 'Druckaufnehmer' in all 6 entries, 12 Nov 2024 to 30 Sep 2026
+y5          | Entries on valve Y5 or an oil report | 0 | machine book | search 'Y5', 'Ventil', 'Befund', 'Probe' in all entries
+span        | Days covered by the machine book | 687 | machine book | 12 Nov 2024 to 30 Sep 2026
+blind       | Days without visible maintenance records up to today | 69 | machine book | 30 Sep to 8 Dec 2026
+
+start values on 8 December, degrees (rows = press force kN, columns = oil C [30, 35, 40, 45, 50] )
+400 [0.9, 1.0, 1.1, 1.1, 1.2] [0.91, 0.99, 1.06, 1.13, 1.2]
+600 [1.1, 1.2, 1.2, 1.3, 1.4] [1.1, 1.18, 1.25, 1.32, 1.39]
+800 [1.3, 1.4, 1.4, 1.5, 1.6] [1.29, 1.36, 1.44, 1.51, 1.58]
+1000 [1.5, 1.6, 1.6, 1.7, 1.8] [1.48, 1.55, 1.63, 1.7, 1.77]
+1200 [1.7, 1.7, 1.8, 1.9, 2.0] [1.67, 1.74, 1.82, 1.89, 1.96]
+1400 [1.9, 1.9, 2.0, 2.1, 2.1] [1.86, 1.93, 2.0, 2.08, 2.15]
+1600 [2.0, 2.1, 2.2, 2.3, 2.3] [2.05, 2.12, 2.19, 2.27, 2.34]

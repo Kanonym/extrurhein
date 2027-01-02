@@ -1,0 +1,99 @@
+== 1. Size, window, empty cells, duplicates
+Winkelkorrekturen KANT1: rows 904, from 2026-08-03 06:23:00 to 2026-12-07 20:10:00, full duplicates 0, empty/unreadable numbers {'blech': 0, 'kraft': 0, 'oel': 0, 'korr': 0}, unreadable dates {'zeit': 0}
+Stillstaende: rows 962, from 2026-08-03 07:42:00 to 2026-12-07 20:39:00, full duplicates 0, empty/unreadable numbers {'minuten': 0}, unreadable dates {'beginn': 0, 'ende': 0}
+Instandhaltungsauftraege: rows 1224, from 2026-01-05 00:00:00 to 2026-12-06 00:00:00, full duplicates 0, empty/unreadable numbers {'plan_h': 0, 'ist_h': 34}, unreadable dates {'geplant': 0, 'erledigt': 0}
+SAP Entnahmen: rows 609, from 2026-01-05 00:00:00 to 2026-12-04 00:00:00, full duplicates 0, empty/unreadable numbers {'menge': 0}, unreadable dates {'datum': 0}
+
+== 2. Every spelling of every asset in the order list that is not plain
+anlage
+BAZ 3           19
+Kompressor 2    14
+Kran2           17
+LASER 2         19
+Laser 1         14
+
+all spellings that could be a bending press (contains 'kant', 'bieg', 'presse'):
+anlage        anlage_n   
+KANT1         KANT1          68
+KANT2         KANT2          57
+Kompressor 2  KOMPRESSOR2    14
+
+== 3. Angle corrections: ranges
+                             zeit   blech    kraft     oel    korr
+count                         904  904.00   904.00  904.00  904.00
+mean   2026-10-05 01:59:31.792035    5.95   787.69   38.46    0.70
+min           2026-08-03 06:23:00    3.00   290.00   28.00    0.00
+25%           2026-09-02 15:51:45    4.00   510.00   34.00    0.32
+50%           2026-10-06 01:14:00    5.00   715.00   38.00    0.63
+75%           2026-11-05 12:35:45    8.00  1000.00   43.00    0.98
+max           2026-12-07 20:10:00   10.00  1650.00   53.00    2.07
+std                           NaN    2.35   336.15    5.39    0.43
+order numbers used more than once: 0
+rows by weekday: {'Monday': 192, 'Tuesday': 182, 'Thursday': 179, 'Wednesday': 176, 'Friday': 175}
+rows by month: {'2026-08': 209, '2026-09': 216, '2026-10': 215, '2026-11': 213, '2026-12': 51}
+first and last job of the day, min/max: 06:15 20:59
+
+== 4. Stops: reasons and minutes per press
+                            count   sum  max
+platz grund                                 
+KANT1 01 Hydraulik, Ventil    281  2193   52
+      02 Werkzeug              38   243   26
+      03 Material fehlt        32   230   30
+      04 Rüsten                64   473   35
+      05 Programm              13   101   21
+      06 Kran fehlt            26   179   32
+      07 Sonstiges             21   140   18
+KANT2 01 Hydraulik, Ventil     38   351   40
+      02 Werkzeug              40   294   23
+      03 Material fehlt        99   771   45
+      04 Rüsten               150   985   40
+      05 Programm              38   304   31
+      06 Kran fehlt            79   674   44
+      07 Sonstiges             43   333   64
+rows by weekday: beginn  Friday  Monday  Thursday  Tuesday  Wednesday
+platz                                               
+KANT1       97      98        92       91         97
+KANT2      103      99        97       91         97
+
+== 5. Longest 25 stops
+platz              beginn  minuten                grund                ende
+KANT2 2026-09-16 06:22:00       64         07 Sonstiges 2026-09-16 07:26:00
+KANT1 2026-10-28 14:56:00       52 01 Hydraulik, Ventil 2026-10-28 15:48:00
+KANT1 2026-08-19 17:21:00       52 01 Hydraulik, Ventil 2026-08-19 18:13:00
+KANT2 2026-10-20 18:55:00       45    03 Material fehlt 2026-10-20 19:40:00
+KANT2 2026-11-20 08:36:00       44        06 Kran fehlt 2026-11-20 09:20:00
+KANT1 2026-09-07 16:20:00       42 01 Hydraulik, Ventil 2026-09-07 17:02:00
+KANT2 2026-10-01 10:59:00       40            04 Rüsten 2026-10-01 11:39:00
+KANT2 2026-08-05 11:45:00       40 01 Hydraulik, Ventil 2026-08-05 12:25:00
+KANT1 2026-10-06 15:39:00       39 01 Hydraulik, Ventil 2026-10-06 16:18:00
+KANT1 2026-09-30 13:20:00       35            04 Rüsten 2026-09-30 13:55:00
+KANT1 2026-12-07 16:11:00       33 01 Hydraulik, Ventil 2026-12-07 16:44:00
+KANT1 2026-09-28 07:50:00       32        06 Kran fehlt 2026-09-28 08:22:00
+KANT2 2026-09-23 08:11:00       31          05 Programm 2026-09-23 08:42:00
+KANT2 2026-08-04 19:04:00       31          05 Programm 2026-08-04 19:35:00
+KANT2 2026-11-04 20:59:00       31    03 Material fehlt 2026-11-04 21:30:00
+KANT2 2026-08-26 06:19:00       31            04 Rüsten 2026-08-26 06:50:00
+KANT1 2026-10-12 11:25:00       30    03 Material fehlt 2026-10-12 11:55:00
+KANT2 2026-12-07 20:39:00       30 01 Hydraulik, Ventil 2026-12-07 21:09:00
+KANT2 2026-12-07 15:08:00       29         07 Sonstiges 2026-12-07 15:37:00
+KANT2 2026-09-07 14:07:00       29            04 Rüsten 2026-09-07 14:36:00
+KANT1 2026-11-09 07:40:00       29 01 Hydraulik, Ventil 2026-11-09 08:09:00
+KANT1 2026-11-27 09:02:00       29 01 Hydraulik, Ventil 2026-11-27 09:31:00
+KANT2 2026-09-22 10:13:00       29    03 Material fehlt 2026-09-22 10:42:00
+KANT1 2026-11-17 11:07:00       28            04 Rüsten 2026-11-17 11:35:00
+KANT1 2026-08-04 16:47:00       28 01 Hydraulik, Ventil 2026-08-04 17:15:00
+
+== 6. Machine book KANT1
+     datum  stunden                                                              eintrag
+2024-11-12     6912                              Dichtungssatz Zylinder Y1/Y2 gewechselt
+2025-03-18     7688                                    Hydrauliköl und Filter gewechselt
+2025-09-02     8731                                      Hinteranschlag neu ausgerichtet
+2026-01-21     9560                                                Lichtschranke ersetzt
+2026-06-16    10442                                                  Ölfilter gewechselt
+2026-09-30    11018 Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System
+
+== 7. Oil samples KANT1
+     datum      iso  wasser       zaeh                            bewertung
+2026-05-11 18/16/13      90 in Ordnung                                  gut
+2026-08-17 19/17/14      95 in Ordnung                           beobachten
+2026-11-09 21/19/16     100 in Ordnung zu viele Teilchen, Ventile gefährdet

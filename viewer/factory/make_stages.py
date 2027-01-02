@@ -4,9 +4,9 @@ Stops if a quoted sentence does not stand in the answer or the report it is said
 import csv, email, glob, html, json, os, re, subprocess, sys
 from email import policy
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here); root = os.path.normpath(f"{here}/../..")
-import importlib, make_cases as C
-EX = dict(holes=dict(words="stages_words", out="stages", run="2027-01-01_stages", kind=["cause", "output"], page="stages", key="STAGES_KEY.md", zip="ExtruRhein_Test_stage_{}.zip"),
-          lift=dict(words="stages_lift_words", out="stages_lift", run="2027-01-01_lift_stages", kind=["cause", "list"], page="stages_lift", key="STAGES_LIFT_KEY.md", zip="ExtruRhein_Lift_stage_{}.zip")); MOST = 10                # pages of a report shown as pictures, the whole of it stands below as text
+import importlib, make_cases as C, tests_words as FW
+EX = dict(holes=dict(words="stages_words", out="stages", run="2027-01-01_stages", kind=["cause", "output"], page="stages", key="STAGES_KEY.md"),
+          lift=dict(words="stages_lift_words", out="stages_lift", run="2027-01-01_lift_stages", kind=["cause", "list"], page="stages_lift", key="STAGES_LIFT_KEY.md")); MOST = 10                # pages of a report shown as pictures, the whole of it stands below as text
 
 
 def choose(name):
@@ -111,7 +111,7 @@ def main(ex):
             t = json.load(open(f"{RUN}/stage{i + 1}_{KIND[k]}/times.json")); a = answers[i][k].split("\n---")[0].strip(); f, s = W.OUT[i][k]; opened = [r["detail"] for r in csv.DictReader(open(f"{RUN}/stage{i + 1}_{KIND[k]}/files.csv", encoding="utf-8"), delimiter=";") if r["what"] == "opens"]
             for w, d, x in W.REST[i][k]: assert any(o.startswith(d + "/") and x in o for o in opened), (i + 1, KIND[k], w)
             out.append(dict(on=[[w, seen.index(d)] for w, d, x in W.REST[i][k]], f=f, s=s, m=round(t["replies"][0] / 60), a=C.md_all(short(a)) if hasattr(C, "md_all") else md_all(short(a)), r=report(f"stage{i + 1}_{KIND[k]}")))
-        st.append(dict(h=W.STAGE[i], n=len(on_disk), zip=X["zip"].format(i + 1), deps=deps, out=out))
+        st.append(dict(h=W.STAGE[i], n=len(on_disk), gh=next(q["dir"] + "/" + f["dir"] for q in FW.TESTS for f in q["folders"] if f["src"] == f"out/{X['out']}/{W_STAGE[i]}"), deps=deps, out=out))
     q = []
     for k in (0, 1):
         said = [[flat(answers[i][k]), C.said(papers(f"stage{i + 1}_{KIND[k]}")[0])] for i in range(3)]; P = []

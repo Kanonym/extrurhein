@@ -1,0 +1,130 @@
+=== A. SIZE OF THE JUMP (mm) ===
+stock 16.-20.11.     n= 85 left 25.0086 sd 0.0019 | right 25.0086 sd 0.0020 | both 25.0086 sd(single seat) 0.0020 | min 25.003 max 25.013 | length 118.0014 sd 0.0187 | load 42.07 sd 1.41
+stock since 23.11.   n= 96 left 25.0088 sd 0.0020 | right 25.0089 sd 0.0021 | both 25.0089 sd(single seat) 0.0020 | min 25.003 max 25.014 | length 117.9978 sd 0.0169 | load 42.32 sd 1.21
+stock all            n=181 left 25.0087 sd 0.0020 | right 25.0087 sd 0.0021 | both 25.0087 sd(single seat) 0.0020 | min 25.003 max 25.014 | length 117.9995 sd 0.0178 | load 42.20 sd 1.31
+Canada               n=112 left 25.0158 sd 0.0020 | right 25.0157 sd 0.0020 | both 25.0157 sd(single seat) 0.0020 | min 25.010 max 25.021 | length 117.9991 sd 0.0186 | load 45.44 sd 1.52
+Canada minus stock since 23.11., left  : +6.95 (95% +6.40 to +7.50) um  p=1.2e-63
+Canada minus stock since 23.11., right : +6.81 (95% +6.24 to +7.38) um  p=9.4e-60
+Canada minus stock since 23.11., mean  : +6.88 (95% +6.47 to +7.29) um  p=1.1e-80
+Canada minus stock since 23.11., length: +1.29 (95% -3.57 to +6.16) um  p=6.0e-01
+Canada minus stock since 23.11., load  : +3.12 (95% +2.75 to +3.50) % points  p=2.0e-39
+stock since 23.11. minus stock before: +0.26 (95% -0.18 to +0.70) um p=0.24
+scatter equal? Levene left p=0.93 right p=0.57
+one population in Canada? Shapiro left p=0.01 right p=0.02
+tolerance width 0.013 mm; jump is 53 % of it
+stock: room between mean and upper limit 6.3 um = 3.1 sd; Cp 1.08
+
+=== B. BLOCKS: does it come and go with the switch? ===
+       canada               first   n     mean  first_axle  bad     gap                insert
+block                                                                                        
+1       False 2026-11-16 06:26:00  91  25.0087     25.0095    0    16.0  WP-311/WP-312/WP-313
+2        True 2026-11-23 08:50:00   8  25.0158     25.0160    7    59.0                WP-313
+3       False 2026-11-23 11:14:00   6  25.0082     25.0070    0    45.0                WP-313
+4        True 2026-11-23 13:14:00   6  25.0154     25.0145    4    48.0                WP-313
+5       False 2026-11-24 06:45:00   6  25.0091     25.0080    0   981.0                WP-313
+6        True 2026-11-24 08:36:00   8  25.0167     25.0185    8    37.0                WP-313
+7       False 2026-11-24 10:56:00   6  25.0080     25.0070    0    41.0         WP-313/WP-314
+8        True 2026-11-24 13:00:00   6  25.0157     25.0155    5    52.0                WP-314
+9       False 2026-11-25 06:32:00   6  25.0091     25.0070    0   983.0                WP-314
+10       True 2026-11-25 08:40:00   8  25.0146     25.0140    4    57.0                WP-314
+11      False 2026-11-25 11:18:00   6  25.0093     25.0090    0    58.0                WP-314
+12       True 2026-11-25 13:18:00   6  25.0161     25.0150    6    50.0                WP-314
+13      False 2026-11-26 06:38:00   6  25.0083     25.0080    0   969.0         WP-314/WP-315
+14       True 2026-11-26 08:25:00   8  25.0158     25.0175    7    36.0                WP-315
+15      False 2026-11-26 10:58:00   6  25.0088     25.0115    0    59.0                WP-315
+16       True 2026-11-26 12:59:00   6  25.0161     25.0145    5    51.0                WP-315
+17      False 2026-11-27 06:47:00   6  25.0100     25.0105    0   997.0                WP-315
+18       True 2026-11-27 08:37:00   8  25.0160     25.0190    5    37.0                WP-315
+19      False 2026-11-27 10:51:00   6  25.0089     25.0085    0    42.0                WP-315
+20       True 2026-11-27 12:40:00   6  25.0153     25.0145    6    42.0         WP-315/WP-316
+21      False 2026-11-30 06:33:00   6  25.0085     25.0095    0  3879.0                WP-316
+22       True 2026-11-30 08:17:00   8  25.0157     25.0165    6    35.0                WP-316
+23      False 2026-11-30 10:37:00   6  25.0082     25.0075    0    40.0                WP-316
+24       True 2026-11-30 12:26:00   6  25.0162     25.0165    6    42.0                WP-316
+25      False 2026-12-01 06:31:00   6  25.0089     25.0080    0  1011.0                WP-316
+26       True 2026-12-01 08:42:00   8  25.0159     25.0175    8    56.0         WP-316/WP-317
+27      False 2026-12-01 10:49:00   6  25.0074     25.0080    0    32.0                WP-317
+28       True 2026-12-01 12:39:00   6  25.0153     25.0155    4    39.0                WP-317
+29      False 2026-12-02 06:46:00   6  25.0100     25.0085    0  1015.0                WP-317
+30       True 2026-12-02 08:46:00   8  25.0155     25.0145    5    48.0                WP-317
+31      False 2026-12-02 10:56:00   6  25.0092     25.0080    0    36.0                WP-317
+32       True 2026-12-02 13:02:00   6  25.0157     25.0155    4    58.0                WP-317
+number of switches 31 | Canada blocks 16 block means 25.0146 to 25.0167 | stock blocks 16 block means 25.0074 to 25.01
+steps up 16 from 5.5 to 7.9 um | steps down 15 from -8.7 to -5.3 um
+first axle after a switch to Canada: mean 25.0159 (n=16, n.i.O. 12) | all others 25.0157
+first axle after a switch back to stock: mean 25.0084 (n=15, n.i.O. 0)
+slope of size within a Canada block: -0.03 um per axle p=0.58
+gap before first axle of a block (min): switch to Canada [35, 36, 37, 37, 39, 42, 42, 48, 48, 50, 51, 52, 56, 57, 58, 59] | back to stock the same day [32, 36, 40, 41, 42, 45, 58, 59]
+
+=== C. CLUSTERING with base rate: n.i.O. of made ===
+               made  nio     mean     load
+heat   canada                             
+H-4471 False    181    0  25.0087  42.2017
+H-4902 True     112   90  25.0157  45.4446
+
+              made  nio     mean     load
+shift canada                             
+Früh  False    181    0  25.0087  42.2017
+      True     104   84  25.0158  45.4365
+Spät  True       8    6  25.0156  45.5500
+
+               made  nio     mean     load
+person canada                             
+4109   False     85    0  25.0087  42.2988
+       True      50   38  25.0157  45.4220
+4118   False     96    0  25.0087  42.1156
+       True      54   46  25.0158  45.4500
+4127   True       4    3  25.0150  45.2500
+4133   True       4    3  25.0161  45.8500
+
+               made  nio     mean     load
+insert canada                             
+WP-311 False     42    0  25.0085  41.8071
+WP-312 False     42    0  25.0087  42.3429
+WP-313 False     20    0  25.0088  42.1250
+       True      22   19  25.0160  45.8318
+WP-314 False     22    0  25.0088  42.3500
+       True      20   15  25.0154  45.9700
+WP-315 False     19    0  25.0092  42.7316
+       True      23   18  25.0159  45.0304
+WP-316 False     18    0  25.0086  42.2556
+       True      24   22  25.0159  44.9333
+WP-317 False     18    0  25.0089  42.0833
+       True      23   16  25.0155  45.5652
+
+              made  nio     mean     load
+age   canada                             
+1-10  False     45    0  25.0086  41.3533
+      True      25   23  25.0157  44.3160
+11-20 False     43    0  25.0088  41.9558
+      True      27   18  25.0156  45.3000
+21-30 False     42    0  25.0087  42.5000
+      True      28   21  25.0155  45.6964
+31-42 False     51    0  25.0088  42.9118
+      True      32   28  25.0162  46.2281
+
+                    made  nio     mean     load
+clock       canada                             
+06:00-08:30 False     90    0  25.0090  42.1933
+            True       2    2  25.0170  45.4000
+08:30-10:36 False     31    0  25.0088  41.8806
+            True      62   48  25.0157  45.5097
+10:36-12:42 False     60    0  25.0084  42.3800
+            True       4    4  25.0155  45.2250
+12:42-15:00 True      44   36  25.0157  45.3750
+
+Canada per day:
+            made  nio     mean
+day                           
+2026-11-23    14   11  25.0156
+2026-11-24    14   13  25.0163
+2026-11-25    14   10  25.0153
+2026-11-26    14   12  25.0159
+2026-11-27    14   11  25.0157
+2026-11-30    14   12  25.0159
+2026-12-01    14   12  25.0156
+2026-12-02    14    9  25.0156
+Canada trend over the days: -0.016 um per day p=0.71
+Canada late shift n.i.O. 6 of 8 | early shift 84 of 104 | Fisher p=0.65
+same clock time 08:30-10:36: stock the week before mean 25.0088 (n=31, n.i.O. 0) | Canada mean 25.0157 (n=62, n.i.O. 48)
+stock since 23.11. between two Canada blocks (10:36-12:42): n=48 n.i.O. 0 mean 25.0085

@@ -1,0 +1,55 @@
+--- A. Raw comparison around the reported job: same weekdays, five working days before and after
+before ['25.09.', '28.09.', '29.09.', '30.09.', '01.10.'] n 46 mean corr 0.606 mean kN 795 mean oil 38.2
+after  ['05.10.', '06.10.', '07.10.', '08.10.', '09.10.'] n 50 mean corr 0.719 mean kN 841 mean oil 39.1
+before at 800 kN and 38 C: {'mean': 0.606, 'mean_ci_lower': 0.586, 'mean_ci_upper': 0.626} | slope per 1000 kN 0.366
+after at 800 kN and 38 C: {'mean': 0.69, 'mean_ci_lower': 0.667, 'mean_ci_upper': 0.713} | slope per 1000 kN 0.434
+
+--- B. Step tests with the smooth model
+seal change reported done 02.10. (first bend after the weekend 05.10.)      step +0.020 deg (95% +0.000..+0.039) p=0.04
+same, tested at the start of 02.10.                                         step +0.018 deg (95% -0.001..+0.037) p=0.07
+day after the kit left the store 05.10.                                     step +0.022 deg (95% +0.003..+0.041) p=0.02
+transducer calibrated 14.09.                                                step +0.013 deg (95% -0.009..+0.035) p=0.24
+
+Every KANT1 order completed in the window:
+IH-26-0783 Endschalter tauschen                     done 07.08. by 4405   step -0.029 (95% -0.055..-0.003) p=0.03
+IH-26-0812 Schmierstellen abschmieren               done 14.08. by 4420   step -0.034 (95% -0.058..-0.010) p=0.01
+IH-26-0821 Führung nachstellen                      done 20.08. by 4411   step -0.029 (95% -0.053..-0.005) p=0.02
+IH-26-0822 Sensor ersetzen                          done 18.08. by 4405   step -0.031 (95% -0.054..-0.007) p=0.01
+IH-26-0854 Schmierstellen abschmieren               done 28.08. by 4405   step -0.007 (95% -0.031..+0.018) p=0.60
+IH-26-0871 Schlauch ersetzen                        done 07.09. by 4420   step +0.011 (95% -0.013..+0.034) p=0.37
+IH-26-0881 Not-Halt prüfen                          done 06.09. by 4405   step +0.010 (95% -0.014..+0.034) p=0.41
+IH-26-0977 Dichtungssatz Zylinder Y1/Y2 wechseln    done 02.10. by IHPLAN step +0.020 (95% +0.000..+0.039) p=0.04
+IH-26-1037 Schmierstellen abschmieren               done 17.10. by 4420   step +0.012 (95% -0.008..+0.032) p=0.24
+IH-26-1059 Kühlmittel wechseln                      done 22.10. by 4416   step +0.002 (95% -0.019..+0.024) p=0.82
+IH-26-1060 Not-Halt prüfen                          done 22.10. by 4416   step +0.002 (95% -0.019..+0.024) p=0.82
+IH-26-1125 Leckage suchen                           done 11.11. by IHPLAN step +0.008 (95% -0.017..+0.032) p=0.53
+IH-26-1126 Not-Halt prüfen                          done 11.11. by 4405   step +0.008 (95% -0.017..+0.032) p=0.53
+IH-26-1138 Leckage suchen                           done 14.11. by 4411   step -0.007 (95% -0.031..+0.018) p=0.59
+IH-26-1145 Lichtschranke prüfen                     done 17.11. by 4416   step -0.020 (95% -0.044..+0.004) p=0.10
+IH-26-1156 Führung nachstellen                      done 19.11. by 4405   step -0.017 (95% -0.040..+0.007) p=0.16
+IH-26-1202 Leckage suchen                           done 02.12. by 4420   step -0.038 (95% -0.069..-0.008) p=0.01
+
+--- C. Base rate: the same step test at every working day in the window
+steps over all 81 dates: min -0.034 on 2026-08-17 | max 0.027 on 2026-10-08 | sd 0.019
+dates with p<0.05: 22 of 81
+      date    step      p
+2026-08-17 -0.0339 0.0051
+2026-08-20 -0.0336 0.0055
+2026-10-08  0.0267 0.0060
+2026-10-07  0.0259 0.0076
+2026-08-19 -0.0307 0.0109
+2026-08-18 -0.0299 0.0133
+2026-10-09  0.0241 0.0137
+2026-08-24 -0.0297 0.0164
+2026-08-21 -0.0293 0.0166
+2026-11-30 -0.0300 0.0167
+
+--- D. Local test, 20 working days each side of the weekend 03./04.10., straight-line growth
+rows 392 2026-09-07 - 2026-10-30 step -0.000 (95% -0.030..+0.030) p=0.99
+
+--- E. What a full repair would have looked like
+model error at 800 kN, 38 C on 02.10.: 0.638 | on 03.08.: 0.113 -> expected drop if the cause had been removed: about 0.52
+
+--- F. Growth rate before and after
+03.08.-02.10. n 442 growth per 30 days: 0.249 deg
+05.10.-07.12. n 462 growth per 30 days: 0.35 deg

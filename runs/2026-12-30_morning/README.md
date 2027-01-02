@@ -4,7 +4,7 @@ The factory manager. Tuesday, 6:15. 10 files, 27 minutes, Claude Opus 5.6 with t
 
 The sheet metal shop: one laser, one press, one welder, 105 jobs on a day. Every morning at 6:45 the factory manager goes round and wants to know what held them up.
 
-**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#morning)** · [the folder](../../out/cases/morning) · [the folder as a zip](../../start/Sheet_metal_Monday.zip) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results)
+**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#morning)** · [the folder](../../tests/5_Six_everyday_questions/Morning_report_10_files) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results)
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|

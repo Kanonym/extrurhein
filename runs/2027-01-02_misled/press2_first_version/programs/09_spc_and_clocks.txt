@@ -1,0 +1,41 @@
+--- A. Individuals chart on the daily mean correction, baseline = first 10 working days
+baseline 2026-08-03 - 2026-08-14, n = 10 daily means (98 bends)
+centreline 0.165 | mean moving range 0.017 | UCL 0.211 | LCL 0.119
+days above UCL: 81 of 91 | first: 2026-08-14 0.222 | days below LCL: 0
+last day at or below UCL: 2026-08-17
+run rule (8 daily means in a row above the centreline) fires on: 2026-08-18
+last day's mean / UCL: 5.1 | highest daily mean: 1.416 on 2026-12-04 = 6.7 x UCL
+This is a control limit (what the press did in early August), not a tolerance. No angle tolerance is in the files.
+
+--- B. Was the error already growing while the oil was inside 20/18/15 (sample 17.08.)?
+03.08.-17.08.: n 109 growth per week 0.045 p 0.0
+03.08.-31.08.: n 209 growth per week 0.047 p 8.7e-25
+
+--- C. Same bend (800 kN, 38 C) in every calendar week
+ week_from  n   err    lo    hi
+2026-08-03 52 0.145 0.124 0.165
+2026-08-10 46 0.191 0.171 0.211
+2026-08-17 50 0.231 0.213 0.249
+2026-08-24 49 0.279 0.261 0.297
+2026-08-31 51 0.343 0.320 0.367
+2026-09-07 50 0.415 0.392 0.439
+2026-09-14 48 0.465 0.438 0.492
+2026-09-21 51 0.547 0.525 0.568
+2026-09-28 45 0.610 0.591 0.629
+2026-10-05 50 0.690 0.667 0.713
+2026-10-12 48 0.772 0.746 0.798
+2026-10-19 51 0.856 0.836 0.877
+2026-10-26 49 0.936 0.913 0.958
+2026-11-02 53 0.982 0.961 1.004
+2026-11-09 48 1.097 1.075 1.118
+2026-11-16 50 1.189 1.167 1.211
+2026-11-23 51 1.270 1.248 1.292
+2026-11-30 52 1.347 1.329 1.366
+2026-12-07 10 1.270 1.090 1.450
+
+--- D. Clocks
+first bend of the day before / after the clock change of 25.10.: mean 6.46 h / 6.49 h -> both local time
+stop log KANT1 earliest entry of the day: 06:05 | latest entry: 20:56
+bends logged inside a stop: 30 | same count with the angle log shifted by a random time up to 3 h: mean 30.6 range 20 - 45
+-> the two logs cannot be lined up to the minute. They are used by day only.
+orders and withdrawals carry a date, no time.

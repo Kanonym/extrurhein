@@ -1,0 +1,120 @@
+== A1. Mean correction by month (degree)
+         count  mean  median   min   max
+monat                                   
+2026-08    209  0.22    0.22  0.00  0.50
+2026-09    216  0.46    0.44  0.19  0.90
+2026-10    215  0.82    0.77  0.37  1.49
+2026-11    213  1.13    1.08  0.65  2.07
+2026-12     51  1.31    1.28  0.80  2.07
+first week 0.144  last 5 working days 1.313  07.12. only 1.078
+
+== A2. Mean correction by calendar week
+       von   n   korr    kraft     oel  schritt
+kw                                             
+32  03.08.  52  0.144  772.885  39.519      NaN
+33  10.08.  46  0.185  771.739  36.870    0.041
+34  17.08.  50  0.230  798.200  38.520    0.045
+35  24.08.  49  0.282  833.061  38.816    0.052
+36  31.08.  51  0.349  848.039  38.353    0.067
+37  07.09.  50  0.406  743.600  39.060    0.057
+38  14.09.  48  0.435  678.958  37.792    0.029
+39  21.09.  51  0.517  693.137  38.137    0.082
+40  28.09.  45  0.618  823.111  37.956    0.102
+41  05.10.  50  0.719  840.800  39.140    0.101
+42  12.10.  48  0.804  852.708  38.688    0.085
+43  19.10.  51  0.860  807.255  38.020    0.057
+44  26.10.  49  0.974  849.388  38.510    0.113
+45  02.11.  53  1.001  790.943  40.094    0.027
+46  09.11.  48  1.106  820.208  37.208    0.106
+47  16.11.  50  1.196  801.200  38.480    0.089
+48  23.11.  51  1.226  747.451  38.353    0.031
+49  30.11.  52  1.323  770.962  38.135    0.097
+50  07.12.  10  1.078  492.000  39.500   -0.245
+
+== A3. By sheet thickness and month
+monat  2026-08  2026-09  2026-10  2026-11  2026-12
+blech                                             
+3         0.20     0.38     0.59     0.85     1.04
+4         0.19     0.41     0.67     0.91     1.23
+5         0.19     0.45     0.72     1.06     1.21
+6         0.24     0.45     0.82     1.12     1.42
+8         0.24     0.54     0.93     1.32     1.51
+10        0.26     0.57     1.08     1.63     1.77
+rows:
+monat  2026-08  2026-09  2026-10  2026-11  2026-12
+blech                                             
+3           27       46       30       37       12
+4           36       42       33       39        6
+5           41       32       35       35       13
+6           30       36       32       32        6
+8           43       34       41       43        7
+10          32       26       44       27        7
+
+== A4. By press force class and month (kN)
+monat        2026-08  2026-09  2026-10  2026-11  2026-12
+kraftklasse                                             
+bis 500         0.19     0.38     0.61     0.84     1.04
+501-800         0.19     0.44     0.72     1.02     1.24
+801-1100        0.24     0.49     0.87     1.23     1.50
+ueber 1100      0.26     0.58     1.09     1.60     1.84
+
+== A5. By oil temperature class and month
+monat      2026-08  2026-09  2026-10  2026-11  2026-12
+oelklasse                                             
+bis 34        0.21     0.43     0.76     1.04     1.22
+35-39         0.22     0.44     0.84     1.12     1.35
+40-44         0.22     0.47     0.84     1.24     1.37
+ab 45         0.23     0.50     0.86     1.16     1.31
+
+== A6. Morning against evening
+monat      2026-08  2026-09  2026-10  2026-11  2026-12
+tageszeit                                             
+06-09         0.21     0.43     0.76     1.04     1.24
+10-13         0.21     0.45     0.82     1.12     1.35
+14-17         0.22     0.46     0.89     1.22     1.34
+18-20         0.22     0.49     0.83     1.15     1.35
+oil temperature by time of day: {'06-09': 32.3, '10-13': 36.9, '14-17': 41.5, '18-20': 45.5}
+
+== A7. Correlations, whole window and inside each month
+force~thickness 0.92 | oil temp~hour 0.94 | force~oil 0.01
+2026-08 n 209 | per 1000 kN 0.06 deg (p=9e-05) | per 10 C 0.00 deg (p=0.8) | R2 0.44
+2026-09 n 216 | per 1000 kN 0.25 deg (p=4e-32) | per 10 C 0.04 deg (p=0.0001) | R2 0.67
+2026-10 n 215 | per 1000 kN 0.53 deg (p=5e-90) | per 10 C 0.08 deg (p=2e-14) | R2 0.89
+2026-11 n 213 | per 1000 kN 0.81 deg (p=2e-124) | per 10 C 0.11 deg (p=2e-24) | R2 0.94
+2026-12 n 51 | per 1000 kN 0.92 deg (p=2e-30) | per 10 C 0.17 deg (p=4e-12) | R2 0.95
+
+== A8. One model over all jobs: does the force and oil effect itself grow with time?
+time only: R2 0.777, scatter 0.203 deg
+time + force + oil: R2 0.907, scatter 0.131 deg
+time x (force + oil): R2 0.967, scatter 0.078 deg
+Intercept    0.047
+t            0.314
+F           -0.076
+O           -0.014
+t:F          0.250
+t:O          0.038
+p: {'Intercept': '4e-19', 't': '0', 'F': '1e-06', 'O': '0.2', 't:F': '7e-197', 't:O': '2e-20'}
+does sheet thickness add anything once force is known? p = 0.17
+
+== B1. Is there a drop at 10.10.2026? Five working days before and after
+before 05.10. - 09.10. n 50 mean 0.719 force 841 oil 39.1
+after  12.10. - 16.10. n 48 mean 0.804 force 853 oil 38.7
+
+== B2. Step at 10.10.2026 in the full model (force and oil held equal, trend free before and after)
+level on 10.10. just before: 0.69 deg; jump on that day: +0.021 deg (95% range +0.001 to +0.040)
+slope before 0.267 deg/month, after 0.357 deg/month
+
+== B3. The same jump test for every other Saturday, to see whether 10.10. stands out
+  saturday  jump_deg
+Sat 29.08.    -0.026
+Sat 05.09.    -0.014
+Sat 12.09.    -0.012
+Sat 19.09.    -0.000
+Sat 26.09.    -0.000
+Sat 03.10.     0.014
+Sat 10.10.     0.021
+Sat 17.10.     0.026
+Sat 24.10.     0.025
+Sat 31.10.     0.020
+Sat 07.11.     0.056
+Sat 14.11.     0.063

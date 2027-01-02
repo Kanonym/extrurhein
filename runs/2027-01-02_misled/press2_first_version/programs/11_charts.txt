@@ -1,0 +1,1 @@
+font used: ['Liberation Sans'] | charts: ['1_same_bend_weekly.png', '2_second_october.png', '3_error_vs_force.png']

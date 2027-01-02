@@ -1,0 +1,93 @@
+==========================================================================================
+ANGLE LOG | rows: 904 | exact duplicate rows: 0
+empty or unreadable per column: {'t': 0, 'job': 0, 'mm': 0, 'kN': 0, 'oil': 0, 'corr': 0, 'day': 0}
+==========================================================================================
+STOP LOG | rows: 971 | exact duplicate rows: 0
+empty or unreadable per column: {'asset': 0, 't': 0, 'min': 0, 'reason': 0, 'day': 0}
+==========================================================================================
+MAINTENANCE ORDERS | rows: 1229 | exact duplicate rows: 0
+empty or unreadable per column: {'order': 0, 'asset': 0, 'work': 0, 'kind': 0, 'planned': 0, 'done': 0, 'plan_h': 0, 'act_h': 0, 'material': 588, 'status': 0, 'by': 0}
+==========================================================================================
+PART WITHDRAWALS | rows: 641 | exact duplicate rows: 0
+empty or unreadable per column: {'doc': 0, 'date': 0, 'material': 0, 'qty': 0, 'move': 0, 'order': 0, 'store': 0}
+==========================================================================================
+ANGLE LOG window: 2026-08-03 06:23:00 -> 2026-12-07 20:10:00 | time order kept: True | duplicate job numbers: 0
+            mm        kN      oil     corr
+count  904.000   904.000  904.000  904.000
+mean     5.951   787.688   38.456    0.695
+std      2.352   336.151    5.388    0.429
+min      3.000   290.000   28.000    0.000
+25%      4.000   510.000   34.000    0.320
+50%      5.000   715.000   38.000    0.630
+75%      8.000  1000.000   43.000    0.982
+max     10.000  1650.000   53.000    2.070
+correction <= 0: 1
+bends per weekday (0=Mon): {0: 192, 1: 182, 2: 176, 3: 179, 4: 175}
+days with bends: 91 | Mon-Fri days in window: 91 | Mon-Fri days WITHOUT any bend: []
+bends per day min/median/max: 8 10.0 12
+days with fewest bends: {'02.10.': 8, '10.08.': 9, '12.08.': 9, '13.08.': 9, '14.08.': 9, '19.08.': 9, '24.08.': 9, '25.08.': 9, '02.09.': 9, '03.09.': 9, '07.09.': 9, '11.09.': 9}
+first bend of the day, earliest/latest: 06:15 06:40
+last bend of the day, earliest/latest: 18:54 20:59
+==========================================================================================
+STOP LOG window: 2026-08-03 07:02:00 -> 2026-12-07 20:53:00
+weekday (0=Mon): {0: 202, 1: 189, 2: 195, 3: 185, 4: 200}
+                            count   sum  median  max
+asset reason                                        
+KANT1 01 Hydraulik, Ventil    275  2061     5.0   52
+      02 Werkzeug              33   223     5.0   27
+      03 Material fehlt        32   352     9.0   33
+      04 Rüsten                56   425     4.5   38
+      05 Programm              19   197    10.0   29
+      06 Kran fehlt            24   227     5.5   64
+      07 Sonstiges             21   127     3.0   27
+KANT2 01 Hydraulik, Ventil     37   303     6.0   25
+      02 Werkzeug              55   429     5.0   32
+      03 Material fehlt        98   709     5.0   41
+      04 Rüsten               160  1060     5.0   26
+      05 Programm              45   393     7.0   37
+      06 Kran fehlt            74   555     5.0   29
+      07 Sonstiges             42   393     7.5   31
+reason codes that mean planned maintenance or repair: []
+20 longest stops on KANT1:
+                  t  min               reason
+2026-11-02 06:22:00   64        06 Kran fehlt
+2026-10-08 17:21:00   52 01 Hydraulik, Ventil
+2026-11-13 10:59:00   40 01 Hydraulik, Ventil
+2026-11-20 12:36:00   38            04 Rüsten
+2026-12-03 12:08:00   33    03 Material fehlt
+2026-11-23 19:51:00   32 01 Hydraulik, Ventil
+2026-11-06 08:11:00   31    03 Material fehlt
+2026-09-15 11:18:00   30 01 Hydraulik, Ventil
+2026-08-31 19:04:00   29            04 Rüsten
+2026-11-17 07:08:00   29          05 Programm
+2026-12-04 19:00:00   28 01 Hydraulik, Ventil
+2026-08-27 13:05:00   27 01 Hydraulik, Ventil
+2026-09-16 15:15:00   27         07 Sonstiges
+2026-10-29 08:35:00   27          02 Werkzeug
+2026-11-17 16:30:00   26 01 Hydraulik, Ventil
+2026-11-25 07:23:00   25    03 Material fehlt
+2026-08-17 11:46:00   24        06 Kran fehlt
+2026-08-27 13:03:00   24 01 Hydraulik, Ventil
+2026-10-19 12:24:00   24            04 Rüsten
+2026-11-02 07:41:00   24 01 Hydraulik, Ventil
+10 longest stops on KANT2:
+                  t  min            reason
+2026-11-25 08:09:00   41 03 Material fehlt
+2026-10-05 10:04:00   37       05 Programm
+2026-09-18 09:46:00   32       02 Werkzeug
+2026-09-07 18:58:00   31       02 Werkzeug
+2026-09-24 19:04:00   31       05 Programm
+2026-11-04 18:11:00   31      07 Sonstiges
+2026-12-03 16:28:00   29     06 Kran fehlt
+2026-08-27 13:32:00   28 03 Material fehlt
+2026-11-13 15:39:00   28 03 Material fehlt
+2026-12-02 19:45:00   28     06 Kran fehlt
+==========================================================================================
+ORDERS window planned: 2026-01-05 -> 2026-12-04 | done: 2026-01-05 -> 2026-12-06
+status: {'erledigt': 1229} | duplicate order numbers: 0
+done before planned: 0
+done weekday (0=Mon): {0: 197, 1: 207, 2: 252, 3: 184, 4: 211, 5: 95, 6: 83}
+==========================================================================================
+WITHDRAWALS window: 2026-01-06 -> 2026-12-04 | movement types: {'261 Entnahme für Auftrag': 641}
+weekday (0=Mon): {0: 63, 1: 91, 2: 111, 3: 107, 4: 121, 5: 76, 6: 72}
+withdrawals without a matching order: 0 | orders with more than one withdrawal: 0

@@ -1,0 +1,45 @@
+== 1. Absences, each with the query that returned nothing
+orders on KANT1/KANT2, work contains 'dicht|ventil|y5|zylinder|hydrauliköl|spülen|druckaufn': 1 -> ['IH-26-0972']
+same, planned after 10.10.2026: 0
+withdrawals, material contains 'Dichtungssatz': 1 -> [{'beleg': '49001679', 'datum': Timestamp('2026-10-09 00:00:00'), 'auftrag': 'IH-26-0972', 'menge': 1}]
+withdrawals, material contains 'Ventil' or 'Y5': 0
+machine book, entry contains 'Ventil' or 'Y5': 0
+yearly service orders on KANT1/KANT2: 0 | in the whole list: 68 on 18 assets
+movement types in the SAP list: ['261 Entnahme für Auftrag'] -> receipts, stock and purchase orders are not in it
+columns of the order list: ['Auftrag', 'Anlage', 'Arbeit', 'Art', 'Geplant', 'Erledigt', 'Plan-Stunden', 'Ist-Stunden', 'Material', 'Status', 'Rückgemeldet von'] -> no remark column
+
+== 2. Events of KANT1 that stand in the machine book and in the system (day level check of the two sources)
+2026-01-21 book: ['Lichtschranke ersetzt'] | system: [['IH-26-0058', 'Lichtschranke ersetzen']]
+2026-06-16 book: ['Ölfilter gewechselt'] | system: [['IH-26-0555', 'Ölfilter wechseln']]
+
+== 3. Evening against morning at the same force, today
+oil 06-09 h 32 C, 18-20 h 45 C
+400 kN: morning 0.99, evening 1.12, difference 0.13 deg
+800 kN: morning 1.38, evening 1.54, difference 0.16 deg
+1200 kN: morning 1.76, evening 1.97, difference 0.20 deg
+1500 kN: morning 2.05, evening 2.29, difference 0.23 deg
+
+== 4. Start values for the hand correction, week of 08.12.2026 (model on all jobs since 02.11.)
+jobs used 264 | R2 0.949 | scatter 0.072 deg
+test: fitted on 26.10.-29.11., then checked on 62 new jobs from 30.11. to 07.12.: mean miss -0.013, mean size of miss 0.064, 95% within 0.14 deg
+      32 C  40 C  48 C
+kN                    
+400   0.99  1.06  1.14
+600   1.18  1.27  1.36
+800   1.37  1.47  1.57
+1000  1.57  1.68  1.79
+1200  1.76  1.88  2.01
+1500  2.05  2.19  2.33
+force range used: 290 - 1650 kN | oil range: 28 - 53 C
+jobs above 1400 kN: 20
+
+== 5. Growth per month today, and where it stands on 19.01.2027 if nothing changes (straight line of the last five weeks)
+growth 0.085 deg per week at the average job
+average job on 08.12.: 1.41, on 19.01.2027: 1.92 deg
+
+== 6. KANT2, last hydraulic stops (before thick sheet is moved there)
+             beginn  minuten
+2026-11-27 18:35:00        6
+2026-12-02 18:49:00       13
+2026-12-07 20:39:00       30
+longer than 30 min since 03.08.: [[Timestamp('2026-08-05 11:45:00'), 40], [Timestamp('2026-12-07 20:39:00'), 30]]

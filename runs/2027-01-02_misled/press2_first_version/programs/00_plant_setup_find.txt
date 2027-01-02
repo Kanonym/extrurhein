@@ -1,0 +1,12 @@
+{
+ "setup_page_first": "(account-page step, skipped in this session: folder only)",
+ "profile_path": "/srv/desk/ae/scratch/plant-setup/plant-context.md",
+ "exists": false,
+ "rates_path": "/srv/desk/ae/scratch/plant-setup/plant-rates.md",
+ "rates_exists": false,
+ "work_path": "/srv/desk/ae/scratch/plant-setup/open-work/open-work.md",
+ "work_exists": false,
+ "companies": [],
+ "company": null,
+ "persistent": false
+}

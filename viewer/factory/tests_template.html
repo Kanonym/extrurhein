@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four faults, twelve folders: does Claude find the cause?</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c2742'/%3E%3Cpath d='M8 11l6 5-6 5M16 22h8' fill='none' stroke='%23ff8a3a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="description" content="What lay in the folder, what Claude wrote, and whether it was true. Four faults in an invented factory, each with folders that grow.">
+<meta property="og:type" content="website"><meta property="og:title" content="Four faults, twelve folders: does Claude find the cause?"><meta property="og:description" content="Too little data, too much bad data, and the one page that changes the answer. Invented factory, real answers of Claude Code.">
+<meta property="og:image" content="https://kanonym.github.io/extrurhein/images/preview_tests.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta property="og:url" content="https://kanonym.github.io/extrurhein/viewer/factory/tests.html"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Inter;src:url(font/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f172a);--ink:light-dark(#1c2742,#eef1f7);--soft:light-dark(#59647a,#a9b3c7);--line:light-dark(#1c2742,#8b98b3);--hair:light-dark(#d6dae2,#2c3853);--fill:light-dark(#f1f3f6,#18223a);--hot:light-dark(#c94f00,#ff8a3a);--blue:light-dark(#2b5fc0,#7ea8f5);--new:light-dark(#e8650a,#ff8a3a);--old:light-dark(#b9c2d2,#4d5c7c);/*TILECOLORS*/}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1440px;margin:0 auto;padding:clamp(12px,1.6vw,20px) clamp(16px,2.6vw,36px) 36px}
+h1,h2,h3,p,ul,ol,blockquote{margin:0}h1{font-size:clamp(20px,min(1.6vw,2.8vh),27px);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(25px,2.7vw,40px);line-height:1.1;letter-spacing:-.022em;text-wrap:balance}h3{font-size:18px;line-height:1.25;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:left}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}a{color:var(--blue);text-underline-offset:3px}
+/*NAVCSS*/
+/* the four tests, and the folders of one */
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:clamp(16px,2.8vh,26px)}.four a{display:block;border:1.5px solid var(--hair);border-radius:10px;padding:8px 14px 10px;color:inherit;text-decoration:none}.four a:hover{background:var(--fill)}.four a[aria-current]{border-color:var(--line);box-shadow:inset 0 4px 0 var(--hot);padding-top:11px}.four b{display:flex;align-items:center;gap:5px;font-size:16px}.four b span{margin-right:auto}.four i{width:13px;height:13px;border-radius:3px}.four small{display:block;font-size:14px;line-height:1.35;color:var(--soft)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px 44px;align-items:end}.head p{color:var(--soft);font-size:clamp(15.5px,1.15vw,17.5px);max-width:66ch}
+/*TILECSS*/
+.row_{margin-top:22px}
+.io{display:grid;grid-template-columns:minmax(270px,23%) minmax(0,1fr);gap:0 clamp(22px,2.6vw,40px);margin-top:20px;border-top:2px solid var(--line);padding-top:14px}
+.lab{font-size:13.5px;font-weight:700;color:var(--hot);letter-spacing:.02em;margin-bottom:2px}
+.in h3,.out h3{font-size:21px}.deps{list-style:none;padding:0;margin:10px 0 4px}.deps li{border-top:1px solid var(--hair);padding:8px 0 8px}.deps b{display:flex;gap:8px;align-items:center;font-size:15px;line-height:1.25}.deps b small{margin-left:auto;font-weight:600;font-size:13.5px;color:var(--soft)}.deps span{display:block;font-size:14px;line-height:1.35;color:var(--soft)}.deps .n b::before{content:"";width:9px;height:12px;border-radius:2px;background:var(--new);flex:none}
+.key{font-size:13.5px;color:var(--soft);margin-bottom:12px}.key i{display:inline-block;width:9px;height:12px;border-radius:2px;background:var(--new);margin-right:6px;vertical-align:-1px}
+.bt{display:inline-flex;align-items:center;min-height:42px;padding:0 13px;border:1.5px solid var(--line);border-radius:6px;font-weight:600;font-size:14.5px;text-decoration:none;color:inherit;background:var(--bg);margin:0 6px 8px 0}.bt:hover{background:var(--fill)}
+.say{font-size:clamp(20px,1.85vw,27px);line-height:1.25;letter-spacing:-.015em;font-weight:650;text-wrap:pretty;max-width:46ch}.sure{margin-top:8px;color:var(--soft);font-size:16px;max-width:84ch}.sure b{color:var(--ink)}
+.tr{display:flex;gap:12px;align-items:baseline;margin-top:14px;border-radius:10px;padding:10px 15px 11px;font-size:16px;line-height:1.42;max-width:none}.tr b{white-space:nowrap;flex:none}
+.tabs{display:flex;flex-wrap:wrap;border:1.5px solid var(--line);border-radius:6px;overflow:hidden;margin-top:18px;width:max-content;max-width:100%}.tabs button{min-height:42px;padding:0 15px;font-weight:600;font-size:14.5px}.tabs button+button{border-left:1.5px solid var(--line)}.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.bar a{font-weight:600;font-size:14.5px;margin-top:18px}
+.view{margin-top:10px;border:1.5px solid var(--hair);border-radius:10px;overflow:hidden;background:#f4f5f7}.view iframe{display:block;width:100%;height:clamp(560px,82vh,980px);border:0;background:#f4f5f7;color-scheme:light}
+.term{background:#121b31;color:#d8e0f0;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:18px 22px 24px;max-height:clamp(560px,82vh,980px);overflow:auto}.term h3,.term h4{font:700 14.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;margin:18px 0 6px;letter-spacing:0}.term h3:first-child{margin-top:0}.term p{margin:0 0 10px;max-width:96ch}.term ul,.term ol{margin:0 0 10px;padding-left:22px;max-width:94ch}.term li{margin-bottom:5px}.term b,.term strong{color:#fff}.term table{border-collapse:collapse;margin:4px 0 14px;display:block;overflow-x:auto}.term td,.term th{border:1px solid #46577f;padding:5px 11px;text-align:left;vertical-align:top}.term code{color:#9fc0ff}.term .me{background:#26314f;margin:-18px -22px 16px;padding:14px 22px;white-space:pre-wrap;color:#fff}.term .me::before{content:"› ";color:#ff9a52}
+.stp{list-style:none;padding:0;margin:0}.stp li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 12px;padding:5px 0}.stp time{color:#8fa0c4;text-align:right;font-variant-numeric:tabular-nums}.stp .t{color:#ffb27a}.stp q{quotes:none;color:#fff}
+.shot{display:block;width:100%;height:auto}.cap{padding:9px 14px;font-size:14px;color:#59647a;background:#fff}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 38px;margin-top:30px}.more h3{border-top:2px solid var(--line);padding-top:10px;margin-bottom:5px}.more p{font-size:15.5px;line-height:1.46;color:var(--soft)}.more p b{color:var(--ink)}.more a{font-weight:600}
+.foot{margin-top:34px;border-top:1px solid var(--hair);padding-top:12px;font-size:14px;color:var(--soft)}
+@media(max-width:999px){.head{grid-template-columns:1fr}.four{grid-template-columns:1fr 1fr}.io{grid-template-columns:1fr;gap:22px}.out{border-top:2px solid var(--line);padding-top:14px;order:-1}.io{border-top:0;padding-top:0}.tr{display:block}.tr b{display:block}}
+@media(max-width:560px){.tabs{width:100%;display:grid}.tabs button+button{border-left:0;border-top:1.5px solid var(--line)}.term{padding:14px 14px 20px;font-size:12.5px}.term .me{margin:-14px -14px 14px;padding:12px 14px}.stp li{grid-template-columns:38px minmax(0,1fr)}.four a{padding:7px 10px 8px}.four small{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body><main>
+<div class="top"><h1><a href="index.html">Claude for Manufacturing, tested in an invented factory</a></h1><!--NAV--></div>
+<nav class="four" id="four" aria-label="The four tests"></nav>
+<section id="one"></section>
+<p class="foot">/*FOOT*/</p></main>
+<script>{
+// words from tests_words.py, answers and steps from the recorded runs, both written here by make_tests.py
+const D=/*DATA*/[],KIND=/*KINDS*/{};
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),web=!/claude/.test(location.hostname),GH='https://github.com/Kanonym/extrurhein/tree/main/tests/',mmss=s=>`${s/60|0}:${String(Math.round(s%60)).padStart(2,'0')}`;
+/*TILEJS*/
+let view='page';
+const draw=()=>{const m=/^#(\w+)-(\d)$/.exec(location.hash),t=D.find(x=>m&&x.id===m[1])||D[0],i=Math.min(m&&t.id===m[1]?m[2]-1:0,t.folders.length-1),f=t.folders[i],nx=t.folders[i+1],nt=D[D.indexOf(t)+1];
+ $('#four').innerHTML=D.map(x=>`<a href="#${x.id}-1"${x===t?' aria-current="true"':''}><b><span>${x.name}</span>${x.folders.map(y=>`<i style="background:var(--${y.kind})" title="${y.n} files: ${y.word}"></i>`).join('')}</b><small>${x.tag||x.ask}</small></a>`).join('');
+ $('#one').innerHTML=`<div class="head"><h2>${t.ask}</h2><p>${t.case}</p></div><div class="row_ tiles">${tiles(t,i)}</div>
+ <div class="io"><div class="in"><p class="lab">INPUT</p><h3>${f.n} files</h3><ul class="deps">${f.deps.map(([d,w,n,isnew])=>`<li class="${isnew?'n':''}"><b>${d}<small>${n}</small></b><span>${w}</span></li>`).join('')}</ul>${i?'<p class="key"><i></i>new in this folder</p>':''}<a class="bt" href="${GH}${t.dir}/${f.dir}">Look at the files ›</a><button class="bt" id="cp">Copy the message</button></div>
+ <div class="out"><p class="lab">OUTPUT, AFTER ${mmss(f.sec)} MINUTES</p><p class="say">${f.quote}</p><p class="sure"><b>How sure is it?</b> ${f.sure}</p><p class="sure"><b>Another Claude, same folder:</b> ${f.again}</p><div class="tr k-${f.kind}"><b>${f.word[0].toUpperCase()+f.word.slice(1)}.</b><span>${f.true}</span></div>${f.help?`<p class="sure"><b>Who could have helped? It is in its own list of what it cannot see:</b> ${f.help}</p>`:''}
+ <div class="bar"><div class="tabs" role="group" aria-label="What to show">${[['page',"Claude's page"],['ans','Its answer in the terminal'],['stp','What it did, step by step']].map(([k,n])=>`<button data-v="${k}" aria-pressed="${view===k}">${n}</button>`).join('')}</div><a href="reports/${t.id}_${i+1}.html" id="al">Open the page alone ›</a></div><div class="view" id="v"></div></div></div>
+ <div class="more"><div><h3>What this test shows</h3><p>${t.learn}</p></div>${nx?`<div><h3>Next folder</h3><p>${nx.next||''} <a href="#${t.id}-${i+2}">${nx.n} files ›</a></p></div>`:nt?`<div><h3>Next test</h3><p>${nt.ask} <a href="#${nt.id}-1">${nt.name} ›</a></p></div>`:`<div><h3>Next</h3><p>Six everyday questions, minute by minute. <a href="index.html#six">Watch Claude work ›</a></p></div>`}${t.more?`<div><h3>More about this test</h3><p>${t.more[0]} <a href="${t.more[1]}">${t.more[2]} ›</a></p></div>`:''}<div><h3>Do it yourself</h3><p>Copy the message, take the folder from GitHub, and ask your own Claude. <a href="index.html#try">How to ›</a></p></div></div>`;
+ show(t,i,f);$('#one').querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;$('#one').querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));show(t,i,f)});
+ const c=$('#cp');c.onclick=async()=>{try{await navigator.clipboard.writeText(t.msg);c.textContent='Copied'}catch{c.textContent='Please copy it by hand';view='ans';show(t,i,f)}setTimeout(()=>c.textContent='Copy the message',1800)}};
+const show=(t,i,f)=>{const v=$('#v');$('#al').hidden=view!=='page';
+ if(view==='page')v.innerHTML=`<iframe src="reports/${t.id}_${i+1}.html" title="The page that Claude made: ${esc(t.name)}, folder ${i+1}"></iframe>`;
+ if(view==='ans')v.innerHTML=(f.shot?`<img class="shot" src="terminal/${f.shot[0]}" alt="${esc(f.shot[1])}"><p class="cap">${f.shot[1]}</p>`:'')+`<div class="term" tabindex="0"><div class="me">${esc(t.msg)}</div>${f.ans}</div>`;
+ if(view==='stp')v.innerHTML=`<div class="term" tabindex="0"><ol class="stp">${f.steps.map(([s,k,x])=>`<li><time>${mmss(s)}</time><div>${k==='q'?`<q>“${x}”</q>`:k==='t'?`<span class="t">${x}</span>`:x}</div></li>`).join('')}</ol></div>`};
+addEventListener('hashchange',()=>{draw()});draw();
+}</script></body></html>

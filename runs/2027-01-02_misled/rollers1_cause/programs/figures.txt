@@ -1,0 +1,96 @@
+Axles recorded, 16.11. to 02.12. | 293 | Rueckmeldungen + Messwerte | joined on Serien-Nr, 293 of 293 match
+Canada axles made | 112 | Rueckmeldungen | Auftrag is "26-119 Export Kanada"
+Stock axles made | 181 | Rueckmeldungen | Auftrag is "Lager"
+of these since 23.11. | 96 | Rueckmeldungen | Lager, made from 23.11.
+of these 16. to 20.11. | 85 | Rueckmeldungen | Lager, made before 23.11.
+Canada axles too big (n.i.O.) | 90 | Messwerte | Ergebnis n.i.O.; own check against the limits gives the same
+Canada axles within the limits | 22 | Messwerte | Ergebnis i.O.
+Share of Canada axles too big | 80 % | Messwerte | 90 / 112
+Stock axles too big | 0 | Messwerte | Lager, n.i.O.
+Canada axles from the old steel / stock axles from the new steel | 0 / 0 | Rueckmeldungen | order against Schmelze
+Mean seat size, stock 16. to 20.11. | 25.0086 mm | Messwerte | "mean" = mean of both seats of one axle
+Scatter of a single seat, stock 16. to 20.11. | 0.0020 mm | Messwerte | standard deviation, left and right seats
+Mean spindle load, stock 16. to 20.11. | 42.1 % | Rueckmeldungen | mean
+Mean length, stock 16. to 20.11. | 118.001 mm | Messwerte | mean
+Mean seat size, stock since 23.11. | 25.0089 mm | Messwerte | "mean" = mean of both seats of one axle
+Scatter of a single seat, stock since 23.11. | 0.0020 mm | Messwerte | standard deviation, left and right seats
+Mean spindle load, stock since 23.11. | 42.3 % | Rueckmeldungen | mean
+Mean length, stock since 23.11. | 117.998 mm | Messwerte | mean
+Mean seat size, Canada | 25.0157 mm | Messwerte | "mean" = mean of both seats of one axle
+Scatter of a single seat, Canada | 0.0020 mm | Messwerte | standard deviation, left and right seats
+Mean spindle load, Canada | 45.4 % | Rueckmeldungen | mean
+Mean length, Canada | 117.999 mm | Messwerte | mean
+Step, Canada minus stock since 23.11. | 0.0069 mm | Messwerte | 95 % range 0.0065 to 0.0073 mm
+Step on the left / right seat | 0.0070 / 0.0068 mm | Messwerte | same groups
+Step as part of the tolerance (0.013 mm) | 53 % | Messwerte | step / (25.015 - 25.002)
+Stock axles: tolerance / 6 sd (Cp) | 1.08 | Messwerte | all stock axles, single seats
+Scatter Canada against stock since 23.11.: Levene test left / right | p = 0.93 / 0.57 | Messwerte | no difference shown
+Switches between the two steels | 31 | Rueckmeldungen | change of Schmelze in the order made
+Step at each switch to Canada (16) | +0.0054 to +0.0081 mm | Messwerte | 6 axles after minus 6 before
+Step at each switch back (15) | -0.0053 to -0.0085 mm | Messwerte | same
+Smallest first axle after a switch to Canada | 25.0140 mm | Messwerte | 16 axles, "mean" = mean of both seats of one axle
+Biggest first axle after a switch back | 25.0115 mm | Messwerte | 15 axles, "mean" = mean of both seats of one axle
+First axles after a switch back that were too big | 0 of 15 | Messwerte | n.i.O.
+Change to the next order with the same steel | 12 changes, step -0.0010 to +0.0002 mm | Messwerte | 6 axles after minus 6 before
+Time before the first Canada axle at a switch | 35 to 59 min | Rueckmeldungen | 16 switches, last stock axle to first Canada axle
+Normal time from axle to axle | 14 min | Rueckmeldungen | median, pauses over 30 min left out
+First stock axle after a pause of over 30 min: too big | 0 of 13 | Messwerte | pauses 32 to 59 min, same day
+Person 4109: too big, stock / Canada | 0 of 85 / 38 of 50 | Rueckmeldungen + Messwerte | Personal-Nr
+Person 4118: too big, stock / Canada | 0 of 96 / 46 of 54 | Rueckmeldungen + Messwerte | Personal-Nr
+Early shift: too big, stock / Canada | 0 of 181 / 84 of 104 | Rueckmeldungen + Messwerte | Schicht
+Late shift: too big, stock / Canada | 0 of 0 / 6 of 8 | Rueckmeldungen + Messwerte | Schicht
+Inserts that cut both steels | 5 (WP-313 to WP-317) | Rueckmeldungen | Wendeplatte
+too big on these inserts, stock / Canada | 0 of 97 / 90 of 112 | Rueckmeldungen + Messwerte | Wendeplatte
+Canada axles too big right after the insert change of 24.11. | 5 of 6 | Messwerte | WP-314, 24.11.
+Worn insert (axle 31 to 42) on stock steel: too big | 0 of 51 | Messwerte | Teile auf der Platte > 30
+Fresh insert (axle 1 to 10) on Canada steel: too big | 23 of 25 | Messwerte | Teile auf der Platte <= 10
+Same time of day, 08:30 to 10:30: too big, stock week before / Canada | 0 of 31 / 48 of 62 | Messwerte | made 08:30 to 10:30
+Canada axles, trend over the days | -0.00002 mm per day (p = 0.71) | Messwerte | straight line
+Spindle load, Canada minus all stock | +3.2 points | Rueckmeldungen | 45.44 - 42.20
+the same as a share | +7.7 % | Rueckmeldungen | difference / stock
+Canada blocks with a higher load than the stock blocks next to them | 16 of 16 | Rueckmeldungen | block means
+Size against spindle load, inside each steel | +0.00002 mm per point | Rueckmeldungen + Messwerte | 95 % range -0.00011 to +0.00014, 293 axles
+Slope needed to explain the step by the load | +0.00216 mm per point | Rueckmeldungen + Messwerte | step / load difference
+Part of the step that the load can explain at most | 6 % | Rueckmeldungen + Messwerte | upper end of the 95 % range x load difference
+Same spindle load (43 to 46 %): Canada minus stock | 0.0065 mm | Rueckmeldungen + Messwerte | 66 Canada axles against 48 stock axles
+too big among these, stock / Canada | 0 of 48 / 51 of 66 | Messwerte | load 43 to 46 %
+Stock axles, insert axle 1 to 42: load rises by | 2.1 points | Rueckmeldungen | straight line x 41
+Stock axles, insert axle 1 to 42: size changes by | +0.0002 mm | Messwerte | straight line x 41, p = 0.69
+Extra warmth needed to read 0.007 mm too much | 24 K | calculation | step / (25 mm x 11.5e-6 per K, usual value for steel)
+Length would then read longer by | 0.032 mm | calculation | 118 mm x 11.5e-6 x warmth
+Length, Canada minus all stock | -0.0004 mm | Messwerte | 95 % range -0.0047 to +0.0039
+Time from made to measured, both groups | 25 to 70 min, mean 47 and 47 | Rueckmeldungen + Messwerte | Gemessen minus Gefertigt
+Control chart: basis | 85 axles | Messwerte | individuals chart, stock axles 16. to 20.11., "mean" = mean of both seats of one axle
+Control chart: centreline | 25.0086 mm | Messwerte | mean of the basis axles
+Control chart: UCL | 25.0131 mm | Messwerte | centreline + 2.66 x mean moving range
+Control chart: LCL | 25.0041 mm | Messwerte | centreline - 2.66 x mean moving range
+Run rules on the 85 basis axles | none fired | Messwerte | beyond 3 sigma; 9 on one side; 6 rising or falling; 2 of 3 beyond 2 sigma (05_spc_and_clocks.txt)
+Stock axles since 23.11. above UCL | 1 of 96 (L4317) | Messwerte | still inside the drawing limit: 25.014 mm
+Canada axles above UCL | 106 of 112 | Messwerte | same limits; longest run on one side: 112
+Canada axles against their own control limits | 25.0115 to 25.0200 mm: 0 outside | Messwerte | no run rule fired: the shifted process is steady
+Too big by | 0.001 to 0.006 mm | Messwerte | bigger seat minus 25.015, 90 axles
+Seats above the limit | 121 | Messwerte | on the 90 axles; 31 have both seats too big
+Seats below the lower limit | 0 | Messwerte | all 293 axles
+Too big and measured before the order to block them | 44 of 90 | Messwerte + Teams export | measured before 26.11. 14:20
+First 8 Canada axles on 23.11.: too big | 7 of 8 | Messwerte | L4192 to L4199, last one measured 11:27
+Canada axles made after that | 104 | Rueckmeldungen | made after 23.11. 11:27
+Offset -0.006 mm: outside the limits, Canada / stock | 0 of 112 / 85 of 181 | Messwerte | measured sizes moved by the offset, diameter
+Offset -0.007 mm: outside the limits, Canada / stock | 0 of 112 / 127 of 181 | Messwerte | measured sizes moved by the offset, diameter
+Offset -0.008 mm: outside the limits, Canada / stock | 0 of 112 / 153 of 181 | Messwerte | measured sizes moved by the offset, diameter
+Offset -0.010 mm: outside the limits, Canada / stock | 3 of 112 / 179 of 181 | Messwerte | measured sizes moved by the offset, diameter
+Canada axles too big on 02.12. | 9 of 14 | Messwerte | the chat says the same
+Sulphur, H-4471 / H-4902 | 0.027 % / 0.003 % | certificates | 9 times less
+Hardness, H-4471 / H-4902 (mean of 3) | 261 / 294 HB | certificates | demand 250 to 300 HB, both inside
+Canada axles made by the late shift up to its chip remark (24.11. 21:58) | 3 | Rueckmeldungen + Teams export | the late shift has made no stock axle in this export
+Switches at which both kinds were measured in mixed order | 0 of 31 | Messwerte | an axle of the block before measured after the first of the new block
+Canada mean before / after "please adjust nothing" (26.11. 14:20) | 25.0158 / 25.0157 mm | Messwerte + Teams export | "mean" = mean of both seats of one axle
+Third Canada axle in a row too big: measured | 23.11. 10:07 | Messwerte | L4192, L4193, L4194
+Canada axles made by then | 6 | Rueckmeldungen | made up to that minute
+Canada axles planned | 112 | Auftraege | 4 orders of 28
+Stock axles still open | 19 | Auftraege + Rueckmeldungen | FA-210150: 20 planned, 1 made
+Axles with both seats too big / only one | 31 / 59 | Messwerte | on the 90 axles
+Rework to 25.0085 with a gauge that reads 0.007 too much: true size | 25.0015 mm | calculation | lower limit 25.002
+Swap test, 10 axles at the normal pace | 140 min | calculation | 10 x 14 min
+Spindle load, block means: stock / Canada | 40.8 to 43.7 % / 43.7 to 46.7 % | Rueckmeldungen | 16 blocks each
+Every first axle after a switch lies on its side | yes, 31 of 31 | Messwerte | smallest first Canada axle 25.0140, biggest first stock axle 25.0115
+95 figures

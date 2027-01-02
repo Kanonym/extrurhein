@@ -1,0 +1,64 @@
+order numbers unique: True | withdrawal doc numbers unique: True
+order number range 1 1224 gaps: []
+doc number range 49001200 49001808 gaps: []
+withdrawal dates 2026-01-05 2026-12-04 | orders planned 2026-01-05 2026-12-04 | done 2026-01-05 2026-12-06
+
+== anything with Dichtung / Ventil / Hydraulik / Öl in the withdrawals and orders
+        Beleg       Datum                Material Menge                  Bewegung     Auftrag Lagerort    Datum_d
+479  49001679  09.10.2026  Dichtungssatz KANT 170     1  261 Entnahme für Auftrag  IH-26-0972     H-08 2026-10-09
+        Auftrag Anlage                                 Arbeit      Art     Geplant    Erledigt Plan-Stunden Ist-Stunden                Material    Status Rückgemeldet von  Geplant_d Erledigt_d
+554  IH-26-0555  KANT1                      Ölfilter wechseln  geplant  16.06.2026  16.06.2026          1,5         1,5                Ölfilter  erledigt             4402 2026-06-16 2026-06-16
+971  IH-26-0972  KANT1  Dichtungssatz Zylinder Y1/Y2 wechseln  geplant  05.10.2026  10.10.2026         11,0        10,5  Dichtungssatz KANT 170  erledigt             4411 2026-10-05 2026-10-10
+
+== all withdrawals that name KANT1, or sit on a KANT1 order
+        Beleg       Datum                Material Menge                  Bewegung     Auftrag Lagerort    Datum_d
+15   49001215  21.01.2026     Lichtschranke 30 mm     1  261 Entnahme für Auftrag  IH-26-0058     H-10 2026-01-21
+26   49001226  30.01.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0002     H-08 2026-01-30
+35   49001235  06.02.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0026     H-07 2026-02-06
+53   49001253  14.02.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0036     H-09 2026-02-14
+56   49001256  14.02.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0040     H-08 2026-02-14
+72   49001272  22.02.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0160     H-07 2026-02-22
+179  49001379  24.04.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0320     H-08 2026-04-24
+181  49001381  24.04.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0314     H-08 2026-04-24
+182  49001382  25.04.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0367     H-07 2026-04-25
+197  49001397  03.05.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0407     H-08 2026-05-03
+198  49001398  03.05.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0408     H-09 2026-05-03
+237  49001437  23.05.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0376     H-07 2026-05-23
+257  49001457  06.06.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0422     H-07 2026-06-06
+271  49001471  16.06.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0528     H-11 2026-06-16
+274  49001474  16.06.2026          Ölfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0555     H-07 2026-06-16
+284  49001484  21.06.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0567     H-07 2026-06-21
+286  49001486  21.06.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0550     H-09 2026-06-21
+298  49001498  27.06.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0596     H-08 2026-06-27
+336  49001536  20.07.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0629     H-09 2026-07-20
+350  49001550  26.07.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-0701     H-07 2026-07-26
+391  49001591  15.08.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0774     H-08 2026-08-15
+396  49001596  18.08.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0789     H-11 2026-08-18
+418  49001618  01.09.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0823     H-09 2026-09-01
+439  49001639  14.09.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0859     H-07 2026-09-14
+441  49001641  15.09.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-0878     H-11 2026-09-15
+479  49001679  09.10.2026  Dichtungssatz KANT 170     1  261 Entnahme für Auftrag  IH-26-0972     H-08 2026-10-09
+502  49001702  20.10.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-1024     H-09 2026-10-20
+554  49001754  21.11.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-1125     H-09 2026-11-21
+569  49001769  29.11.2026        Luftfilter KANT1     1  261 Entnahme für Auftrag  IH-26-1162     H-08 2026-11-29
+577  49001777  04.12.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-1191     H-07 2026-12-04
+578  49001778  04.12.2026       Endschalter KANT1     1  261 Entnahme für Auftrag  IH-26-1192     H-11 2026-12-04
+
+== orders with material: is there a withdrawal on the same order number?
+orders with material: 609 | with a withdrawal on that order: 609 | without: 0 | more than one doc: 0
+Empty DataFrame
+Columns: [Auftrag, Anlage, Arbeit, Art, Geplant, Erledigt, Plan-Stunden, Ist-Stunden, Material, Rückgemeldet von]
+Index: []
+
+== withdrawals on an order that is not in the list, or whose order names no material
+Empty DataFrame
+Columns: [Beleg, Datum, Material, Menge, Bewegung, Auftrag, Lagerort, Datum_d]
+Index: []
+Empty DataFrame
+Columns: [Beleg, Datum, Material, Menge, Bewegung, Auftrag, Lagerort, Datum_d]
+Index: []
+
+== more than one withdrawal on one order
+Empty DataFrame
+Columns: [Auftrag, Anlage, Arbeit, Art, Geplant, Erledigt, Plan-Stunden, Ist-Stunden, Material, Status, Rückgemeldet von, Geplant_d, Erledigt_d, docs, first, mats]
+Index: []

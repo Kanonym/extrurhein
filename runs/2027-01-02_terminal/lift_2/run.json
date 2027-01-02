@@ -1,0 +1,98 @@
+{
+ "test": "lift_2",
+ "model": "claude-opus-5-6",
+ "seconds": 172,
+ "answer": "**Follow your plant's lockout procedure before anyone works on this machine. This is not a safety assessment.** The lift starts again by itself after a wait, so nobody should reach in while it stands with a green lamp.\n\n## What it is\nMost likely, the clock in the lift's new control computer runs behind the clock of the order computer (FLS). The lift then treats a new order as not due yet and waits until its own clock gets there. To the lift that is normal, so there is no alarm.\n\n## How sure I am\n- **High confidence: it came with Monday's computer swap.** The manufacturer, Ohlwein, worked on the lift from 15:42 to 17:20, and the first complaint came at 19:42. The files show no such waiting before. Switching off and on, cleaning the light barrier and checking the mechanics did not help.\n- **Medium confidence: the clock is the reason.** Ohlwein set it by the hall clock, not by the FLS, and the report mentions no comparison of the two. They tested only five trips by hand, which would not show a problem with timed orders.\n- **Not proven:** nobody has compared the clocks, and the files don't say how the lift uses order times.\n- **Second possibility:** a setting was not restored, or the new software behaves differently. The report lists only bays, travel paths and logs as loaded back.\n\n## What I cannot see, and who would have it\n\n| Missing | Who would have it |\n|---|---|\n| Time on both computers | Lift screen; whoever runs the FLS, perhaps you in IT |\n| Lift log and FLS order log | Ohlwein or maintenance; whoever runs the FLS |\n| How the lift uses order times, old settings and software version | Ohlwein |\n| How long each stop lasted | Shift leaders |\n| Whether the new colleague at the laser, due to start Monday, plays a part (unlikely, as both shifts report it) | Early shift leader |\n\n## What to do today\n1. **Compare the clocks now.** Photograph the lift and FLS times at the same moment, and change nothing yet. If the lift is behind by about as long as it waits, the clock is almost certainly the cause. If they match, it is ruled out.\n2. **Time the next stop.** Note when the tray was ready, when the lift left, and the order time in the FLS.\n3. **Save both logs** before anyone corrects anything.\n4. **Call Ohlwein again.** The files show no call back since 07:10. They should correct the lift clock, or approve that you do it, with the lift empty and no order running. If the clocks match, ask them to check the settings. A German message is ready in the report.\n5. **Test with real FLS orders**, not by hand.\n\nDo not change the FLS clock, because other systems may depend on it. For a lasting fix, the lift should get its time automatically. IT will probably have to open a connection for that, because only the one to the FLS is open today.\n\nThe report with charts and details is `report.html` in this folder.",
+ "steps": [
+  [
+   3,
+   "Bash",
+   "{\"command\": \"cd lift_2; find . -type f | xargs ls -la; find . -type f -size -12k | while read f; do echo \\\"=== $f\\\"; file -b \\\"$f\\\" | grep -qi text && cat \\\"$f\\\"; done; S=PLUGIN; python3 -I $S/shared/scripts/plant_setup.py find\"}"
+  ],
+  [
+   4,
+   "Bash",
+   "{\"command\": \"S=PLUGIN; cat $S/shared/replies.md $S/shared/computed-figures.md $S/shared/contracts/downtime-record.md $S/shared/artifact-style.md $S/skills/breakdown-diagnosis/reference/evidence-sources.md\"}"
+  ],
+  [
+   8,
+   "Bash",
+   "{\"command\": \"cd lift_2; find . -type f -exec ls -la {} +; cat .claude/settings.json; find . -type f -exec file {} +; which pdftotext; pdftotext -layout Maintenance/*.pdf - ; python3 -I - <<'E'\\nimport openpyxl\\nw=openpyxl.load_workbook('Maintenance/Wartungsliste_2026_Lift.xlsx')\\nfor s in w:\\n  print(s.title,s.dimensions)\\n  for r in s.iter_rows():\\n    print([c.value for c in r]); \\n    for c in r:\\n      if c.comment: print('COMMENT',c.coordinate,c.comment.text)\\nE\"}"
+  ],
+  [
+   9,
+   "Bash",
+   "{\"command\": \"f=RESULTS/bss0bwio6.txt; wc -l $f; sed -n '35,420p' $f\"}"
+  ],
+  [
+   10,
+   "Bash",
+   "{\"command\": \"f=RESULTS/bss0bwio6.txt; sed -n '421,1000p' $f\"}"
+  ],
+  [
+   13,
+   "Read",
+   "{\"file_path\": \"lift_2/Maintenance/Servicebericht_20261123.pdf\"}"
+  ],
+  [
+   14,
+   "Bash",
+   "{\"command\": \"cd .; strings -n 4 lift_2/Maintenance/Servicebericht_20261123.pdf | head -60; unzip -l lift_2/Maintenance/Wartungsliste_2026_Lift.xlsx; ls -laR lift_2; ls -d \\\"/Applications/Google Chrome.app\\\"; python3 -c \\\"import pypdf\\\" \"}"
+  ],
+  [
+   55,
+   "Skill",
+   "{\"skill\": \"dataviz\"}"
+  ],
+  [
+   141,
+   "Bash",
+   "{\"command\": \"W=$(mktemp -d /tmp/liftrep.XXXX); echo $W; cat > $W/b.py <<'E'\\nimport re,sys,datetime as D,openpyxl\\nR=sys.argv[1]\\ntx=open(R+'/Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt',encoding='utf-8-sig').read()\\nM=[(D.datetime.strptime(a,'%d.%m.%Y %H:%M'),b,c.strip()) for a,b,c in re.findall(r'\\\\[(.*?)\\\\] (.*?): (.*)',tx)]\\nws=openpyxl.load_workbook(R+'/Maintenance/Wartungsliste_2026_Lift.xlsx').active\\nL=[r for r in ws.iter_rows(min_row=2,values_only=True)]\\ndef at(s):\\n    t=D.datetime.strptime(s,'%d.%m %H:%M').replace(year=2026)\\n    return next(m for m in M if m[0]==t)\\ndef gap(a,b): return int((at(b)[0]-at(a)[0]).total_seconds()//60)\\nwaits=['23.11 19:42','24.11 06:38','24.11 07:52','24.11 09:31']; [at(w) for w in waits]\\nafter_restart=sum(1 for w in waits if at(w)[0]>at('24.11 07:19')[0])\\nF=dict(msgs=len(M),maint=len(L),waits=len(waits),red=gap('18.11 10:14','18.11 10:35'),first=gap('23.11 17:22','23.11 19:42'),ar=after_restart)\\nprint(F); assert F['red']==21 and F['first']==140 and F['ar']==2 and len(L)==7 and len(waits)==4\\nesc=lambda s:str(s or '').replace('&','&amp;').replace('<','&lt;')\\n\\n# chart 1: timeline, night cut out\\ndef X(s):\\n    t=at(s)[0] if s.count('.')==1 and any(m[0]==D.datetime.strptime(s+' 2026','%d.%m %H:%M %Y') for m in M) else D.datetime.strptime(s+' 2026','%d.%m %H:%M %Y')\\n    h=t.hour+t.minute/60\\n    return 130+(h-15)*46 if t.day==23 else 130+7*46+40+(h-6)*46\\nyW,yR,yT=62,142,222\\ns=['<svg viewBox=\\\"0 0 880 290\\\" role=\\\"img\\\" aria-label=\\\"Timeline: computer swapped Monday 15:42 to 17:20, waiting reported 19:42, 06:38, 07:52 and 09:31; restart and cleaning did not help\\\">']\\ns.append(f'<rect class=\\\"after\\\" x=\\\"{X(\\\"23.11 17:20\\\"):.0f}\\\" y=\\\"24\\\" width=\\\"{X(\\\"23.11 22:00\\\")-X(\\\"23.11 17:20\\\"):.0f}\\\" height=\\\"226\\\"/><rect class=\\\"after\\\" x=\\\"{X(\\\"24.11 06:00\\\"):.0f}\\\" y=\\\"24\\\" width=\\\"{X(\\\"24.11 14:00\\\")-X(\\\"24.11 06:00\\\"):.0f}\\\" height=\\\"226\\\"/>')\\nfor y,a,b in((yW,'Work by','Ohlwein'),(yR,'Shift reports','waiting'),(yT,'Our tries','to fix it')):\\n    s.append(f'<text x=\\\"4\\\" y=\\\"{y-2}\\\" class=\\\"b\\\">{a}</text><text x=\\\"4\\\" y=\\\"{y+13}\\\" class=\\\"b\\\">{b}</text><line class=\\\"gl\\\" x1=\\\"130\\\" x2=\\\"{X(\\\"23.11 22:00\\\"):.0f}\\\" y1=\\\"{y}\\\" y2=\\\"{y}\\\"/><line class=\\\"gl\\\" x1=\\\"{X(\\\"24.11 06:00\\\"):.0f}\\\" x2=\\\"{X(\\\"24.11 14:00\\\"):.0f}\\\" y1=\\\"{y}\\\" y2=\\\"{y}\\\"/>')\\nfor d,hs in((23,range(15,23)),(24,range(6,15))):\\n    for h in hs: s.append(f'<text class=\\\"m\\\" text-anchor=\\\"middle\\\" x=\\\"{X(f\\\"{d}.11 {h:02d}:00\\\"):.0f}\\\" y=\\\"268\\\">{h:02d}</text>')\\ns.append(f'<text x=\\\"{X(\\\"23.11 18:30\\\"):.0f}\\\" y=\\\"285\\\" class=\\\"m\\\" text-anchor=\\\"middle\\\">Monday 23 Nov</text><text x=\\\"{X(\\\"24.11 10:00\\\"):.0f}\\\" y=\\\"285\\\" class=\\\"m\\\" text-anchor=\\\"middle\\\">Tuesday 24 Nov</text><text x=\\\"{X(\\\"23.11 22:00\\\")+20:.0f}\\\" y=\\\"268\\\" class=\\\"m\\\" text-anchor=\\\"middle\\\">night</text>')\\na,b=X('23.11 15:42'),X('23.11 17:20')\\ns.append(f'<rect class=\\\"swap\\\" x=\\\"{a:.0f}\\\" y=\\\"{yW-11}\\\" width=\\\"{b-a:.0f}\\\" height=\\\"22\\\" rx=\\\"3\\\"><title>Service report: 15:42 to 17:20, control computer swapped</title></rect><text x=\\\"{a:.0f}\\\" y=\\\"{yW-18}\\\" class=\\\"b\\\">Computer swapped, clock set by hand</text>')\\nfor w,up in zip(waits,(1,1,1,1)):\\n    x=X(w); s.append(f'<circle class=\\\"wait\\\" cx=\\\"{x:.0f}\\\" cy=\\\"{yR}\\\" r=\\\"8\\\"><title>{w}: {esc(at(w)[2])}</title></circle><text text-anchor=\\\"middle\\\" x=\\\"{x:.0f}\\\" y=\\\"{yR-15}\\\">{w[-5:]}</text>')\\ns.append(f'<text class=\\\"m\\\" text-anchor=\\\"middle\\\" x=\\\"{X(\\\"23.11 19:42\\\"):.0f}\\\" y=\\\"{yR+24}\\\">“sluggish”, press waits</text><text class=\\\"m\\\" text-anchor=\\\"middle\\\" x=\\\"{X(\\\"24.11 07:52\\\"):.0f}\\\" y=\\\"{yR+24}\\\">lift stands, lamp green</text>')\\nfor w,l,dy in(('24.11 07:19','off and on',-14),('24.11 08:41','light barrier cleaned',24)):\\n    x=X(w); s.append(f'<rect class=\\\"try\\\" x=\\\"{x-7:.0f}\\\" y=\\\"{yT-7}\\\" width=\\\"14\\\" height=\\\"14\\\"><title>{w}: {l}</title></rect><text text-anchor=\\\"middle\\\" x=\\\"{x:.0f}\\\" y=\\\"{yT+dy}\\\">{w[-5:]} {l}</text>')\\nx0=X('24.11 09:31')+22\\ns.append(f'<text class=\\\"m\\\" x=\\\"{x0:.0f}\\\" y=\\\"{yR+5}\\\">after 09:31: no messages in the files</text></svg>')\\nC1=''.join(s)\\n\\n# chart 2: unit chart per working day\\ndays=[16,17,18,19,20,23,24]; cnt={18:[('red','18.11 10:14')],19:[('oth','19.11 13:44')],23:[('wait',waits[0])],24:[('wait',w) for w in waits[1:]]}\\ns=['<svg viewBox=\\\"0 0 420 215\\\" role=\\\"img\\\" aria-label=\\\"Trouble reports per day: one on 18 and 19 November, one on the 23rd, three on the 24th\\\">']\\nfor i,d in enumerate(days):\\n    x=35+i*56+(14 if d>20 else 0)\\n    s.append(f'<text text-anchor=\\\"middle\\\" class=\\\"m\\\" x=\\\"{x}\\\" y=\\\"188\\\">{[\\\"Mon\\\",\\\"Tue\\\",\\\"Wed\\\",\\\"Thu\\\",\\\"Fri\\\",\\\"Mon\\\",\\\"Tue\\\"][i]}</text><text text-anchor=\\\"middle\\\" x=\\\"{x}\\\" y=\\\"204\\\">{d}</text>')\\n    for j,(k,w) in enumerate(cnt.get(d,[])): s.append(f'<rect class=\\\"{k}\\\" x=\\\"{x-17}\\\" y=\\\"{136-j*36}\\\" width=\\\"34\\\" height=\\\"34\\\" rx=\\\"3\\\"><title>{w}: {esc(at(w)[2])}</title></rect>')\\ns.append('<line class=\\\"ax\\\" x1=\\\"10\\\" x2=\\\"410\\\" y1=\\\"172\\\" y2=\\\"172\\\"/><line class=\\\"cut\\\" x1=\\\"316\\\" x2=\\\"316\\\" y1=\\\"26\\\" y2=\\\"172\\\"/><text class=\\\"b\\\" x=\\\"310\\\" y=\\\"20\\\" text-anchor=\\\"end\\\">Mon 23, afternoon: computer swap ▸</text></svg>')\\nC2=''.join(s)\\n\\nC3='''<svg viewBox=\\\"0 0 420 215\\\" role=\\\"img\\\" aria-label=\\\"Illustration with invented times: order computer shows 10:00, lift computer 09:56, so the lift waits four minutes\\\">\\n<text class=\\\"b\\\" x=\\\"10\\\" y=\\\"22\\\">Order computer (FLS)</text><rect class=\\\"box\\\" x=\\\"10\\\" y=\\\"32\\\" width=\\\"150\\\" height=\\\"48\\\" rx=\\\"4\\\"/><text class=\\\"clk\\\" x=\\\"85\\\" y=\\\"65\\\" text-anchor=\\\"middle\\\">10:00</text>\\n<text class=\\\"b\\\" x=\\\"260\\\" y=\\\"22\\\">Lift computer</text><rect class=\\\"box lag\\\" x=\\\"260\\\" y=\\\"32\\\" width=\\\"150\\\" height=\\\"48\\\" rx=\\\"4\\\"/><text class=\\\"clk\\\" x=\\\"335\\\" y=\\\"65\\\" text-anchor=\\\"middle\\\">09:56</text>\\n<line class=\\\"ar\\\" x1=\\\"164\\\" x2=\\\"250\\\" y1=\\\"56\\\" y2=\\\"56\\\"/><path class=\\\"arh\\\" d=\\\"M250 50l9 6-9 6z\\\"/><text class=\\\"m\\\" x=\\\"208\\\" y=\\\"46\\\" text-anchor=\\\"middle\\\">order, 10:00</text>\\n<text x=\\\"10\\\" y=\\\"112\\\">Lift: “This order is for 10:00"
+  ],
+  [
+   144,
+   "text",
+   "The report is built; I'm checking how it looks on screen."
+  ],
+  [
+   144,
+   "Read",
+   "{\"file_path\": \"/tmp/liftrep.kyHB/s1000.png\"}"
+  ],
+  [
+   145,
+   "Read",
+   "{\"file_path\": \"/tmp/liftrep.kyHB/s400.png\"}"
+  ],
+  [
+   153,
+   "Bash",
+   "{\"command\": \"cd /tmp/liftrep.kyHB; python3 - <<'E'\\np='b.py';t=open(p).read()\\ndef r(a,b):\\n    global t\\n    assert t.count(a)==1,(a,t.count(a)); t=t.replace(a,b)\\nr('y=\\\"{yR+5}\\\">after 09:31: no messages in the files','y=\\\"{yR-15}\\\">no messages after this')\\nr('''class=\\\"m\\\" text-anchor=\\\"middle\\\">night</text>')''','''class=\\\"m\\\" text-anchor=\\\"middle\\\">night</text>'.replace('y=\\\"268\\\"','y=\\\"285\\\"'))''')\\nr('x1=\\\"316\\\" x2=\\\"316\\\"','x1=\\\"302\\\" x2=\\\"302\\\"'); r('x=\\\"310\\\" y=\\\"20\\\"','x=\\\"296\\\" y=\\\"20\\\"')\\nr('clock set by hand</text>','clock set by the hall clock</text>')\\nr('It fits everything seen, but','It fits what was reported, but')\\nr('The files end at 09:31.','The last message in the files is from 09:31.')\\nopen(p,'w').write(t)\\nE\\npython3 -I b.py lift_2\\nsed 's/prefers-color-scheme:dark/prefers-color-scheme:none/' lift_2/report.html > l.html\\n\\\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\\\" --headless --disable-gpu --user-data-dir=$PWD/p --window-size=1000,6400 --screenshot=$PWD/l.png file://$PWD/l.html 2>/dev/null\\nsips -c 1000 1000 --cropOffset 540 0 l.png --out a.png >/dev/null; sips -c 2100 1000 --cropOffset 2150 0 l.png --out b.png >/dev/null; sips -c 2100 1000 --cropOffset 4200 0 l.png --out c.png >/dev/null\", \"description\": \"Fix chart labels, rebuild report, take screenshots\"}"
+  ],
+  [
+   156,
+   "Read",
+   "{\"file_path\": \"/tmp/liftrep.kyHB/a.png\"}"
+  ],
+  [
+   157,
+   "Read",
+   "{\"file_path\": \"/tmp/liftrep.kyHB/b.png\"}"
+  ],
+  [
+   157,
+   "Read",
+   "{\"file_path\": \"/tmp/liftrep.kyHB/c.png\"}"
+  ],
+  [
+   160,
+   "Bash",
+   "{\"command\": \"cd /tmp/liftrep.kyHB && sed -i '' \\\"s/swap','ffffo'/swap','fffoo'/\\\" b.py && python3 -I b.py \\\"$OLDPWD\\\" && ls -la \\\"$OLDPWD/report.html\\\" && grep -c 'pos\\\">○ possible' \\\"$OLDPWD/report.html\\\"; rm -rf /tmp/liftrep.kyHB\", \"description\": \"Correct one table cell, rebuild report, delete temp files\"}"
+  ],
+  [
+   172,
+   "text",
+   "**Follow your plant's lockout procedure before anyone works on this machine. This is not a safety assessment.** The lift starts again by itself after a wait, so nobody should reach in while it stands with a green lamp.\n\n## What it is\nMost likely, the clock in the lift's new control computer runs behind the clock of the order computer (FLS). The lift then treats a new order as not due yet and waits until its own clock gets there. To the lift that is normal, so there is no alarm.\n\n## How sure I am\n- **High confidence: it came with Monday's computer swap.** The manufacturer, Ohlwein, worked on the lift from 15:42 to 17:20, and the first complaint came at 19:42. The files show no such waiting before. Switching off and on, cleaning the light barrier and checking the mechanics did not help.\n- **Medium confidence: the clock is the reason.** Ohlwein set it by the hall clock, not by the FLS, and the report mentions no comparison of the two. They tested only five trips by hand, which would not show a problem with timed orders.\n- **Not proven:** nobody has compared the clocks, and the files don't say how the lift uses order times.\n- **Second possibility:** a setting was not restored, or the new software behaves differently. The report lists only bays, travel paths and logs as loaded back.\n\n## What I cannot see, and who would have it\n\n| Missing | Who would have it |\n|---|---|\n| Time on both computers | Lift screen; whoever runs the FLS, perhaps you in IT |\n| Lift log and FLS order log | Ohlwein or maintenance; whoever runs the FLS |\n| How the lift uses order times, old settings and software version | Ohlwein |\n| How long each stop lasted | Shift leaders |\n| Whether the new colleague at the laser, due to start Monday, plays a part (unlikely, as both shifts report it) | Early shift leader |\n\n## What to do today\n1. **Compare the clocks now.** Photograph the lift and FLS times at the same moment, and change nothing yet. If the lift is behind by about as long as it waits, the clock is almost certainly the cause. If they match, it is ruled out.\n2. **Time the next stop.** Note when the tray was ready, when the lift left, and the order time in the FLS.\n3. **Save both logs** before anyone corrects anything.\n4. **Call Ohlwein again.** The files show no call back since 07:10. They should correct the lift clock, or approve that you do it, with the lift empty and no order running. If the clocks match, ask them to check the settings. A German message is ready in the report.\n5. **Test with real FLS orders**, not by hand.\n\nDo not change the FLS clock, because other systems may depend on it. For a lasting fix, the lift should get its time automatically. IT will probably have to open a connection for that, because only the one to the FLS is open today.\n\nThe report with charts and details is `report.html` in this folder."
+  ]
+ ]
+}

@@ -1,0 +1,90 @@
+--- A. KANT1: every job of 2 h or more completed inside the angle-log window
+IH-26-0821 Führung nachstellen                     4.2 h by 4411   | Tue 18.08. bends 10 06:28-19:53 largest gap 2.08 h | longest stop 10 min
+IH-26-0821 Führung nachstellen                     4.2 h by 4411   | Wed 19.08. bends  9 06:39-19:30 largest gap 2.08 h | longest stop 11 min
+IH-26-0821 Führung nachstellen                     4.2 h by 4411   | Thu 20.08. bends 10 06:32-19:37 largest gap 1.97 h | longest stop 14 min
+IH-26-0822 Sensor ersetzen                         2.0 h by 4405   | Tue 18.08. bends 10 06:28-19:53 largest gap 2.08 h | longest stop 10 min
+IH-26-0871 Schlauch ersetzen                       3.2 h by 4420   | Wed 02.09. bends  9 06:26-19:46 largest gap 2.13 h | longest stop 23 min
+IH-26-0871 Schlauch ersetzen                       3.2 h by 4420   | Thu 03.09. bends  9 06:39-19:42 largest gap 2.03 h | longest stop 13 min
+IH-26-0871 Schlauch ersetzen                       3.2 h by 4420   | Fri 04.09. bends 10 06:20-19:39 largest gap 1.98 h | longest stop 12 min
+IH-26-0871 Schlauch ersetzen                       3.2 h by 4420   | Sat 05.09. no bends logged (weekend)
+IH-26-0871 Schlauch ersetzen                       3.2 h by 4420   | Sun 06.09. no bends logged (weekend)
+IH-26-0871 Schlauch ersetzen                       3.2 h by 4420   | Mon 07.09. bends  9 06:24-19:52 largest gap 2.13 h | longest stop 8 min
+IH-26-0977 Dichtungssatz Zylinder Y1/Y2 wechseln  11.0 h by IHPLAN | Fri 02.10. bends  8 06:34-19:28 largest gap 2.17 h | longest stop 20 min
+IH-26-1059 Kühlmittel wechseln                     3.2 h by 4416   | Thu 22.10. bends 11 06:16-20:18 largest gap 2.00 h | longest stop 16 min
+IH-26-1156 Führung nachstellen                     4.8 h by 4405   | Wed 18.11. bends 10 06:32-20:49 largest gap 2.15 h | longest stop 11 min
+IH-26-1156 Führung nachstellen                     4.8 h by 4405   | Thu 19.11. bends 10 06:35-20:45 largest gap 2.13 h | longest stop 11 min
+largest gap inside any working day in the whole log: 2.17 h
+
+--- B. Does the stop log have any entry of 2 h or more on either press? 0 entries; longest 64 min
+
+--- C. KANT2: jobs of 2 h or more in the window, and when the press was in use that day (first and last stop entry)
+IH-26-0798 Jahreswartung          10.0 h by 4416   Thu 13.08. | stop entries 7 | 07:34 Werkzeug, 07:55 Programm, 10:45 Kran fehlt, 12:42 Kran fehlt, 13:44 Rüsten, 16:04 Rüsten, 17:33 Rüsten | largest gap 0 days 02:50:00
+IH-26-0815 Kühlmittel wechseln     4.5 h by 4416   Wed 19.08. | stop entries 6 | 10:39 Programm, 11:43 Programm, 12:28 Rüsten, 13:41 Kran fehlt, 16:19 Material fehlt, 20:48 Material fehlt | largest gap 0 days 04:29:00
+IH-26-0844 Jahreswartung           8.8 h by 4402   Sun 30.08. | stop entries 0 | none | largest gap NaT
+IH-26-0845 Jahreswartung          12.8 h by 4420   Wed 26.08. | stop entries 4 | 09:42 Werkzeug, 12:32 Rüsten, 16:57 Material fehlt, 18:41 Kran fehlt | largest gap 0 days 04:25:00
+IH-26-0925 Sensor ersetzen         2.5 h by 4420   Sat 19.09. | stop entries 0 | none | largest gap NaT
+IH-26-0967 Führung nachstellen     4.8 h by 4405   Mon 05.10. | stop entries 4 | 10:04 Programm, 10:29 Material fehlt, 11:27 Material fehlt, 16:28 Werkzeug | largest gap 0 days 05:01:00
+IH-26-0971 Lager ersetzen          4.0 h by 4420   Tue 06.10. | stop entries 5 | 07:07 Werkzeug, 13:01 Material fehlt, 13:25 Material fehlt, 16:09 Rüsten, 16:30 Hydraulik, Ventil | largest gap 0 days 05:54:00
+IH-26-1068 Jahreswartung           8.0 h by IHPLAN Mon 26.10. | stop entries 4 | 07:47 Material fehlt, 07:57 Hydraulik, Ventil, 10:03 Programm, 15:12 Material fehlt | largest gap 0 days 05:09:00
+IH-26-1083 Lager ersetzen          4.2 h by 4420   Tue 03.11. | stop entries 4 | 12:15 Material fehlt, 12:24 Material fehlt, 15:50 Rüsten, 19:42 Rüsten | largest gap 0 days 03:52:00
+IH-26-1113 Führung nachstellen     3.0 h by IHPLAN Wed 11.11. | stop entries 7 | 07:08 Material fehlt, 09:21 Kran fehlt, 09:45 Werkzeug, 10:04 Material fehlt, 13:36 Material fehlt, 17:20 Programm, 18:13 Kran fehlt | largest gap 0 days 03:44:00
+IH-26-1183 Kühlmittel wechseln     3.2 h by 4416   Mon 30.11. | stop entries 6 | 07:13 Material fehlt, 10:48 Sonstiges, 13:03 Rüsten, 17:00 Rüsten, 20:48 Kran fehlt, 20:48 Sonstiges | largest gap 0 days 03:57:00
+IH-26-1190 Sensor ersetzen         2.0 h by 4420   Thu 26.11. | stop entries 5 | 10:17 Rüsten, 11:07 Kran fehlt, 12:13 Programm, 17:07 Material fehlt, 20:57 Werkzeug | largest gap 0 days 04:54:00
+IH-26-1221 Keilriemen wechseln     3.2 h by 4402   Thu 03.12. | stop entries 5 | 09:35 Hydraulik, Ventil, 15:00 Material fehlt, 15:43 Rüsten, 16:28 Kran fehlt, 19:50 Rüsten | largest gap 0 days 05:25:00
+KANT2 normal day: entries median 6.0 | largest gap between entries median 4.9 h | days with a gap of 8 h or more: 6 of 91
+
+--- D. October closings by IHPLAN in detail
+n 20 | planned jobs: 16 | closed on the planned day: 19
+one-off part changes of the year: 8 | closed by IHPLAN: 8 | all in October: True
+one-off jobs plus the belt DZ2 with its own part name: 9
+share by month without October: min 1.8 max 7.1 | October 16.1
+IHPLAN share outside October: 4.3 % | chance that 8 of 8 one-off jobs are closed by it at that rate: 1.1e-11
+
+--- E. Crane KRAN2: who was there around the rope pulley job?
+     order                       work    planned       done  plan_h  act_h     by
+IH-26-0952             Leckage suchen 2026-09-28 2026-09-28     1.0    0.8   4416
+IH-26-0973              Jahreswartung 2026-10-01 2026-10-06     8.0   10.0   4405
+IH-26-0980         Seilrolle wechseln 2026-10-05 2026-10-05     6.0    6.0 IHPLAN
+IH-26-0982        Luftfilter wechseln 2026-10-06 2026-10-06     1.0    1.8   4402
+IH-26-1005          Schlauch ersetzen 2026-10-09 2026-10-10     2.0    2.5   4402
+IH-26-1006 Schmierstellen abschmieren 2026-10-09 2026-10-10     1.0    1.0   4411
+IH-26-1010        Führung nachstellen 2026-10-12 2026-10-12     3.0    1.8   4411
+IH-26-1026        Luftfilter wechseln 2026-10-14 2026-10-14     1.0    1.0   4402
+IH-26-1052             Leckage suchen 2026-10-21 2026-10-23     1.0    1.2   4416
+IH-26-1070        Keilriemen wechseln 2026-10-26 2026-10-26     2.0    3.0   4402
+IH-26-1157             Leckage suchen 2026-11-18 2026-11-18     1.0    1.8   4411
+IH-26-1212        Luftfilter wechseln 2026-12-02 2026-12-04     1.0    0.5   4416
+IH-26-1223          Schlauch ersetzen 2026-12-03 2026-12-03     2.0    3.8   4416
+     doc       date                material  qty                     move      order store
+49001678 2026-10-06        Luftfilter KRAN2    1 261 Entnahme für Auftrag IH-26-0982  H-10
+49001715 2026-10-23        Luftfilter KRAN2    1 261 Entnahme für Auftrag IH-26-1026  H-07
+49001722 2026-10-25         Seilrolle KRAN2    1 261 Entnahme für Auftrag IH-26-0980  H-07
+49001747 2026-11-07 Hydraulikschlauch KRAN2    1 261 Entnahme für Auftrag IH-26-1005  H-08
+49001765 2026-11-15        Keilriemen KRAN2    1 261 Entnahme für Auftrag IH-26-1070  H-11
+49001816 2026-12-04 Hydraulikschlauch KRAN2    1 261 Entnahme für Auftrag IH-26-1223  H-08
+49001827 2026-12-04        Luftfilter KRAN2    1 261 Entnahme für Auftrag IH-26-1212  H-09
+
+--- F. Who worked on KANT1 since 02.10. under a personnel number?
+     order                       work       done  act_h   by
+IH-26-1037 Schmierstellen abschmieren 2026-10-17    0.8 4420
+IH-26-1059        Kühlmittel wechseln 2026-10-22    3.2 4416
+IH-26-1060            Not-Halt prüfen 2026-10-22    0.5 4416
+IH-26-1126            Not-Halt prüfen 2026-11-11    0.5 4405
+IH-26-1138             Leckage suchen 2026-11-14    1.5 4411
+IH-26-1145       Lichtschranke prüfen 2026-11-17    0.8 4416
+IH-26-1156        Führung nachstellen 2026-11-19    4.8 4405
+IH-26-1202             Leckage suchen 2026-12-02    1.8 4420
+
+--- G. Who closed orders with 02.10., 03.10. or 04.10. as the done date (people on site)?
+     order     asset                                  work       done  act_h     by
+IH-26-0950       DZ2                  Endschalter tauschen 2026-10-03    1.5   4402
+IH-26-0951       DZ2                  Lichtschranke prüfen 2026-10-03    0.8   4416
+IH-26-0956      BAZ3                   Kühlmittel wechseln 2026-10-04    3.5   4416
+IH-26-0959    KOMPR2                       Sensor ersetzen 2026-10-04    2.8   4402
+IH-26-0967     KANT2                   Führung nachstellen 2026-10-05    4.8   4405
+IH-26-0974     KRAN3                   Kühlmittel wechseln 2026-10-02    3.0   4416
+IH-26-0976      BAZ3                        Lager ersetzen 2026-10-02    5.0 IHPLAN
+IH-26-0977     KANT1 Dichtungssatz Zylinder Y1/Y2 wechseln 2026-10-02   11.0 IHPLAN
+IH-26-0979 SCHWEISS2                        Lager ersetzen 2026-10-02    6.2   4402
+IH-26-0980     KRAN2                    Seilrolle wechseln 2026-10-05    6.0 IHPLAN
+IH-26-0981     LIFT1                     Ölfilter wechseln 2026-10-05    1.5   4420

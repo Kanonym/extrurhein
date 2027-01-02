@@ -4,7 +4,7 @@ Stops if a quoted line does not stand where the page says it stands."""
 import csv, glob, html, json, os, re, shutil, subprocess, sys
 from datetime import datetime
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here); root = os.path.normpath(f"{here}/../..")
-import make_files as MF, case_words as W
+import make_files as MF, case_words as W, make_tests as FOUR, tests_words as FW
 from case_steps import CASES
 ORDER = ["lift", "holes", "morning", "offers", "inquiry", "folder"]; KEY = dict(lift="LIFT_KEY.md", holes="ANSWER_KEY.md")
 CHROME = os.environ.get("CHROME", "/usr/bin/google-chrome")
@@ -133,7 +133,7 @@ def readme(c, S, n):
 
 {c['about']}
 
-**[Watch it]({site})** · [the folder]({src}) · [the folder as a zip](../../start/{re.search(r'START/([\w.-]+)', c['after'][-1]['b'])[1]}) · [the question, word for word](typed.md) · the answer: `reply_1.md`{two} · [its documents](results){web_}
+**[Watch it]({site})** · [the folder](../../tests/{FW.SIX_DIR}/{next(q['dir'] for q in FW.SIX if q['id'] == c['id'])}) · [the question, word for word](typed.md) · the answer: `reply_1.md`{two} · [its documents](results){web_}
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|
@@ -294,8 +294,8 @@ def main():
     t = open(f"{here}/cases_template.html", encoding="utf-8").read(); src = open(f"{here}/template.html", encoding="utf-8").read()
     a = src.index("// ============ projection and simple solids"); b = src.index("// ============ the product, seen on the floor"); draw = src[a:b]; draw = "\n".join(l for l in draw.split("\n") if not l.startswith(("const lamp=", "const at=(")))
     from lift_words import STEPS; old = [s["u"] for s in STEPS if s.get("u") and s["u"] != "start"]
-    cards = [dict(id=c["id"], tab=c["tab"], who=c["who"], when=c["when"], ask=c["ask"], kind=c["kind"], about=c["about"], typed=c["typed"], zip=re.search(r"START/([\w.-]+)", c["after"][-1]["b"])[1], pic=c["pic"], files=c["files"], min=c["min"], day=c["day"], say2=c["say2"]) for c in CASES]
-    for mark, val in (("/*CASES*/[]", js(cards)), ("/*WORDS*/{}", js(page)), ("/*OLD*/[]", js(old)), ("/*DRAW*/", draw)): assert t.count(mark) == 1, mark; t = t.replace(mark, val)
+    cards = [dict(id=c["id"], tab=c["tab"], who=c["who"], when=c["when"], ask=c["ask"], kind=c["kind"], about=c["about"], typed=c["typed"], zip=re.search(r"START/([\w.-]+)", c["after"][-1]["b"])[1], pic=c["pic"], files=c["files"], min=c["min"], day=c["day"], say2=c["say2"], gh=FW.SIX_DIR + "/" + next(q["dir"] for q in FW.SIX if q["id"] == c["id"])) for c in CASES]
+    for mark, val in (("/*CASES*/[]", js(cards)), ("/*WORDS*/{}", js(page)), ("/*OLD*/[]", js(old)), ("/*DRAW*/", draw), ("/*TESTS*/[]", js([dict(x, dir=y["dir"]) for x, y in zip(FOUR.grid(), FW.TESTS)])), ("/*TILECOLORS*/", FOUR.COLORS), ("/*TILECSS*/", FOUR.TILECSS), ("/*TILEJS*/", FOUR.TILEJS)): assert t.count(mark) == 1, mark; t = t.replace(mark, val)
     open(f"{here}/index.html", "w", encoding="utf-8").write(t); print(f"index.html {len(t) / 1000:.0f} KB,", len(CASES), "cases")
 
 

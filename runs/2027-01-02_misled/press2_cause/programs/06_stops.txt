@@ -1,0 +1,121 @@
+== reasons, events and minutes
+                     count              sum            
+platz                KANT1 KANT2  All KANT1 KANT2   All
+grund                                                  
+01 Hydraulik, Ventil   281    38  319  2193   351  2544
+02 Werkzeug             38    40   78   243   294   537
+03 Material fehlt       32    99  131   230   771  1001
+04 Rüsten               64   150  214   473   985  1458
+05 Programm             13    38   51   101   304   405
+06 Kran fehlt           26    79  105   179   674   853
+07 Sonstiges            21    43   64   140   333   473
+All                    475   487  962  3559  3712  7271
+
+== share of events per press
+platz                 KANT1  KANT2
+grund                             
+01 Hydraulik, Ventil  0.592  0.078
+02 Werkzeug           0.080  0.082
+03 Material fehlt     0.067  0.203
+04 Rüsten             0.135  0.308
+05 Programm           0.027  0.078
+06 Kran fehlt         0.055  0.162
+07 Sonstiges          0.044  0.088
+
+== share of minutes per press
+platz                 KANT1  KANT2
+grund                             
+01 Hydraulik, Ventil  0.616  0.095
+02 Werkzeug           0.068  0.079
+03 Material fehlt     0.065  0.208
+04 Rüsten             0.133  0.265
+05 Programm           0.028  0.082
+06 Kran fehlt         0.050  0.182
+07 Sonstiges          0.039  0.090
+
+== median minutes per event
+platz                 KANT1  KANT2
+grund                             
+01 Hydraulik, Ventil    5.0    4.5
+02 Werkzeug             4.0    5.5
+03 Material fehlt       5.0    4.0
+04 Rüsten               5.0    4.0
+05 Programm             5.0    5.0
+06 Kran fehlt           3.0    6.0
+07 Sonstiges            6.0    5.0
+
+== code 01 per month, events
+platz    KANT1  KANT2
+m                    
+2026-08     27     14
+2026-09     57      8
+2026-10     71      7
+2026-11     94      7
+2026-12     32      2
+
+== code 01 per month, minutes
+platz    KANT1  KANT2
+m                    
+2026-08    268    140
+2026-09    426     83
+2026-10    628     46
+2026-11    666     39
+2026-12    205     43
+
+== all stops per month, events and minutes
+        count         sum      
+platz   KANT1 KANT2 KANT1 KANT2
+m                              
+2026-08    70   113   564   810
+2026-09    92   119   666   986
+2026-10   126   118  1019   958
+2026-11   143   113  1032   751
+2026-12    44    24   278   207
+
+working days per month {'2026-08': 21, '2026-09': 22, '2026-10': 22, '2026-11': 21, '2026-12': 5}
+code 01 per working day
+platz    KANT1  KANT2
+m                    
+2026-08   1.29   0.67
+2026-09   2.59   0.36
+2026-10   3.23   0.32
+2026-11   4.48   0.33
+2026-12   6.40   0.40
+share of code 01 in all events, per month
+platz    KANT1  KANT2
+m                    
+2026-08   0.39   0.12
+2026-09   0.62   0.07
+2026-10   0.56   0.06
+2026-11   0.66   0.06
+2026-12   0.73   0.08
+
+== durations of code 01
+       count  mean  std  min  25%  50%   75%   max
+platz                                             
+KANT1  281.0   7.8  7.8  2.0  2.0  5.0  10.0  52.0
+KANT2   38.0   9.2  9.5  2.0  2.2  4.5  13.0  40.0
+
+== by hour, code 01
+t      6   7   8   9   10  11  12  13  14  15  16  17  18  19  20
+platz                                                            
+KANT1  16  14  15  21  22  23  16  19  15  18  26  18  16  23  19
+KANT2   4   4   0   2   2   2   1   2   1   2   2   3   6   2   5
+== by hour, all others
+t      6   7   8   9   10  11  12  13  14  15  16  17  18  19  20
+platz                                                            
+KANT1  13   8  12  15  15  15  12  21   8  12  10  11  10  15  17
+KANT2  31  32  33  28  34  30  27  23  25  19  37  26  39  35  30
+
+== KANT1 code 01 before/after the seal change
+       events  hyd  minutes
+after                      
+False     198  102     1552
+True      277  179     2007
+       count   sum  median
+after                     
+False    102   884     5.0
+True     179  1309     4.0
+
+01 share KANT1 281/475 = 0.592 | KANT2 38/487 = 0.078 | chi2(1) = 286.13
+stops that start before the previous one on the same press ended: {'KANT1': 16, 'KANT2': 15}

@@ -1,7 +1,7 @@
 """The words of the second example, the lift, on the page "The same two questions, three folders". Findings and marks are ours; every quote is looked up by make_stages.py in the answer or the report."""
 A, R = "in the answer", "in the report"
 MANY = "LiftControl_20261116.log to LiftControl_20261124.log"
-DOOR = ["Example 2: the lift", "Here the right file made the difference. With two files Claude has a lead, with 13 the likely cause, with the lift's own list the proof."]
+DOOR = ["Example 2: the lift", "Here one paper made the difference. With two files Claude has a lead, with the one page it asks for the likely cause, with the lift's own list the proof."]
 PICTURE = ["A lift stands still, and nobody knows why.", "The lift waits. Which folder shows why?", "Claude for Manufacturing looks for a fault. What changes when one more list comes in?"]
 META = dict(TITLE="The lift waits: three folders for Claude for Manufacturing in an invented factory", DESC="A lift stands still, green lamp, no alarm. Claude for Manufacturing gets the same question three times: with what people know, with the factory's lists, and with the lift's own list.",
             OG="The lift waits. Which folder shows why?", OGDESC="Green lamp, no alarm. When does an AI find the fault? Recorded runs in an invented factory.", PIC="preview_stages_lift.png")
@@ -11,7 +11,7 @@ ASKS = ["Why does the lift wait?", "Put everything into one list"]
 
 # (finding, what is not in it) for each stage and question
 OUT = [
- [("The new computer in the lift. But “what exactly is wrong on it, your files do not show”.", "It asks for the vendor's report: “the paper most likely to show the real cause”."),
+ [("The new computer in the lift. But “what exactly is wrong on it, your files do not show”.", "It asks for the vendor's report: “the paper most likely to show the real cause”. With that page added, a new Claude says: most likely the clock."),
   ("No list. “Neither file contains a transport, order or tray number.”", "It asks for the orders, for the lift's list and for the vendor's report.")],
  [("Most likely the clock of the new computer. It is 4 minutes 10 seconds slow.", "“Very likely, not proven”: a waiting time built into the computer would look the same."),
   ("One list, 1,317 transports. Since the new computer all 138 come late.", "When the lift really started, and what its clock said. That is only in the lift's own list.")],
@@ -26,8 +26,9 @@ MORE = """## In which order we did it
 | 10:59 | the lift's list alone, also what people wrote, all files: two questions each | [first list of points](../../out/answer_key/STAGES_LIFT_KEY_first.md): the lift's list alone cannot tell which clock is wrong | wrong, Claude named the lift's clock, "very likely" |
 | 11:21 | notes with the vendor's report and all the factory can open: two questions each. The lists of IT alone: the cause | [second list](../../out/answer_key/STAGES_LIFT_KEY_second.md): the notes give several suspects | wrong, the clock was the first suspicion, "medium" |
 | 11:39 | chat and list of repairs: two questions. Notes without the vendor's report: the cause | [third list](../../out/answer_key/STAGES_LIFT_KEY.md): the new computer, but not what is wrong with it | right for two files. With four files Claude named the clock as its best lead |
+| 12:33 | chat, list of repairs and the vendor's report: the cause | the clock as a suspicion. Our page said since 12:22 that the report alone is enough for that. We had only tried it together with IT's list, so we caught up on it | right, "likely, not proven" |
 
-The ten points stayed the same, only the order of the folders changed. At 11:38 our machine started again; the five runs of that time went on by themselves. Three more lists out of all files were made on the way: [the lift's list alone](also_lift_alone_list/reply_1.md), [with what people wrote](also_lift_and_words_list/reply_1.md), [the notes](also_notes_with_report_list/reply_1.md)."""
+The ten points stayed the same, only the order of the folders changed. At 11:38 our machine started again; the five runs of that time went on by themselves. In the run of 12:33 our recorder stood still from 12:47:01 to 12:48:45, our mistake; for that time only the saved files show what was done. Three more lists out of all files were made on the way: [the lift's list alone](also_lift_alone_list/reply_1.md), [with what people wrote](also_lift_and_words_list/reply_1.md), [the notes](also_notes_with_report_list/reply_1.md)."""
 
 # what each finding rests on: (words, who, a part of the file's name). The generator checks that the run really opened such a file
 CHAT, REP, ORD, VEND, PCS, UPD, LAS, PRS, WLD, LOG, MAN = ("shift chat", "Shift leaders", "Teams-Export"), ("list of repairs", "Maintenance", "Wartungsliste"), ("orders", "IT", "Transportauftraege"), ("vendor's report", "Maintenance", "Servicebericht"), ("list of computers", "IT", "Rechnerliste"), ("changes", "IT", "Aenderungen"), ("laser", "Laser", "LASER1"), ("press", "Bending press", "KANT2"), ("welding", "Welding", "SCHWEISS1"), ("the lift's list", "The lift", "LiftControl"), ("manual", "The lift", "Handbuch")
@@ -38,8 +39,9 @@ REST = [
 
 # other cuts of the same 21 files: folder of the run, folder of the files, its name, what Claude found, the rest, sentences that must stand in the answer
 ALSO = [
+ ("also_one_paper_more_cause", "Also tried - 3 files - stage 1 plus the report of the vendor", "Stage 1, plus the vendor's report", "Most likely the clock: “likely, not proven”", "One paper more, the one that Claude asked for in stage 1. Two lines in it were enough: the time was set by the clock in the hall, and the new computer reaches nothing that would correct it.", ["Most likely the clock of the lift's new control computer", "Likely, not proven: it is the clock.", "The manufacturer, Ohlwein, set it by the hall clock. The new computer can reach only the FLS, so no time server corrects it."]),
  ("also_notes_without_report_cause", "Also tried - 4 files - notes without the report", "Notes, without the vendor's report", "The clock as “best lead”, “not proven”", "The idea came from one column in IT's list of computers: where each of them takes its time from.", ["My best lead is the clock", "Clock: not proven."]),
- ("also_notes_with_report_cause", "Also tried - 5 files - notes with the report", "Notes, with the vendor's report", "The clock, as the first suspicion: “medium”", "One line in the report was enough for the idea: the time was set by the clock in the hall. For a proof it was not enough.", ["The clock is the reason: medium."]),
+ ("also_notes_with_report_cause", "Also tried - 5 files - notes with the report", "Notes, with the vendor's report", "The clock, as the first suspicion: “medium”", "Both papers together: the old computer took its time from the office server, the new one was set by the clock in the hall. For a proof it was not enough.", ["The clock is the reason: medium."]),
  ("also_it_alone_cause", "Also tried - 10 files - the lists of IT alone", "The lists of IT alone", "4 minutes 10 seconds, most likely the clock: “fairly sure, not proven”", "It does not know that the vendor was there, and looks for the reason at the office server.", ["Fairly sure, not proven:"]),
  ("also_lift_alone_cause", "Also tried - 8 files - the list of the lift alone", "The lift's own list alone", "The clock: “very likely”", "We had thought this list alone cannot show it. Claude saw that since Monday the people come back from their breaks two to three minutes too early. So the clock must be wrong, not the people.", ["very likely", "come back from them 2 to 3 minutes too early"]),
  ("also_lift_and_words_cause", "Also tried - 11 files - the list of the lift and what people wrote", "The lift's list and what people wrote", "The clock: “high, but not confirmed”", "Now also who set it, when and how.", ["high, but not confirmed"])]
@@ -55,7 +57,7 @@ W = dict(
     pts=["What can each folder answer?", "Ten points for each question, written down before the runs. Press a mark to see the sentence that earned it.", "The point"],
     leg=dict(r="right", l="only suspected, only in part, or with a flaw", c="says that its files do not show it", m="does not mention it"))
 W["in"] = "What lies in the folder"; W["rest"] = "It rests on"
-W["also"] = ["Which folder is enough?", "We cut the same 21 files in five other ways too. For the <b>idea</b> that it is the clock, four files were enough. For the <b>amount</b>, 4 minutes 10 seconds, it took the orders or the lift's own list. For the <b>proof</b> it took both."]
+W["also"] = ["Which folder is enough?", "We cut the same 21 files in six other ways too. For the <b>idea</b> that it is the clock, one paper more than in stage 1 was enough, the vendor's report. IT's list of computers does it too. For the <b>amount</b>, 4 minutes 10 seconds, it took the orders or the lift's own list. For the <b>proof</b> it took both."]
 PTS = [
  [("What it does while it stands", "It has the order and waits for the start time in it, by its own clock",
    ("c", "asks what it is waiting for", "The lift's log: what it was waiting for at each stop", A), ("l", "yes, as the likely reason. The manual is missing", "the lift waits until its own clock shows it", A), ("r", "yes, with the page of the manual", [("FLS sends every order with a start time, and the lift waits until its own clock reaches that time.", A), ("This rule explains the start of all 1,316 runs in the log.", R)])),
@@ -99,7 +101,7 @@ PTS = [
    ("r", "the vendor's report", "Get Ohlwein's report from maintenance.", A), ("r", "the clock", "Look first at the clock of the lift's new computer.", A), ("r", "the clock", "Look first at the clock of the lift's new PC.", A))]]
 W["out"] = ["What comes out", [
     ("With two files Claude cannot know it, and says so", "The chat and the list of repairs say when it began, not why. Claude names the new computer, calls it a lead, and asks for one paper: the report of the vendor's technician. “Date and time set by the clock in the hall” stands in it."),
-    ("The right paper made the fault findable", "The report lay with Maintenance all the time. IT's list of computers, which says where each one takes its time from, lay with IT. Either of them is enough for the idea that it is the clock, we tried it. The orders then show by how much: 4 minutes 10 seconds, since Monday."),
+    ("One paper more made the fault findable", "In stage 1 Claude asks for the vendor's report. We added that one page, nothing else, and a new Claude said: most likely the clock, “likely, not proven”. The page had lain with Maintenance all the time. IT's list of computers, which says where each one takes its time from, leads to the same idea. The orders then show by how much: 4 minutes 10 seconds, since Monday."),
     ("Only the second list proved it", "The office says that it sent an order at 9:05:30. The lift says that it got it at 9:01:21, four minutes before. One of the two clocks must be wrong, and the three stations agree with the office."),
     ("Everything looked fine", "By its own list the lift starts to the second. The office list marks nothing, because its alarm begins at ten minutes. And the vendor's five test trips were driven by hand, without a start time. The first six real orders were late while he was still there. A look at two clocks would have been enough."),
     ("Putting the lists together is the work", "The list out of all files joins 14,128 lines from five computers. They write the same tray in three ways, 117, K117 and 0117, and the stations have no order numbers at all. Claude fitted them together in 23 minutes and asked before it took anything as the same. Getting the lists took Jens four hours in our story."),
@@ -115,6 +117,7 @@ CARE = """
 ## Mistakes in the answers
 
 - **Stage 1, cause:** “whoever is responsible for the hall decides whether the old computer goes back in” at 16:00. The old one was taken out because its disk reports read errors (vendor's report, not in this folder). And “the files give no hint” is wrong for the update: the chat asks about it at 08:43. The answer does not mention it, only its report does.
+- **Three files, cause:** the chat asks at 08:43 whether it is the update of the evening before. Neither the answer nor the report takes that up.
 - **Stage 2, list:** the first step is to read the time on the lift's computer, the second says that only the vendor has access. The clock in the hall, which everybody can read, stands only in the report.
 - **Stage 2, cause:** “no more restarts or cleaning” tells both shifts to stop cleaning the light barriers, without an end.
 - **Stage 3, list:** the clock is to be set while people keep away, without a word on stopping the lift first. The answer about the cause says it: service mode, area clear.

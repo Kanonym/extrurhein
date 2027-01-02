@@ -1,0 +1,1 @@
+8 pages: ['Angebot_Ventilblock_Y5-1.png', 'Handbuch_KANT_170_Auszug-1.png', 'Kalibrierung_Druckaufnehmer_KANT1-1.png', 'Monatsbericht_Instandhaltung_2026-08-1.png', 'Monatsbericht_Instandhaltung_2026-09-1.png', 'Monatsbericht_Instandhaltung_2026-10-1.png', 'Monatsbericht_Instandhaltung_2026-11-1.png', 'all.png'] (2648, 1160)

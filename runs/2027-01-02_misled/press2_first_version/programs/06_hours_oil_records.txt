@@ -1,0 +1,70 @@
+--- A. Running hours
+      date     h                                                                entry
+2024-11-12  6912                              Dichtungssatz Zylinder Y1/Y2 gewechselt
+2025-03-18  7688                                    Hydrauliköl und Filter gewechselt
+2025-09-02  8731                                      Hinteranschlag neu ausgerichtet
+2026-01-21  9560                                                Lichtschranke ersetzt
+2026-06-16 10442                                                  Ölfilter gewechselt
+2026-09-30 11018 Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System
+today's note 07.12.2026: 11504
+seals: last entry in the log book at 6912 h -> run 4592 h, interval 4000 h, overdue by 592 h; due at 10912 h
+oil: last changed at 7688 h -> run 3816 h, interval 4000 h, left 184 h
+oil filter: last log entry at 10442 h -> run 1062 h, interval 1000 h, overdue by 62 h
+seal limit 10912 h was passed about 2026-09-10
+filter limit 11442 h was passed about 2026-11-28
+hours on 03.08.: 10703 -> seals had run 3791 h; on 02.10.: 11032 -> seals had run 4120 h
+running hours per calendar day between log entries:
+   2024-11-12 -> 2025-03-18 776 h in 126 days = 6.16 h/day
+   2025-03-18 -> 2025-09-02 1043 h in 168 days = 6.21 h/day
+   2025-09-02 -> 2026-01-21 829 h in 141 days = 5.88 h/day
+   2026-01-21 -> 2026-06-16 882 h in 146 days = 6.04 h/day
+   2026-06-16 -> 2026-09-30 576 h in 106 days = 5.43 h/day
+   2026-09-30 -> 2026-12-07 486 h in 68 days = 7.15 h/day
+
+--- B. Oil samples (ISO 4406: one code step up = up to twice as many particles)
+11.05.2026 (18, 16, 13) worse than 20/18/15: False | steps against May: [0, 0, 0] | mean correction that week: no angle log yet | lab: gut
+17.08.2026 (19, 17, 14) worse than 20/18/15: False | steps against May: [1, 1, 1] | mean correction that week: 0.23 | lab: beobachten
+09.11.2026 (21, 19, 16) worse than 20/18/15: True | steps against May: [3, 3, 3] | mean correction that week: 1.11 | lab: zu viele Teilchen, Ventile gefährdet
+May to November: 3 code steps on every size = factor 8
+first day above 0.5 deg at any bend: 2026-09-03 13:02:00 | weekly mean first above 0.5: 2026-09-27
+
+--- C. Log book against the order system, 2026, KANT1
+2026-01-21 | Lichtschranke ersetzt | orders within 7 days: ['IH-26-0036 Keilriemen wechseln 2026-01-15 4411']
+2026-06-16 | Ölfilter gewechselt | orders within 7 days: ['IH-26-0546 Schmierstellen abschmieren 2026-06-09 4405', 'IH-26-0558 Schlauch ersetzen 2026-06-10 4416', 'IH-26-0599 Keilriemen wechseln 2026-06-19 IHPLAN']
+2026-09-30 | Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System | orders within 7 days: ['IH-26-0977 Dichtungssatz Zylinder Y1/Y2 wechseln 2026-10-02 IHPLAN']
+KANT1 orders completed 01.01.-30.09.: 39 | log book entries in the same time, without the closing line: 2
+KANT1 oil filter changes in the order system: ['IH-26-0287 2026-03-24 4420', 'IH-26-0435 2026-05-11 4411']
+hours at the filter change of 11.05. in the system (interpolated): 10225 -> run since: 1279
+KANT1 leak searches: ['IH-26-0350 geplant 2026-04-14 1.2 4411', 'IH-26-0492 Störung 2026-05-20 1.2 4420', 'IH-26-1125 geplant 2026-11-11 1.0 IHPLAN', 'IH-26-1138 geplant 2026-11-14 1.5 4411', 'IH-26-1202 geplant 2026-12-02 1.8 4420']
+leak searches since 11.11. on KANT1: 3 | all machines in the same time: {'KANT1': 3, 'KRAN1': 1, 'DZ2': 1, 'BAZ1': 1, 'KRAN2': 1, 'SCHWEISS2': 1, 'KANT2': 1, 'STRAHL1': 1, 'LACK1': 1}
+orders on KANT1 that name the valve, the oil change or a transducer: 0
+
+--- D. Monthly reports against the order system
+2026-08: report says 115 done, on time 91 % | system: 115 done, planned jobs 61, done on the planned day 46 %, within 5 days 100 %, by IHPLAN 6
+     ROBOT1 Jahreswartung 01.08.2026 4,8 h -> IH-26-0744 by 4402 4.8 h
+     SCHWEISS1 Jahreswartung 04.08.2026 14,0 h -> IH-26-0745 by 4420 14.0 h
+     KRAN3 Jahreswartung 01.08.2026 8,8 h -> IH-26-0751 by 4402 8.8 h
+     KOMPR2 Jahreswartung 03.08.2026 15,2 h -> IH-26-0756 by 4416 15.2 h
+     LASER1 Jahreswartung 08.08.2026 12,0 h -> IH-26-0759 by 4420 12.0 h
+     DZ2 Jahreswartung 06.08.2026 14,2 h -> IH-26-0779 by 4402 14.2 h
+2026-09: report says 102 done, on time 89 % | system: 102 done, planned jobs 59, done on the planned day 54 %, within 5 days 100 %, by IHPLAN 5
+     BAZ3 Jahreswartung 01.09.2026 4,8 h -> IH-26-0866 by 4416 4.8 h
+     KRAN3 Jahreswartung 03.09.2026 9,2 h -> IH-26-0877 by 4402 9.2 h
+     ROBOT1 Jahreswartung 04.09.2026 10,8 h -> IH-26-0883 by 4416 10.8 h
+     BAZ3 Jahreswartung 10.09.2026 8,0 h -> IH-26-0888 by 4416 8.0 h
+     DREH4 Jahreswartung 12.09.2026 13,8 h -> IH-26-0899 by 4420 13.8 h
+     BAZ3 Jahreswartung 11.09.2026 13,8 h -> IH-26-0902 by 4405 13.8 h
+2026-10: report says 124 done, on time 100 % | system: 124 done, planned jobs 73, done on the planned day 63 %, within 5 days 100 %, by IHPLAN 20
+     KANT1 Dichtungssatz Zylinder Y1/Y2 wechseln 02.10.2026 11,0 h -> IH-26-0977 by IHPLAN 11.0 h
+     KRAN2 Jahreswartung 06.10.2026 10,0 h -> IH-26-0973 by 4405 10.0 h
+     SCHWEISS2 Jahreswartung 06.10.2026 9,0 h -> IH-26-0986 by 4405 9.0 h
+     KOMPR2 Jahreswartung 09.10.2026 8,0 h -> IH-26-1003 by IHPLAN 8.0 h
+     SAEGE1 Jahreswartung 12.10.2026 4,5 h -> IH-26-1012 by 4420 4.5 h
+     ROBOT1 Jahreswartung 14.10.2026 14,5 h -> IH-26-1030 by 4402 14.5 h
+2026-11: report says 116 done, on time 92 % | system: 116 done, planned jobs 73, done on the planned day 51 %, within 5 days 100 %, by IHPLAN 7
+     KOMPR1 Jahreswartung 09.11.2026 6,5 h -> IH-26-1104 by 4416 6.5 h
+     KRAN3 Jahreswartung 12.11.2026 10,0 h -> IH-26-1134 by 4402 10.0 h
+     KOMPR1 Jahreswartung 21.11.2026 10,5 h -> IH-26-1146 by 4416 10.5 h
+     DREH4 Jahreswartung 18.11.2026 7,8 h -> IH-26-1153 by 4420 7.8 h
+     LASER2 Jahreswartung 24.11.2026 4,2 h -> IH-26-1179 by 4405 4.2 h
+     STRAHL1 Jahreswartung 25.11.2026 13,0 h -> IH-26-1187 by 4405 13.0 h

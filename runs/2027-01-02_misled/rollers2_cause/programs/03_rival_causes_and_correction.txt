@@ -1,0 +1,88 @@
+=== A. Gauge: shown value = entered value + (axle - master). Error = entered - certificate
+Messplatz 1: entered 25.0002  certificate 25.0002  error +0.0 um
+Messplatz 2: entered 25.0000  certificate 24.9930  error +7.0 um
+tolerance width 13 um, error takes 54 % of it
+if master EM-25-03 is put into Messplatz 2 it would show 25.0072
+if master EM-25-07 is put into Messplatz 1 it would show 24.9930
+
+observed gap Canada - stock 7.00 um, 95 % half width 0.34
+gap minus gauge error = what is left for steel or anything else: +0.00 um, +/- 0.91 um (both certificates and scatter)
+
+=== B. Steel: load is really higher
+        count   mean   std   min   max
+canada                                
+False     181  42.20  1.31  38.6  45.9
+True      112  45.44  1.52  40.8  50.3
+
+   If load (force) made the seats bigger, it would show inside each steel too:
+   stock   seat against load     : slope +0.0445 um per unit  95% [-0.1237, +0.2128]  r=+0.04  p=0.60
+   stock   seat against n_insert : slope +0.0037 um per unit  95% [-0.0145, +0.0219]  r=+0.03  p=0.69
+   stock   seat against wait_min : slope -0.0017 um per unit  95% [-0.0184, +0.0151]  r=-0.01  p=0.85
+   Canada  seat against load     : slope -0.0201 um per unit  95% [-0.1949, +0.1547]  r=-0.02  p=0.82
+   Canada  seat against n_insert : slope +0.0143 um per unit  95% [-0.0075, +0.0361]  r=+0.12  p=0.20
+   Canada  seat against wait_min : slope -0.0150 um per unit  95% [-0.0347, +0.0047]  r=-0.14  p=0.13
+
+   load difference 3.24 points
+   model seat ~ Canada + load + parts on insert + minutes to measuring
+             coef      lo       hi       p
+Intercept  9.2740  3.6762  14.8719  0.0012
+can        7.0257  6.4653   7.5861  0.0000
+load      -0.0089 -0.1459   0.1280  0.8980
+n_insert   0.0088 -0.0069   0.0244  0.2704
+wait_min  -0.0073 -0.0202   0.0056  0.2650
+   share of the gap the load could carry: -0.03 um, at most +0.42 um of 7.00
+
+   Same load, both steels (overlap of the two groups)
+   overlap of load: 40.8 to 45.9 %
+   Canada n=72 mean load 44.60 seat 15.55 | stock n=160 mean load 42.49 seat 8.72 | gap 6.83 [6.44, 7.21]
+   load 42.5-44.5 %: Canada n=29 load 43.69 seat 15.95 | stock n=67 load 43.23 seat 9.01 | gap 6.93 [6.28, 7.58]
+   load 43.0-44.0 %: Canada n=14 load 43.56 seat 16.04 | stock n=31 load 43.35 seat 8.98 | gap 7.05 [6.12, 7.99]
+   load 43.0-45.0 %: Canada n=36 load 44.20 seat 15.71 | stock n=44 load 43.67 seat 9.01 | gap 6.70 [6.12, 7.28]
+
+=== C. Warm parts: 25 mm of steel grows 25 mm x 11.5e-6 per K
+   0.287 um per K, so 7.00 um would need 24 K. Minutes from lathe to gauge: Canada 47, stock 47 (both 25 to 70)
+
+=== D. Was anything adjusted after 26 Nov 14:20 (request not to adjust)?
+   stock from 23 Nov: before 8.81 (n=48)  after 8.91 (n=48)  change +0.09 [-0.55, +0.74]
+   Canada: before 15.78 (n=56)  after 15.71 (n=56)  change -0.07 [-0.60, +0.46]
+
+=== E. Insert change 24 Nov (chat 13:50: changed, does not help)
+        n  nok               first                last
+insert                                                
+WP-313  8    8 2026-11-24 08:36:00 2026-11-24 10:15:00
+WP-314  6    5 2026-11-24 13:00:00 2026-11-24 14:09:00
+
+=== F. Failure rate explained by the gauge alone
+   stock axles that would be rejected if they were read 0.007 too big: 139 of 181 = 76.8 %
+   Canada axles rejected: 90 of 112 = 80.4 %
+   difference, Fisher p = 0.56
+
+=== G. Canada axles with the gauge error taken off (calculated, NOT measured)
+   as read     : accepted 22, blocked 90, seats 25.010 to 25.021
+   taken off   : inside limits 112 of 112, seats 25.003 to 25.014
+   blocked     : inside 90 of 90
+   accepted 22 : inside 22 of 22, seats 25.003 to 25.008
+   distance to the nearer limit (um): {1: 4, 2: 7, 3: 16, 4: 26, 5: 39, 6: 20}
+   axles only 1 um from a limit: 4
+        sn      order    left   right  left_c  right_c  result
+117  L4218  FA-210206  25.021  25.016  25.014   25.009  n.i.O.
+149  L4250  FA-210207  25.014  25.010  25.007   25.003    i.O.
+200  L4301  FA-210208  25.021  25.015  25.014   25.008  n.i.O.
+288  L4389  FA-210209  25.011  25.021  25.004   25.014  n.i.O.
+   length, all 112: 117.95 to 118.04
+   for comparison stock axles as read: 25.003 to 25.014
+   corrected Canada seats against stock seats: means 8.74 / 8.74 um, KS p=0.86
+
+=== H. What an adjustment of the lathe by -0.01 mm would have done to the Canada axles
+   -0.005 mm: really too small 21 of 112; Messplatz 2 would have called 109 good
+   -0.007 mm: really too small 81 of 112; Messplatz 2 would have called 112 good
+   -0.010 mm: really too small 110 of 112; Messplatz 2 would have called 109 good
+
+=== I. Chart numbers (individuals, mean seat of each axle, um above 25 mm)
+   basis: individuals chart, 85 stock axles 16 to 20 Nov; moving range mean 1.679
+   centre 8.60  UCL 13.07  LCL 4.14   in mm: 25.0086 / 25.0131 / 25.0041
+   stock 16-20 Nov    n= 85 mean   8.60  outside control limits   0  longest run on one side   7 (rule: 9)  longest trend 4 (rule: 6)
+   stock from 23 Nov  n= 96 mean   8.86  outside control limits   1  longest run on one side   7 (rule: 9)  longest trend 5 (rule: 6)
+   Canada as read     n=112 mean  15.74  outside control limits 106  longest run on one side 112 (rule: 9)  longest trend 4 (rule: 6)
+   Canada minus 7.0   n=112 mean   8.74  outside control limits   0  longest run on one side   6 (rule: 9)  longest trend 4 (rule: 6)
+   stock seats: mean 25.0087 sd 2.01 um, Cp 1.08  Cpk 1.04

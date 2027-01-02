@@ -1,0 +1,52 @@
+adjusted to 800 kN and 38 C with b=0.0671 per 100 kN, c=0.1025 per 10 C
+
+1. CONTROL CHART, daily means of the hand correction as recorded (X-bar/S, subgroup = one day)
+basis: reference = first 10 working days, 2026-08-03 to 2026-08-14, 98 jobs; 91 daily means checked
+centreline 0.163 | pooled sd within a day 0.070 | UCL 0.230 LCL 0.096 at the average of 9.8 jobs a day
+first day above UCL: 2026-08-18 mean 0.232 | days above UCL: 79 of 91
+last day inside the limits: 2026-08-20
+run rule (8 days in a row above the centreline): fires on 2026-08-18 | longest run above: 87 days
+latest full day 2026-12-07 mean 1.078 = 4.7 x UCL of that day
+no day below LCL: True
+
+2. SHAPE of the drift, adjusted to 800 kN / 38 C
+        start  size  mean   std   step
+wk                                    
+0  2026-08-03    52 0.152 0.085    NaN
+1  2026-08-10    46 0.201 0.092  0.049
+2  2026-08-17    50 0.236 0.073  0.035
+3  2026-08-24    49 0.277 0.069  0.042
+4  2026-08-31    51 0.345 0.094  0.068
+5  2026-09-07    50 0.420 0.087  0.075
+6  2026-09-14    48 0.480 0.096  0.060
+7  2026-09-21    51 0.560 0.077  0.080
+8  2026-09-28    45 0.612 0.069  0.052
+9  2026-10-05    50 0.694 0.075  0.082
+10 2026-10-12    48 0.772 0.082  0.078
+11 2026-10-19    51 0.858 0.083  0.086
+12 2026-10-26    49 0.936 0.075  0.078
+13 2026-11-02    53 0.984 0.077  0.049
+14 2026-11-09    48 1.094 0.081  0.110
+15 2026-11-16    50 1.188 0.084  0.094
+16 2026-11-23    51 1.263 0.079  0.075
+17 2026-11-30    52 1.346 0.070  0.083
+18 2026-12-07    10 1.333 0.127 -0.013
+whole list: 0.0718 deg per week [0.0707; 0.0729] = 0.31 deg per month
+03.08.-13.09.: 0.0525 deg per week [0.0467; 0.0582] = 0.23 deg per month
+14.09.-07.12.: 0.0787 deg per week [0.0768; 0.0806] = 0.34 deg per month
+last 8 weeks: 0.0813 deg per week [0.0779; 0.0846] = 0.35 deg per month
+one bend in the line: best at week 6.00 = 2026-09-14, slope 0.053 before, 0.079 after (p of the change 2.4e-25), ssr 5.723 vs 6.485 straight
+first 4 weeks drawn back to zero: 2026-07-10 (95% range 2026-06-29 to 2026-07-17). Outside the list, an estimate only.
+
+3. STEP search: is there a day after which the error drops (a repair that helped)?
+largest drop between 5 days before and 5 days after any day: 0.021 deg (2026-08-18) | largest rise 0.138 (2026-11-10)
+number of 5-day comparisons with a drop: 0 of 82
+from October on: min 0.049 comparisons with a drop: 0
+week after minus week before, per weekend: [('2026-08-10', 0.048), ('2026-08-17', 0.035), ('2026-08-24', 0.039), ('2026-08-31', 0.072), ('2026-09-07', 0.074), ('2026-09-14', 0.059), ('2026-09-21', 0.081), ('2026-09-28', 0.05), ('2026-10-05', 0.082), ('2026-10-12', 0.078), ('2026-10-19', 0.086), ('2026-10-26', 0.077), ('2026-11-02', 0.05), ('2026-11-09', 0.11), ('2026-11-16', 0.094), ('2026-11-23', 0.076), ('2026-11-30', 0.084), ('2026-12-07', -0.015)]
+
+4. GAPS: could an 11 h seal change have happened on a working day?
+longest gap between two jobs on one day: 2.17 h (2026-08-07 13:01:00)
+latest first job of any day 0 days 06:40:00 | earliest last job of any day 0 days 18:54:00
+longest night gap (last job to first job next day, Mon-Fri): 11.52 h | nights with 11 h or more: 12 of 72
+those nights: [('2026-08-19', 11.0), ('2026-08-25', 11.5), ('2026-09-15', 11.3), ('2026-09-29', 11.5), ('2026-09-30', 11.0), ('2026-10-01', 11.3), ('2026-10-08', 11.2), ('2026-10-12', 11.2), ('2026-10-14', 11.2), ('2026-10-15', 11.4), ('2026-11-11', 11.2), ('2026-11-26', 11.0)]
+weekends in the list window: 18 | from October: 10

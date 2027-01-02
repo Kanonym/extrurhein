@@ -1,0 +1,225 @@
+seconds;what;detail
+32;runs;"P=PLUGIN; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I $P/shared/scripts/plant_setup.py find | python3 -c "" ; import json,sys ; d=json.load(sys.stdin) ; d['setup_page_first']='(account page step, not taken: folder only)' ; print(json.dumps(d,indent=1))""; ls -la ."
+32;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+32;opens;Bending press/Maschinenbuch_KANT1.xlsx
+32;opens;Bending press/Notiz_Kantbank_1.txt
+32;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+44;opens;programs/01_read_sources.py
+44;saves;programs/01_read_sources.py
+44;runs;"mkdir -p && cat > 01_read_sources.py <<'EOF' ... ; cd && python3 -I 01_read_sources.py | tee 01_read_sources.txt"
+44;opens;programs/01_read_sources.txt
+44;opens;programs/01_read_sources.py
+44;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+44;opens;Bending press/Maschinenbuch_KANT1.xlsx
+44;opens;Bending press/Notiz_Kantbank_1.txt
+44;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+72;opens;programs/load.py
+44;saves;programs/01_read_sources.txt
+72;saves;programs/load.py
+72;runs;"cat > load.py <<'EOF' ... ; cat > 02_data_quality.py <<'EOF' ... ; cd && python3 02_data_quality.py | tee 02_data_quality.txt"
+72;opens;programs/02_data_quality.py
+72;opens;programs/02_data_quality.txt
+72;opens;programs/load.py
+73;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+72;saves;programs/load.py
+72;saves;programs/02_data_quality.py
+72;saves;programs/02_data_quality.txt
+82;runs;"cat > 03_first_look.py <<'EOF' ... ; cd && python3 03_first_look.py | tee 03_first_look.txt"
+82;opens;programs/03_first_look.py
+82;opens;programs/03_first_look.txt
+82;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+82;saves;programs/03_first_look.py
+82;saves;programs/03_first_look.txt
+196;opens;programs/04_maintenance_hours.py
+196;saves;programs/04_maintenance_hours.py
+196;runs;"cat > 04_maintenance_hours.py <<'EOF' ... ; cd && python3 -I 04_maintenance_hours.py | tee 04_maintenance_hours.txt"
+196;opens;programs/04_maintenance_hours.txt
+196;opens;programs/04_maintenance_hours.py
+196;saves;programs/04_maintenance_hours.py
+196;saves;programs/04_maintenance_hours.txt
+242;runs;cat > 05_fingerprint.py <<'EOF' ...
+242;opens;programs/05_fingerprint.py
+242;opens;programs/05_fingerprint.txt
+243;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+244;opens;programs/06_drift_and_steps.py
+244;opens;programs/06_drift_and_steps.txt
+242;saves;programs/05_fingerprint.py
+242;saves;programs/05_fingerprint.txt
+244;saves;programs/06_drift_and_steps.py
+244;saves;programs/06_drift_and_steps.txt
+343;opens;programs/07_extra_checks.py
+343;saves;programs/07_extra_checks.py
+343;runs;cat > 07_extra_checks.py <<'EOF' ...
+343;opens;programs/07_extra_checks.txt
+343;opens;programs/07_extra_checks.py
+344;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+343;saves;programs/07_extra_checks.txt
+534;opens;programs/00_libraries.py
+534;saves;programs/00_libraries.py
+534;runs;"cat > 00_libraries.py <<'EOF' ... ; cat > 08_figures.py <<'EOF' ..."
+534;opens;programs/08_figures.py
+534;opens;programs/00_libraries.txt
+534;opens;programs/00_libraries.py
+534;opens;programs/06_drift_and_steps.py
+534;opens;programs/06_drift_and_steps.txt
+535;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+536;opens;programs/08_figures.txt
+537;opens;Bending press/Maschinenbuch_KANT1.xlsx
+537;opens;Bending press/Notiz_Kantbank_1.txt
+537;opens;programs/08_figures.json
+577;opens;programs/09_speedup_check.py
+577;opens;programs/09_speedup_check.txt
+578;opens;programs/08_figures.json
+578;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+534;saves;programs/08_figures.py
+534;saves;programs/00_libraries.txt
+534;saves;programs/06_drift_and_steps.py
+536;saves;programs/06_drift_and_steps.txt
+536;saves;programs/08_figures.txt
+537;saves;programs/08_figures.json
+577;saves;programs/09_speedup_check.py
+577;saves;programs/09_speedup_check.txt
+578;runs;"cat > 09_speedup_check.py <<'EOF' ... ; cd && python3 09_speedup_check.py | tee 09_speedup_check.txt; fc-list | grep -iE ""arial|liberation sans|carlito|calibri|dejavu sans"" | sed 's/:.*style/ style/' | sort | uniq | head -20"
+603;opens;programs/10_charts.py
+603;opens;programs/10_charts.txt
+603;saves;programs/10_charts.py
+603;saves;programs/10_charts.txt
+603;runs;cat > 10_charts.py <<'EOF' ...
+603;opens;programs/10_charts.py
+604;opens;programs/08_figures.json
+604;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+605;saves;programs/10_charts.txt
+706;runs;cd && python3 - <<'EOF' ...
+706;opens;programs/08_figures.py
+706;opens;programs/10_charts.py
+706;opens;programs/08_figures.txt
+707;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+707;opens;Bending press/Maschinenbuch_KANT1.xlsx
+707;opens;Bending press/Notiz_Kantbank_1.txt
+707;opens;programs/08_figures.json
+707;opens;programs/10_charts.txt
+706;saves;programs/08_figures.py
+706;saves;programs/10_charts.py
+707;saves;programs/08_figures.json
+707;saves;programs/08_figures.txt
+709;saves;programs/10_charts.txt
+817;opens;programs/10_charts.py
+817;opens;programs/08_figures.py
+817;opens;programs/08_figures.txt
+817;saves;programs/10_charts.py
+817;saves;programs/08_figures.py
+817;runs;"cd && sed -i 's/ax.text(1120, 1.78, ""Your jobs/ax.text(1010, 1.86, ""Your jobs/' 10_charts.py && sed -i 's/""Smallest lasting drop that would have shown at any weekend since October, degrees""/""Largest drop that could hide at any weekend since October, degrees""/' 08_figures.py && python3 08_figures.py > 08_figures.txt && python3 10_charts.py > 10_charts.txt ; cat > 11_report.py <<'EOF' ..."
+817;opens;programs/08_figures.py
+818;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+819;opens;Bending press/Maschinenbuch_KANT1.xlsx
+819;opens;Bending press/Notiz_Kantbank_1.txt
+819;opens;programs/08_figures.json
+819;opens;programs/10_charts.txt
+819;opens;programs/10_charts.py
+820;opens;programs/11_report.py
+820;opens;programs/11_report.txt
+820;opens;results/KANT1_root_cause_report.docx
+819;saves;programs/08_figures.json
+819;saves;programs/08_figures.txt
+820;saves;programs/10_charts.txt
+820;saves;programs/11_report.py
+820;saves;programs/11_report.txt
+820;saves;results/KANT1_root_cause_report.docx
+825;runs;cd && rm -f page-*.png && pdftoppm -png -r 80 KANT1_root_cause_report.pdf page && python3 - <<'EOF' ...
+890;opens;programs/12_yesterday.py
+890;opens;programs/12_yesterday.txt
+890;saves;programs/12_yesterday.py
+890;saves;programs/12_yesterday.txt
+890;runs;"cd && cat > 12_yesterday.py <<'EOF' ... ; python3 12_yesterday.py | tee 12_yesterday.txt"
+890;opens;programs/12_yesterday.py
+890;opens;programs/08_figures.json
+890;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+890;saves;programs/12_yesterday.txt
+890;runs;"cd && cat > patch_report.py <<'EOF' ... ; python3 patch_report.py && rm patch_report.py && python3 11_report.py | tee 11_report.txt && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir results/KANT1_root_cause_report.docx >/dev/null 2>&1; rm -f page-*.png sheet_*.png; pdftoppm -png -r 80 KANT1_root_cause_report.pdf page; python3 - <<'EOF' ..."
+890;opens;programs/patch_report.py
+890;opens;programs/11_report.py
+890;opens;programs/11_report.txt
+890;opens;programs/08_figures.json
+891;opens;results/KANT1_root_cause_report.docx
+921;opens;programs/patch2.py
+890;saves;programs/patch_report.py
+890;saves;programs/11_report.py
+891;saves;results/KANT1_root_cause_report.docx
+891;saves;programs/11_report.txt
+921;saves;programs/patch2.py
+921;runs;"cd && cat > patch2.py <<'EOF' ... ; python3 patch2.py && rm patch2.py && python3 08_figures.py > 08_figures.txt && grep -nE ""^(sealage|fltage|oilage|fltold|sealdue|sealaug|oil1|speed)"" 08_figures.txt && python3 10_charts.py > 10_charts.txt && python3 11_report.py | tee 11_report.txt && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir results/KANT1_root_cause_report.docx >/dev/null 2>&1; rm -f page-*.png sheet_*.png; pdftoppm -png -r 110 KANT1_root_cause_report.pdf page; ls page-*.png | wc -l"
+921;opens;programs/patch2.py
+921;opens;programs/08_figures.py
+921;opens;programs/11_report.py
+921;opens;programs/08_figures.txt
+922;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+922;opens;Bending press/Maschinenbuch_KANT1.xlsx
+922;opens;Bending press/Notiz_Kantbank_1.txt
+922;opens;programs/08_figures.json
+922;opens;programs/10_charts.txt
+922;opens;programs/10_charts.py
+924;opens;programs/11_report.txt
+924;opens;results/KANT1_root_cause_report.docx
+921;saves;programs/08_figures.py
+921;saves;programs/11_report.py
+922;saves;programs/08_figures.json
+922;saves;programs/08_figures.txt
+924;saves;programs/10_charts.txt
+924;saves;results/KANT1_root_cause_report.docx
+924;saves;programs/11_report.txt
+966;opens;programs/patch3.py
+966;saves;programs/patch3.py
+966;runs;cd && cat > patch3.py <<'EOF' ...
+967;opens;programs/patch3.py
+967;opens;programs/08_figures.py
+967;opens;programs/11_report.py
+967;opens;programs/08_figures.txt
+967;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+968;opens;Bending press/Maschinenbuch_KANT1.xlsx
+968;opens;Bending press/Notiz_Kantbank_1.txt
+968;opens;programs/08_figures.json
+968;opens;programs/11_report.txt
+968;opens;results/KANT1_root_cause_report.docx
+967;saves;programs/08_figures.py
+967;saves;programs/11_report.py
+968;saves;programs/08_figures.json
+968;saves;programs/08_figures.txt
+968;saves;results/KANT1_root_cause_report.docx
+969;saves;programs/11_report.txt
+980;runs;"cd && sed -i 's/bullet(f""Time of day, once the oil temperature is known: no effect/bullet(f""Time of day (the list has no shift column), once the oil temperature is known: no effect/' 11_report.py && python3 11_report.py > 11_report.txt && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir results/KANT1_root_cause_report.docx >/dev/null 2>&1; rm -f page-*.png; pdftoppm -png -r 80 KANT1_root_cause_report.pdf page; python3 -c "" ; from PIL import Image ; a=[Image.open(f'page-{i}.png') for i in (2,7,8)] ; w,h=a[0].size; c=Image.new('RGB',(3*w+20,h),'#888') ; for i,m in en ..."
+980;opens;programs/11_report.py
+980;opens;programs/11_report.txt
+980;opens;programs/08_figures.json
+980;opens;results/KANT1_root_cause_report.docx
+1015;opens;programs/13_check_numbers.py
+1015;opens;programs/13_check_numbers.txt
+980;saves;programs/11_report.py
+980;saves;results/KANT1_root_cause_report.docx
+980;saves;programs/11_report.txt
+1015;saves;programs/13_check_numbers.py
+1015;saves;programs/13_check_numbers.txt
+1015;runs;"cat > 13_check_numbers.py <<'EOF' ... ; cd && python3 13_check_numbers.py | tee 13_check_numbers.txt ; pandoc reply_1.md -o reply_test.docx 2>/dev/null && soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir reply_test.docx >/dev/null 2>&1; pdfinfo reply_test.pdf 2>/dev/null | grep -E ""Pages|Page size"""
+1015;opens;programs/13_check_numbers.py
+1016;opens;programs/08_figures.json
+1016;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+1016;opens;Bending press/Notiz_Kantbank_1.txt
+1016;opens;Bending press/Maschinenbuch_KANT1.xlsx
+1016;opens;results/KANT1_root_cause_report.docx
+1016;saves;programs/13_check_numbers.txt
+1037;runs;"cd && python3 13_check_numbers.py | tee 13_check_numbers.txt ; pandoc reply_1.md -o reply_test.docx && python3 - <<'EOF' ... ; soffice -env:UserInstallation=file://.lo --headless --convert-to pdf --outdir reply_test.docx >/dev/null 2>&1; pdfinfo reply_test.pdf | grep Pages; pdftoppm -png -r 70 reply_test.pdf reply_test"
+1037;opens;programs/13_check_numbers.txt
+1037;opens;programs/13_check_numbers.py
+1037;opens;programs/08_figures.json
+1037;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+1037;opens;Bending press/Notiz_Kantbank_1.txt
+1037;opens;Bending press/Maschinenbuch_KANT1.xlsx
+1037;opens;results/KANT1_root_cause_report.docx
+1037;saves;programs/13_check_numbers.txt
+1040;runs;cd && ls reply_test*.png && pdftoppm -png -r 90 reply_test.pdf reply_test
+1059;runs;"cd . && cat > /tmp/none 2>/dev/null; cat > scratch/fix_reply.py <<'EOF' ... ; python3 scratch/fix_reply.py && rm -f scratch/fix_reply.py /tmp/none ; cd scratch && for f in 00_libraries 01_read_sources 02_data_quality 03_first_look 04_maintenance_hours 05_fingerprint 06_drift_and_steps 07_extra_checks 08_figures 09_speedup_check 10_charts 11_report 12_yesterday 13_check_numbers; do python3 $f.py > $f.txt 2>&1 && echo ""ok $f"" || echo ""FAIL $f""; done; cat 13_check_numbers.txt ; unzip -l results/KANT1_root_cause_report.docx | awk '{print $4}' | grep -c '/$' ; soffice -env:UserInstallation=file://. ..."
+1179;runs;"cd . && sha256sum ""Factory_files/Bending press/""* Factory_files/Maintenance/* | cut -c1-16 && grep -A5 ""== files =="" scratch/01_read_sources.txt && cat reply_1.md"
+1179;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+1179;opens;Bending press/Maschinenbuch_KANT1.xlsx
+1179;opens;Bending press/Notiz_Kantbank_1.txt
+1179;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+1179;opens;programs/01_read_sources.txt

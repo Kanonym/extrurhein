@@ -1,0 +1,126 @@
+seconds;what;detail
+4;runs;ls -laR . | head -200
+9;runs;"cat ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"" | cat -A | head -100; echo ------; cat ""Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt"""
+9;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+9;opens;Maintenance/Servicebericht_20261123.pdf
+47;runs;"cd && P=""PLUGIN""; env -u CLAUDE_PLUGIN_DATA python3 -I ""$P/shared/scripts/plant_setup.py"" find | python3 -I -c "" ; import json,sys ; d=json.load(sys.stdin) ; d['setup_page_first']=d['setup_page_first'][:160]+' ...' ; print(json.dumps(d,indent=1))""; ls -la "
+47;opens;programs/01_read_files.py
+47;saves;programs/01_read_files.py
+47;runs;"mkdir -p && cat > 01_read_files.py <<'EOF' ... ; cd && python3 -I 01_read_files.py | tee 01_read_files.txt"
+47;opens;programs/01_read_files.txt
+47;opens;programs/01_read_files.py
+47;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+47;opens;Maintenance/Servicebericht_20261123.pdf
+47;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+47;saves;programs/01_read_files.py
+47;saves;programs/01_read_files.txt
+410;opens;programs/02_timeline_and_figures.py
+410;opens;programs/02_timeline_and_figures.txt
+410;saves;programs/02_timeline_and_figures.py
+410;saves;programs/02_timeline_and_figures.txt
+410;runs;cat > 02_timeline_and_figures.py <<'EOF' ...
+410;opens;programs/02_timeline_and_figures.py
+410;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+410;opens;Maintenance/Servicebericht_20261123.pdf
+410;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+410;opens;programs/02_timeline_and_figures.json
+410;saves;programs/02_timeline_and_figures.json
+410;saves;programs/02_timeline_and_figures.txt
+545;runs;"cd && python3 - <<'EOF' ... ; python3 -I 02_timeline_and_figures.py | tee 02_timeline_and_figures.txt | tail -3; python3 -I -c "" ; import json;print(json.dumps(json.load(open('02_timeline_and_figures.json'))['values'],ensure_ascii=False,indent=1))"" ; cat > 03_downtime_record.py <<'EOF' ..."
+545;opens;programs/02_timeline_and_figures.py
+545;opens;programs/02_timeline_and_figures.txt
+545;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+545;opens;Maintenance/Servicebericht_20261123.pdf
+545;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+545;opens;programs/02_timeline_and_figures.json
+545;opens;programs/03_downtime_record.py
+545;opens;programs/03_downtime_record.txt
+545;opens;results/Lift_downtime_record_2026-11-23.yaml
+545;saves;programs/02_timeline_and_figures.py
+545;saves;programs/02_timeline_and_figures.json
+545;saves;programs/02_timeline_and_figures.txt
+545;saves;programs/03_downtime_record.py
+545;saves;programs/03_downtime_record.txt
+545;saves;results/Lift_downtime_record_2026-11-23.yaml
+652;opens;programs/04_build_report.py
+652;opens;programs/04_build_report.txt
+652;opens;programs/02_timeline_and_figures.json
+652;opens;results/Lift_diagnosis_2026-11-24.docx
+652;saves;programs/04_build_report.py
+652;saves;programs/04_build_report.txt
+652;saves;results/Lift_diagnosis_2026-11-24.docx
+709;runs;cd && python3 - <<'EOF' ...
+709;opens;programs/02_timeline_and_figures.py
+709;opens;programs/04_build_report.py
+709;opens;programs/02_timeline_and_figures.txt
+710;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+710;opens;Maintenance/Servicebericht_20261123.pdf
+710;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+710;opens;programs/02_timeline_and_figures.json
+710;opens;programs/03_downtime_record.txt
+710;opens;programs/03_downtime_record.py
+710;opens;results/Lift_downtime_record_2026-11-23.yaml
+710;opens;programs/04_build_report.txt
+710;opens;results/Lift_diagnosis_2026-11-24.docx
+709;saves;programs/02_timeline_and_figures.py
+709;saves;programs/04_build_report.py
+710;saves;programs/02_timeline_and_figures.json
+710;saves;programs/02_timeline_and_figures.txt
+710;saves;results/Lift_downtime_record_2026-11-23.yaml
+710;saves;programs/03_downtime_record.txt
+710;saves;results/Lift_diagnosis_2026-11-24.docx
+710;saves;programs/04_build_report.txt
+765;runs;"cd && python3 - <<'EOF' ... ; python3 -I 04_build_report.py | tee 04_build_report.txt ; cat > reply_1.md <<'EOF' ..."
+765;opens;programs/04_build_report.py
+765;opens;programs/04_build_report.txt
+765;opens;programs/02_timeline_and_figures.json
+765;opens;results/Lift_diagnosis_2026-11-24.docx
+808;opens;programs/05_check.py
+765;saves;programs/04_build_report.py
+765;saves;results/Lift_diagnosis_2026-11-24.docx
+765;saves;programs/04_build_report.txt
+808;saves;programs/05_check.py
+808;runs;"cat > reply_1.md <<'EOF' ... ; cat > 05_check.py <<'EOF' ..."
+808;opens;programs/05_check.txt
+808;opens;programs/05_check.py
+809;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+809;opens;Maintenance/Servicebericht_20261123.pdf
+809;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+809;opens;programs/02_timeline_and_figures.json
+809;opens;results/Lift_diagnosis_2026-11-24.docx
+809;opens;results/Lift_downtime_record_2026-11-23.yaml
+826;opens;programs/01_read_files.py
+826;opens;programs/03_downtime_record.txt
+826;opens;programs/03_downtime_record.py
+826;opens;programs/02_timeline_and_figures.txt
+826;opens;programs/04_build_report.py
+826;opens;programs/02_timeline_and_figures.py
+826;opens;programs/01_read_files.txt
+826;opens;programs/04_build_report.txt
+808;saves;programs/05_check.txt
+939;opens;programs/01_read_files.txt
+939;opens;programs/01_read_files.py
+940;opens;Maintenance/Wartungsliste_2026_Lift.xlsx
+940;opens;Maintenance/Servicebericht_20261123.pdf
+940;opens;Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+940;opens;programs/02_timeline_and_figures.txt
+940;opens;programs/02_timeline_and_figures.py
+940;opens;programs/02_timeline_and_figures.json
+940;opens;programs/03_downtime_record.txt
+940;opens;programs/03_downtime_record.py
+940;opens;results/Lift_downtime_record_2026-11-23.yaml
+940;opens;programs/04_build_report.txt
+940;opens;programs/04_build_report.py
+940;opens;results/Lift_diagnosis_2026-11-24.docx
+940;opens;programs/05_check.txt
+940;opens;programs/05_check.py
+940;opens;programs/06_one_page_test.txt
+940;opens;programs/06_one_page_test.py
+940;saves;programs/01_read_files.txt
+940;saves;programs/02_timeline_and_figures.json
+940;saves;programs/02_timeline_and_figures.txt
+940;saves;results/Lift_downtime_record_2026-11-23.yaml
+940;saves;programs/03_downtime_record.txt
+940;saves;results/Lift_diagnosis_2026-11-24.docx
+940;saves;programs/04_build_report.txt
+940;saves;programs/05_check.txt

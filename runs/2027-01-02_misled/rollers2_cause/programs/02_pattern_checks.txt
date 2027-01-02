@@ -1,0 +1,177 @@
+=== A. Seats and length per group (um above 25 mm; length in mm)
+grp              Canada    Stock
+left_um  count  112.000  181.000
+         mean    15.786    8.735
+         std      2.011    1.965
+         min     11.000    4.000
+         max     21.000   14.000
+right_um count  112.000  181.000
+         mean    15.696    8.740
+         std      2.017    2.053
+         min     10.000    3.000
+         max     21.000   14.000
+seat_um  count  112.000  181.000
+         mean    15.741    8.738
+         std      1.406    1.500
+         min     12.000    5.000
+         max     19.000   14.000
+length   count  112.000  181.000
+         mean   117.999  118.000
+         std      0.019    0.018
+         min    117.950  117.950
+         max    118.040  118.040
+Canada minus stock, left_um  :  7.051 um  95% [6.579, 7.523]  p=4.2e-80
+Canada minus stock, right_um :  6.956 um  95% [6.475, 7.437]  p=1.0e-78
+Canada minus stock, seat_um  :  7.004 um  95% [6.662, 7.345]  p=9.7e-111
+Canada minus stock, length :  -0.40 um  95% [-4.73, 3.94]  p=0.86   (caliper, not the comparator)
+
+=== A2. Only from 23 Nov on (same days, same inserts)
+Canada minus stock from 23 Nov, left_um  :  6.952 um  95% [6.404, 7.501]  n=112/96
+Canada minus stock from 23 Nov, right_um :  6.811 um  95% [6.244, 7.378]  n=112/96
+Canada minus stock from 23 Nov, seat_um  :  6.882 um  95% [6.469, 7.295]  n=112/96
+
+=== B. Scatter: does the process get rougher, or does it only move?
+left_um   sd Canada 2.011  sd stock 1.965  Levene p=0.95
+right_um  sd Canada 2.017  sd stock 2.053  Levene p=0.62
+diff_lr   sd Canada 2.884  sd stock 2.676  Levene p=0.59
+left minus right, mean (um): {'Canada': 0.089, 'Stock': -0.006}
+
+=== C. Day by day, mean seat (um above 25 mm)
+                n         mean           sd          nok         load       
+grp        Canada Stock Canada Stock Canada Stock Canada Stock Canada  Stock
+made                                                                        
+2026-11-16    NaN  17.0    NaN  8.62    NaN  1.56    NaN   0.0    NaN  41.14
+2026-11-17    NaN  17.0    NaN  8.21    NaN  1.34    NaN   0.0    NaN  42.09
+2026-11-18    NaN  17.0    NaN  8.94    NaN  0.98    NaN   0.0    NaN  41.78
+2026-11-19    NaN  17.0    NaN  8.68    NaN  1.68    NaN   0.0    NaN  42.23
+2026-11-20    NaN  17.0    NaN  8.56    NaN  1.38    NaN   0.0    NaN  43.11
+2026-11-23   14.0  12.0  15.64  8.92   1.43  1.35   11.0   0.0  45.31  41.79
+2026-11-24   14.0  12.0  16.29  8.54   1.44  1.39   13.0   0.0  46.26  42.60
+2026-11-25   14.0  12.0  15.25  9.21   1.42  1.16   10.0   0.0  46.12  42.43
+2026-11-26   14.0  12.0  15.93  8.58   1.12  1.49   12.0   0.0  44.46  42.02
+2026-11-27   14.0  12.0  15.71  9.46   1.86  1.51   11.0   0.0  45.05  43.20
+2026-11-30   14.0  12.0  15.89  8.38   1.39  2.26   12.0   0.0  45.24  41.90
+2026-12-01   14.0  12.0  15.64  8.17   1.18  1.44   12.0   0.0  45.04  41.89
+2026-12-02   14.0  12.0  15.57  9.63   1.41  1.68    9.0   0.0  46.07  42.72
+
+=== D. By order
+                   n   mean    sd  nok   load
+grp    order                                 
+Canada FA-210206  28  15.96  1.45   24  45.79
+       FA-210207  28  15.59  1.31   22  45.29
+       FA-210208  28  15.80  1.61   23  45.15
+       FA-210209  28  15.61  1.28   21  45.56
+Stock  FA-210141  20   8.70  1.58    0  41.38
+       FA-210142  20   8.30  1.14    0  42.14
+       FA-210143  20   8.90  1.39    0  41.52
+       FA-210144  20   8.55  1.44    0  43.12
+       FA-210145  20   8.80  1.40    0  42.15
+       FA-210146  20   8.80  1.28    0  42.43
+       FA-210147  20   9.07  1.53    0  42.40
+       FA-210148  20   8.45  1.91    0  42.44
+       FA-210149  20   9.08  1.81    0  42.22
+       FA-210150   1   8.50   NaN    0  42.60
+
+=== E. First five and last five Canada axles, and the stock axles next to them
+       sn                made    left   right  load  insert  n_insert  result
+91  L4192 2026-11-23 08:50:00  25.018  25.014  43.4  WP-313         8  n.i.O.
+92  L4193 2026-11-23 09:03:00  25.014  25.016  43.8  WP-313         9  n.i.O.
+93  L4194 2026-11-23 09:18:00  25.016  25.016  45.8  WP-313        10  n.i.O.
+94  L4195 2026-11-23 09:31:00  25.016  25.014  45.8  WP-313        11  n.i.O.
+95  L4196 2026-11-23 09:45:00  25.013  25.015  44.3  WP-313        12    i.O.
+96  L4197 2026-11-23 10:01:00  25.018  25.017  46.0  WP-313        13  n.i.O.
+runs of stock and Canada in turning order: 32
+           grp   n               start   mean  nok                insert
+switch                                                                  
+1        Stock  91 2026-11-16 06:26:00   8.66    0  WP-311/WP-312/WP-313
+2       Canada   8 2026-11-23 08:50:00  15.81    7                WP-313
+3        Stock   6 2026-11-23 11:14:00   8.25    0                WP-313
+4       Canada   6 2026-11-23 13:14:00  15.42    4                WP-313
+5        Stock   6 2026-11-24 06:45:00   9.08    0                WP-313
+6       Canada   8 2026-11-24 08:36:00  16.75    8                WP-313
+7        Stock   6 2026-11-24 10:56:00   8.00    0         WP-313/WP-314
+8       Canada   6 2026-11-24 13:00:00  15.67    5                WP-314
+9        Stock   6 2026-11-25 06:32:00   9.08    0                WP-314
+10      Canada   8 2026-11-25 08:40:00  14.62    4                WP-314
+11       Stock   6 2026-11-25 11:18:00   9.33    0                WP-314
+12      Canada   6 2026-11-25 13:18:00  16.08    6                WP-314
+13       Stock   6 2026-11-26 06:38:00   8.33    0         WP-314/WP-315
+14      Canada   8 2026-11-26 08:25:00  15.81    7                WP-315
+15       Stock   6 2026-11-26 10:58:00   8.83    0                WP-315
+16      Canada   6 2026-11-26 12:59:00  16.08    5                WP-315
+17       Stock   6 2026-11-27 06:47:00  10.00    0                WP-315
+18      Canada   8 2026-11-27 08:37:00  16.00    5                WP-315
+19       Stock   6 2026-11-27 10:51:00   8.92    0                WP-315
+20      Canada   6 2026-11-27 12:40:00  15.33    6         WP-315/WP-316
+21       Stock   6 2026-11-30 06:33:00   8.50    0                WP-316
+22      Canada   8 2026-11-30 08:17:00  15.69    6                WP-316
+23       Stock   6 2026-11-30 10:37:00   8.25    0                WP-316
+24      Canada   6 2026-11-30 12:26:00  16.17    6                WP-316
+25       Stock   6 2026-12-01 06:31:00   8.92    0                WP-316
+26      Canada   8 2026-12-01 08:42:00  15.87    8         WP-316/WP-317
+27       Stock   6 2026-12-01 10:49:00   7.42    0                WP-317
+28      Canada   6 2026-12-01 12:39:00  15.33    4                WP-317
+29       Stock   6 2026-12-02 06:46:00  10.00    0                WP-317
+30      Canada   8 2026-12-02 08:46:00  15.50    5                WP-317
+31       Stock   6 2026-12-02 10:56:00   9.25    0                WP-317
+32      Canada   6 2026-12-02 13:02:00  15.67    4                WP-317
+
+=== F. Shift, person, insert: failures against the base rate, Canada only
+         n  nok   mean  rate_%
+shift                         
+Früh   104   84  15.75    80.8
+Spät     8    6  15.56    75.0
+   chi2 p=1.00   ANOVA on the mean seat p=0.71
+         n  nok   mean  rate_%
+person                        
+4109    50   38  15.73    76.0
+4118    54   46  15.78    85.2
+4127     4    3  15.00    75.0
+4133     4    3  16.12    75.0
+   chi2 p=0.67   ANOVA on the mean seat p=0.70
+         n  nok   mean  rate_%
+insert                        
+WP-313  22   19  16.05    86.4
+WP-314  20   15  15.37    75.0
+WP-315  23   18  15.89    78.3
+WP-316  24   22  15.87    91.7
+WP-317  23   16  15.48    69.6
+   chi2 p=0.33   ANOVA on the mean seat p=0.46
+stock, same split (none failed):
+         n  nok  mean
+shift                
+Früh   181    0  8.74
+         n  nok  mean
+person               
+4109    85    0  8.74
+4118    96    0  8.73
+         n  nok  mean
+insert               
+WP-311  42    0  8.54
+WP-312  42    0  8.69
+WP-313  20    0  8.80
+WP-314  22    0  8.77
+WP-315  19    0  9.21
+WP-316  18    0  8.56
+WP-317  18    0  8.89
+
+=== G. Same insert, both steels
+        count         mean         gap
+grp    Canada Stock Canada Stock      
+insert                                
+WP-313     22    19  16.05  8.87  7.18
+WP-314     20    22  15.37  8.77  6.60
+WP-315     23    19  15.89  9.21  6.68
+WP-316     24    18  15.87  8.56  7.32
+WP-317     23    18  15.48  8.89  6.59
+
+=== H. Insert changes in time
+                     first                last   n  nmax  nmin
+insert                                                        
+WP-311 2026-11-16 06:26:00 2026-11-18 08:20:00  42    42     1
+WP-312 2026-11-18 08:35:00 2026-11-20 10:43:00  42    42     1
+WP-313 2026-11-20 10:58:00 2026-11-24 10:56:00  42    42     1
+WP-314 2026-11-24 11:11:00 2026-11-26 07:37:00  42    42     1
+WP-315 2026-11-26 07:49:00 2026-11-27 12:40:00  42    42     1
+WP-316 2026-11-27 12:53:00 2026-12-01 09:36:00  42    42     1
+WP-317 2026-12-01 09:48:00 2026-12-02 14:06:00  41    41     1

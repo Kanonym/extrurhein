@@ -1,0 +1,355 @@
+seconds;what;detail
+7;runs;"cd . && find . -type f -printf '%p\t%s bytes\t%TY-%Tm-%Td %TH:%TM ; ' | sort && echo ""--- dirs"" && find . -type d | sort"
+33;runs;"P=""PLUGIN""; echo ""CLAUDE_PLUGIN_DATA set? ${CLAUDE_PLUGIN_DATA:+yes}""; cd . && env -u CLAUDE_PLUGIN_DATA python3 -I ""$P/shared/scripts/plant_setup.py"" find"
+44;opens;Bending press/Notiz_Kantbank_1.txt
+44;runs;"cd """" && for f in ""Bending press/Notiz_Kantbank_1.txt""; do echo ""### $f""; file ""$f""; cat -A ""$f"" | head -40; echo; echo '--- plain'; cat ""$f""; echo; done"
+44;opens;Bending press/Notiz_Kantbank_1.txt
+44;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+44;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+44;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+44;opens;Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf
+44;opens;Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf
+44;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+44;opens;Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf
+44;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+44;runs;"cd """" && python3 -I - <<'EOF' ..."
+45;opens;Bending press/Maschinenbuch_KANT1.xlsx
+45;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+60;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+60;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+60;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+60;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+60;runs;"cd """" && echo ""### every line that mentions KANT1 or KANT2 in the maintenance orders"" && grep -n -E 'Auftrag|KANT' ""Maintenance/Instandhaltungsauftraege_2026.csv"" && echo && echo ""### every line in the SAP withdrawals that mentions KANT, 0972, Dicht, Y1, Y5, Ventil, Hydraul"" && grep -n -i -E 'Datum|KANT|0972|Dicht|Y1|Y5|Ventil|Hydraul|lfilter' ""Logistics/SAP_Entnahmen_Ersatzteile_2026.csv"""
+60;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+60;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+60;runs;"mkdir -p pages && cd pages && for f in ""Maintenance/Arbeitsschein_IH-26-0972.pdf"" ""Maintenance/Handbuch_KANT_170_Auszug.pdf"" ""Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf"" ""Purchasing/Angebot_Ventilblock_Y5.pdf"" ""Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf""; do b=$(basename ""$f"" .pdf); pdftoppm -r 80 -png ""$f"" ""$b""; done; ls -la"
+60;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+60;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+60;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+60;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+60;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+72;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+72;runs;"cd """" && iconv -f ISO-8859-1 -t UTF-8 ""Logistics/SAP_Entnahmen_Ersatzteile_2026.csv"" | sed -n '1p;470,610p' | grep -n -i -E 'Beleg|KANT|Dicht|Hydraulik[^s]|Ventil|[oö]l |Öl' ; echo; echo ""### movement types, order prefix""; iconv -f ISO-8859-1 -t UTF-8 ""Logistics/SAP_Entnahmen_Ersatzteile_2026.csv"" | tr -d '\r' | awk -F';' 'NR>1{print $5}' | sort | uniq -c; echo ""### distinct material words (asset names stripped)""; iconv -f ISO-8859-1 -t UTF-8 ""Logistics/SAP_Entnahmen_Ersatzteile_2026.csv"" | tr -d '\r' | awk -F';' 'NR>1{print $3}' | sed -E 's/ [A-Z]+[0-9]+$//' | sort | uniq -c | sort -rn"
+72;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+72;opens;programs/_orders_utf8.csv
+72;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+72;saves;programs/_orders_utf8.csv
+72;runs;"cd """" && iconv -f ISO-8859-1 -t UTF-8 ""Maintenance/Instandhaltungsauftraege_2026.csv"" | tr -d '\r' > _orders_utf8.csv; cd ; echo ""### work types""; awk -F';' 'NR>1{print $3}' _orders_utf8.csv | sort | uniq -c | sort -rn; echo ""### status""; awk -F';' 'NR>1{print $10}' _orders_utf8.csv | sort | uniq -c; echo ""### confirmed by""; awk -F';' 'NR>1{print $11}' _orders_utf8.csv | sort | uniq -c; echo ""### Art""; awk -F';' 'NR>1{print $4}' _orders_utf8.csv | sort | uniq -c; echo ""### Any work that mentions seal, valve, hydraulic oil, cylinder, pressure sensor, oil analysis, calibration""; grep -n -i -E 'd ..."
+72;opens;programs/_orders_utf8.csv
+128;runs;"rm -f _orders_utf8.csv; python3 - <<'EOF' ... ; which libreoffice soffice; python3 --version"
+129;opens;programs/01_check_tables.txt
+129;saves;programs/common.py
+129;saves;programs/01_check_tables.py
+129;saves;programs/01_check_tables.txt
+129;runs;cd && python3 01_check_tables.py | tee 01_check_tables.txt
+129;opens;programs/01_check_tables.py
+129;opens;programs/common.py
+129;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+129;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+129;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+129;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+129;opens;Bending press/Maschinenbuch_KANT1.xlsx
+129;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+154;opens;programs/02_angle_error.txt
+129;saves;programs/01_check_tables.txt
+154;saves;programs/02_angle_error.py
+154;saves;programs/02_angle_error.txt
+154;runs;cd && python3 02_angle_error.py | tee 02_angle_error.txt
+154;opens;programs/02_angle_error.py
+155;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+176;opens;programs/03_which_press.txt
+156;saves;programs/02_angle_error.txt
+176;saves;programs/03_which_press.py
+176;saves;programs/03_which_press.txt
+176;runs;cd && python3 03_which_press.py | tee 03_which_press.txt
+176;opens;programs/03_which_press.py
+177;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+177;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+177;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+177;saves;programs/03_which_press.txt
+347;opens;programs/04_hours_and_oil.txt
+326;saves;programs/04_hours_and_oil.py
+347;saves;programs/04_hours_and_oil.txt
+347;runs;cd && python3 04_hours_and_oil.py | tee 04_hours_and_oil.txt
+347;opens;programs/04_hours_and_oil.py
+347;opens;Bending press/Maschinenbuch_KANT1.xlsx
+347;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+347;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+348;saves;programs/04_hours_and_oil.txt
+348;saves;programs/05_other_checks.py
+348;runs;cd && python3 05_other_checks.py | tee 05_other_checks.txt
+348;opens;programs/05_other_checks.txt
+348;opens;programs/05_other_checks.py
+348;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+348;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+348;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+348;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+348;saves;programs/05_other_checks.txt
+356;runs;"cd && python3 - <<'EOF' ... ; python3 04_hours_and_oil.py | tee 04_hours_and_oil.txt"
+356;opens;programs/04_hours_and_oil.py
+356;opens;programs/04_hours_and_oil.txt
+357;opens;Bending press/Maschinenbuch_KANT1.xlsx
+357;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+357;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+356;saves;programs/04_hours_and_oil.py
+357;saves;programs/04_hours_and_oil.txt
+474;saves;programs/06_last_claims.py
+475;runs;"cd && python3 06_last_claims.py | tee 06_last_claims.txt; echo; fc-list | grep -i -E 'arial|liberation|calibri|carlito|plex' | sed 's/:.*style/ style/' | sort | uniq | head -20"
+475;opens;programs/06_last_claims.txt
+475;opens;programs/06_last_claims.py
+476;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+476;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+476;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+476;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+476;opens;Bending press/Maschinenbuch_KANT1.xlsx
+475;saves;programs/06_last_claims.txt
+568;opens;programs/07_shift_and_gaps.txt
+568;saves;programs/07_shift_and_gaps.py
+568;saves;programs/07_shift_and_gaps.txt
+568;runs;cd && python3 07_shift_and_gaps.py | tee 07_shift_and_gaps.txt
+568;opens;programs/07_shift_and_gaps.py
+569;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+569;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+569;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+569;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+569;saves;programs/07_shift_and_gaps.txt
+635;opens;programs/08_figures_block.txt
+634;saves;programs/08_figures_block.py
+635;saves;programs/08_figures_block.txt
+635;runs;cd && python3 08_figures_block.py | tee 08_figures_block.txt
+635;opens;programs/08_figures_block.py
+636;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+636;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+636;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+636;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+636;opens;Bending press/Maschinenbuch_KANT1.xlsx
+636;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+636;opens;programs/figures.json
+636;saves;programs/figures.json
+636;saves;programs/08_figures_block.txt
+660;runs;"cd && python3 - <<'EOF' ... ; python3 08_figures_block.py | tee 08_figures_block.txt | grep -n ""Withdrawals whose"""
+660;opens;programs/08_figures_block.py
+660;opens;programs/08_figures_block.txt
+661;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+661;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+661;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+661;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+661;opens;Bending press/Maschinenbuch_KANT1.xlsx
+661;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+661;opens;programs/figures.json
+662;opens;programs/09_charts.txt
+660;saves;programs/08_figures_block.py
+661;saves;programs/figures.json
+661;saves;programs/08_figures_block.txt
+661;saves;programs/09_charts.py
+662;saves;programs/09_charts.txt
+662;runs;cd && python3 09_charts.py | tee 09_charts.txt
+662;opens;programs/09_charts.py
+662;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+662;opens;programs/figures.json
+662;saves;programs/09_charts.txt
+794;runs;"cd && python3 - <<'EOF' ... ; python3 08_figures_block.py > 08_figures_block.txt; grep -n -E ""17 Aug oil|behind the start"" 08_figures_block.txt; python3 09_charts.py | tee 09_charts.txt"
+794;opens;programs/09_charts.py
+794;opens;programs/08_figures_block.py
+794;opens;programs/08_figures_block.txt
+795;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+795;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+795;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+795;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+795;opens;Bending press/Maschinenbuch_KANT1.xlsx
+795;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+795;opens;programs/figures.json
+795;opens;programs/09_charts.txt
+796;opens;programs/10_build_report.txt
+796;opens;programs/10_build_report.py
+797;opens;results/KANT1_root_cause_report.docx
+794;saves;programs/09_charts.py
+794;saves;programs/08_figures_block.py
+795;saves;programs/figures.json
+795;saves;programs/08_figures_block.txt
+796;saves;programs/09_charts.txt
+796;saves;programs/10_build_report.py
+796;saves;programs/10_build_report.txt
+797;saves;results/KANT1_root_cause_report.docx
+798;runs;"cd && python3 10_build_report.py | tee 10_build_report.txt && rm -rf render && mkdir render && soffice --headless --convert-to pdf --outdir render ""results/KANT1_root_cause_report.docx"" >/dev/null 2>&1; pdfinfo render/KANT1_root_cause_report.pdf | grep Pages; pdftoppm -r 70 -png render/KANT1_root_cause_report.pdf render/p; ls render"
+905;runs;"cd && python3 - <<'EOF' ... ; python3 08_figures_block.py > 08_figures_block.txt; tail -4 08_figures_block.txt; grep -n ""before / after 10 Oct"" 08_figures_block.txt"
+905;opens;programs/08_figures_block.py
+905;opens;programs/08_figures_block.txt
+905;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+905;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+905;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+905;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+905;opens;Bending press/Maschinenbuch_KANT1.xlsx
+905;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+906;opens;programs/figures.json
+905;saves;programs/08_figures_block.py
+906;saves;programs/figures.json
+906;saves;programs/08_figures_block.txt
+906;runs;cd && python3 - <<'EOF' ...
+906;opens;programs/10_build_report.py
+906;opens;programs/10_build_report.txt
+906;opens;programs/figures.json
+906;opens;results/KANT1_root_cause_report.docx
+906;saves;programs/10_build_report.py
+906;saves;results/KANT1_root_cause_report.docx
+907;saves;programs/10_build_report.txt
+911;runs;cd render && python3 - <<'EOF' ...
+930;opens;programs/09_charts.py
+930;opens;programs/09_charts.txt
+930;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+930;opens;programs/figures.json
+930;opens;programs/10_build_report.txt
+930;opens;programs/10_build_report.py
+931;opens;results/KANT1_root_cause_report.docx
+930;saves;programs/09_charts.py
+930;saves;programs/09_charts.txt
+931;saves;results/KANT1_root_cause_report.docx
+931;saves;programs/10_build_report.txt
+931;runs;"cd && sed -i 's/figsize=(6.9, 3.0), dpi=220/figsize=(6.9, 2.65), dpi=220/' 09_charts.py && python3 09_charts.py | tee 09_charts.txt && python3 10_build_report.py | tee 10_build_report.txt && rm -rf render && mkdir render && soffice --headless --convert-to pdf --outdir render ""results/KANT1_root_cause_report.docx"" >/dev/null 2>&1; pdfinfo render/KANT1_root_cause_report.pdf | grep Pages; pdftoppm -r 75 -png render/KANT1_root_cause_report.pdf render/p; cd render && python3 - <<'EOF' ..."
+932;saves;programs/11_check_report.py
+932;runs;cd && python3 11_check_report.py | tee 11_check_report.txt
+932;opens;programs/11_check_report.txt
+932;opens;programs/11_check_report.py
+932;opens;programs/figures.json
+932;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+932;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+932;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+932;opens;Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf
+932;opens;Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf
+932;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+932;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+932;opens;Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf
+932;opens;Bending press/Notiz_Kantbank_1.txt
+932;opens;Bending press/Maschinenbuch_KANT1.xlsx
+932;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+932;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+932;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+932;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+932;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+932;opens;results/KANT1_root_cause_report.docx
+932;saves;programs/11_check_report.txt
+936;runs;cd render && pdftoppm -r 110 -f 1 -l 1 -png KANT1_root_cause_report.pdf big && pdftoppm -r 110 -f 5 -l 5 -png KANT1_root_cause_report.pdf big && ls big*
+957;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_report.py | tee 10_build_report.txt && python3 11_check_report.py | tee 11_check_report.txt ; rm -rf render && mkdir render && soffice --headless --convert-to pdf --outdir render ""results/KANT1_root_cause_report.docx"" >/dev/null 2>&1; pdfinfo render/KANT1_root_cause_report.pdf | grep Pages ; python3 - <<'EOF' ..."
+957;opens;programs/10_build_report.py
+957;opens;programs/10_build_report.txt
+958;opens;programs/figures.json
+958;opens;results/KANT1_root_cause_report.docx
+958;opens;programs/11_check_report.txt
+958;opens;programs/11_check_report.py
+958;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+958;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+958;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+958;opens;Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf
+958;opens;Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf
+958;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+958;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+958;opens;Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf
+958;opens;Bending press/Notiz_Kantbank_1.txt
+958;opens;Bending press/Maschinenbuch_KANT1.xlsx
+958;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+958;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+958;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+958;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+958;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+957;saves;programs/10_build_report.py
+958;saves;results/KANT1_root_cause_report.docx
+958;saves;programs/10_build_report.txt
+958;saves;programs/11_check_report.txt
+962;runs;cd render && pdftoppm -r 82 -png KANT1_root_cause_report.pdf v && ls v*
+994;runs;"cd && wc -w ../reply_1.md && python3 11_check_report.py ../reply_1.md | tee 11_check_reply_1.txt && python3 - <<'EOF' ... ; ls render | grep reply"
+994;opens;programs/11_check_reply_1.txt
+994;opens;programs/11_check_report.py
+994;opens;programs/figures.json
+994;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+994;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+994;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+994;opens;Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf
+994;opens;Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf
+994;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+994;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+994;opens;Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf
+994;opens;Bending press/Notiz_Kantbank_1.txt
+994;opens;Bending press/Maschinenbuch_KANT1.xlsx
+994;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+995;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+995;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+995;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+995;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+1017;opens;programs/10_build_report.py
+1017;opens;programs/10_build_report.txt
+1017;opens;programs/figures.json
+1017;opens;results/KANT1_root_cause_report.docx
+1018;opens;programs/11_check_report.txt
+1018;opens;programs/11_check_report.py
+1018;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+1018;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+1018;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+1018;opens;Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf
+1018;opens;Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf
+1018;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+1018;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+1018;opens;Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf
+1018;opens;Bending press/Notiz_Kantbank_1.txt
+1018;opens;Bending press/Maschinenbuch_KANT1.xlsx
+1018;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+1018;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+1018;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+1018;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+1018;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+1018;opens;programs/11_check_reply_1.txt
+994;saves;programs/11_check_reply_1.txt
+1017;saves;programs/10_build_report.py
+1017;saves;results/KANT1_root_cause_report.docx
+1018;saves;programs/10_build_report.txt
+1018;saves;programs/11_check_report.txt
+1018;saves;programs/11_check_reply_1.txt
+1018;runs;"cd && python3 - <<'EOF' ... ; python3 10_build_report.py | tee 10_build_report.txt; python3 11_check_report.py | tee 11_check_report.txt | head -1; python3 11_check_report.py ../reply_1.md | tee 11_check_reply_1.txt ; rm -rf render && mkdir render && soffice --headless --convert-to pdf --outdir render ""results/KANT1_root_cause_report.docx"" >/dev/null 2>&1; pdfinfo render/KANT1_root_cause_report.pdf | grep Pages; pdftotext -layout render/KANT1_root_cause_report.pdf - | grep -n -E ""seems to be missing|36.5"" ; rm -rf render pages __pycache__ ; # run everything once more from a clean start, to pro ..."
+1019;opens;results/KANT1_root_cause_report.docx
+1019;opens;programs/01_check_tables.py
+1019;opens;programs/common.py
+1019;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+1019;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+1019;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+1019;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+1019;opens;Bending press/Maschinenbuch_KANT1.xlsx
+1019;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+1019;opens;programs/01_check_tables.txt
+1019;opens;programs/02_angle_error.py
+1021;opens;programs/02_angle_error.txt
+1021;opens;programs/03_which_press.py
+1022;opens;programs/03_which_press.txt
+1022;opens;programs/04_hours_and_oil.py
+1023;opens;programs/04_hours_and_oil.txt
+1023;opens;programs/05_other_checks.py
+1024;opens;programs/05_other_checks.txt
+1024;opens;programs/06_last_claims.py
+1026;opens;programs/06_last_claims.txt
+1026;opens;programs/07_shift_and_gaps.py
+1027;opens;programs/07_shift_and_gaps.txt
+1027;opens;programs/08_figures_block.py
+1028;opens;programs/figures.json
+1028;opens;programs/08_figures_block.txt
+1028;opens;programs/09_charts.py
+1029;opens;programs/09_charts.txt
+1028;saves;programs/figures.json
+1036;runs;"cd && python3 - <<'EOF' ... ; python3 11_check_report.py ../reply_1.md | tee 11_check_reply_1.txt; rm -rf __pycache__; wc -w ../reply_1.md; cat ../reply_1.md"
+1036;opens;programs/11_check_reply_1.txt
+1036;opens;programs/11_check_report.py
+1036;opens;programs/common.py
+1036;opens;programs/figures.json
+1036;opens;Purchasing/Angebot_Ventilblock_Y5.pdf
+1036;opens;Maintenance/Handbuch_KANT_170_Auszug.pdf
+1036;opens;Maintenance/Arbeitsschein_IH-26-0972.pdf
+1036;opens;Maintenance/Monatsbericht_Instandhaltung_2026-11.pdf
+1036;opens;Maintenance/Monatsbericht_Instandhaltung_2026-09.pdf
+1036;opens;Maintenance/Monatsbericht_Instandhaltung_2026-10.pdf
+1036;opens;Maintenance/Kalibrierung_Druckaufnehmer_KANT1.pdf
+1036;opens;Maintenance/Monatsbericht_Instandhaltung_2026-08.pdf
+1036;opens;Bending press/Notiz_Kantbank_1.txt
+1036;opens;Bending press/Maschinenbuch_KANT1.xlsx
+1036;opens;Maintenance/Oelanalysen_KANT1_2026.xlsx
+1036;opens;Bending press/Stillstaende_KANT1_KANT2_Aug-Dez_2026.csv
+1036;opens;Maintenance/Instandhaltungsauftraege_2026.csv
+1036;opens;Logistics/SAP_Entnahmen_Ersatzteile_2026.csv
+1036;opens;Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv
+1036;saves;programs/11_check_reply_1.txt

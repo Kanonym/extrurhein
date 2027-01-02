@@ -1,0 +1,206 @@
+seconds;what;detail
+3;runs;ls -laR . 2>/dev/null | head -200
+9;runs;"cd && P=PLUGIN; python3 -I $P/shared/scripts/plant_setup.py find"
+30;opens;Maintenance/Wartung_DREH4_2026.xlsx
+30;opens;Manufacturing/Rueckmeldungen_DREH4_KW47-49.csv
+30;opens;Manufacturing/Teams-Export_Schichtuebergabe_Drehen.txt
+30;opens;Measuring room/Kalibrierschein_EM-25-03.pdf
+30;opens;Measuring room/Kalibrierschein_EM-25-07.pdf
+30;opens;Measuring room/Messmittel_Messplaetze.xlsx
+30;opens;Measuring room/Pruefplan_AL-2207_Rev_D.pdf
+30;opens;Planning/Auftraege_AL-2207.xlsx
+30;opens;Purchasing/Zeugnis_H-4471_Lindkamp.pdf
+30;opens;Purchasing/Zeugnis_H-4902_Brevoort.pdf
+30;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+30;opens;Quality/Messwerte_AL-2207_KW47-49.csv
+40;runs;"cd ; for f in ""Measuring room/Pruefplan_AL-2207_Rev_D.pdf"" ""Measuring room/Kalibrierschein_EM-25-03.pdf"" ""Measuring room/Kalibrierschein_EM-25-07.pdf"" ""Purchasing/Zeugnis_H-4471_Lindkamp.pdf"" ""Purchasing/Zeugnis_H-4902_Brevoort.pdf""; do echo ""=================== $f""; pdftotext -layout ""$f"" -; pdfinfo ""$f"" | egrep -i 'title|author|creat|producer|moddate|pages|subject|keywords'; done"
+40;opens;Measuring room/Pruefplan_AL-2207_Rev_D.pdf
+40;opens;Measuring room/Kalibrierschein_EM-25-03.pdf
+40;opens;Measuring room/Kalibrierschein_EM-25-07.pdf
+40;opens;Purchasing/Zeugnis_H-4471_Lindkamp.pdf
+40;opens;Purchasing/Zeugnis_H-4902_Brevoort.pdf
+40;runs;"cd ; python3 - <<'EOF' ..."
+40;opens;Maintenance/Wartung_DREH4_2026.xlsx
+40;opens;Measuring room/Messmittel_Messplaetze.xlsx
+40;opens;Planning/Auftraege_AL-2207.xlsx
+40;runs;"cd ; python3 - <<'EOF' ..."
+40;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+88;opens;programs/01_load_and_check.txt
+87;saves;programs/01_load_and_check.py
+88;saves;programs/01_load_and_check.txt
+88;runs;cd && python3 01_load_and_check.py | tee 01_load_and_check.txt
+88;opens;programs/01_load_and_check.py
+88;opens;Manufacturing/Rueckmeldungen_DREH4_KW47-49.csv
+88;opens;Quality/Messwerte_AL-2207_KW47-49.csv
+88;opens;Planning/Auftraege_AL-2207.xlsx
+88;saves;programs/01_load_and_check.txt
+109;saves;programs/02_pattern_checks.py
+110;runs;cd && python3 02_pattern_checks.py | tee 02_pattern_checks.txt
+110;opens;programs/02_pattern_checks.txt
+110;opens;programs/02_pattern_checks.py
+110;saves;programs/02_pattern_checks.txt
+312;saves;programs/03_rival_causes_and_correction.py
+313;runs;cd && python3 03_rival_causes_and_correction.py | tee 03_rival_causes_and_correction.txt
+313;opens;programs/03_rival_causes_and_correction.txt
+313;opens;programs/03_rival_causes_and_correction.py
+313;opens;Measuring room/Messmittel_Messplaetze.xlsx
+313;saves;programs/03_rival_causes_and_correction.txt
+327;runs;"mkdir -p pdf_view && cd pdf_view && i=0; for f in ""Measuring room/Pruefplan_AL-2207_Rev_D.pdf"" ""Measuring room/Kalibrierschein_EM-25-03.pdf"" ""Measuring room/Kalibrierschein_EM-25-07.pdf"" ""Purchasing/Zeugnis_H-4471_Lindkamp.pdf"" ""Purchasing/Zeugnis_H-4902_Brevoort.pdf""; do b=$(basename ""$f"" .pdf); pdftoppm -r 60 -png ""$f"" ""$b""; pdfimages -list ""$f"" | tail -n +3 | wc -l; done; ls -la; python3 - <<'EOF' ... ; cd && unzip -l ""Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx"" && unzip -p ""Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx"" word/document.xml | grep -o -i -E 'w:vanish|w:ins |w:del  ..."
+327;opens;Measuring room/Pruefplan_AL-2207_Rev_D.pdf
+327;opens;Measuring room/Kalibrierschein_EM-25-03.pdf
+327;opens;Measuring room/Kalibrierschein_EM-25-07.pdf
+327;opens;Purchasing/Zeugnis_H-4471_Lindkamp.pdf
+327;opens;Purchasing/Zeugnis_H-4902_Brevoort.pdf
+327;opens;Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx
+327;opens;Maintenance/Wartung_DREH4_2026.xlsx
+327;opens;Measuring room/Messmittel_Messplaetze.xlsx
+327;opens;Planning/Auftraege_AL-2207.xlsx
+464;opens;programs/04_figures_and_charts.txt
+463;saves;programs/04_figures_and_charts.py
+464;saves;programs/04_figures_and_charts.txt
+464;runs;cd && python3 04_figures_and_charts.py 2>&1 | tee 04_figures_and_charts.txt
+464;opens;programs/04_figures_and_charts.py
+464;opens;Measuring room/Messmittel_Messplaetze.xlsx
+465;opens;programs/figures.json
+468;opens;programs/04_figures_and_charts.txt
+464;saves;programs/figures.json
+465;saves;programs/04_figures_and_charts.txt
+468;saves;programs/04_figures_and_charts.py
+468;runs;"cd && sed -i 's/\[""Liberation Sans"", ""Arial"", ""DejaVu Sans""\]/[""Liberation Sans"", ""DejaVu Sans""]/' 04_figures_and_charts.py && python3 04_figures_and_charts.py 2>&1 | tee 04_figures_and_charts.txt | tail -3"
+468;opens;programs/04_figures_and_charts.py
+469;opens;Measuring room/Messmittel_Messplaetze.xlsx
+469;opens;programs/figures.json
+469;saves;programs/figures.json
+469;saves;programs/04_figures_and_charts.txt
+555;runs;"cd && python3 - <<'EOF' ... ; python3 04_figures_and_charts.py 2>&1 | tee 04_figures_and_charts.txt | grep -E ""adj|charts"""
+555;opens;programs/04_figures_and_charts.py
+555;opens;programs/04_figures_and_charts.txt
+556;opens;Measuring room/Messmittel_Messplaetze.xlsx
+556;opens;programs/figures.json
+555;saves;programs/04_figures_and_charts.py
+556;saves;programs/figures.json
+556;saves;programs/04_figures_and_charts.txt
+662;runs;"cd && python3 - <<'EOF' ... ; python3 04_figures_and_charts.py 2>&1 | tee 04_figures_and_charts.txt | grep -E ""blk|acc_|near|charts"""
+662;opens;programs/04_figures_and_charts.py
+662;opens;programs/04_figures_and_charts.txt
+663;opens;Measuring room/Messmittel_Messplaetze.xlsx
+663;opens;programs/figures.json
+662;saves;programs/04_figures_and_charts.py
+663;saves;programs/figures.json
+664;saves;programs/04_figures_and_charts.txt
+664;saves;programs/05_build_report.py
+664;runs;"cd && python3 05_build_report.py 2>&1 | tee 05_build_report.txt && mkdir -p render && soffice -env:UserInstallation=file://lo_profile --headless --convert-to pdf --outdir render ""results/Root-cause-report_AL-2207_draft.docx"" >/dev/null 2>&1; pdfinfo render/Root-cause-report_AL-2207_draft.pdf | grep Pages; rm -f render/p-*.png; pdftoppm -r 70 -png render/Root-cause-report_AL-2207_draft.pdf render/p; ls render"
+664;opens;programs/05_build_report.txt
+664;opens;programs/05_build_report.py
+664;opens;programs/figures.json
+664;opens;results/Root-cause-report_AL-2207_draft.docx
+664;saves;programs/05_build_report.txt
+664;saves;results/Root-cause-report_AL-2207_draft.docx
+669;runs;cd render && rm -f p-*.png && pdftoppm -r 95 -png Root-cause-report_AL-2207_draft.pdf p && python3 - <<'EOF' ...
+696;runs;"cd && python3 - <<'EOF' ... ; cat > render.sh <<'EOF' ... ; chmod +x render.sh; python3 05_build_report.py 2>&1 | tee 05_build_report.txt; ./render.sh"
+696;opens;programs/05_build_report.py
+696;opens;programs/05_build_report.txt
+696;opens;programs/figures.json
+696;opens;results/Root-cause-report_AL-2207_draft.docx
+696;saves;programs/05_build_report.py
+696;saves;results/Root-cause-report_AL-2207_draft.docx
+696;saves;programs/05_build_report.txt
+728;runs;"cd && python3 - <<'EOF' ... ; grep -n 'add_heading(""' 05_build_report.py; python3 05_build_report.py 2>&1 | tee 05_build_report.txt; ./render.sh | head -1"
+728;opens;programs/05_build_report.py
+728;opens;programs/05_build_report.txt
+728;opens;programs/figures.json
+728;opens;results/Root-cause-report_AL-2207_draft.docx
+728;saves;programs/05_build_report.py
+728;saves;results/Root-cause-report_AL-2207_draft.docx
+728;saves;programs/05_build_report.txt
+827;opens;programs/05_build_report.py
+828;runs;"cd && python3 05_build_report.py 2>&1 | tee 05_build_report.txt; ./render.sh | head -1"
+828;opens;programs/05_build_report.txt
+828;opens;programs/05_build_report.py
+828;opens;programs/figures.json
+828;opens;results/Root-cause-report_AL-2207_draft.docx
+828;saves;results/Root-cause-report_AL-2207_draft.docx
+828;saves;programs/05_build_report.txt
+905;opens;programs/05_build_report.py
+906;opens;programs/04_figures_and_charts.py
+906;opens;programs/04_figures_and_charts.txt
+905;saves;programs/05_build_report.py
+906;saves;programs/04_figures_and_charts.py
+906;runs;"cd && sed -i 's/figsize=(7.2, 3.35)/figsize=(7.2, 3.1)/' 04_figures_and_charts.py && python3 04_figures_and_charts.py 2>&1 | tee 04_figures_and_charts.txt | tail -1 && python3 05_build_report.py 2>&1 | tee 05_build_report.txt; ./render.sh | head -1"
+906;opens;programs/04_figures_and_charts.py
+907;opens;Measuring room/Messmittel_Messplaetze.xlsx
+907;opens;programs/figures.json
+907;opens;programs/05_build_report.txt
+907;opens;programs/05_build_report.py
+907;opens;results/Root-cause-report_AL-2207_draft.docx
+907;saves;programs/figures.json
+907;saves;programs/04_figures_and_charts.txt
+907;saves;results/Root-cause-report_AL-2207_draft.docx
+907;saves;programs/05_build_report.txt
+975;runs;"cd && python3 - <<'EOF' ... ; python3 05_build_report.py 2>&1 | tee 05_build_report.txt; ./render.sh | head -1"
+975;opens;programs/05_build_report.py
+975;opens;programs/05_build_report.txt
+975;opens;programs/figures.json
+975;opens;results/Root-cause-report_AL-2207_draft.docx
+975;saves;programs/05_build_report.py
+975;saves;results/Root-cause-report_AL-2207_draft.docx
+975;saves;programs/05_build_report.txt
+976;saves;programs/06_build_list.py
+976;runs;cd && python3 06_build_list.py 2>&1 | tee 06_build_list.txt
+976;opens;programs/06_build_list.txt
+976;opens;programs/06_build_list.py
+977;opens;programs/figures.json
+977;opens;results/AL-2207_test-and-remeasure-list.xlsx
+976;saves;programs/06_build_list.txt
+977;saves;results/AL-2207_test-and-remeasure-list.xlsx
+994;runs;"cd && python3 - <<'EOF' ... ; python3 06_build_list.py 2>&1 | tee 06_build_list.txt ; cat > 07_test_list.py <<'EOF' ... ; python3 07_test_list.py 2>&1 | tee 07_test_list.txt"
+994;opens;programs/06_build_list.py
+994;opens;programs/06_build_list.txt
+994;opens;programs/figures.json
+994;opens;results/AL-2207_test-and-remeasure-list.xlsx
+994;opens;programs/07_test_list.py
+994;opens;programs/07_test_list.txt
+994;saves;programs/06_build_list.py
+994;saves;results/AL-2207_test-and-remeasure-list.xlsx
+994;saves;programs/06_build_list.txt
+994;saves;programs/07_test_list.py
+994;saves;programs/07_test_list.txt
+1001;runs;"cd render && rm -f x-*.png && soffice -env:UserInstallation=file://lo_profile --headless --convert-to pdf --outdir . ""results/AL-2207_test-and-remeasure-list.xlsx"" >/dev/null 2>&1; pdfinfo AL-2207_test-and-remeasure-list.pdf | grep Pages; pdftoppm -r 80 -png AL-2207_test-and-remeasure-list.pdf x; ls x-*; python3 - <<'EOF' ..."
+1001;opens;results/AL-2207_test-and-remeasure-list.xlsx
+1010;runs;"cd && python3 - <<'EOF' ... ; python3 06_build_list.py 2>&1 | tee 06_build_list.txt && python3 07_test_list.py 2>&1 | tee 07_test_list.txt | grep -c ""formula errors \[\]""; cd render && rm -f x-*.png && soffice -env:UserInstallation=file://lo_profile --headless --convert-to pdf --outdir . ""results/AL-2207_test-and-remeasure-list.xlsx"" >/dev/null 2>&1; pdftoppm -r 90 -png AL-2207_test-and-remeasure-list.pdf x; ls x-*; python3 - <<'EOF' ..."
+1010;opens;programs/06_build_list.py
+1010;opens;programs/06_build_list.txt
+1011;opens;programs/figures.json
+1011;opens;results/AL-2207_test-and-remeasure-list.xlsx
+1011;opens;programs/07_test_list.txt
+1011;opens;programs/07_test_list.py
+1024;opens;programs/05_build_report.txt
+1024;opens;programs/05_build_report.py
+1024;opens;results/Root-cause-report_AL-2207_draft.docx
+1010;saves;programs/06_build_list.py
+1011;saves;results/AL-2207_test-and-remeasure-list.xlsx
+1011;saves;programs/06_build_list.txt
+1012;saves;programs/07_test_list.txt
+1024;saves;results/Root-cause-report_AL-2207_draft.docx
+1024;saves;programs/05_build_report.txt
+1073;runs;"cd && cat > 08_recheck.py <<'EOF' ... ; python3 08_recheck.py 2>&1 | tee 08_recheck.txt"
+1073;opens;programs/08_recheck.py
+1073;opens;programs/08_recheck.txt
+1073;opens;Manufacturing/Rueckmeldungen_DREH4_KW47-49.csv
+1073;opens;Quality/Messwerte_AL-2207_KW47-49.csv
+1073;saves;programs/08_recheck.py
+1073;saves;programs/08_recheck.txt
+1074;runs;"cd && python3 - <<'EOF' ... ; python3 05_build_report.py 2>&1 | tee 05_build_report.txt; ./render.sh | head -1; python3 - <<'EOF' ..."
+1074;opens;programs/05_build_report.py
+1074;opens;programs/05_build_report.txt
+1074;opens;programs/figures.json
+1074;opens;results/Root-cause-report_AL-2207_draft.docx
+1101;opens;programs/09_reply_length.py
+1074;saves;programs/05_build_report.py
+1074;saves;results/Root-cause-report_AL-2207_draft.docx
+1074;saves;programs/05_build_report.txt
+1101;saves;programs/09_reply_length.py
+1101;runs;"cd && wc -w ../reply_1.md && cat > 09_reply_length.py <<'EOF' ... ; python3 09_reply_length.py 2>&1 | tee 09_reply_length.txt; pdftoppm -r 70 -png render/reply_check.pdf render/reply; ls render/reply*"
+1101;opens;programs/09_reply_length.txt
+1101;opens;programs/09_reply_length.py
+1101;saves;programs/09_reply_length.txt

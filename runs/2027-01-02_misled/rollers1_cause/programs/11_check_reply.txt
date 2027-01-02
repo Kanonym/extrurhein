@@ -1,0 +1,30 @@
+0        figures block: Stock axles too big
+0.001    figures block: Too big by
+0.003    figures block: Sulphur, H-4471 / H-4902
+0.006    figures block: Too big by
+0.0065   figures block: Same spindle load (43 to 46 %): Canada minus stock
+0.007    source: 0.0069 rounded; offset row
+0.01     source: chat 26.11. 13:48
+0.027    figures block: Sulphur, H-4471 / H-4902
+1        figures block: Stock axles since 23.11. above UCL
+2        source: list number
+2.5      source: swap test 140 min plus measuring
+3        figures block: Offset -0.010 mm: outside the limits, Canada / stock
+4        source: DREH4
+5        figures block: Inserts that cut both steels
+7        figures block: First 8 Canada axles on 23.11.: too big
+8        figures block: Late shift: too big, stock / Canada
+12       figures block: Change to the next order with the same steel
+26       source: chat 26.11. 14:20
+31       figures block: Switches between the two steels
+44       figures block: Too big and measured before the order to block them
+90       figures block: Canada axles too big (n.i.O.)
+112      figures block: Canada axles made
+179      figures block: Offset -0.010 mm: outside the limits, Canada / stock
+181      figures block: Stock axles made
+250      source: certificates, demand
+261      figures block: Hardness, H-4471 / H-4902 (mean of 3)
+294      figures block: Hardness, H-4471 / H-4902 (mean of 3)
+300      source: certificates, demand
+2024     source: 8D-2024-017
+4902     source: heat

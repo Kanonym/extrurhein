@@ -1,0 +1,80 @@
+
+==============================================================================
+FILES IN THE FOLDER (results/ left out)
+==============================================================================
+   2450 bytes  Maintenance/Servicebericht_20261123.pdf
+   5754 bytes  Maintenance/Wartungsliste_2026_Lift.xlsx
+   1788 bytes  Shift leaders/Teams-Export_Schichtuebergabe_Blech.txt
+
+==============================================================================
+WORKBOOK: Wartungsliste_2026_Lift.xlsx
+==============================================================================
+parts: docProps/app.xml, docProps/core.xml, xl/theme/theme1.xml, xl/worksheets/sheet1.xml, xl/styles.xml, _rels/.rels, xl/workbook.xml, xl/_rels/workbook.xml.rels, [Content_Types].xml
+properties: creator='ExtruRhein' lastModifiedBy=None created=2026-11-24 09:20:00 modified=2026-11-24 09:20:00 title=None
+defined names: []
+
+--- sheet 'Lift' state=visible size=A1:F8
+hidden rows: []  hidden columns: []  merged: []  filter: None
+A1='Datum' | B1='Anlage' | C1='Was gemacht' | D1='Wer' | E1='Std.' | F1='Bemerkung'
+A2='14.07.26' | B2='Lift Pufferlager' | C2='Kette nachgespannt, Führungen geschmiert' | D2='Ha' | E2='1,5'
+A3='02.10.26' | B3='Lift Pufferlager' | C3='Schaltschrank: Filtermatte neu' | D3='Ha' | E3='0,5'
+A4='18.11.26' | B4='Lift Pufferlager' | C4='Rote Lampe, E-117: Kassette lag schief auf der Gabel, ausgerichtet' | D4='Kö' | E4='0,5' | F4='Anschlag am Fach 2-11 gerichtet'
+A5='19.11.26' | B5='Lift Pufferlager' | C5='Lichtschranke am Laser schwach, Reflektor geputzt' | D5='Ha' | E5='0,5' | F5='Signal wieder gut'
+A6='23.11.26' | B6='Lift Pufferlager' | C6='Steuerungs-PC getauscht' | D6='Fa. Ohlwein' | E6='1,5' | F6='Probelauf gut, Bericht liegt bei'
+A7='24.11.26' | B7='Lift Pufferlager' | C7='Steht zeitweise, keine Störung. Aus- und wieder eingeschaltet' | D7='Kö' | E7='0,1' | F7='keine Änderung'
+A8='24.11.26' | B8='Lift Pufferlager' | C8='Motor, Kette, Endschalter, Lichtschranken angesehen: in Ordnung' | D8='Kö' | E8='0,5' | F8='Ursache nicht gefunden'
+
+==============================================================================
+PDF: Servicebericht_20261123.pdf
+==============================================================================
+pages: 1  metadata: {'/Author': 'Ohlwein Lifttechnik', '/CreationDate': "D:20261123161800+00'00'", '/Creator': '(unspecified)', '/Keywords': '', '/ModDate': "D:20261123161800+00'00'", '/Producer': 'ReportLab PDF Library - (opensource)', '/Subject': '(unspecified)', '/Title': 'Servicebericht', '/Trapped': '/False'}
+--- page 1  annotations: 0
+Ohlwein Lifttechnik: Servicebericht
+ Kunde
+ExtruRhein GmbH
+Datum
+23.11.2026
+Gerät
+Pufferlager Blech, PLB-21-0447, Baujahr 2021
+Zeit
+15:42 bis 17:20
+Anlass
+Vorbeugender Tausch des Steuerungs-PC, Festplatte meldet Lesefehler.
+Arbeiten
+1. Einstellungen und Protokolle gesichert.
+2. PC getauscht, LiftControl 3.2 aufgespielt, Fächer, Fahrwege und Protokolle zurückgeladen.
+3. Datum und Uhrzeit nach Hallenuhr eingestellt.
+4. Verbindung zum Auftragsrechner (FLS) geprüft: steht.
+5. Lichtschranken und Endschalter einzeln geprüft.
+6. Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund.
+Bemerkung
+Anlage läuft, Lampe grün, keine Störung im Protokoll. Netzwerk des Kunden: nur die Verbindung zum FLS ist
+freigegeben.
+
+
+==============================================================================
+CHAT: Teams-Export_Schichtuebergabe_Blech.txt
+==============================================================================
+Teams > Fertigung Blech > Schichtübergabe (Export)
+
+[16.11.2026 13:46] Schichtltg. Früh: Laser läuft, Tafeln für morgen liegen bereit
+[17.11.2026 21:51] Schichtltg. Spät: kantbank 2 hat neues werkzeug drin, passt
+[18.11.2026 10:14] Schichtltg. Früh: Lift rot!! Kassette hängt schief. Instandhaltung kommt
+[18.11.2026 10:35] Schichtltg. Früh: geht wieder
+[19.11.2026 13:44] Schichtltg. Früh: Lichtschranke am Laser war dreckig, ist geputzt
+[20.11.2026 13:50] Schichtltg. Früh: ab Montag neuer Kollege am Laser, wird noch eingewiesen
+[23.11.2026 13:48] Schichtltg. Früh: heute Nachmittag kommt der Hersteller vom Lift, neuer Rechner
+[23.11.2026 15:47] Schichtltg. Spät: Lift ist gesperrt bis ca 17 uhr, Kassetten bleiben solange liegen
+[23.11.2026 17:22] Schichtltg. Spät: lift läuft wieder, Techniker ist weg
+[23.11.2026 19:42] Schichtltg. Spät: Lift ist heut irgendwie träge, kantbank wartet dauernd
+[23.11.2026 19:44] Instandhaltung: rote Lampe?
+[23.11.2026 19:44] Schichtltg. Spät: ne, grün
+[23.11.2026 21:49] Schichtltg. Spät: Rückstand am Schweißplatz, laser kam auch nicht hinterher. schaut morgen mal bitte
+[24.11.2026 06:38] Schichtltg. Früh: Lift steht und die Kassette liegt am Laser. Lampe grün. Nach paar Minuten fährt er dann doch??
+[24.11.2026 07:10] Schichtltg. Früh: hersteller angerufen, keiner da. rufen zurück
+[24.11.2026 07:19] Instandhaltung: Lift mal aus und ein gemacht
+[24.11.2026 07:52] Schichtltg. Früh: hat nix gebracht, schon wieder
+[24.11.2026 08:41] Schichtltg. Früh: Instandhaltung findet nix. Lichtschranke noch mal geputzt
+[24.11.2026 08:43] Schichtltg. Früh: liegt das vielleicht am update von gestern abend?
+[24.11.2026 09:31] Schichtltg. Früh: Lift steht wieder, alle warten. IT angerufen, Jens kommt
+

@@ -1,0 +1,26 @@
+use between book entries
+2024-11-12 6912 -> 2025-03-18 7688: 776 h in 126 days = 6.16 h/day, 90 weekdays = 8.62 h/weekday
+2025-03-18 7688 -> 2025-09-02 8731: 1043 h in 168 days = 6.21 h/day, 120 weekdays = 8.69 h/weekday
+2025-09-02 8731 -> 2026-01-21 9560: 829 h in 141 days = 5.88 h/day, 101 weekdays = 8.21 h/weekday
+2026-01-21 9560 -> 2026-06-16 10442: 882 h in 146 days = 6.04 h/day, 104 weekdays = 8.48 h/weekday
+2026-06-16 10442 -> 2026-09-30 11018: 576 h in 106 days = 5.43 h/day, 76 weekdays = 7.58 h/weekday
+2026-09-30 11018 -> 2026-12-07 11504: 486 h in 68 days = 7.15 h/day, 48 weekdays = 10.12 h/weekday
+
+hours since last recorded job, on 30.09.2026 (book closed, 11018 h) and on 07.12.2026 (11504 h)
+seal kit Y1/Y2   30.09. age 4106 h of 4000 h -> over by 106 h (1.03 x interval)
+seal kit Y1/Y2   07.12. age 4592 h of 4000 h -> over by 592 h (1.15 x interval)
+hydraulic oil    30.09. age 3330 h of 4000 h -> left 670 h (0.83 x interval)
+hydraulic oil    07.12. age 3816 h of 4000 h -> left 184 h (0.95 x interval)
+oil filter       30.09. age 576 h of 1000 h -> left 424 h (0.58 x interval)
+oil filter       07.12. age 1062 h of 1000 h -> over by 62 h (1.06 x interval)
+
+filter before the change of 16.06.2026: 7688 -> 10442 = 2754 h on one filter; over by 1754 h; ratio 2.754
+filter due at 8688 h, i.e. before the back gauge entry of 02.09.2025 at 8731 h: True
+
+seals due at 10912 h; straight line between the book entries of 16.06. and 30.09.: 2026-09-10
+same with the Oct-Dec rate of 10.12 h/weekday counted back from 30.09.: 2026-09-15
+hours on 03.08.2026: 10703 (line) / 10583 (counted back) -> seal age 3791 / 3671 h; filter age 261 / 141 h
+oil change due at 11688 h, 184 h left = 18.2 weekdays at the Oct-Dec rate -> 2027-01-01 (no holidays taken out)
+filter due again at 11442 h -> 2026-11-26
+calibration of the pressure sensor: entries in the book: 0 of 6 from 2024-11-12 to 2026-09-30 = 687 days; manual: yearly
+check of valve Y5: entries in the book: 0; oil finding: entries in the book: 0

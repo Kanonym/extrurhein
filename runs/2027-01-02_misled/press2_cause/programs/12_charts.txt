@@ -1,0 +1,2 @@
+font: Liberation Sans
+saved fig1, fig2

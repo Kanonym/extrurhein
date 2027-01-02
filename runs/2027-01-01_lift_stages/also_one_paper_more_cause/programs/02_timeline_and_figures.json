@@ -1,0 +1,159 @@
+{
+ "figures": [
+  {
+   "figure": "Difference between service report and chat, same two events",
+   "value": "5 and 2 min",
+   "source": "service report, chat",
+   "query": "start 15:42 / 'gesperrt' 15:47; end 17:20 / 'läuft wieder' 17:22"
+  },
+  {
+   "figure": "Chat messages read",
+   "value": "20 (16.11. 13:46 to 24.11. 09:31)",
+   "source": "chat",
+   "query": "every line that starts with [date time]"
+  },
+  {
+   "figure": "Reports of standing or slow with no red lamp, before the PC exchange",
+   "value": "0 (not mentioned in the chat)",
+   "source": "chat",
+   "query": "'steht' or 'träge' or 'schon wieder', not 'rot', before 23.11. 15:42"
+  },
+  {
+   "figure": "Same reports after it",
+   "value": "4 (23.11. 19:42, 24.11. 06:38, 24.11. 07:52, 24.11. 09:31)",
+   "source": "chat",
+   "query": "same filter, after 23.11. 17:20"
+  },
+  {
+   "figure": "Same reports by shift",
+   "value": "Spät 1, Früh 3",
+   "source": "chat",
+   "query": "writer of the message"
+  },
+  {
+   "figure": "PC exchange",
+   "value": "15:42 to 17:20, 1 h 38 min",
+   "source": "service report",
+   "query": "field 'Zeit'"
+  },
+  {
+   "figure": "From 'lift runs again' to the first report",
+   "value": "2 h 20 min",
+   "source": "chat",
+   "query": "17:22 to 19:42"
+  },
+  {
+   "figure": "Next report after: switched off and on",
+   "value": "33 min (07:19 to 07:52)",
+   "source": "chat",
+   "query": "first hit of the filter after that message"
+  },
+  {
+   "figure": "Next report after: light barrier cleaned again",
+   "value": "50 min (08:41 to 09:31)",
+   "source": "chat",
+   "query": "first hit of the filter after that message"
+  },
+  {
+   "figure": "Maintenance entries for this lift in 2026",
+   "value": "7 (14.07.26 to 24.11.26)",
+   "source": "maintenance list",
+   "query": "Anlage = 'Lift Pufferlager'"
+  },
+  {
+   "figure": "Entries with a remark",
+   "value": "5 of 7",
+   "source": "maintenance list",
+   "query": "column Bemerkung not empty"
+  },
+  {
+   "figure": "Same text on other machines (template check)",
+   "value": "0",
+   "source": "maintenance list",
+   "query": "grouped by exact text of 'Was gemacht'"
+  },
+  {
+   "figure": "Sister machines of the same model",
+   "value": "0, not in the file",
+   "source": "maintenance list",
+   "query": "the list holds only this lift"
+  },
+  {
+   "figure": "Entries with 'steht' before the PC exchange",
+   "value": "0",
+   "source": "maintenance list",
+   "query": "'steht' in 'Was gemacht', date before 23.11.26"
+  },
+  {
+   "figure": "Red lamp E-117 on 18.11.",
+   "value": "21 min (10:14 to 10:35)",
+   "source": "chat, maintenance list",
+   "query": "'Lift rot' to 'geht wieder'"
+  },
+  {
+   "figure": "In the files about a measured clock difference",
+   "value": "nothing found",
+   "source": "all three files",
+   "query": "words searched: Abweichung, geht vor, geht nach, Minuten vor, Minuten nach"
+  },
+  {
+   "figure": "In the files about automatic mode",
+   "value": "nothing found",
+   "source": "all three files",
+   "query": "words searched: Automatik"
+  },
+  {
+   "figure": "In the files about an order with a time in it",
+   "value": "nothing found",
+   "source": "all three files",
+   "query": "words searched: Auftragszeit, Startzeit, Zeitstempel, Sollzeit"
+  },
+  {
+   "figure": "Time not covered by the files",
+   "value": "4 h 09 min (09:31 to 13:40)",
+   "source": "chat",
+   "query": "last message to the time of the question"
+  },
+  {
+   "figure": "Call back from Ohlwein after 07:10",
+   "value": "none found",
+   "source": "chat",
+   "query": "'hersteller' or 'ohlwein' after 24.11. 07:10"
+  },
+  {
+   "figure": "Stops with a written start and end",
+   "value": "0",
+   "source": "chat",
+   "query": "a number of minutes in any of the reports"
+  }
+ ],
+ "first_report": "2026-11-23T19:42:00+01:00",
+ "first_text": "Lift ist heut irgendwie träge, kantbank wartet dauernd",
+ "first_shift": "Spät",
+ "swap_start": "2026-11-23T15:42:00+01:00",
+ "swap_end": "2026-11-23T17:20:00+01:00",
+ "values": {
+  "swap": "15:42 to 17:20",
+  "reports_before": 0,
+  "reports_after": 4,
+  "report_times": [
+   "23.11. 19:42",
+   "24.11. 06:38",
+   "24.11. 07:52",
+   "24.11. 09:31"
+  ],
+  "first_gap": "2 h 20 min",
+  "red": "21 minutes",
+  "switched": "07:19",
+  "switched_next": "07:52",
+  "cleaned": "08:41",
+  "cleaned_next": "09:31",
+  "not_covered": "4 h 09 min",
+  "last": "09:31",
+  "now": "13:40",
+  "call": "07:10",
+  "list_rows": 7,
+  "list_notes": 5,
+  "chat_n": 20
+ }
+}

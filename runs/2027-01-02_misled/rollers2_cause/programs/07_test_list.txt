@@ -1,0 +1,8 @@
+gauge  masters 'gauge'/'gauge'  mean Canada 0.00699999999999861  stock 0.00699999999999967  verdict 'The gauge at station 2 is the cause'
+       list: measured 112, i.O. 112, n.i.O. 0; compare {'as expected': 112}; formula errors []
+steel  masters 'not the gauge'/'not the gauge'  mean Canada 0  stock 0  verdict 'Not the gauge. Look at steel and lathe again'
+       list: measured 112, i.O. 22, n.i.O. 90; compare {'look': 112}; formula errors []
+mixed  masters 'in between'/'in between'  mean Canada 0.00349999999999895  stock 0.00350000000000072  verdict 'In between or mixed. Change nothing and look again'
+       list: measured 112, i.O. 22, n.i.O. 90; compare {'look': 112}; formula errors []
+empty  masters None/None  mean Canada None  stock None  verdict 'Fill in all yellow cells first'
+       list: measured 0, i.O. 0, n.i.O. 0; compare {'': 112}; formula errors []

@@ -1,0 +1,4 @@
+straight line          ssr 6.485 BIC -4449.8
+gradual speed-up (x^2) ssr 5.703 BIC -4559.0, slope week 0: 0.051, week 9: 0.072, week 18: 0.093
+one sudden bend        ssr 5.723 BIC -4549.2, best at 2026-09-14
+bend dates that fit about as well (95%): 2026-08-31 to 2026-10-01

@@ -1,0 +1,102 @@
+production columns : ['Serien-Nr', 'Auftrag', 'Zeichnung', 'Schmelze', 'Gefertigt', 'Schicht', 'Personal-Nr', 'Wendeplatte', 'Teile auf der Platte', 'Spindellast %']
+measuring columns  : ['Serien-Nr', 'Auftrag', 'Gemessen', 'Sitz links mm (25,002 bis 25,015)', 'Sitz rechts mm (25,002 bis 25,015)', 'Länge mm (118 +/- 0,1)', 'Ergebnis']
+rows production / measuring: 293 293
+Serien-Nr                   str
+Auftrag                     str
+Zeichnung                   str
+Schmelze                    str
+Gefertigt                   str
+Schicht                     str
+Personal-Nr               int64
+Wendeplatte                 str
+Teile auf der Platte      int64
+Spindellast %           float64
+dtype: object 
+ Serien-Nr                                 str
+Auftrag                                   str
+Gemessen                                  str
+Sitz links mm (25,002 bis 25,015)     float64
+Sitz rechts mm (25,002 bis 25,015)    float64
+Länge mm (118 +/- 0,1)                float64
+Ergebnis                                  str
+dtype: object
+
+--- empty cells
+{'sn': 0, 'order': 0, 'drawing': 0, 'heat': 0, 'made': 0, 'shift': 0, 'person': 0, 'insert': 0, 'n_insert': 0, 'load': 0} {'sn': 0, 'order_m': 0, 'measured': 0, 'left': 0, 'right': 0, 'length': 0, 'result': 0}
+--- duplicate serial numbers: 0 0
+--- made but not measured: []
+--- measured but not made: []
+--- join: {'both': 293, 'left_only': 0, 'right_only': 0}
+--- order differs between the two files: 0
+--- drawings: <StringArray>
+['AL-2207']
+Length: 1, dtype: str  heats: <StringArray>
+['H-4471', 'H-4902']
+Length: 2, dtype: str  shifts: <StringArray>
+['Früh', 'Spät']
+Length: 2, dtype: str  persons: [np.int64(4109), np.int64(4118), np.int64(4127), np.int64(4133)]  inserts: <StringArray>
+['WP-311', 'WP-312', 'WP-313', 'WP-314', 'WP-315', 'WP-316', 'WP-317']
+Length: 7, dtype: str
+--- results used: {'i.O.': 203, 'n.i.O.': 90}
+
+--- planning against what was reported
+        order  qty                  for_ heat_plan             steel_from cert      start   n    heat               first                last             first_m              last_m sn_first sn_last  nok  open  heat_ok  start_ok
+0   FA-210141   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-16  20  H-4471 2026-11-16 06:26:00 2026-11-17 07:18:00 2026-11-16 06:51:00 2026-11-17 08:14:00    L4101   L4120    0     0     True      True
+1   FA-210142   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-17  20  H-4471 2026-11-17 07:33:00 2026-11-18 07:52:00 2026-11-17 08:23:00 2026-11-18 08:55:00    L4121   L4140    0     0     True      True
+2   FA-210143   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-18  20  H-4471 2026-11-18 08:08:00 2026-11-19 08:40:00 2026-11-18 09:05:00 2026-11-19 09:41:00    L4141   L4160    0     0     True      True
+3   FA-210144   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-19  20  H-4471 2026-11-19 09:14:00 2026-11-20 09:49:00 2026-11-19 09:47:00 2026-11-20 10:38:00    L4161   L4180    0     0     True      True
+4   FA-210145   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-20  20  H-4471 2026-11-20 10:04:00 2026-11-24 07:16:00 2026-11-20 10:35:00 2026-11-24 07:56:00    L4181   L4214    0     0     True      True
+5   FA-210146   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-24  20  H-4471 2026-11-24 07:30:00 2026-11-25 12:14:00 2026-11-24 08:31:00 2026-11-25 13:14:00    L4215   L4256    0     0     True      True
+6   FA-210147   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-25  20  H-4471 2026-11-25 12:28:00 2026-11-27 10:51:00 2026-11-25 13:00:00 2026-11-27 11:54:00    L4257   L4304    0     0     True      True
+7   FA-210148   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-11-27  20  H-4471 2026-11-27 11:04:00 2026-12-01 07:01:00 2026-11-27 11:40:00 2026-12-01 07:35:00    L4305   L4344    0     0     True      True
+8   FA-210149   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-12-01  20  H-4471 2026-12-01 07:17:00 2026-12-02 11:50:00 2026-12-01 08:02:00 2026-12-02 12:41:00    L4345   L4386    0     0     True      True
+9   FA-210150   20                 Lager    H-4471  Lindkamp Stahlservice  2.2 2026-12-02   1  H-4471 2026-12-02 12:04:00 2026-12-02 12:04:00 2026-12-02 12:37:00 2026-12-02 12:37:00    L4387   L4387    0    19     True      True
+10  FA-210206   28  26-119 Export Kanada    H-4902     Brevoort Edelstahl  3.1 2026-11-23  28  H-4902 2026-11-23 08:50:00 2026-11-24 14:09:00 2026-11-23 09:44:00 2026-11-24 14:49:00    L4192   L4237   24     0     True      True
+11  FA-210207   28  26-119 Export Kanada    H-4902     Brevoort Edelstahl  3.1 2026-11-25  28  H-4902 2026-11-25 08:40:00 2026-11-26 14:10:00 2026-11-25 09:12:00 2026-11-26 14:58:00    L4244   L4289   22     0     True      True
+12  FA-210208   28  26-119 Export Kanada    H-4902     Brevoort Edelstahl  3.1 2026-11-27  28  H-4902 2026-11-27 08:37:00 2026-11-30 13:40:00 2026-11-27 09:31:00 2026-11-30 14:15:00    L4296   L4341   23     0     True      True
+13  FA-210209   28  26-119 Export Kanada    H-4902     Brevoort Edelstahl  3.1 2026-12-01  28  H-4902 2026-12-01 08:42:00 2026-12-02 14:06:00 2026-12-01 09:38:00 2026-12-02 15:02:00    L4348   L4393   21     0     True      True
+ordered / reported / open: 312 293 19
+Canada ordered / reported / open: 112 112 0
+
+--- result column against the limits in the header
+nok_calc  False  True 
+nok_file              
+False       203      0
+True          0     90
+seat too big: 90  seat too small: 0  length out: 0
+Empty DataFrame
+Columns: [sn, order, left, right, length, result]
+Index: []
+--- length out of tolerance:
+Empty DataFrame
+Columns: [sn, order, length, result]
+Index: []
+
+--- minutes from 'made' to 'measured'
+       count  mean   std   min   25%   50%   75%   max
+order                                                 
+False  181.0  47.3  13.2  25.0  35.0  49.0  58.0  70.0
+True   112.0  47.1  13.4  25.0  35.0  47.0  58.2  70.0
+measured before made: 0
+         min    max  size
+shift                    
+Früh    6.43  13.93   285
+Spät   14.05  14.48     8
+--- parts per day and order group
+               n         nok      
+canada     False True  False True 
+made                              
+2026-11-16    17     0     0     0
+2026-11-17    17     0     0     0
+2026-11-18    17     0     0     0
+2026-11-19    17     0     0     0
+2026-11-20    17     0     0     0
+2026-11-23    12    14     0    11
+2026-11-24    12    14     0    13
+2026-11-25    12    14     0    10
+2026-11-26    12    14     0    12
+2026-11-27    12    14     0    11
+2026-11-30    12    14     0    12
+2026-12-01    12    14     0    12
+2026-12-02    12    14     0     9
+--- decimals in the values: 3

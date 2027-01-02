@@ -4,7 +4,7 @@ A. Lorenz, Purchasing. Wednesday, 12:30. 10 files, 22 minutes, Claude Opus 5.6 w
 
 CNC 3 has the wrong filter in its cooling, and that is why its holes were off (question 2). The right filter has to be bought. Three suppliers have answered.
 
-**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#offers)** · [the folder](../../out/cases/offers) · [the folder as a zip](../../start/Filter_offers.zip) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results) ([bid-comparison.html](https://kanonym.github.io/extrurhein/runs/2026-12-30_offers/results/bid-comparison.html) as a page)
+**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#offers)** · [the folder](../../tests/5_Six_everyday_questions/Three_offers_10_files) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results) ([bid-comparison.html](https://kanonym.github.io/extrurhein/runs/2026-12-30_offers/results/bid-comparison.html) as a page)
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|

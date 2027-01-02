@@ -1,0 +1,32 @@
+=== WHAT BREAKS THE PAIR "Canada order = heat H-4902"? ===
+heat                  H-4471  H-4902
+for_                                
+26-119 Export Kanada       0     112
+Lager                    181       0
+
+=== THE CANADA AXLES ===
+made 112 | n.i.O. 90 = 80 % | i.O. 22
+above the limit by: min 0.001 max 0.006 median 0.002 mm | {'0.001': 30, '0.002': 23, '0.003': 21, '0.004': 7, '0.005': 6, '0.006': 3}
+both seats too big 31 | only left 29 | only right 30 | seats to rework 121
+seats below the lower limit: 0 | n.i.O. for length: 0
+i.O. axles: mean 25.0140, larger seat min 25.014 max 25.015 | i.O. per order {'FA-210206': 4, 'FA-210207': 6, 'FA-210208': 5, 'FA-210209': 7} | n.i.O. per order {'FA-210206': 24, 'FA-210207': 22, 'FA-210208': 23, 'FA-210209': 21}
+n.i.O. axles measured before the order to block them (26.11. 14:20): 44 | after: 46
+first 8 Canada axles on 23.11.: n.i.O. 7 of 8, last of them measured 2026-11-23 11:27:00 | Canada axles made after that: 104
+
+=== WHAT IF THE OFFSET IS CHANGED (applied to the measured axles) ===
+offset -0.005 mm: Canada n.i.O.   3 of 112 | stock n.i.O.  46 of 181
+offset -0.006 mm: Canada n.i.O.   0 of 112 | stock n.i.O.  85 of 181
+offset -0.007 mm: Canada n.i.O.   0 of 112 | stock n.i.O. 127 of 181
+offset -0.008 mm: Canada n.i.O.   0 of 112 | stock n.i.O. 153 of 181
+offset -0.010 mm: Canada n.i.O.   3 of 112 | stock n.i.O. 179 of 181
+
+=== WHAT IF THE GAUGE READS 0.007 TOO MUCH ON CANADA AXLES ===
+then n.i.O. would be 0 of 112 ; reworked to 25.015 by the gauge, they would truly sit at 25.008 ; reworked to the middle 25.0085, truly at 25.0015, lower limit 25.002
+
+=== HOW MANY AXLES DOES THE SWAP TEST NEED? ===
+3+3 axles: all new-steel axles bigger than all old-steel axles in 99.4 % of draws from the real data; difference of the two means lies between 2.0 and 11.5 um
+5+5 axles: all new-steel axles bigger than all old-steel axles in 98.4 % of draws from the real data; difference of the two means lies between 3.1 and 10.2 um
+per axle 14 min: 10 axles = 140 min
+
+=== FRESH INSERT ON 24.11. ===
+Canada axles with the new insert that day: 6 n.i.O. 5

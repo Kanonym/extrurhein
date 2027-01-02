@@ -1,0 +1,50 @@
+jump Canada minus all stock: 7.00 um | spindle load difference 3.24 % points (7.7 % higher)
+
+=== 1. FORCE ROUTE (harder steel -> more force -> axle and tool pushed apart -> bigger) ===
+slope needed if the load difference made the jump: 2.16 um per % point of load
+size on spindle load, inside stock                         n=181 slope +0.045 (95% -0.124 to +0.213) um  p=0.60  r=+0.04
+size on spindle load, inside Canada                        n=112 slope -0.020 (95% -0.195 to +0.155) um  p=0.82  r=-0.02
+size on spindle load, inside steel, both pooled            n=293 slope +0.015 (95% -0.106 to +0.136) um  p=0.80  r=+0.01
+load difference x slope inside steel explains 0.05 um of 7.00 um (at the upper 95% end 0.44 um = 6 %)
+model size = steel + load: steel +6.95 um (95% +6.43 to +7.48) | load +0.015 um per point (p=0.80)
+natural experiment, same spindle load:
+  load 42-43 %: stock n=55 mean 25.0085 n.i.O. 0 | Canada n= 5 mean 25.0168 n.i.O. 5
+  load 43-44 %: stock n=30 mean 25.0090 n.i.O. 0 | Canada n=12 mean 25.0158 n.i.O. 11
+  load 44-45 %: stock n=13 mean 25.0092 n.i.O. 0 | Canada n=19 mean 25.0157 n.i.O. 16
+  load 45-46 %: stock n= 5 mean 25.0085 n.i.O. 0 | Canada n=35 mean 25.0152 n.i.O. 24
+  load 43-46 %: stock n=48 load 43.83 mean 25.0090 n.i.O. 0 | Canada n=66 load 44.80 mean 25.0155 n.i.O. 51 | difference 6.50 um
+
+=== 2. WEAR ROUTE (insert wears -> bigger) ===
+stock: load rises 0.050 points per axle on the insert (p=4.4e-11) = 2.1 points from axle 1 to 42
+size on axles on the insert, inside stock                  n=181 slope +0.004 (95% -0.015 to +0.022) um  p=0.69  r=+0.03
+Canada: load rises 0.055 points per axle on the insert (p=1.4e-06) = 2.3 points from axle 1 to 42
+size on axles on the insert, inside Canada                 n=112 slope +0.014 (95% -0.008 to +0.036) um  p=0.20  r=+0.12
+worn insert on stock steel (axle 31-42): load 42.91 mean 25.0088 n.i.O. 0 of 51 | fresh insert on Canada steel (axle 1-10): load 44.32 mean 25.0157 n.i.O. 23 of 25
+
+=== 3. WARM ROUTE (axle measured while still warm -> reads bigger) ===
+needed: Canada axles 24 K warmer than stock axles when measured; the length would then read 0.033 mm longer
+length, Canada minus all stock: -0.0004 mm (95% -0.0047 to +0.0039) -> at most 2.9 K warmer
+stock: minutes from made to measured mean 47 (min 25, max 70)
+size on waiting time before measuring, inside stock        n=181 slope -0.002 (95% -0.018 to +0.015) um  p=0.85  r=-0.01
+Canada: minutes from made to measured mean 47 (min 25, max 70)
+size on waiting time before measuring, inside Canada       n=112 slope -0.015 (95% -0.035 to +0.005) um  p=0.13  r=-0.14
+Canada measured within 35 min: 25.0160 (n=29) | after more than 60 min: 25.0154 (n=23)
+
+=== 4. SHAPE OF THE FAULT: one fixed step, or scatter? ===
+stock: left and right seat of the same axle r=+0.11 (p=0.13); left minus right -0.01 um; Shapiro left p=0.001 right p=0.002
+   seats per size step: {'25.003': 2, '25.004': 3, '25.005': 8, '25.006': 39, '25.007': 45, '25.008': 72, '25.009': 63, '25.010': 63, '25.011': 37, '25.012': 18, '25.013': 8, '25.014': 4}
+Canada: left and right seat of the same axle r=-0.03 (p=0.79); left minus right +0.09 um; Shapiro left p=0.014 right p=0.015
+   seats per size step: {'25.010': 1, '25.011': 2, '25.012': 11, '25.013': 7, '25.014': 42, '25.015': 40, '25.016': 47, '25.017': 31, '25.018': 25, '25.019': 9, '25.020': 6, '25.021': 3}
+load scatter: stock sd 1.31, Canada sd 1.52, Levene p=0.15
+Canada n.i.O. against i.O.: load 45.34 against 45.85 (p=0.13); axles on insert 21.8 against 22.0 (p=0.94)
+
+=== 5. CERTIFICATES side by side ===
+HB  H-4471  261.000 | H-4902  294.000 | change    +13 % | ratio 1.1
+C   H-4471    0.410 | H-4902    0.430 | change     +5 % | ratio 1.0
+Si  H-4471    0.250 | H-4902    0.270 | change     +8 % | ratio 1.1
+Mn  H-4471    0.780 | H-4902    0.810 | change     +4 % | ratio 1.0
+P   H-4471    0.012 | H-4902    0.009 | change    -25 % | ratio 1.3
+S   H-4471    0.027 | H-4902    0.003 | change    -89 % | ratio 9.0
+Cr  H-4471    1.050 | H-4902    1.090 | change     +4 % | ratio 1.0
+Mo  H-4471    0.190 | H-4902    0.210 | change    +11 % | ratio 1.1
+hardness demanded 250 to 300 HB: both inside; room to the upper limit H-4471 36 HB, H-4902 3 HB

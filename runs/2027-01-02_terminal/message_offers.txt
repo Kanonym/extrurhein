@@ -1,0 +1,5 @@
+/claude-for-manufacturing:supplier-quote-request Today is Wednesday, 2 December 2026, 12:30. I am A. Lorenz, Purchasing.
+
+The three offers for the filter of CNC 3 are in. Which one can I order so that the right filter is here by Friday, 11 December? At most 80 words here. The mails I have to send go into results, as drafts. At the end of the comparison put a table: each statement, the file it comes from, and the words or numbers that stand there.
+
+First make the comparison as one HTML page, report.html, in this folder, in English: on top an overview that I understand at a glance, with charts from the files, the details below. Then give me your answer here. I am not at my desk until you are done, so do not wait for me.

@@ -1,0 +1,3 @@
+blue/orange distance: {'normal': 31.5, 'protan': 21.1, 'deutan': 30.2, 'tritan': 33.0}
+contrast on white: {'#1F5C8B': 7.1, '#D9661F': 3.6, '#4A5058': 8.1}
+chart 1: 218 light, 170 heavy, 516 other jobs | chart 2: 201 jobs, line 0.80 at 290 kN, 1.98 at 1,650 kN, flat line at the average 1.22

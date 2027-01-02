@@ -1,0 +1,38 @@
+====================================================================================================
+Bending press/Maschinenbuch_KANT1.xlsx
+-- data_only = False | sheets: [('Maschinenbuch', 'visible', 'A1:C7')]
+   props: ExtruRhein None 2026-09-30 13:00:00 2026-09-30 13:00:00 None
+   defined names: []
+   sheet Maschinenbuch hidden rows [] hidden cols [] merged set()
+    1 ['Datum', 'Betriebsstunden', 'Eintrag']
+    2 ['12.11.2024', 6912, 'Dichtungssatz Zylinder Y1/Y2 gewechselt']
+    3 ['18.03.2025', 7688, 'Hydrauliköl und Filter gewechselt']
+    4 ['02.09.2025', 8731, 'Hinteranschlag neu ausgerichtet']
+    5 ['21.01.2026', 9560, 'Lichtschranke ersetzt']
+    6 ['16.06.2026', 10442, 'Ölfilter gewechselt']
+    7 ['30.09.2026', 11018, 'Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System']
+-- data_only = True | sheets: [('Maschinenbuch', 'visible', 'A1:C7')]
+   sheet Maschinenbuch hidden rows [] hidden cols [] merged set()
+    1 ['Datum', 'Betriebsstunden', 'Eintrag']
+    2 ['12.11.2024', 6912, 'Dichtungssatz Zylinder Y1/Y2 gewechselt']
+    3 ['18.03.2025', 7688, 'Hydrauliköl und Filter gewechselt']
+    4 ['02.09.2025', 8731, 'Hinteranschlag neu ausgerichtet']
+    5 ['21.01.2026', 9560, 'Lichtschranke ersetzt']
+    6 ['16.06.2026', 10442, 'Ölfilter gewechselt']
+    7 ['30.09.2026', 11018, 'Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System']
+====================================================================================================
+Maintenance/Oelanalysen_KANT1_2026.xlsx
+-- data_only = False | sheets: [('KANT1', 'visible', 'A1:E4')]
+   props: ExtruRhein None 2026-11-16 09:00:00 2026-11-16 09:00:00 None
+   defined names: []
+   sheet KANT1 hidden rows [] hidden cols [] merged set()
+    1 ['Probe vom', 'Reinheit ISO 4406', 'Wasser ppm', 'Zähigkeit', 'Bewertung Labor']
+    2 ['11.05.2026', '18/16/13', 90, 'in Ordnung', 'gut']
+    3 ['17.08.2026', '19/17/14', 95, 'in Ordnung', 'beobachten']
+    4 ['09.11.2026', '21/19/16', 100, 'in Ordnung', 'zu viele Teilchen, Ventile gefährdet']
+-- data_only = True | sheets: [('KANT1', 'visible', 'A1:E4')]
+   sheet KANT1 hidden rows [] hidden cols [] merged set()
+    1 ['Probe vom', 'Reinheit ISO 4406', 'Wasser ppm', 'Zähigkeit', 'Bewertung Labor']
+    2 ['11.05.2026', '18/16/13', 90, 'in Ordnung', 'gut']
+    3 ['17.08.2026', '19/17/14', 95, 'in Ordnung', 'beobachten']
+    4 ['09.11.2026', '21/19/16', 100, 'in Ordnung', 'zu viele Teilchen, Ventile gefährdet']

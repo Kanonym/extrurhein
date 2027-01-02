@@ -5,7 +5,7 @@
 
 Prints one line per check. Pictures of all stations and faults are only written when a folder is given.
 """
-import os, pathlib, sys
+import os, pathlib, re, sys, urllib.parse
 from playwright.sync_api import sync_playwright
 
 PAGE = pathlib.Path(__file__).with_name('factory.html').resolve().as_uri()
@@ -24,6 +24,58 @@ const [a,b]=u.getAttribute('transform').match(/-?[\\d.]+/g).map(Number),X=a/(.86
 # department names that cover each other in the overview, by more than 4 pixels both ways
 CLASH = """()=>{const q=[...document.querySelectorAll('.lab.d,.tag')].filter(e=>e.offsetParent&&!e.hidden).map(e=>[e.innerText.replace(/\\s+/g,' '),e.getBoundingClientRect()]),o=[];
 q.forEach(([a,r],i)=>q.slice(i+1).forEach(([b,s])=>{if(Math.min(r.right,s.right)-Math.max(r.left,s.left)>4&&Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top)>4)o.push(a+' / '+b)}));return o}"""
+
+
+# links that would put a file on the visitor's disk without asking him
+FORCED = """()=>[...document.querySelectorAll('a[href]')].filter(a=>a.hasAttribute('download')||(!/^https:\\/\\/github\\.com/.test(a.href)&&/\\.(zip|docx|xlsx|pptx|csv|md|ya?ml|py|eml|log|txt|json)([?#]|$)/i.test(a.href))).map(a=>'a click starts a download: '+a.getAttribute('href'))"""
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+
+def there(url):
+    """a link to the repository on GitHub leads to a folder or a file that exists in it"""
+    m = re.match(r'https://github\.com/Kanonym/extrurhein/(tree|blob)/main/(.+)$', urllib.parse.unquote(url))
+    return bool(m) and ((ROOT / m[2]).is_dir() if m[1] == 'tree' else (ROOT / m[2]).is_file())
+
+
+def tests(b, say):
+    """tests.html: every folder of the four tests, its page, its answer, its steps, in every window size"""
+    url, mess, n = PAGE.replace('factory.html', 'tests.html'), [], dict(folders=0, pages=0, answers=0, steps=0, links=0)
+    for w, h in SIZES + [(1024, 600), (320, 640)]:
+        c = b.new_context(viewport={'width': w, 'height': h}, color_scheme='dark' if w == 1366 else 'light', reduced_motion='reduce')
+        p = c.new_page()
+        p.on('pageerror', lambda e: mess.append(f'{w}: {e}'))
+        p.goto(CASES)
+        p.wait_for_timeout(250)
+        goes = p.evaluate("[...document.querySelectorAll('.gt a.ti')].map(a=>a.getAttribute('href').split('#')[1])")
+        len(goes) == 12 or mess.append(f'{w}: {len(goes)} fields on the start page')
+        mess += [f'{w}, start page: {x}' for x in p.evaluate(FORCED)]
+        for k in goes:
+            p.goto(url + '#' + k)
+            p.wait_for_timeout(120)
+            n['folders'] += 1
+            p.evaluate("document.querySelector('.tiles [aria-current]').getAttribute('href')").endswith('#' + k) or mess.append(f'{w}, {k}: another folder is open')
+            for v in ('page', 'ans', 'stp'):
+                p.evaluate(f"document.querySelector('[data-v={v}]').click()")
+                p.wait_for_timeout(250 if v == 'page' else 40)
+                if v == 'page':
+                    f = p.frame_locator('#v iframe').locator('body')
+                    len(f.inner_text()) > 1500 and (n.__setitem__('pages', n['pages'] + 1) or True) or mess.append(f'{w}, {k}: the page of Claude is empty')
+                elif v == 'ans':
+                    ok = p.evaluate("()=>{const i=document.querySelector('#v img');return document.querySelector('#v .term').innerText.length>1500&&(!i||i.complete&&i.naturalWidth>900)}")
+                    n['answers'] += bool(ok)
+                    ok or mess.append(f'{w}, {k}: its answer')
+                else:
+                    s = p.locator('#v li').count()
+                    n['steps'] += s
+                    s >= 5 or mess.append(f'{w}, {k}: {s} steps')
+                p.evaluate('document.documentElement.scrollWidth>innerWidth') and mess.append(f'{w}x{h}, {k}, {v}: wider than the window')
+            small = p.evaluate("[...document.querySelectorAll('main *')].filter(e=>e.offsetParent&&[...e.childNodes].some(t=>t.nodeType===3&&t.data.trim())&&parseFloat(getComputedStyle(e).fontSize)<12.4).map(e=>e.textContent.slice(0,30))")
+            small and mess.append(f'{w}, {k}: too small to read: {small[:3]}')
+            g = p.evaluate("[...document.querySelectorAll('a[href*=\"github.com/Kanonym\"]')].map(a=>a.href)")
+            n['links'] += len(g)
+            mess += [f'{w}, {k}: {u} leads nowhere' for u in g if not there(u)] + [f'{w}, {k}: {x}' for x in p.evaluate(FORCED)]
+        c.close()
+    say(not mess, f'the four tests: {n} in {len(SIZES) + 2} window sizes: {mess[:8]}')
 
 
 def page(browser, w=1440, h=900, clock=False, dark=False):
@@ -110,7 +162,7 @@ def ways(b, say):
         if w == 1440:
             say(n == 7 and papers == 5 and not p.errs, f'two ways to start: {n} steps, {papers} whole answers open, script errors: {p.errs}')
             q = p.locator('#do blockquote').count()
-            say(q == p.locator('#do blockquote button').count() == 5 and p.locator('.dl a[download]').count() == 3 and p.locator('.pl_ .n').count() == 9, f'its guide has {q} texts to copy, 3 folders to download and a plan of nine steps')
+            say(q == p.locator('#do blockquote button').count() == 5 and all(there(u) for u in p.evaluate("[...document.querySelectorAll('.dl a')].map(a=>a.href)")) and p.locator('.dl a').count() == 3 and not p.evaluate(FORCED) and p.locator('.pl_ .n').count() == 9, f'its guide has {q} texts to copy, 3 links to folders and a plan of nine steps')
             p.go_back()
             p.wait_for_timeout(300)
             say(p.locator('.steps [aria-current]').inner_text().startswith('6'), 'the back button of the browser goes one step back')
@@ -211,9 +263,9 @@ def cases(b, say):
         p.goto(CASES + '#try')
         p.wait_for_timeout(120)
         wide('try it yourself')
-        zips = p.evaluate("[...document.querySelectorAll('#try a[download]')].map(a=>a.href.split('/').pop())")
-        if len(zips) != 6 or not all((pathlib.Path(__file__).resolve().parents[2] / 'start' / z).exists() for z in zips):
-            mess.append(f'{w}, try it yourself: {zips}')
+        went = p.evaluate("[...document.querySelectorAll('#try .six a.bt:not(.n)')].map(a=>a.href)")
+        len(went) == 6 and all(there(u) for u in went) or mess.append(f'{w}, try it yourself: {went}')
+        mess += [f'{w}, try it yourself: {x}' for x in p.evaluate(FORCED)]
         for k in ids:
             p.goto(CASES + '#' + k)
             p.wait_for_selector(f'.tabs [aria-current][href="#{k}"]')
@@ -316,8 +368,9 @@ def stages(b, say, name, files):
         small and mess.append(f'{w}: too small to read: {small[:3]}')
         if p.evaluate("[...document.querySelectorAll('.dep .sq')].reduce((a,e)=>a+e.children.length,0)") != files:
             mess.append(f'{w}: the squares do not count the files')
-        for z in p.evaluate("[...document.querySelectorAll('#self a[download]')].map(a=>a.href.split('/').pop())"):
-            (pathlib.Path(__file__).resolve().parents[2] / 'start' / z).exists() or mess.append(f'{w}: {z} is missing')
+        went = p.evaluate("[...document.querySelectorAll('#self a.bt')].map(a=>a.href)")
+        len(went) == 3 and all(there(u) for u in went) or mess.append(f'{w}: the folders on GitHub {went}')
+        mess += [f'{w}: {x}' for x in p.evaluate(FORCED)]
         few = w not in (1440, 390)                        # all of it in two sizes, a part of it in the others
         for sel, key in (('[data-d]', 'files'), ('[data-a]', 'answers'), ('[data-r]', 'reports'), ('[data-x]', 'answers'), ('[data-y]', 'reports'), ('[data-q]', None)):
             for i in range(p.locator(sel).count()):
@@ -365,6 +418,10 @@ with sync_playwright() as pw:
         bad += not ok
         print('ok  ' if ok else 'BAD ', text)
 
+    if os.environ.get('ONLY') in (None, 'tests'):
+        tests(b, say)
+    if os.environ.get('ONLY') == 'tests':
+        sys.exit(bad)
     if os.environ.get('ONLY') != 'cases':
         stages(b, say, 'stages.html', 23 + 31 + 194)
         stages(b, say, 'stages_lift.html', 2 + 13 + 21)

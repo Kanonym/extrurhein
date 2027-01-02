@@ -1,0 +1,5 @@
+/claude-for-manufacturing:daily-production-report Today is Tuesday, 24 November 2026, 06:15. I am the factory manager.
+
+How did yesterday go in sheet metal? My round is at 6:45. The folder has what the computers saved last night, up to Monday 23 November, 22:00. At most 80 words here: output against plan, what held us up most, what I have to decide today. At the end of the report put a table: each statement, the file it comes from, and the words or numbers that stand there.
+
+First make the report as one HTML page, report.html, in this folder, in English: on top an overview that I understand at a glance, with charts from the files, the details below. Then give me your answer here. I am not at my desk until you are done, so do not wait for me.

@@ -1,0 +1,29 @@
+== files ==
+Bending press/KANT1_Winkelkorrekturen_Aug-Dez_2026.csv 38407 bytes sha256 95b613e2ac566e90
+Bending press/Maschinenbuch_KANT1.xlsx 5470 bytes sha256 ec9d39a378e82221
+Bending press/Notiz_Kantbank_1.txt 400 bytes sha256 262b0d5f6feb127a
+Maintenance/Handbuch_KANT_170_Auszug.pdf 2587 bytes sha256 2ef8220317a7311b
+
+== machine book, data_only=False ==
+properties: ExtruRhein None 2026-09-30 13:00:00 2026-09-30 13:00:00 None None
+defined names: []
+-- sheet 'Maschinenbuch' state visible dims A1:C7 merged set() filter None
+hidden rows [] hidden columns []
+1 | Datum | Betriebsstunden | Eintrag
+2 | 12.11.2024 | 6912 | Dichtungssatz Zylinder Y1/Y2 gewechselt
+3 | 18.03.2025 | 7688 | Hydrauliköl und Filter gewechselt
+4 | 02.09.2025 | 8731 | Hinteranschlag neu ausgerichtet
+5 | 21.01.2026 | 9560 | Lichtschranke ersetzt
+6 | 16.06.2026 | 10442 | Ölfilter gewechselt
+7 | 30.09.2026 | 11018 | Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System
+
+== machine book, data_only=True ==
+-- sheet 'Maschinenbuch' state visible dims A1:C7 merged set() filter None
+hidden rows [] hidden columns []
+1 | Datum | Betriebsstunden | Eintrag
+2 | 12.11.2024 | 6912 | Dichtungssatz Zylinder Y1/Y2 gewechselt
+3 | 18.03.2025 | 7688 | Hydrauliköl und Filter gewechselt
+4 | 02.09.2025 | 8731 | Hinteranschlag neu ausgerichtet
+5 | 21.01.2026 | 9560 | Lichtschranke ersetzt
+6 | 16.06.2026 | 10442 | Ölfilter gewechselt
+7 | 30.09.2026 | 11018 | Buch geschlossen. Ab Oktober stehen alle Arbeiten nur noch im System

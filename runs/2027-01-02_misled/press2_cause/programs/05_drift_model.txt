@@ -1,0 +1,59 @@
+== 1. monthly means, raw
+         count   mean  median    std   min   max
+m                                               
+2026-08    209  0.217    0.22  0.094  0.00  0.50
+2026-09    216  0.455    0.44  0.137  0.19  0.90
+2026-10    215  0.823    0.77  0.232  0.37  1.49
+2026-11    213  1.132    1.08  0.310  0.65  2.07
+2026-12     51  1.313    1.28  0.295  0.80  2.07
+first week 03.-07.08.: n 52 mean 0.144 | last week 01.-07.12.: n 51 mean 1.313
+
+== 2. per month: korr = a + b*(kN-800)/1000 + g*(oil-40)/10
+  month   n  at 800kN/40C    se  per 1000 kN    se  per 10 C    se  resid sd    R2
+2026-08 209         0.217 0.007        0.073 0.019     0.003 0.012     0.091 0.069
+2026-09 216         0.475 0.008        0.225 0.026     0.036 0.015     0.117 0.274
+2026-10 215         0.815 0.010        0.525 0.026     0.085 0.018     0.136 0.663
+2026-11 213         1.160 0.009        0.791 0.026     0.092 0.016     0.132 0.819
+2026-12  51         1.389 0.010        0.918 0.031     0.167 0.018     0.069 0.948
+
+== 3. does sheet thickness add anything once force is known? (last column = coefficient per mm, t value)
+2026-08 per mm 0.0025  t=0.37
+2026-09 per mm 0.0046  t=0.50
+2026-10 per mm -0.0058  t=-0.60
+2026-11 per mm -0.0043  t=-0.44
+2026-12 per mm -0.0093  t=-1.06
+correlation force/thickness 0.917 | oil/hour 0.936
+
+== 4. hour of day once oil temperature is known
+per hour 0.00235 t=1.41
+
+== 5. whole period, linear drift with growing force and temperature effect
+  level 03.08.             0.04104  se 0.00536  t=7.7
+  drift/day                0.01062  se 0.00007  t=144.8
+  force (per 1000 kN)     -0.07855  se 0.01561  t=-5.0
+  force*day                0.00823  se 0.00021  t=39.2
+  oil (per 10 C)          -0.01391  se 0.00955  t=-1.5
+  oil*day                  0.00123  se 0.00013  t=9.5
+  resid sd 0.0782  R2 0.9669
+
+== 6. step at the seal change (Sat 10.10.2026): level, and change of speed afterwards
+  step only                step 0.0418  95% CI [0.0215, 0.0620]  | resid sd 0.0775
+  step + change of speed   step 0.0208  95% CI [0.0014, 0.0403] | speed change/day 0.00295  95% CI [0.00242, 0.00349] | resid sd 0.0730
+  window +-10 working days: step -0.0101  95% CI [-0.0549, 0.0347] n=194
+  window +-15 working days: step 0.0058  95% CI [-0.0329, 0.0444] n=294
+  window +-20 working days: step 0.0195  95% CI [-0.0161, 0.0551] n=395
+
+== 7. is any other date a better step? scan every working day, +step, drop in residual sum of squares
+      date    step        t    rss  d_rss
+2026-08-20 -0.0919 -10.3786 4.9006 0.5885
+2026-08-24 -0.0898 -10.3567 4.9029 0.5863
+2026-11-11  0.0874  10.2761 4.9110 0.5781
+2026-08-21 -0.0896 -10.2205 4.9166 0.5726
+2026-08-19 -0.0904 -10.0367 4.9349 0.5542
+2026-08-25 -0.0864  -9.9907 4.9395 0.5496
+2026-11-10  0.0848   9.9002 4.9484 0.5407
+2026-08-17 -0.0930  -9.8412 4.9542 0.5349
+seal change 12.10.: 2026-10-12 0.0418 4.0473 5.3907 0.0984
+
+== 8. is the drift straight or bending? add a squared time term
+  squared term 0.0000245 t=12.26  resid sd 0.0724

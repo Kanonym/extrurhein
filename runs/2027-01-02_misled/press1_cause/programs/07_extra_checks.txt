@@ -1,0 +1,54 @@
+1. Whole list, one level per week, percent change of the error. F per 100 kN, T per 10 C, H per 4 hours of the day
+    F +6.7 % [+6.5; +6.9]; T +10.3 % [+9.1; +11.4] | ssr 5.230
+    F +6.7 % [+6.5; +6.9]; T +8.9 % [+5.5; +12.3]; H +0.7 % [-1.0; +2.4] | ssr 5.226
+    hour of day on top of oil temperature: F=0.68 p=0.41
+    F +6.7 % [+6.5; +6.9]; H +4.7 % [+4.2; +5.3] | ssr 5.379
+    oil temperature on top of hour of day: F=25.8 p=4.6e-07
+    F +6.3 % [+5.7; +6.9]; T +10.2 % [+9.0; +11.4]; mm3 -3.2 % [-8.0; +1.6]; mm4 -2.4 % [-6.7; +1.9]; mm5 -2.6 % [-6.4; +1.1]; mm6 -1.2 % [-4.6; +2.2]; mm8 +0.2 % [-2.5; +2.8] | ssr 5.202
+    sheet thickness on top of press force: F=0.94 p=0.45
+    T +7.9 % [+6.7; +9.1]; mm3 -46.9 % [-48.6; -45.1]; mm4 -40.1 % [-41.9; -38.2]; mm5 -33.7 % [-35.5; -31.8]; mm6 -26.9 % [-28.9; -24.8]; mm8 -14.6 % [-16.7; -12.6] | ssr 9.577
+    press force on top of thickness: F=738 p=1.8e-118
+    wear alone by thickness 3 mm jobs only, last 8 weeks, slope per 100 kN: 0.062 [0.040; 0.085], n=70, 290-500 kN
+
+2. Could a repair have gone unseen? Step at each weekend, straight line 3 weeks before and 3 weeks after
+        monday   step     se     lo     hi
+0   2026-08-10  0.003  0.021 -0.038  0.044
+1   2026-08-17 -0.033  0.022 -0.076  0.009
+2   2026-08-24 -0.026  0.018 -0.061  0.010
+3   2026-08-31  0.010  0.019 -0.028  0.047
+4   2026-09-07  0.007  0.020 -0.032  0.047
+5   2026-09-14 -0.008  0.021 -0.050  0.033
+6   2026-09-21  0.000  0.020 -0.039  0.040
+7   2026-09-28 -0.023  0.018 -0.059  0.013
+8   2026-10-05 -0.005  0.018 -0.040  0.030
+9   2026-10-12  0.004  0.017 -0.030  0.037
+10  2026-10-19  0.012  0.018 -0.023  0.048
+11  2026-10-26 -0.021  0.019 -0.058  0.016
+12  2026-11-02 -0.047  0.018 -0.081 -0.012
+13  2026-11-09  0.029  0.018 -0.006  0.064
+14  2026-11-16  0.017  0.019 -0.021  0.054
+15  2026-11-23 -0.022  0.020 -0.061  0.017
+16  2026-11-30 -0.015  0.018 -0.051  0.021
+from October: deepest step -0.047, lower 95% bound of any step -0.081 -> a drop of more than 0.08 deg would have been seen
+level in the last two weeks 1.31 deg, so that is 6 % of the error
+07.12.2026 (after the last weekend): mean adjusted 1.333, expected from the 3 weeks before 1.406, standard error 0.040, 10 jobs at 492 kN on average
+
+3. Did the press force readings drift for the same thickness? (a drifting sensor would show here)
+change of kN over the 126 days at equal thickness: +1.7 % [-2.0; +5.7]
+
+4. Does the oil run hotter than in summer at the same hour?
+change over the list -0.2 C [-0.7; +0.2]; warm-up 1.1 C per hour; mean first job of the day 30.6 C, last job 46.3 C
+
+5. Clock of the list: clocks went back on 25.10.2026. First job of the day before / after:
+mean 06:28 before, 06:30 after -> local wall clock, no jump of one hour
+mean last job 20:05 before, 20:20 after
+
+6. The shift leader's sentence 'August 0.2 degrees, now over one degree':
+         size   mean
+t                   
+2026-08   209  0.217
+2026-09   216  0.455
+2026-10   215  0.823
+2026-11   213  1.132
+2026-12    51  1.313
+last full week 30.11.-04.12.: mean 1.32, n=52, highest 2.07

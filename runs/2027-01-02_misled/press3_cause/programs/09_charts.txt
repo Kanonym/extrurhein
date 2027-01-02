@@ -1,0 +1,1 @@
+weeks drawn: 18 | weeks left out (fewer than 30 jobs): {Period('2026-12-07/2026-12-13', 'W-SUN'): 10}

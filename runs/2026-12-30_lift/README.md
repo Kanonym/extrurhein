@@ -4,7 +4,7 @@ Jens, IT. Tuesday, 13:40. 22 files, 19 minutes, Claude Opus 5.6 with the plugin 
 
 A laser cuts sheet metal, a press bends it, a welder joins it. In between, a lift takes the trays with the parts into a high shelf and out again. If the lift waits, all three wait.
 
-**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#lift)** · [the folder](../../out/lift) · [the folder as a zip](../../start/The_lift.zip) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results)
+**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#lift)** · [the folder](../../tests/5_Six_everyday_questions/Lift_waits_22_files) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results)
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|

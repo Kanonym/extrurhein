@@ -1,0 +1,5 @@
+/claude-for-manufacturing:customer-inquiry-intake Today is Thursday, 26 November 2026, 09:00. I am S. Adler, Sales.
+
+Brabant Leidingen wants spare parts, it came in three mails. What exactly do they want, can we make it, and what do I still have to ask them? At most 80 words here. A draft of my mail to them goes into results. At the end of the sheet put a table: each statement, the file it comes from, and the words or numbers that stand there.
+
+First make the intake sheet as one HTML page, report.html, in this folder, in English: on top an overview that I understand at a glance, with charts from the files, the details below. Then give me your answer here. I am not at my desk until you are done, so do not wait for me.

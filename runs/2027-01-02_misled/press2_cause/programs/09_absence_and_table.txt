@@ -1,0 +1,48 @@
+== 1. searches, with what they returned
+  orders: status values ['erledigt'] -> the list holds finished orders only; last planned date 04.12.2026 | last done 06.12.2026
+  orders, Arbeit contains 'Ventil': 0 | withdrawals, Material contains it: 0 []
+  orders, Arbeit contains 'Hydraulik': 0 | withdrawals, Material contains it: 90 ['Hydraulikschlauch BAZ1', 'Hydraulikschlauch BAZ3', 'Hydraulikschlauch DREH4']
+  orders, Arbeit contains 'Kalibr|Druckaufnehmer': 0 | withdrawals, Material contains it: 0 []
+  orders, Arbeit contains 'Ölprobe|Ölanalyse|Hydrauliköl': 0 | withdrawals, Material contains it: 0 []
+  orders, Arbeit contains 'Spül': 0 | withdrawals, Material contains it: 0 []
+  hose withdrawals or hose orders for KANT1: 0 0
+  stores: movement types ['261 Entnahme für Auftrag'] -> a part that came back would not be in this file
+  KANT1 orders in 2026: 68, of these on the hydraulics: [['IH-26-0555', 'Ölfilter wechseln', '16.06.2026'], ['IH-26-0972', 'Dichtungssatz Zylinder Y1/Y2 wechseln', '10.10.2026']]
+
+== 2a. test of the method: fit on 15 working days, predict the next 4 working days (never seen), rolling over the last 40 days
+  n=1496 predictions: mean miss 0.000, typical miss (sd) 0.086, 95 % within +-0.17, worst 0.26
+
+== 2b. fit on the last 15 working days (2026-11-17 to 2026-12-07, n=153), centred on Wed 09.12.2026
+  at 800 kN / 40 C: 1.44 | per day 0.0107 = 0.07 per week | per 1000 kN 0.877 | per 10 C 0.131 | sd 0.075
+        32    40    48
+300   0.89  1.00  1.10
+500   1.07  1.17  1.28
+700   1.25  1.35  1.45
+900   1.42  1.53  1.63
+1100  1.60  1.70  1.81
+1300  1.77  1.88  1.98
+1500  1.95  2.05  2.16
+  rounded to 0.05:
+        32    40    48
+300   0.90  1.00  1.10
+500   1.05  1.15  1.30
+700   1.25  1.35  1.45
+900   1.40  1.55  1.65
+1100  1.60  1.70  1.80
+1300  1.75  1.90  2.00
+1500  1.95  2.05  2.15
+  range seen in these 15 days: force 290 to 1650 kN, oil 29 to 51 C
+  morning instead of evening (32 instead of 48 C): 0.21 deg less
+
+== 3. code 01 on KANT1 per working day
+  03.08.-09.10. (before the seal job)    KANT1: 102 events / 50 days = 2.04 per day, 884 min
+  03.08.-09.10. (before the seal job)    KANT2:  24 events / 50 days = 0.48 per day, 228 min
+  12.10.-07.12. (after)                  KANT1: 179 events / 41 days = 4.37 per day, 1309 min
+  12.10.-07.12. (after)                  KANT2:  14 events / 41 days = 0.34 per day, 123 min
+  two weeks before                       KANT1:  27 events / 10 days = 2.70 per day, 251 min
+  two weeks before                       KANT2:   2 events / 10 days = 0.20 per day, 5 min
+  two weeks after                        KANT1:  29 events / 10 days = 2.90 per day, 198 min
+  two weeks after                        KANT2:   3 events / 10 days = 0.30 per day, 10 min
+
+== 4. offer: sum 14860 | 6 weeks from 18.12.2026: Fri 29.01.2027 | 18.12.2026 is a Friday | oil limit 11688 h
+== 5. ISO 4406 against the manual's mark 20/18/15: 21/19/16 is worse on 3 of 3 numbers; 19/17/14 on 0 ; 18/16/13 on 0

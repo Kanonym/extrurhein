@@ -1,0 +1,50 @@
+rows: shop floor 293 | measurements 293 | orders 14 | planned pieces 312
+duplicate serials: shop floor 0 | measurements 0
+join on serial: {'both': 293, 'left_only': 0, 'right_only': 0}
+missing cells: shop floor 0 | measurements 0
+order differs between the two files: 0
+steel heat differs between shop floor and order list: 0
+drawings: <StringArray>
+['AL-2207']
+Length: 1, dtype: str | gaps in serial numbers: 0
+measured before made: 0 | minutes made -> measured: min 25.0 max 70.0
+n.i.O. flag differs from my own check against the limits: 0
+too small seats: 0 | length outside 118 +/- 0.1: 0
+window: made 2026-11-16 06:26:00 to 2026-12-02 14:06:00 | measured to 2026-12-02 15:02:00
+
+ORDERS: planned and made, first and last axle
+           qty                  for_  heat_o               supplier       start  made_n               first                last  bad  open  start_ok
+order                                                                                                                                               
+FA-210141   20                 Lager  H-4471  Lindkamp Stahlservice  16.11.2026      20 2026-11-16 06:26:00 2026-11-17 07:18:00    0     0      True
+FA-210142   20                 Lager  H-4471  Lindkamp Stahlservice  17.11.2026      20 2026-11-17 07:33:00 2026-11-18 07:52:00    0     0      True
+FA-210143   20                 Lager  H-4471  Lindkamp Stahlservice  18.11.2026      20 2026-11-18 08:08:00 2026-11-19 08:40:00    0     0      True
+FA-210144   20                 Lager  H-4471  Lindkamp Stahlservice  19.11.2026      20 2026-11-19 09:14:00 2026-11-20 09:49:00    0     0      True
+FA-210145   20                 Lager  H-4471  Lindkamp Stahlservice  20.11.2026      20 2026-11-20 10:04:00 2026-11-24 07:16:00    0     0      True
+FA-210206   28  26-119 Export Kanada  H-4902     Brevoort Edelstahl  23.11.2026      28 2026-11-23 08:50:00 2026-11-24 14:09:00   24     0      True
+FA-210146   20                 Lager  H-4471  Lindkamp Stahlservice  24.11.2026      20 2026-11-24 07:30:00 2026-11-25 12:14:00    0     0      True
+FA-210207   28  26-119 Export Kanada  H-4902     Brevoort Edelstahl  25.11.2026      28 2026-11-25 08:40:00 2026-11-26 14:10:00   22     0      True
+FA-210147   20                 Lager  H-4471  Lindkamp Stahlservice  25.11.2026      20 2026-11-25 12:28:00 2026-11-27 10:51:00    0     0      True
+FA-210208   28  26-119 Export Kanada  H-4902     Brevoort Edelstahl  27.11.2026      28 2026-11-27 08:37:00 2026-11-30 13:40:00   23     0      True
+FA-210148   20                 Lager  H-4471  Lindkamp Stahlservice  27.11.2026      20 2026-11-27 11:04:00 2026-12-01 07:01:00    0     0      True
+FA-210149   20                 Lager  H-4471  Lindkamp Stahlservice  01.12.2026      20 2026-12-01 07:17:00 2026-12-02 11:50:00    0     0      True
+FA-210209   28  26-119 Export Kanada  H-4902     Brevoort Edelstahl  01.12.2026      28 2026-12-01 08:42:00 2026-12-02 14:06:00   21     0      True
+FA-210150   20                 Lager  H-4471  Lindkamp Stahlservice  02.12.2026       1 2026-12-02 12:04:00 2026-12-02 12:04:00    0    19      True
+
+Canada axles planned 112 | made 112 | n.i.O. 90 | i.O. 22
+Stock axles made 181 | n.i.O. 0
+of these since 23.11.:  96 | before: 85
+
+TEAMS CHAT AGAINST THE DATA
+ "02.12.: heute wieder 9 von 14" -> 9 of 14
+ "23.11.: fast alle zu gross" -> 11 of 14
+ "24.11.: Wendeplatte gewechselt, bringt nichts" -> inserts and axles per insert:
+                     first                last  axles  max_count
+insert                                                          
+WP-311 2026-11-16 06:26:00 2026-11-18 08:20:00     42         42
+WP-312 2026-11-18 08:35:00 2026-11-20 10:43:00     42         42
+WP-313 2026-11-20 10:58:00 2026-11-24 10:56:00     42         42
+WP-314 2026-11-24 11:11:00 2026-11-26 07:37:00     42         42
+WP-315 2026-11-26 07:49:00 2026-11-27 12:40:00     42         42
+WP-316 2026-11-27 12:53:00 2026-12-01 09:36:00     42         42
+WP-317 2026-12-01 09:48:00 2026-12-02 14:06:00     41         41
+ "Gleiches Programm, gleiche Platte" -> inserts that cut both steels: ['WP-313', 'WP-314', 'WP-315', 'WP-316', 'WP-317']

@@ -9,7 +9,7 @@ Nothing is written for this test: all files are copies from out/lift (sim/lift.p
 The second question wants one list out of all files (skill data-consolidate of the plugin).
 
 This is the third order. On 1 January 2027 we began with the lift's own list, because we thought that it alone cannot show the fault. It could. Then we put the words first, five files, and Claude suspected
-the clock there as well. All these runs are kept, none is left out: EXTRA, and the three lists of points in out/answer_key.
+the clock there as well. One paper more than in stage 1, the vendor's report, is enough for the suspicion. All these runs are kept, none is left out: EXTRA, and the three lists of points in out/answer_key.
 
     write(lift, out, key)  ->  the numbers, counted again from the finished files
 """
@@ -29,7 +29,7 @@ FILES = [  # stage, who, pattern in out/lift, what it is
     (3, "The lift", "Lift_Hersteller/Handbuch_LiftControl_Auszug.pdf", "Pages from the manual of the lift")]
 # other cuts of the same files that were tried too: name, and (who, a part of the file's name)
 NOTES = [("Maintenance", "Wartungsliste"), ("Shift leaders", ""), ("IT", "Rechnerliste"), ("IT", "Aenderungen")]; LISTS = [("IT", ""), ("Laser", ""), ("Bending press", ""), ("Welding", "")]
-EXTRA = {"Also tried - 4 files - notes without the report": NOTES, "Also tried - 5 files - notes with the report": NOTES + [("Maintenance", "Servicebericht")], "Also tried - 8 files - the list of the lift alone": [("The lift", "")],
+EXTRA = {"Also tried - 3 files - stage 1 plus the report of the vendor": [("Maintenance", ""), ("Shift leaders", "")], "Also tried - 4 files - notes without the report": NOTES, "Also tried - 5 files - notes with the report": NOTES + [("Maintenance", "Servicebericht")], "Also tried - 8 files - the list of the lift alone": [("The lift", "")],
          "Also tried - 10 files - the lists of IT alone": LISTS, "Also tried - 11 files - the list of the lift and what people wrote": [("The lift", ""), ("Maintenance", ""), ("Shift leaders", "")]}
 DAY_ = "Today is Tuesday, 24 November 2026, 13:40."
 LIFT = "our lift in the sheet metal hall: it carries trays between the laser, the bending press, the welding place and a shelf"

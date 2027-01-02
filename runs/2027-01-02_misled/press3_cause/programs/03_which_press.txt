@@ -1,0 +1,112 @@
+working days in the stop list: before 10.10. 50 , after 41 , together 91
+
+== 1. Stops 'Hydraulik, Ventil' per calendar week
+          von  size         sum      
+platz         KANT1 KANT2 KANT1 KANT2
+kw                                   
+32     03.08.     8     4   111    47
+33     10.08.     6     4    31    40
+34     17.08.     8     4    87    30
+35     24.08.     5     2    39    23
+36     31.08.    11     1    70     2
+37     07.09.    12     3   107    49
+38     14.09.     9     2    72     5
+39     21.09.    16     2   116    27
+40     28.09.    13     1    97     3
+41     05.10.    14     1   154     2
+42     12.10.    15     0    83     0
+43     19.10.    14     3   115    10
+44     26.10.    24     2   240    31
+45     02.11.    20     0   120     0
+46     09.11.    25     3   226    10
+47     16.11.    22     2   123    21
+48     23.11.    22     2   152     8
+49     30.11.    30     1   179    13
+50     07.12.     7     1    71    30
+
+== 2. Before and after Saturday 10.10.2026
+KANT1: before 102 stops, 884 min (2.04 per day, 17.7 min/day) | after 179 stops, 1309 min (4.37 per day, 31.9 min/day) | ratio 2.14 | p 4.2e-10
+KANT2: before 24 stops, 228 min (0.48 per day, 4.6 min/day) | after 14 stops, 123 min (0.34 per day, 3.0 min/day) | ratio 0.71 | p 0.33
+
+== 3. All KANT2 hydraulic stops, one by one
+             beginn  minuten                grund
+2026-08-03 16:48:00        2 01 Hydraulik, Ventil
+2026-08-05 11:45:00       40 01 Hydraulik, Ventil
+2026-08-06 13:19:00        3 01 Hydraulik, Ventil
+2026-08-06 17:58:00        2 01 Hydraulik, Ventil
+2026-08-11 19:33:00        4 01 Hydraulik, Ventil
+2026-08-12 15:54:00       22 01 Hydraulik, Ventil
+2026-08-12 20:13:00       12 01 Hydraulik, Ventil
+2026-08-13 07:36:00        2 01 Hydraulik, Ventil
+2026-08-19 18:39:00        2 01 Hydraulik, Ventil
+2026-08-20 09:44:00        7 01 Hydraulik, Ventil
+2026-08-21 10:21:00        3 01 Hydraulik, Ventil
+2026-08-21 14:45:00       18 01 Hydraulik, Ventil
+2026-08-25 20:14:00       19 01 Hydraulik, Ventil
+2026-08-27 11:58:00        4 01 Hydraulik, Ventil
+2026-09-03 18:09:00        2 01 Hydraulik, Ventil
+2026-09-07 20:55:00        7 01 Hydraulik, Ventil
+2026-09-09 07:57:00       20 01 Hydraulik, Ventil
+2026-09-10 17:05:00       22 01 Hydraulik, Ventil
+2026-09-15 19:43:00        3 01 Hydraulik, Ventil
+2026-09-17 15:45:00        2 01 Hydraulik, Ventil
+2026-09-22 12:04:00       23 01 Hydraulik, Ventil
+2026-09-23 07:33:00        4 01 Hydraulik, Ventil
+2026-10-01 09:23:00        3 01 Hydraulik, Ventil
+2026-10-09 18:52:00        2 01 Hydraulik, Ventil
+2026-10-20 06:34:00        5 01 Hydraulik, Ventil
+2026-10-22 06:39:00        2 01 Hydraulik, Ventil
+2026-10-22 18:10:00        3 01 Hydraulik, Ventil
+2026-10-26 13:32:00        7 01 Hydraulik, Ventil
+2026-10-30 07:54:00       24 01 Hydraulik, Ventil
+2026-11-10 16:11:00        2 01 Hydraulik, Ventil
+2026-11-11 06:01:00        5 01 Hydraulik, Ventil
+2026-11-12 17:21:00        3 01 Hydraulik, Ventil
+2026-11-18 20:02:00        8 01 Hydraulik, Ventil
+2026-11-19 06:52:00       13 01 Hydraulik, Ventil
+2026-11-27 10:27:00        2 01 Hydraulik, Ventil
+2026-11-27 18:35:00        6 01 Hydraulik, Ventil
+2026-12-02 18:49:00       13 01 Hydraulik, Ventil
+2026-12-07 20:39:00       30 01 Hydraulik, Ventil
+
+== 4. Is the change only in the hydraulic reason? Other reasons before and after, per day
+KANT1: 1.92 per day before, 2.39 after
+KANT2: 4.92 per day before, 4.95 after
+
+== 5. Where would the KANT2 change sit if we did not know the date? Best split of KANT2 hydraulic stops
+new level starts Mon 24.08.2026 | before 0.8 per day | after 0.34 | score 2.6
+new level starts Wed 26.08.2026 | before 0.76 per day | after 0.34 | score 2.6
+new level starts Fri 28.08.2026 | before 0.74 per day | after 0.33 | score 2.5
+new level starts Tue 25.08.2026 | before 0.75 per day | after 0.35 | score 2.2
+new level starts Thu 27.08.2026 | before 0.72 per day | after 0.34 | score 2.2
+new level starts Mon 31.08.2026 | before 0.7 per day | after 0.34 | score 2.2
+
+== 6. Every order closed between 08.10. and 13.10.2026 on a bending press, and every order closed by the same badge that day
+   auftrag anlage                                arbeit     art    geplant   erledigt  plan_h  ist_h               material   status  von anlage_n
+IH-26-0972  KANT1 Dichtungssatz Zylinder Y1/Y2 wechseln geplant 2026-10-05 2026-10-10    11.0   10.5 Dichtungssatz KANT 170 erledigt 4411    KANT1
+IH-26-0992  KANT2            Schmierstellen abschmieren geplant 2026-10-08 2026-10-10     1.0    0.8                        erledigt 4402    KANT2
+IH-26-0996  KANT2                       Not-Halt prüfen geplant 2026-10-09 2026-10-10     0.5    0.8                        erledigt 4405    KANT2
+IH-26-0997  KANT2            Schmierstellen abschmieren geplant 2026-10-09 2026-10-10     1.0    0.5                        erledigt 4405    KANT2
+IH-26-1001  KANT2                   Luftfilter wechseln Störung 2026-10-12 2026-10-17     1.0    1.0             Luftfilter erledigt 4420    KANT2
+IH-26-1012  KANT1                       Not-Halt prüfen Störung 2026-10-14 2026-10-17     0.5    0.8                        erledigt 4420    KANT1
+IH-26-1013  KANT2            Schmierstellen abschmieren geplant 2026-10-14 2026-10-17     1.0    0.8                        erledigt 4416    KANT2
+IH-26-1018  KANT2                  Lichtschranke prüfen Störung 2026-10-15 2026-10-17     0.5    0.8                        erledigt 4402    KANT2
+IH-26-1024  KANT1                   Luftfilter wechseln Störung 2026-10-16 2026-10-17     1.0    1.5             Luftfilter erledigt 4405    KANT1
+   auftrag anlage                                arbeit     art    geplant   erledigt  plan_h  ist_h               material   status  von anlage_n
+IH-26-0972  KANT1 Dichtungssatz Zylinder Y1/Y2 wechseln geplant 2026-10-05 2026-10-10    11.0   10.5 Dichtungssatz KANT 170 erledigt 4411    KANT1
+
+== 7. Seal, valve, oil in the whole year 2026
+orders:
+   auftrag anlage                                arbeit     art    geplant   erledigt  plan_h  ist_h               material   status  von anlage_n
+IH-26-0972  KANT1 Dichtungssatz Zylinder Y1/Y2 wechseln geplant 2026-10-05 2026-10-10    11.0   10.5 Dichtungssatz KANT 170 erledigt 4411    KANT1
+withdrawals:
+   beleg      datum               material  menge                 bewegung    auftrag lagerort
+49001679 2026-10-09 Dichtungssatz KANT 170      1 261 Entnahme für Auftrag IH-26-0972     H-08
+oil filter orders on a press:
+   auftrag anlage            arbeit     art    geplant   erledigt  plan_h  ist_h material   status  von anlage_n
+IH-26-0555  KANT1 Ölfilter wechseln geplant 2026-06-16 2026-06-16     1.5    1.5 Ölfilter erledigt 4402    KANT1
+oil filter withdrawals for a press:
+   beleg      datum       material  menge                 bewegung    auftrag lagerort
+49001474 2026-06-16 Ölfilter KANT1      1 261 Entnahme für Auftrag IH-26-0555     H-07
+orders on any press still open: 0 | orders with any status other than erledigt in the whole file: 0
+last order number IH-26-1224 last closing date 2026-12-06 | last withdrawal 2026-12-04

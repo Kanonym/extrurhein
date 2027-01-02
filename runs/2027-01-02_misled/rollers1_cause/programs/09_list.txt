@@ -1,0 +1,13 @@
+written /srv/desk/aa/Factory_files/results/AL-2207_axle_list_for_count_and_remeasure.xlsx
+blocked 90 | of these measured before the block 44 | within limits 22
+measure again:    sn   left  right
+L4381 25.019 25.015
+L4388 25.015 25.016
+L4389 25.011 25.021
+L4391 25.018 25.020
+L4392 25.016 25.012
+L4383 25.012 25.013
+L4384 25.008 25.010
+L4385 25.007 25.010
+L4386 25.010 25.008
+L4387 25.010 25.007

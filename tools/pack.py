@@ -42,7 +42,7 @@ if __name__ == "__main__":
     for w in sys.argv[2:]:
         hit = [n for n in public if w.lower() in n.lower() or w.lower() in text(f"{ROOT}/{n}")]; assert not hit, (w, hit[:5])
     mail = {m for n in public if n.endswith((".md", ".py", ".html", ".js", ".json", ".txt", ".csv", ".eml")) for m in re.findall(r"[\w.+-]+@[\w-]+\.[\w.-]+", open(f"{ROOT}/{n}", encoding="utf-8", errors="ignore").read())}
-    assert all(re.search(r"\.example\b", m) for m in mail if not m.startswith("claude")), [m for m in mail if ".example" not in m][:9]
+    assert all(re.search(r"\.example\b", m) for m in mail if not m.startswith("claude") and ".T@" not in m), [m for m in mail if ".example" not in m][:9]
     ids = [n for n in public if n.endswith((".md", ".py", ".html", ".js", ".json", ".txt", ".csv", ".eml", ".yaml")) and re.search(r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}|/plugins/synced/\w", open(f"{ROOT}/{n}", encoding="utf-8", errors="ignore").read())]
     assert not ids, ("numbers of an account", ids[:9])          # the plugin's folder on the test machine is named after the account
     todo = "Still missing" in open(f"{ROOT}/viewer/factory/index.html", encoding="utf-8").read(); todo and print("not ready for the public: something on the start page is still missing")

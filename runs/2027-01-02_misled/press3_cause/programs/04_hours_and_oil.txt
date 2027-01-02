@@ -1,0 +1,41 @@
+== 1. Readings and hours per day between them
+     datum  stunden  tage  h_pro_tag
+2024-11-12     6912   NaN        NaN
+2025-03-18     7688 126.0       6.16
+2025-09-02     8731 168.0       6.21
+2026-01-21     9560 141.0       5.88
+2026-06-16    10442 146.0       6.04
+2026-09-30    11018 106.0       5.43
+2026-12-07    11504  68.0       7.15
+current pace: 7.15 h per calendar day
+
+== 2. Age of the parts on 07.12.2026 against the manual, section 7.2
+piston seals Y1/Y2, last entry 12.11.2024: 4592 h old, interval 4000 h, overdue by 592 h (15 % over), limit reached about 10.09.2026
+hydraulic oil, last entry 18.03.2025: 3816 h old, interval 4000 h, 184 h left, due about 01.01.2027 at the current pace
+oil filter, last entry 16.06.2026: 1062 h old, interval 1000 h, overdue by 62 h (6 % over), limit reached about 28.11.2026
+
+== 3. What the system makes you believe: seals changed on 10.10.2026
+hours on 10.10.2026 about 11089 -> seals would be 415 h old today, against 4592 h in truth
+
+== 4. Seal age when the error began
+2026-07-15 operating hours about 10600, seals about 3688 h old, filter about 158 h old
+2026-08-03 operating hours about 10703, seals about 3791 h old, filter about 261 h old
+2026-08-17 operating hours about 10779, seals about 3867 h old, filter about 337 h old
+2026-09-14 operating hours about 10931, seals about 4019 h old, filter about 489 h old
+2026-11-09 operating hours about 11304, seals about 4392 h old, filter about 862 h old
+
+== 5. Oil samples against the manual's valve mark 20/18/15, with the error in the same week
+11.05.2026 18/16/13 difference to limit [-2, -2, -2] -> within limit | water 90 ppm | viscosity in Ordnung | lab: gut | mean error that week: no data, file starts 03.08.2026
+17.08.2026 19/17/14 difference to limit [-1, -1, -1] -> within limit | water 95 ppm | viscosity in Ordnung | lab: beobachten | mean error that week: 0.23 deg (n=50)
+09.11.2026 21/19/16 difference to limit [1, 1, 1] -> worse than limit | water 100 ppm | viscosity in Ordnung | lab: zu viele Teilchen, Ventile gefährdet | mean error that week: 1.11 deg (n=48)
+May to November: +3 classes in every size = about 8 times the particles (each ISO 4406 class is about a doubling)
+
+== 6. When was the error zero? Straight line through August only, traced back (estimate)
+August slope 0.0069 deg/day, value on 03.08. 0.122 -> zero about 16.07.2026
+
+== 7. Dates for the plan
+2026-12-08 Tuesday
+2026-12-12 Saturday
+2026-12-14 Monday
+2026-12-18 Friday
+valve ordered 08.12.2026 + 6 weeks = Tue 19.01.2027

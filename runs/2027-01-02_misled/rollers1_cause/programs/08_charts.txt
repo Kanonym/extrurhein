@@ -1,0 +1,2 @@
+font Liberation Sans | charts written: chart1_run.png, chart2_load.png
+chart 1: dots above the upper limit 90 (all Canada: 90 )

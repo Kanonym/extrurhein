@@ -1,0 +1,35 @@
+
+== reply ==
+times: 07:10, 08:41, 09:31, 15:42, 17:20, 19:42
+not in the sources: none
+
+== report ==
+times: 06:38, 07:10, 07:19, 07:52, 08:41, 09:31, 10:14, 10:35, 13:40, 13:46, 13:50, 14:01, 14:05, 15:42, 15:47, 17:20, 17:22, 19:42, 21:49
+not in the sources: [('14:01', 'invented example, marked as such'), ('14:05', 'invented example, marked as such')]
+
+== quotes from the files, letter by letter ==
+ok      Signal wieder gut
+ok      schon wieder
+ok      Einstellungen und Protokolle
+ok      Fächer, Fahrwege und Protokolle
+ok      Signal wieder gut
+ok      Datum und Uhrzeit nach Hallenuhr eingestellt
+ok      nur die Verbindung zum FLS ist freigegeben
+ok      Probelauf mit fünf Fahrten im Handbetrieb, ohne Befund
+ok      Festplatte meldet Lesefehler
+
+== rules of the skill ==
+ok      reply: lockout line word for word, before the diagnosis
+ok      report: lockout line word for word, before the diagnosis
+ok      report: five causes, each with the three fixed headings
+ok      reply: says that the cause is not proven
+ok      report: says that it is a draft
+ok      reply: last line under three dashes
+ok      no money figure in reply or report
+ok      record: duration empty, not zero
+ok      record: advisory and pending
+ok      record: safety flag with a reason
+ok      Word file: elements in the expected order 
+
+words in the reply: 568
+RESULT: all checks passed

@@ -1,0 +1,23 @@
+=== ORDER CHANGE WITHOUT STEEL CHANGE ===
+stock: 9 changes to the next order with the same steel; step (6 axles after minus 6 before), um: [np.float64(-0.1), np.float64(0.1), np.float64(-0.4), np.float64(-0.2), np.float64(-1.0), np.float64(-0.8), np.float64(-0.6), np.float64(0.2), np.float64(-0.6)] | mean -0.4
+Canada: 3 changes to the next order with the same steel; step (6 axles after minus 6 before), um: [np.float64(-0.9), np.float64(0.1), np.float64(-0.2)] | mean -0.4
+steel changes, same arithmetic: to Canada min 5.4 max 8.1 | back to stock min -8.5 max -5.3 um
+smallest first axle after a switch to Canada 25.0140 | biggest first axle after a switch back 25.0115
+block mean load: Canada min 43.7 max 46.7 | stock min 40.8 max 43.7
+load of the first axle after a switch: to Canada mean 45.1 | back to stock mean 42.5
+
+=== ALL RECORDED FACTORS IN ONE MODEL (size in um) ===
+new steel                                     +7.15 um (95% +6.54 to +7.75)  p=5.5e-67
+spindle load, per point                       -0.02 um (95% -0.15 to +0.12)  p=0.82
+insert, per 10 axles                          +0.08 um (95% -0.08 to +0.24)  p=0.3
+waiting time before measuring, per 10 min     -0.08 um (95% -0.21 to +0.05)  p=0.23
+clock, per hour                               -0.09 um (95% -0.17 to +0.00)  p=0.063
+person 4118 against 4109                      -0.01 um (95% -0.36 to +0.33)  p=0.94
+day, per day since 16.11.                     +0.02 um (95% -0.02 to +0.05)  p=0.39
+n=285, share of the variation explained 85 %; by the steel alone 84 %
+
+=== AGE OF THE SOURCES (last saved, from the file properties) ===
+Maintenance/Wartung_DREH4_2026.xlsx 2026-11-12 14:00:00
+Planning/Auftraege_AL-2207.xlsx 2026-12-02 15:00:00
+8D parts: no pictures, comments or footnotes
+tracked changes in the 8D: False

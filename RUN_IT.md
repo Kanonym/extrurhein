@@ -12,13 +12,13 @@ You open an invented factory in Claude, switch on Claude for Manufacturing and w
 ## 1 Switch on the plugin
 
 - **App or browser:** open **Plugins** in the side bar ([claude.ai/plugins](https://claude.ai/plugins)), search for **Claude for Manufacturing**, press **Add**.
-- **Claude Code:** in a terminal, `claude plugin install claude-for-manufacturing@claude-plugins-official`
+- **Claude Code:** type `/plugin install claude-for-manufacturing@anthropic-plugin-directory` (worked for us on a Mac with version 2.1.358)
 
 You need no connection to SAP or anything else. The plugin is made to work with exported lists, and the lists are in the folder.
 
 ## 2 Get the files
 
-Download **`start/ExtruRhein.zip`** (4 MB). On GitHub: open the file, then press the download button. If somebody gave you the whole project as a zip, the file is in there, in the folder `start`.
+Open [**`start/ExtruRhein.zip`**](start/ExtruRhein.zip) (4 MB) on GitHub and press the download button there. If somebody gave you the whole project as a zip, the file is in there, in the folder `start`.
 
 It holds `PLANT_FACTS.md`, the answers you would know in your own plant, and `company`, 1,458 files of an invented company on Friday, 20 November 2026, 14:00.
 

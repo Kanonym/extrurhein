@@ -4,7 +4,7 @@ Jens, IT. Friday, 10:00. 10 files, 20 minutes, Claude Opus 5.6 with the plugin C
 
 In question 1 it took Jens four hours to get four lists. Now he wants them to come by themselves. Four computers, and each belongs to somebody else.
 
-**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#folder)** · [the folder](../../out/cases/four_lists) · [the folder as a zip](../../start/One_folder.zip) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results) ([connection-plan.html](https://kanonym.github.io/extrurhein/runs/2026-12-30_four_lists/results/connection-plan.html) as a page)
+**[Watch it](https://kanonym.github.io/extrurhein/viewer/factory/index.html#folder)** · [the folder](../../tests/5_Six_everyday_questions/Four_lists_10_files) · [the question, word for word](typed.md) · the answer: `reply_1.md` · [its documents](results) ([connection-plan.html](https://kanonym.github.io/extrurhein/runs/2026-12-30_four_lists/results/connection-plan.html) as a page)
 
 | Minute | What it was after | What it did | What came out |
 |---|---|---|---|

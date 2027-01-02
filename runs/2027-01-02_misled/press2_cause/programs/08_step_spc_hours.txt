@@ -1,0 +1,79 @@
+== 1a. force and temperature effect depend on the size of the drift: smooth curve (time^2) with products, plus a step at the seal change
+  smooth model without step: resid sd 0.0711
+  with step on 10.10.: -0.0014 deg, 95% CI [-0.0261, 0.0233], resid sd 0.0712
+  with step that may depend on force and oil: level -0.0044 (se 0.0129), force 0.0446 (se 0.0283), oil -0.0122 (se 0.0176)
+  5 working days before (05.-09.10.)   at 800 kN / 40 C: 0.710 deg (se 0.011, n=50), raw mean 0.719
+  5 working days after  (12.-16.10.)   at 800 kN / 40 C: 0.787 deg (se 0.013, n=48), raw mean 0.804
+  Friday 09.10.                        at 800 kN / 40 C: 0.751 deg (se 0.015, n=11), raw mean 0.776
+  Monday 12.10.                        at 800 kN / 40 C: 0.740 deg (se 0.034, n=10), raw mean 0.771
+  first week at 800/40: 0.144 | since 01.12. at 800/40: 1.389
+
+== 1b. weekly level at 800 kN / 40 C and weekly force and oil effect
+ week from  n  at 800/40  per 1000kN    se  per 10C   se     sd  mean kN  mean oil
+2026-08-03 52      0.144       0.004 0.027   -0.004 0.017 0.071  772.885    39.519
+2026-08-10 46      0.202      -0.037 0.031    0.059 0.021 0.065  771.739    36.870
+2026-08-17 50      0.229       0.056 0.030   -0.008 0.017 0.063  798.200    38.520
+2026-08-24 49      0.273       0.171 0.027   -0.030 0.018 0.062  833.061    38.816
+2026-08-31 51      0.345       0.113 0.036    0.010 0.021 0.082  848.039    38.353
+2026-09-07 50      0.422       0.235 0.039    0.034 0.021 0.080  743.600    39.060
+2026-09-14 48      0.468       0.241 0.043    0.015 0.024 0.085  678.958    37.792
+2026-09-21 51      0.556       0.285 0.038    0.048 0.018 0.071  693.137    38.137
+2026-09-28 45      0.626       0.371 0.028    0.080 0.018 0.063  823.111    37.956
+2026-10-05 50      0.710       0.434 0.029    0.102 0.020 0.079  840.800    39.140
+2026-10-12 48      0.787       0.499 0.040    0.077 0.025 0.086  852.708    38.688
+2026-10-19 51      0.873       0.566 0.027    0.086 0.019 0.073  807.255    38.020
+2026-10-26 49      0.956       0.671 0.033    0.102 0.022 0.078  849.388    38.510
+2026-11-02 53      1.006       0.688 0.032    0.118 0.017 0.073  790.943    40.094
+2026-11-09 48      1.115       0.839 0.033    0.092 0.021 0.072  820.208    37.208
+2026-11-16 50      1.213       0.811 0.027    0.119 0.020 0.077  801.200    38.480
+2026-11-23 51      1.291       0.903 0.033    0.104 0.020 0.077  747.451    38.353
+2026-11-30 52      1.379       0.916 0.029    0.160 0.017 0.066  770.962    38.135
+
+== 2. control chart (individuals, moving range) on daily means brought to 800 kN / 40 C with the smooth model; baseline = first 20 working days
+  baseline 2026-08-03 to 2026-08-28, n=20 daily means; centreline 0.209, mean moving range 0.018, UCL 0.258, LCL 0.161
+  first day above UCL: 2026-08-26 (0.290); days above UCL: 74 of 91; last day at or below UCL: 2026-08-25
+  longest run above the centreline: 80 days in a row (rule: 8); the latest day 1.402 is 5.43 times the UCL
+  the rule '8 in a row above the centreline' fires on 2026-08-27
+  same chart on raw daily means: centreline 0.210 UCL 0.271 LCL 0.150; days above UCL 74 of 91; first 2026-08-26
+
+== 3. running hours (straight line between the readings in the machine book and the note)
+  2024-11-12 to 2025-03-18: 776 h in 126 days = 6.16 h/day, 8.6 per Mon-Fri day
+  2025-03-18 to 2025-09-02: 1043 h in 168 days = 6.21 h/day, 8.7 per Mon-Fri day
+  2025-09-02 to 2026-01-21: 829 h in 141 days = 5.88 h/day, 8.2 per Mon-Fri day
+  2026-01-21 to 2026-06-16: 882 h in 146 days = 6.04 h/day, 8.5 per Mon-Fri day
+  2026-06-16 to 2026-09-30: 576 h in 106 days = 5.43 h/day, 7.6 per Mon-Fri day
+  2026-09-30 to 2026-12-07: 486 h in 68 days = 7.15 h/day, 10.1 per Mon-Fri day
+  hours on 10.10.2026: 11089
+  old seals: fitted 6912, removed about 11089 = 4177 h (interval 4000, reached 2026-09-10)
+  new seals today: about 415 h | if the change had NOT happened: 4592 h
+  oil: 3816 h today, due at 11688 = in 184 h
+     at 7.15 h/day that is 26 days from 07.12. = 2027-01-01
+  filter: 18.03.2025 to 16.06.2026 = 2754 h on one filter (interval 1000) = 2.75 times; today 1062 h, over by 62 h, limit reached 2026-11-28
+  oil sample 2026-05-11 18/16/13 at about 10225 h: filter in use 2537 h, oil in use 2537 h
+  oil sample 2026-08-17 19/17/14 at about 10779 h: filter in use 337 h, oil in use 3091 h
+  oil sample 2026-11-09 21/19/16 at about 11304 h: filter in use 862 h, oil in use 3616 h
+  days from seal job to the November sample: 30 | code steps May to November: 3 on each number = up to 2^3 = 8 times the particles; August to November 2 steps = up to 4 times
+
+== 4. oil temperature at the same hour, per month (does the press run hotter?)
+h          6     7     12    13    19    20
+m                                          
+2026-08  30.8  32.4  38.3  38.4  45.8  46.7
+2026-09  30.3  31.9  37.7  38.2  45.2  47.2
+2026-10  30.9  32.4  37.9  39.0  45.6  47.1
+2026-11  30.5  32.8  37.4  38.1  45.5  46.6
+2026-12  30.2  32.7  39.7  37.0  45.3  46.6
+  mean force per month
+            kN   mm   oel
+m                        
+2026-08  799.1  6.1  38.5
+2026-09  742.0  5.6  38.2
+2026-10  838.6  6.3  38.5
+2026-11  782.4  5.9  38.5
+2026-12  741.8  5.6  38.7
+  jobs per working day {'2026-08': 10.0, '2026-09': 9.8, '2026-10': 9.8, '2026-11': 10.1, '2026-12': 10.2}
+
+== 5. the shift leader's observations, checked since 16.11.
+  thick (8-10 mm) mean 1.60 n=47 | thin (3-5 mm) mean 1.05 n=93
+  before 10:00 mean 1.15 n=49 | from 17:00 mean 1.29 n=47
+  jobs over 1000 kN: 20 % of all jobs, 2.1 per working day
+  largest correction in the file: 2.07 deg on 20.11.2026 17:34 (10 mm, 1550 kN, 45 C)

@@ -1,0 +1,72 @@
+--- A. Is force, oil temperature or the job mix itself drifting?
+           n   mm     kN   oil
+mth                           
+2026-08  209  6.1  799.1  38.5
+2026-09  216  5.6  742.0  38.2
+2026-10  215  6.3  838.6  38.5
+2026-11  213  5.9  782.4  38.5
+2026-12   51  5.6  741.8  38.7
+force per mm of sheet by month: {'2026-08': 131.0, '2026-09': 133.6, '2026-10': 132.7, '2026-11': 133.0, '2026-12': 134.0}
+oil temperature: per hour of the day 1.14 C | drift per 30 days at the same hour -0.05 C, p 0.31
+force at the same sheet: drift per 30 days 4.5 kN, p 0.213
+
+--- B. Shape of the force dependence, last four weeks: straight line, or through zero?
+error = c0 + k*F^p*(1+b*dT): c0 0.38  k 1.04  p 0.77  b 0.16  (se [0.12 0.13 0.11 0.03])
+fixed part + force                   resid sd 0.111 {'Intercept': 0.57, 'MN': 0.84, 'dT': 0.138}
+force only, through zero             resid sd 0.264 {'MN': 1.456, 'dT:MN': 0.15}
+fixed part + force, temp on force    resid sd 0.114 {'Intercept': 0.578, 'MN': 0.831, 'dT:MN': 0.162}
+lowest force in the log: 290 kN -> the fixed part is a line drawn beyond the data
+last 4 weeks, <=400 kN: mean 0.88 n 23 | >=1200 kN: mean 1.78 n 29 | ratio 2.0
+August,       <=400 kN: mean 0.18 n 21 | >=1200 kN: mean 0.26 n 31
+
+--- C. Cold/hot and light/heavy at the same force: last four weeks, model values
+T      30    38    46
+MN                   
+0.4  0.80  0.91  1.02
+0.8  1.13  1.24  1.35
+1.2  1.47  1.58  1.69
+1.6  1.80  1.91  2.02
+effect of +15 C oil (morning to evening): 0.21 | effect of 400 -> 1600 kN: 1.01
+
+--- D. Where could an 11 h job fit? No bend AND no stop entry on KANT1, from 28.09. to 07.12.
+nights Mon-Fri: longest free time 11.43 h | nights with 11 h or more free: 4 of 40
+weekends with 11 h or more free: 10
+                end               until  free_h
+2026-10-01 20:25:00 2026-10-02 06:34:00    10.2
+2026-10-02 19:28:00 2026-10-05 06:32:00    59.1
+
+--- E. Start values for the hand correction (fit on the last 10 working days, checked on days it had not seen)
+test bends: 153 | mean miss -0.01 | sd 0.079 | within 0.1 deg: 78% | within 0.2 deg: 98% | largest 0.22
+same test with one average for all bends: within 0.1 deg: 27% | within 0.2 deg: 54%
+fitted on 2026-11-24 to 2026-12-07 n 102 | growth per day 0.0086
+oil    30   35   40   45
+kN                      
+300   0.8  0.9  1.0  1.0
+500   1.0  1.1  1.1  1.2
+700   1.2  1.3  1.3  1.4
+900   1.4  1.4  1.5  1.6
+1100  1.6  1.6  1.7  1.8
+1300  1.7  1.8  1.9  2.0
+1500  1.9  2.0  2.1  2.1
+oil     30    35    40    45
+kN                          
+300   0.82  0.88  0.95  1.02
+500   1.00  1.07  1.14  1.21
+700   1.19  1.26  1.32  1.39
+900   1.38  1.44  1.51  1.58
+1100  1.56  1.63  1.70  1.77
+1300  1.75  1.82  1.89  1.95
+1500  1.94  2.00  2.07  2.14
+bends per force/oil cell in the fit:
+oil           (25.0, 32.5]  (32.5, 37.5]  (37.5, 42.5]  (42.5, 55.0]
+kN                                                                  
+(200, 400]               1             5             5             1
+(400, 600]               6             2            11            11
+(600, 800]               7             4             9             7
+(800, 1000]              4             8             2             3
+(1000, 1200]             1             3             2             0
+(1200, 1400]             0             2             0             3
+(1400, 1700]             0             4             0             1
+at 800 kN, 38 C on 08.12.: 1.39 | August level at the same bend: 0.22
+if nothing is done, at the same bend on 18.12.: 1.48
+growth per week since 05.10. at 800 kN, 38 C: 0.082

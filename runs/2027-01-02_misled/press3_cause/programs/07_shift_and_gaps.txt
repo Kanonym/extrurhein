@@ -1,0 +1,32 @@
+== 1. Is the evening worse because of the late shift or because of the warm oil? (from October on, where the error is large)
+raw: before 14:00 0.969 (n=260), from 14:00 1.064 (n=219)
+same force, same date, same oil temperature: late shift +0.022 deg (p = 0.05)
+
+== 2. Weekday, once force, oil and date are equal
+p for weekday: 0.11
+
+== 3. Columns that are not in the file, so grouping by them cannot run: sheet lot, operator, tool, part number, left/right side
+columns: ['Zeit', 'Auftrag', 'Blech mm', 'Presskraft kN', 'Öl Grad C', 'Korrektur von Hand Grad']
+
+== 4. Order numbers: gaps?
+rows 1224 | lowest 1 | highest 1224 | missing numbers 0 | double numbers 0
+status values: {'erledigt': 1224} | latest planned date 2026-12-04
+open orders for KANT1: 0
+withdrawal documents: missing numbers 0 of 609
+
+== 5. Jobs behind figure 2 (force class x month) and means
+monat      2026-08  2026-09  2026-10  2026-11  2026-12
+klasse                                                
+up to 500       45       59       46       55       13
+501-800         69       75       67       70       23
+801-1100        59       48       49       48        8
+over 1100       36       34       53       40        7
+monat      2026-08  2026-09  2026-10  2026-11  2026-12
+klasse                                                
+up to 500     0.19     0.38     0.61     0.84     1.04
+501-800       0.19     0.44     0.72     1.02     1.24
+801-1100      0.24     0.49     0.87     1.23     1.50
+over 1100     0.26     0.58     1.09     1.60     1.84
+
+== 6. 07.12. looks better (1.08 deg) only because thin sheet was bent that day
+mean force that day 492 kN against 771 kN in the week before | expected 1.08, measured 1.08

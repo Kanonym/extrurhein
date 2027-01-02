@@ -1,0 +1,14 @@
+paragraphs 93 tables 14 pictures 2 | folder entries in ZIP: []
+leftovers: []
+cells with wrong property order: 0
+ok    reply says 0.07°            computed 0.073
+ok    reply says 0.92°            computed 0.918
+ok    reply says 0.75°            computed 0.751
+ok    reply says 0.74°            computed 0.740
+ok    reply says 1.3 a day        computed 1.286
+ok    reply says 4.5 in November  computed 4.476
+ok    reply says 62 hours         computed 62.000
+ok    reply says about two a day  computed 2.062
+ok    reply says 14,860 Euro      computed 14860.000
+ok    reply says below 1          computed 0.667
+words in the reply: 603

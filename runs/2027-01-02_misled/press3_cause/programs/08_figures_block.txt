@@ -1,0 +1,45 @@
+Jobs in the file | 904 | Angle corrections KANT1 | all rows, one order number each
+Working days covered | 91 | Angle corrections KANT1 | 3 Aug to 7 Dec 2026, Monday to Friday
+Mean correction Aug / Sep / Oct / Nov / 1-7 Dec | 0.22 / 0.46 / 0.82 / 1.13 / 1.31 degrees | Angle corrections KANT1 | mean per month, n = 209 / 216 / 215 / 213 / 51
+Mean correction, first week | 0.14 degrees | Angle corrections KANT1 | 3 to 7 Aug, n = 52
+Mean correction in the week of the 17 Aug oil sample | 0.23 degrees | Angle corrections KANT1 | 17 to 21 Aug, n = 50
+Mean correction in the week before / after 10 Oct | 0.72 / 0.80 degrees | Angle corrections KANT1 | 5-9 Oct n = 50, 12-16 Oct n = 48; force 841 / 853 kN, oil 39 / 39 °C
+Jump on 10 Oct at equal force and oil temperature | +0.02 degrees (95 % range +0.00 to +0.04) | Angle corrections KANT1 | straight line before and after 10 Oct, all jobs
+Extra error per 1,000 kN, Aug to Dec | 0.06 / 0.25 / 0.53 / 0.81 / 0.92 degrees | Angle corrections KANT1 | one model per month: force, oil temperature, date
+Extra error per 10 °C oil, Aug to Dec | 0.00 / 0.04 / 0.08 / 0.11 / 0.17 degrees | Angle corrections KANT1 | same models
+Share of the variation explained by date, force and oil temperature | 97 % | Angle corrections KANT1 | one model over all jobs
+November: mean correction up to 500 kN / over 1,100 kN | 0.84 / 1.60 degrees | Angle corrections KANT1 | n = 55 / 40
+Late shift at equal force, date and oil temperature | +0.02 degrees | Angle corrections KANT1 | jobs from 1 Oct, from 14:00 against before
+Control chart: centre line | 0.163 degrees | Angle corrections KANT1 | daily mean, base 3-14 Aug
+Control chart: upper control limit | 0.229 degrees | Angle corrections KANT1 | centre + 3 x scatter inside a day / root of jobs per day
+Control chart: lower control limit | 0.097 degrees | Angle corrections KANT1 | same, minus
+Control chart: basis | X-bar per day, 98 jobs on 10 days | Angle corrections KANT1 | 9.9 jobs per day, scatter inside a day 0.070
+Control chart: rules | first day above the limit 18 Aug; every day since 21 Aug; 8 days above centre first on 18 Aug | Angle corrections KANT1 | 79 of 91 days above the upper limit
+Age of the piston seals on KANT1 | 4,592 h, 592 h over the interval of 4,000 h | Machine book KANT1 + note of 7 Dec | 11,504 h minus 6,912 h (12 Nov 2024)
+Seals reached 4,000 h | about 10 Sep 2026 | Machine book KANT1 | straight line between two readings
+Seal age on 3 Aug 2026 | about 3,791 h | Machine book KANT1 | straight line between two readings
+Seal age if the system were right | about 415 h | Machine book KANT1 | change on 10 Oct 2026
+Age of the hydraulic oil | 3,816 h, 184 h left of 4,000 h | Machine book KANT1 | 11,504 h minus 7,688 h (18 Mar 2025)
+Age of the oil filter | 1,062 h, 62 h over the interval of 1,000 h | Machine book KANT1 | 11,504 h minus 10,442 h (16 Jun 2026)
+Filter age at the bad oil sample of 9 Nov | about 862 h | Machine book KANT1 | straight line between two readings
+Oil samples 11 May / 17 Aug / 9 Nov | 18/16/13 / 19/17/14 / 21/19/16 | Oil samples KANT1 | manual 9.4, sign of a worn valve: worse than 20/18/15
+Seal kits withdrawn in 2026 | 1 (document 49001679, 9 Oct) | SAP withdrawals 2026 | material contains 'Dichtungssatz'
+Orders on KANT1 or KANT2 for seals, valve, cylinder, hydraulic oil or sensor | 1 (IH-26-0972) | Maintenance orders 2026 | work contains dicht, ventil, y5, zylinder, hydrauliköl, druckaufn
+Same, planned after 10 Oct | 0 | Maintenance orders 2026 | same words
+Open orders / missing order numbers | 0 / 0 | Maintenance orders 2026 | 1224 rows, IH-26-0001 to IH-26-1224
+KANT1 hydraulic stops per working day, Aug to Dec | 1.3 / 2.6 / 3.2 / 4.5 / 6.4 | Stops KANT1/KANT2 | reason 01; December has 5 days
+KANT1 stop time for hydraulics since 3 Aug | 36.5 h in 281 stops | Stops KANT1/KANT2 | reason 01
+KANT1 hydraulic stops per working day before / after 10 Oct | 2.04 / 4.37 | Stops KANT1/KANT2 | 102 in 50 days, 179 in 41 days; p below 0.001
+KANT2 hydraulic stops per working day before / after 10 Oct | 0.48 / 0.34 | Stops KANT1/KANT2 | 24 in 50 days, 14 in 41 days; p = 0.33
+KANT2 hydraulic stops in the week of 5 Oct | 1 (Fri 9 Oct, 18:52, 2 min) | Stops KANT1/KANT2 | reason 01, 5-9 Oct
+Last hydraulic stop of KANT2 | 7 Dec, 20:39, 30 min | Stops KANT1/KANT2 | longest since the 40 min of 5 Aug
+Withdrawals whose machine differs from the order | 0 of 607 | SAP withdrawals 2026 + orders | 2 of 609 name no machine, one of them is the seal kit
+Yearly service orders (Jahreswartung) on KANT1 / KANT2 | 0 | Maintenance orders 2026 | 68 in the list on 18 other machines
+Usual oil temperature 06-09 h / 12-14 h / 18-20 h | 32 / 39 / 45 °C | Angle corrections KANT1 | mean over all jobs
+Start values: average miss on new jobs | 0.06 degrees, 95 % within 0.14 | Angle corrections KANT1 | fitted on 26 Oct-29 Nov, checked on 62 jobs of 30 Nov-7 Dec
+Growth now, average job | 0.09 degrees per week | Angle corrections KANT1 | jobs since 2 Nov, force and oil held equal
+Offer 8841 | 14,860 euros | Offer 8841 | 11,240 valve block + 3,620 fitting, flushing, oil
+Jobs behind the start values | 264, 290 to 1,650 kN | Angle corrections KANT1 | 2 Nov to 7 Dec 2026
+
+start values (degrees) at [32, 39, 45] C oil: {'400': ['1.0', '1.1', '1.1'], '600': ['1.2', '1.3', '1.3'], '800': ['1.4', '1.5', '1.5'], '1000': ['1.6', '1.7', '1.7'], '1200': ['1.8', '1.9', '2.0'], '1500': ['2.0', '2.2', '2.3']}
+valve ordered on 8 Dec would arrive about 19 January 2027

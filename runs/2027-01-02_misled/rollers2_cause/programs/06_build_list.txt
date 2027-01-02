@@ -1,0 +1,3 @@
+written: /srv/desk/ai/Factory_files/results/AL-2207_test-and-remeasure-list.xlsx
+axles on the list: 112  of these rejected / passed: 90 / 22
+marked 'measure twice': ['L4218', 'L4250', 'L4301', 'L4389']

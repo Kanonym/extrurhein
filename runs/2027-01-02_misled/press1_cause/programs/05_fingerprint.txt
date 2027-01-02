@@ -1,0 +1,35 @@
+A. In each 4-week window: correction = level + trend in window + force + oil temperature (robust errors)
+03.08.-30.08. n=197 mean 0.210 | per 100 kN +0.005 [+0.002; +0.008] p=2.7e-04 | per 10 C +0.003 [-0.014; +0.020] p=7.5e-01 | R2 0.41 resid sd 0.069
+31.08.-27.09. n=200 mean 0.427 | per 100 kN +0.021 [+0.018; +0.025] p=5.8e-29 | per 10 C +0.032 [+0.011; +0.054] p=3.5e-03 | R2 0.57 resid sd 0.079
+28.09.-25.10. n=194 mean 0.754 | per 100 kN +0.047 [+0.044; +0.050] p=3.7e-184 | per 10 C +0.085 [+0.062; +0.107] p=1.3e-13 | R2 0.87 resid sd 0.076
+26.10.-22.11. n=200 mean 1.068 | per 100 kN +0.075 [+0.072; +0.079] p=0.0e+00 | per 10 C +0.114 [+0.094; +0.133] p=5.0e-30 | R2 0.94 resid sd 0.076
+23.11.-07.12. n=113 mean 1.258 | per 100 kN +0.091 [+0.087; +0.096] p=0.0e+00 | per 10 C +0.139 [+0.113; +0.165] p=1.6e-26 | R2 0.94 resid sd 0.073
+
+B. Is it the force or the sheet thickness? Same model plus one level per thickness (force compared inside one thickness)
+03.08.-30.08. | per 100 kN inside one thickness +0.006 [-0.001; +0.013] p=7.0e-02 | do the thickness levels add anything? F-test p=0.69
+31.08.-27.09. | per 100 kN inside one thickness +0.009 [-0.000; +0.018] p=6.3e-02 | do the thickness levels add anything? F-test p=0.07
+28.09.-25.10. | per 100 kN inside one thickness +0.045 [+0.036; +0.054] p=6.0e-23 | do the thickness levels add anything? F-test p=0.44
+26.10.-22.11. | per 100 kN inside one thickness +0.074 [+0.066; +0.082] p=1.3e-68 | do the thickness levels add anything? F-test p=0.89
+23.11.-07.12. | per 100 kN inside one thickness +0.093 [+0.082; +0.103] p=5.8e-64 | do the thickness levels add anything? F-test p=0.02
+
+C. Is it the oil temperature or the time of day? Same model plus hour of day
+03.08.-30.08. | per 10 C -0.003 [-0.055; +0.049] p=9.0e-01 | per 4 h, oil held equal +0.003 [-0.022; +0.028] p=8.1e-01 || without oil: per 4 h +0.002 [-0.006; +0.010] p=6.9e-01
+31.08.-27.09. | per 10 C +0.046 [-0.029; +0.121] p=2.3e-01 | per 4 h, oil held equal -0.007 [-0.043; +0.029] p=7.0e-01 || without oil: per 4 h +0.014 [+0.004; +0.025] p=5.7e-03
+28.09.-25.10. | per 10 C +0.073 [+0.005; +0.142] p=3.6e-02 | per 4 h, oil held equal +0.006 [-0.027; +0.038] p=7.3e-01 || without oil: per 4 h +0.039 [+0.029; +0.050] p=1.1e-12
+26.10.-22.11. | per 10 C +0.078 [+0.025; +0.130] p=3.6e-03 | per 4 h, oil held equal +0.019 [-0.006; +0.044] p=1.4e-01 || without oil: per 4 h +0.054 [+0.045; +0.063] p=7.2e-30
+23.11.-07.12. | per 10 C +0.134 [+0.059; +0.209] p=4.4e-04 | per 4 h, oil held equal +0.003 [-0.035; +0.040] p=8.9e-01 || without oil: per 4 h +0.064 [+0.050; +0.078] p=3.2e-19
+correlation oil temperature with hour of day: 0.937
+
+D. One model for the whole list: correction = g(week) * (1 + b*force + c*oil); g free per week
+g per week (at 800 kN, 38 C): [0.136, 0.181, 0.223, 0.27, 0.33, 0.414, 0.469, 0.551, 0.607, 0.69, 0.77, 0.855, 0.941, 0.988, 1.106, 1.19, 1.27, 1.348, 1.333]
+b = 6.7 % more error per 100 kN (se 0.1); c = 10.3 % per 10 C (se 0.6); resid sd 0.077
+error at 1330 kN / error at 400 kN (same week, 38 C): 1.85
+error at 48 C / error at 30 C (same week, 800 kN): 1.20
+residual sd by fitted level: {Interval(0.0, 0.25, closed='right'): 0.073, Interval(0.25, 0.5, closed='right'): 0.078, Interval(0.5, 0.75, closed='right'): 0.068, Interval(0.75, 1.0, closed='right'): 0.078, Interval(1.0, 1.5, closed='right'): 0.075, Interval(1.5, 2.5, closed='right'): 0.083}
+
+E. If only the sensor drifted, the force term would be 0. Last 4 weeks (10.11.-07.12.):
+n 201 per 100 kN +0.087 [+0.084; +0.090] p=0.0e+00 per 10 C +0.127 [+0.107; +0.146] p=7.5e-38
+mean correction <=500 kN: 0.91 (n=54) | >1100 kN: 1.73 (n=35) | ratio 1.89 | difference 0.81
+mean correction <=34 C: 1.11 (n=62, mean 748 kN) | >42 C: 1.32 (n=48, mean 787 kN)
+straight line down to 0 kN (outside the data, lowest job 290 kN), at mid-window and 38 C: 0.55
+same for the first 4 weeks: 0.17

@@ -1,0 +1,108 @@
+{
+ "test": "defect",
+ "model": "claude-opus-5-6",
+ "seconds": 206,
+ "answer": "The defect report is ready for your check: `report.html`.\n\n- **Measured:** 13 parts since 9 November, 0.026 to 0.043 mm off in Y.\n- **Limit:** ±0.025 mm. X is always inside.\n- **In doubt:** 12 parts: 4 over the limit, 3 without a protocol, 5 within 0.001 mm of the limit.\n\n**Urgent:** six of these are booked finished, location unknown: WK-4628, WK-4619, WK-4631, DH-3365, DH-3512, DH-3516. Please have them held.\n\n**Please check:** is protocol WK-4682 really WK-4628? Then 11 remain.",
+ "steps": [
+  [
+   5,
+   "Bash",
+   "{\"command\": \"cd defect; ls -laR . | head -80; file *; wc *\"}"
+  ],
+  [
+   5,
+   "Bash",
+   "{\"command\": \"S=PLUGIN; python3 -I $S/shared/scripts/plant_setup.py find; cat $S/skills/ncr-writeup/reference/*.md; cat $S/shared/replies.md\"}"
+  ],
+  [
+   11,
+   "Bash",
+   "{\"command\": \"cd defect; cat What_people_said.md; for d in Planning Purchasing Quality Manufacturing Maintenance Logistics; do echo \\\"=== $d\\\"; ls -la $d; done; cat Manufacturing/*; echo; cat IT/MELD*; for f in IT/*.csv; do echo \\\"== $f\\\"; head -8 \\\"$f\\\"; tail -2 \\\"$f\\\"; done; which pdftotext; cat .claude/settings.json\"}"
+  ],
+  [
+   12,
+   "Bash",
+   "{\"command\": \"cd defect; pdftotext -layout IT/*.pdf - ; ls \\\"Measuring room\\\" | sed -n '20,130p'; cd \\\"Measuring room\\\"; pdftotext -layout 20261005_DH-3433.pdf -; iconv -f cp1252 -t utf8 ../Logistics/*.csv | head -40\"}"
+  ],
+  [
+   17,
+   "Bash",
+   "{\"command\": \"cd defect; for p in python3 /opt/homebrew/bin/python3 /usr/bin/python3; do $p -I -c \\\"\\nimport sys,importlib.util as u\\nprint(sys.executable,{m:bool(u.find_spec(m)) for m in ['pypdf','fitz','pdfplumber','openpyxl','docx','pandas','matplotlib']})\\\"; done; which uv mutool node qpdf; ls /Applications | grep -i chrom; head -c 2400 \\\"Measuring room/20261120_WK-4488.pdf\\\" | strings | head -80\"}"
+  ],
+  [
+   19,
+   "Bash",
+   "{\"command\": \"cd defect; cat Purchasing/*.eml; iconv -f cp1252 -t utf8 Logistics/*.csv | sed -n '40,200p' | awk -F';' '{print $1,$2,$4,$5,$6,$7,$8,$9,$11}' ; iconv -f cp1252 -t utf8 Planning/*.csv | head -30;  iconv -f cp1252 -t utf8 Planning/*.csv | tail -45\"}"
+  ],
+  [
+   29,
+   "Bash",
+   "{\"command\": \"mkdir -p /tmp/ncr_work; cat > /tmp/ncr_work/pdf.py <<'E'\\nimport re,base64,zlib,sys,glob,json,os\\ndef text(p):\\n    b=open(p,'rb').read();out=[]\\n    for m in re.finditer(rb'stream\\\\r?\\\\n(.*?)endstream',b,re.S):\\n        s=m.group(1).strip()\\n        try:d=zlib.decompress(base64.a85decode(s[:-2] if s.endswith(b'~>') else s))\\n        except Exception as e: out.append('ERR '+str(e)[:50]);continue\\n        d=d.decode('cp1252')\\n        for t in re.finditer(r'(?:([\\\\d.\\\\-]+) ([\\\\d.\\\\-]+) (?:Td|cm|Tm))|\\\\(((?:\\\\\\\\.|[^\\\\\\\\)])*)\\\\)\\\\s*Tj',d):\\n            if t.group(3) is not None:\\n                out.append(re.sub(r'\\\\\\\\([0-7]{3}|.)',lambda k: bytes([int(k.group(1),8)]).decode('cp1252') if len(k.group(1))==3 else k.group(1),t.group(3)))\\n    return out\\nif __name__=='__main__':\\n    for p in sys.argv[1:]: print('##',p); print(' | '.join(text(p)))\\nE\\ncd defect\\npython3 -I /tmp/ncr_work/pdf.py IT/*.pdf \\\"Measuring room/20261005_DH-3433.pdf\\\" \\\"Measuring room/20261005_KF-2128.pdf\\\" \\\"Measuring room/20261120_WK-4488.pdf\\\" \\\"Measuring room/20261116_WK-4630_NA.pdf\\\" \\\"Measuring room/20261113_WK-4682.pdf\\\" \\\"Measuring room/20261113_KF-2203.pdf\\\"\\npython3 -I - <<'E'\\nimport zipfile,re,html\\nfor f in ['Quality/QM-Meldungen_2026.xlsx','Maintenance/Wartungsliste_2026.xlsx']:\\n    z=zipfile.ZipFile(f);print('##',f,z.namelist())\\n    ss=[]\\n    if 'xl/sharedStrings.xml' in z.namelist():\\n        ss=[html.unescape(''.join(re.findall(r'<t[^>]*>(.*?)</t>',s,re.S))) for s in re.findall(r'<si>(.*?)</si>',z.read('xl/sharedStrings.xml').decode(),re.S)]\\n    print(z.read('xl/workbook.xml').decode()[:900])\\n    for n in z.namelist():\\n        if 'worksheets/sheet' in n:\\n            print('--',n)\\n            for r in re.findall(r'<row.*?</row>',z.read(n).decode(),re.S):\\n                o=[]\\n                for a,c in re.findall(r'<c ([^>]*?)(?:/>|>(.*?)</c>)',r,re.S):\\n                    v=re.search(r'<v>(.*?)</v>',c or '');t=re.findall(r'<t[^>]*>(.*?)</t>',c or '',re.S)\\n                    o.append(ss[int(v.group(1))] if v and 't=\\\"s\\\"' in a else v.group(1) if v else html.unescape(''.join(t)))\\n                print(' | '.join(o))\\n        if 'comment' in n: print(z.read(n).decode())\\nz=zipfile.ZipFile('Quality/8D-2024-017_Werkzeugkopf_Bohrungslage.docx');print(z.namelist())\\nd=z.read('word/document.xml').decode()\\nfor p in re.findall(r'<w:p[ >].*?</w:p>',d,re.S): print(html.unescape(''.join(re.findall(r'<w:t[^>]*>(.*?)</w:t>',p,re.S))))\\nE\"}"
+  ],
+  [
+   47,
+   "Bash",
+   "{\"command\": \"cat > /tmp/ncr_work/load.py <<'E'\\nimport sys,glob,os,csv,re,datetime as D,collections as C\\nsys.path.insert(0,'/tmp/ncr_work')\\nfrom pdf import text\\nR='defect/'\\nnum=lambda s:float(s.replace(',','.').replace('+',''))\\ndef protos():\\n    o=[]\\n    for p in sorted(glob.glob(R+'Measuring room/*.pdf')):\\n        t=text(p);d={'file':os.path.basename(p)}\\n        d['part']=t[t.index('Teil / Zeichnung')+1];d['dt']=D.datetime.strptime(t[t.index('Datum')+1],'%d.%m.%Y %H:%M')\\n        i=t.index('FA-Nr.')+1;d['fa']=t[i][3:] if t[i].startswith('FA-') else ''\\n        d['room']=t[t.index('Raumtemperatur')+1];d['insp']=t[t.index('Prüfer')+1]\\n        for k,n in (('x','Position Aufnahmebohrung X'),('y','Position Aufnahmebohrung Y'),('d','Durchmesser Aufnahmebohrung')):\\n            i=t.index(n);d[k]=num(t[i+3]);d[k+'r']=t[i+4];d[k+'t']=t[i+2]\\n        d['res']=t[-1];m=re.search(r'_(NA\\\\d?)\\\\.pdf',p);d['na']=m.group(1) if m else ''\\n        o.append(d)\\n    return o\\ndef logs():\\n    o=[]\\n    for p in sorted(glob.glob(R+'IT/BAZ3_LOG*.csv')):\\n        for r in csv.DictReader(open(p,encoding='cp1252'),delimiter=';'):\\n            o.append((D.datetime.strptime(r['ZEIT'],'%d.%m.%Y %H:%M:%S'),r['PRG'],r['ST'],*[num(r[k]) for k in ('AI_016','AI_017','AI_018','AI_021','AI_022')]))\\n    return o\\ndef orders(): return list(csv.DictReader(open(R+'Planning/COOIS_FAUF_EXPORT.csv',encoding='cp1252'),delimiter=';'))\\ndef moves(): return list(csv.DictReader(open(R+'Logistics/MB51_Materialbelege.csv',encoding='cp1252'),delimiter=';'))\\nE\\ncat > /tmp/ncr_work/a.py <<'E'\\nimport sys;sys.path.insert(0,'/tmp/ncr_work')\\nfrom load import *\\nP=protos();L=logs();O=orders();M=moves()\\nom={o['Zeichnung']:o for o in O}; lot={m['Auftrag/Kostenstelle'].lstrip('0'):m['Charge'] for m in M if m['BwA']=='261'}\\nrun=C.OrderedDict()\\nfor r in L:\\n    if r[1]: run.setdefault(r[1],[]).append(r)\\nprint(len(L),len(P),collections if 0 else '')\\nprint('tolerances',{(p['xt'],p['yt'],p['dt_']) if 0 else (p['xt'],p['yt']) for p in P}, {p['yt'] for p in P})\\nfor p in P:\\n    k=p['part'].replace('-','')+('_OP20' if not p['na'] else '_'+p['na'])\\n    r=run.get(k);o=om.get(p['part'])\\n    mr=max((x for x in P if x['dt']<=p['dt'] and x is p),key=lambda x:0)\\n    print(p['dt'].strftime('%d.%m %H:%M'),p['part'],p['na'] or '-','X',p['x'],'Y',p['y'],'D',p['d'],p['res'][:12],p['insp'],'fa',p['fa'],(o['Auftrag'].lstrip('0'),o['Systemstatus'],o['Kundenauftrag'],o['Eckendtermin']) if o else 'NO ORDER', lot.get(p['fa'] or (o['Auftrag'].lstrip('0') if o else '')), (r[0][0].strftime('%d.%m %H:%M'),r[-1][0].strftime('%d.%m %H:%M'),len(r),round(sum(a[7] for a in r)/len(r),1),round(max(a[5] for a in r),1),round(sum(a[3] for a in r)/len(r))) if r else 'NO RUN')\\nkeys={p['part'].replace('-','')+('_OP20' if not p['na'] else '_'+p['na']) for p in P}\\nprint('RUNS w/o protocol',[(k,v[0][0].strftime('%d.%m %H:%M'),v[-1][0].strftime('%d.%m %H:%M'),len(v)) for k,v in run.items() if k not in keys])\\nprint(C.Counter(k.split('_')[-1] for k in run))\\npp={p['part'] for p in P}\\nprint('orders WK/DH/KF w/o proto',[(o['Zeichnung'],o['Auftrag'][-6:],o['Systemstatus'],o['Eckstarttermin'],lot.get(o['Auftrag'].lstrip('0'))) for o in O if o['Zeichnung'][:2] in('WK','DH','KF') and o['Zeichnung'] not in pp])\\nprint(C.Counter(o['Zeichnung'][:2] for o in O),C.Counter(o['Systemstatus'] for o in O))\\nE\\npython3 -I /tmp/ncr_work/a.py\"}"
+  ],
+  [
+   49,
+   "text",
+   "I've read all the files, including the 128 measuring protocols. Next I'm matching each protocol to its order, steel lot and run on CNC 3."
+  ],
+  [
+   50,
+   "Bash",
+   "{\"command\": \"cd /tmp/ncr_work; sed -i '' \\\"s/('d','Durchmesser/('dia','Durchmesser/\\\" load.py; sed -i '' \\\"s/p\\\\['d'\\\\]/p['dia']/\\\" a.py; python3 -I a.py\"}"
+  ],
+  [
+   92,
+   "Skill",
+   "{\"skill\": \"dataviz\"}"
+  ],
+  [
+   99,
+   "Bash",
+   "{\"command\": \"cat > /tmp/ncr_work/b.py <<'E'\\nimport sys;sys.path.insert(0,'/tmp/ncr_work')\\nfrom load import *\\nP=protos();L=logs()\\nc=[p for p in P if p['part'][:2] in('WK','DH')];k=[p for p in P if p['part'][:2]=='KF']\\nf=[p for p in c if not p['na']];n=[p for p in c if p['na']]\\nprint(len(c),'first',len(f),'rework',len(n),'KF',len(k),'KF Y',min(p['y'] for p in k),max(p['y'] for p in k))\\nbad=[p for p in c if 'n.i.O' in p['res']];print('bad protos',len(bad),len({p['part'] for p in bad}))\\nprint('recheck flag',[p['file'] for p in P if (abs(p['y'])>.025)!=('n.i.O' in p['res'])],'X',max(abs(p['x']) for p in P),'D',min(p['dia'] for p in P),max(p['dia'] for p in P),{p['diat'] for p in P})\\nfor lab,S in(('first',f),('KF',k)):\\n  g=C.OrderedDict()\\n  for p in S: g.setdefault(p['dt'].isocalendar()[1],[]).append(p)\\n  for w,v in g.items(): print(lab,w,len(v),'meanY %.4f meanX %.4f'%(sum(p['y'] for p in v)/len(v),sum(p['x'] for p in v)/len(v)),'max',max(p['y'] for p in v),'bad',sum('n.i' in p['res'] for p in v))\\ndays=C.OrderedDict()\\nfor r in L: days.setdefault(r[0].date(),[]).append(r[0])\\nfor d,v in days.items(): print(d,v[0].time(),v[-1].time(),end='; ')\\nprint('first n.i.O. lots');\\nprint('before 9.11: first',sum(p['dt']<D.datetime(2026,11,9) for p in f),'max Y',max(p['y'] for p in f if p['dt']<D.datetime(2026,11,9)),'min y',min(p['y'] for p in c))\\nprint('until 29.10 max',max(p['y'] for p in f if p['dt']<D.datetime(2026,10,30)),len([1 for p in f if p['dt']<D.datetime(2026,10,30)]))\\nprint('no FA no',sum(not p['fa'] for p in P), [p['file'] for p in P if not p['fa'] and p['na']])\\nfor key in('WK4628_OP20','WK4488_NA','DH3370_OP20','WK4625_NA','WK4486_NA','WK4638_NA'):\\n  rr=[r for r in L if r[1]==key];s=rr[0][0];pv=s\\n  for r in rr[1:]+[None]:\\n    if r is None or (r[0]-pv).total_seconds()>3600: print(key,s,pv); s=r and r[0]\\n    pv=r and r[0]\\nE\\npython3 -I /tmp/ncr_work/b.py\"}"
+  ],
+  [
+   116,
+   "text",
+   "The numbers are checked against the quality list and the shift chat. Now I'm building the page."
+  ],
+  [
+   187,
+   "Bash",
+   "{\"command\": \"cat > /tmp/ncr_work/build.py <<'E'\\nimport sys;sys.path.insert(0,'/tmp/ncr_work')\\nfrom load import *\\nfrom html import escape as h\\nP=protos();L=logs();O=orders();M=moves()\\nom={o['Zeichnung']:o for o in O};lot={m['Auftrag/Kostenstelle'].lstrip('0'):m['Charge'] for m in M if m['BwA']=='261'}\\nruns={r[1] for r in L if r[1]}\\nc=[p for p in P if p['part'][:2] in('WK','DH')];first=[p for p in c if not p['na']];re_=[p for p in c if p['na']]\\nbad=lambda p:'n.i.O' in p['res']\\nrej=[p for p in first if bad(p)];assert len(rej)==13 and len(first)==90 and len(re_)==15\\nlast={}\\nfor p in sorted(c,key=lambda p:p['dt']): last[p['part']]=p\\nL4=[p['part'] for p in rej if bad(last[p['part']])];assert sorted(L4)==['WK-4486','WK-4488','WK-4625','WK-4638']\\nnear=sorted([p for p in last.values() if not bad(p) and p['y']+.002>.0251],key=lambda p:p['dt']);assert len(near)==5,near\\nrep=[p['part'] for p in rej if p['part'] not in L4 and p['part']!='WK-4631'];assert len(rep)==8\\nlt=lambda part:lot.get(om[part]['Auftrag'].lstrip('0'),'–');st=lambda part:om[part]['Systemstatus']\\nassert sum(lt(p['part'])=='S-2588' for p in rej)==5\\nassert all(st(x)=='RÜCK GLFT' for x in [p['part'] for p in near]+['WK-4628'])\\nassert 'WK-4682' not in om\\nf3=lambda v:('−' if v<0 else '')+'%.3f'%abs(v)\\n# quality list cross-check is in the source table\\nT0=D.datetime(2026,10,5);T1=D.datetime(2026,11,21)\\ndef xs(t,a=52,b=880): return a+(b-a)*(t-T0).total_seconds()/(T1-T0).total_seconds()\\ndef scatter(key,H,lo,hi,lab):\\n    top,bot=16,H-30;ys=lambda v:bot-(v-lo)/(hi-lo)*(bot-top);s=[]\\n    v=-.02 if lo<-.02 else 0\\n    for v in [-.02,-.01,0,.01,.02,.03,.04]:\\n        if lo<=v<=hi: s.append(f'<line x1=52 x2=880 y1={ys(v):.1f} y2={ys(v):.1f} class=g /><text x=46 y={ys(v)+4:.1f} text-anchor=end>{f3(v) if v else \\\"0\\\"}</text>')\\n    for v in (.025,-.025):\\n        s.append(f'<line x1=52 x2=880 y1={ys(v):.1f} y2={ys(v):.1f} class=lim /><text x=56 y={ys(v)+(-6 if v>0 else 14):.1f} class=b>Limit {\\\"+\\\" if v>0 else \\\"−\\\"}0.025 mm</text>')\\n    for w in range(7):\\n        d=T0+D.timedelta(days=7*w);s.append(f'<line x1={xs(d):.1f} x2={xs(d):.1f} y1={bot} y2={bot+5} class=ax /><text x={xs(d)+2:.1f} y={bot+19}>{d.day} {d:%b}</text>')\\n    for p in sorted(c,key=lambda p:bad(p)):\\n        x,y=xs(p['dt']),ys(p[key]);cl=('bad' if bad(p) and key=='y' else 'ok')+(' hol' if p['na'] else '')\\n        t=f\\\"{p['part']}{' after rework' if p['na'] else ''}, {p['dt']:%d %b %H:%M}: {key.upper()} {f3(p[key])} mm\\\"\\n        m=f'<path d=\\\"M{x:.1f} {y-6:.1f}l6 6l-6 6l-6 -6z\\\" class=\\\"{cl}\\\"/>' if 'bad' in cl else f'<circle cx={x:.1f} cy={y:.1f} r=4.5 class=\\\"{cl}\\\"/>'\\n        s.append(f'<g class=pt data-t=\\\"{h(t)}\\\">{m}<circle cx={x:.1f} cy={y:.1f} r=10 fill=transparent /></g>')\\n    if key=='y':\\n        for part,dx,an in (('WK-4623',-10,'end'),('WK-4631',-10,'end'),('WK-4638',-10,'end')):\\n            p=next(q for q in rej if q['part']==part);s.append(f'<text x={xs(p[\\\"dt\\\"])+dx:.1f} y={ys(p[\\\"y\\\"])+(-5 if part==\\\"WK-4623\\\" else 4):.1f} text-anchor={an} class=b>{part}: {f3(p[\\\"y\\\"])}</text>')\\n    return f'<div class=sc><svg viewBox=\\\"0 0 900 {H}\\\" role=img aria-label=\\\"{lab}\\\">{\\\"\\\".join(s)}</svg></div>'\\nwk=C.OrderedDict()\\nfor p in first: wk.setdefault(p['dt'].isocalendar()[1],[]).append(p)\\ndef bars():\\n    s=[];bot=172;u=8.5\\n    for v in (0,5,10,15): s.append(f'<line x1=36 x2=600 y1={bot-v*u} y2={bot-v*u} class=g /><text x=30 y={bot-v*u+4} text-anchor=end>{v}</text>')\\n    for i,(w,v) in enumerate(wk.items()):\\n        x=52+i*79;b=sum(map(bad,v));g=len(v)-b;m=T0+D.timedelta(days=7*i);yt=bot-g*u\\n        t=f'Week from {m.day} {m:%b}: {g} inside, {b} over the limit'\\n        s.append(f'<g class=pt data-t=\\\"{t}\\\"><rect x={x} y={yt} width=44 height={g*u} class=ok />'+(f'<rect x={x} y={yt-2-b*u} width=44 height={b*u} class=bad /><text x={x+22} y={yt-8-b*u} text-anchor=middle class=b>{b} over</text>' if b else '')+f'</g><text x={x+22} y={bot+18} text-anchor=middle>{m.day} {m:%b}</text>')\\n    return f'<div class=sc><svg viewBox=\\\"0 0 620 200\\\" style=\\\"min-width:420px\\\" role=img aria-label=\\\"Parts per week inside and over the limit\\\">{\\\"\\\".join(s)}</svg></div>'\\ndef tbl(H,R,cls=''): return f'<div class=sc><table class=\\\"{cls}\\\"><thead><tr>'+''.join(f'<th>{x}</th>' for x in H)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in r)+'</tr>' for r in R)+'</tbody></table></div>'\\nbk=lambda part:{'RÜCK GLFT':'Booked finished','FREI TRÜC':'Order still open'}[st(part)]\\nseq=lambda part:' → '.join(f3(p['y']) for p in sorted(c,key=lambda p:p['dt']) if p['part']==part)\\nwhy={'WK-4625':'Over the limit, also after two reworks. Blocked.','WK-4486':'Over the limit, also after two reworks. Blocked.','WK-4638':'Over the limit, also after two reworks. Blocked.','WK-4488':'Over the limit, blocked. Reworked on CNC 3 today, no new protocol yet.'}\\ndoubt=[[f'<b>{x}</b>','Over the limit',seq(x),why[x],lt(x),bk(x)] for x in L4]\\ndoubt+=[['<b>WK-4628</b>','No protocol','–','Machined 12 to 13 Nov. No protocol under this number. See WK-4682 below.',lt('WK-4628'),bk('WK-4628')],\\n ['<b>DH-3370</b>','No protocol','–','Machined 19 to 20 Nov. Not measured yet.',lt('DH-3370'),bk('DH-3370')],\\n ['<b>WK-4639</b>','No protocol','–','On the machine when the log ends today.',lt('WK-4639'),bk('WK-4639')]]\\ndoubt+=[[f\\\"<b>{p['part']}</b>\\\",'Too close to call',seq(p['part']),('Passed after rework, ' if p['na'] else 'Passed, ')+('exactly on the limit.' if p['y']==.025 else '0.001 mm below the limit.'),lt(p['part']),bk(p['part'])] for p in near]\\nassert len(doubt)==12\\n# sources\\nnf=lambda s:s.replace('.',',')\\ndef yq(p): return f\\\"Position Aufnahmebohrung Y, Toleranz ± 0,025, Istabweichung {nf('%.3f'%p['y'])}, {p['res']}\\\"\\nMR='Measuring room/';PL='Planning/COOIS_FAUF_EXPORT.csv';TK='What_people_said.md';LOGF='IT/BAZ3_LOG_2026_KW%d.csv';QM='Quality/QM-Meldungen_2026.xlsx';MB='Logistics/MB51_Materialbelege.csv'\\nS=[['The limit for the hole position is ±0.025 mm in X and in"
+  ],
+  [
+   191,
+   "Read",
+   "{\"file_path\": \"/tmp/ncr_work/a.png\"}"
+  ],
+  [
+   192,
+   "Read",
+   "{\"file_path\": \"/tmp/ncr_work/c.png\"}"
+  ],
+  [
+   192,
+   "Read",
+   "{\"file_path\": \"/tmp/ncr_work/d.png\"}"
+  ],
+  [
+   202,
+   "Bash",
+   "{\"command\": \"cd /tmp/ncr_work && python3 -I - <<'E'\\np='build.py';s=open(p).read()\\ndef r(a,b):\\n    global s\\n    assert s.count(a)==1,(a,s.count(a));s=s.replace(a,b)\\nr(\\\"and all 23 measured were inside.</p>\\\\n<p><b>Next\\\",\\\"and all 23 measured were inside. DH-3346 (16 October) has no protocol under its own number, but its order number is on protocol DH-3364, which passed with Y 0.003 mm.</p>\\\\n<p><b>Next\\\")\\nr(\\\"'Protocol: DH-3364, FA-204590. Order 000000204590: DH-3346'\\\",\\\"'Protocol: DH-3364, FA-204590, Y 0,003, i.O. Order 000000204590: DH-3346. There is no order for DH-3364'\\\")\\nr('style=\\\"min-width:420px\\\"','style=\\\"min-width:420px;max-width:640px\\\"')\\nr(\\\"['WK-4628 was machined on CNC 3.'\\\",\\\"\\\"\\\"['90 first measurements since 5 October: 67 before 9 November, all inside; 23 since then, 13 over the limit. The average Y in the week of 9 November was 0.023 mm.',MR+' (WK and DH files without _NA)','Counted from “Datum” (date) and “Gesamtbewertung” (overall result). Average calculated from “Istabweichung” Y, 13 files 9 to 13 Nov'],\\n['CNC 3 and BAZ3 are the same machine.',TK+'; IT/MELDUNGEN_BAZ3_EXPORT.txt; Maintenance/Wartungsliste_2026.xlsx','“note 7041 comes again and again”; “The yearly service was on 29 October”. BAZ3: 7041 from 20261102; 29.10.26 Jahreswartung (yearly service)'],\\n['WK-4628 was machined on CNC 3.'\\\"\\\"\\\")\\nopen(p,'w').write(s)\\nE\\npython3 -I build.py; python3 -I - <<'E'\\nimport sys;sys.path.insert(0,'/tmp/ncr_work')\\nfrom load import *\\nprint('DH-3364' in {o['Zeichnung'] for o in orders()})\\nE\\n\\\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\\\" --headless --disable-gpu --user-data-dir=/tmp/ncr_work/cp --window-size=1100,8400 --screenshot=/tmp/ncr_work/b.png file://defect/report.html 2>/dev/null; sips -c 1900 1100 --cropOffset 6400 0 b.png --out d.png >/dev/null\"}"
+  ],
+  [
+   202,
+   "Read",
+   "{\"file_path\": \"/tmp/ncr_work/d.png\"}"
+  ],
+  [
+   206,
+   "text",
+   "The defect report is ready for your check: `report.html`.\n\n- **Measured:** 13 parts since 9 November, 0.026 to 0.043 mm off in Y.\n- **Limit:** ±0.025 mm. X is always inside.\n- **In doubt:** 12 parts: 4 over the limit, 3 without a protocol, 5 within 0.001 mm of the limit.\n\n**Urgent:** six of these are booked finished, location unknown: WK-4628, WK-4619, WK-4631, DH-3365, DH-3512, DH-3516. Please have them held.\n\n**Please check:** is protocol WK-4682 really WK-4628? Then 11 remain."
+  ]
+ ]
+}

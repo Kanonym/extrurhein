@@ -1,0 +1,36 @@
+written: /srv/desk/u/Factory_files/results/Lift_downtime_record_2026-11-23.yaml
+required fields missing: none
+start carries a time zone: +01:00
+empty on purpose: ['ended_at', 'duration_minutes', 'reason_code', 'production_wo', 'production_wo_verbatim', 'maintenance_wo']
+  ended_at, duration_minutes : it comes and goes, no stop has a written end
+  reason_code                : the files show no code of the plant for this
+  production_wo              : the files name no order
+  maintenance_wo             : the maintenance list has no order numbers
+
+contract_version: 3
+site: "ExtruRhein GmbH"
+asset_id: "PLB-21-0447"
+asset_id_verbatim: "Pufferlager Blech, PLB-21-0447"
+started_at: 2026-11-23T19:42:00+01:00
+ended_at: null
+duration_minutes: null
+reason_code: null
+reason_text: "Steht zeitweise, keine Störung (Wartungsliste 24.11.26). First report: Lift ist heut irgendwie träge, kantbank wartet dauernd (Chat 23.11.2026 19:42)"
+production_wo: null
+production_wo_verbatim: null
+shift: "Spät"
+production_day: 2026-11-23
+source_system: breakdown_diagnosis
+source_ref: "diagnosis/2026-11-24/PLB-21-0447"
+
+diagnosis_ref: "results/Lift_diagnosis_2026-11-24.docx"
+leading_cause: "Clock of the new lift control computer does not agree with the clock of the order computer (FLS), so the lift waits until its own clock reaches the time of the order"
+leading_cause_confidence: medium
+cited_work_orders: ["Wartungsliste 23.11.26 (Steuerungs-PC getauscht)", "Wartungsliste 24.11.26 (aus- und eingeschaltet, keine Änderung)", "Wartungsliste 24.11.26 (Motor, Kette, Endschalter, Lichtschranken in Ordnung)"]
+safety_flagged: true
+safety_reason: "Repeating fault answered with a restart, not fixed (Chat 24.11.2026 07:19 and 07:52); the lift starts again by itself with a green lamp (Chat 24.11.2026 06:38); fork and tray may be raised while it waits, position not recorded"
+pm_adjustment_proposed: true
+maintenance_wo: null
+diagnosis_state: advisory
+technician_step: pending
+

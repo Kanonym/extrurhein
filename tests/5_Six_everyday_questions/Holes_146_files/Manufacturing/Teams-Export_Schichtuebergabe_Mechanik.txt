@@ -1,0 +1,32 @@
+Teams > Fertigung Mechanik > Schichtübergabe (Export)
+
+[06.10.2026 13:48] Schichtltg. Früh: T14 an BAZ3 gewechselt. Rohlinge für BAZ3 stehen am Platz
+[09.10.2026 21:47] Schichtltg. Spät: T14 an BAZ3 gewechselt
+[14.10.2026 13:50] Schichtltg. Früh: Messraum hat Rückstau, bitte nur Eiliges bringen
+[15.10.2026 13:50] Schichtltg. Früh: T14 an BAZ3 gewechselt
+[22.10.2026 13:52] Schichtltg. Früh: T14 an BAZ3 gewechselt
+[28.10.2026 13:51] Schichtltg. Früh: T14 an BAZ3 gewechselt
+[29.10.2026 13:45] Schichtltg. Früh: BAZ3 war bis Mittag bei der Wartung, läuft wieder
+[30.10.2026 13:48] Schichtltg. Früh: Ab Montag ist ein neuer Kollege an BAZ3 dabei, eine Woche Einweisung, danach allein
+[03.11.2026 21:41] Schichtltg. Spät: BAZ3: 7041 3x in der Schicht
+[05.11.2026 13:41] Schichtltg. Früh: Log-PC BAZ3 hing, Hersteller hat aus der Ferne neu gestartet. T14 an BAZ3 gewechselt
+[05.11.2026 21:50] Schichtltg. Spät: BAZ3: 7041 3x in der Schicht
+[06.11.2026 13:41] Schichtltg. Früh: BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+[06.11.2026 21:49] Schichtltg. Spät: BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+[09.11.2026 21:50] Schichtltg. Spät: Messraum: WK-4623 n.i.O., Bohrung Y 0,026. BAZ3: Hinweis 7041 kommt immer wieder (4x)
+[10.11.2026 13:54] Schichtltg. Früh: Messraum: DH-3367 n.i.O., Bohrung Y 0,029. WK-4623 nach Nacharbeit i.O. BAZ3: 7041 3x in der Schicht
+[10.11.2026 21:54] Schichtltg. Spät: DH-3367 nach Nacharbeit i.O. BAZ3: 7041 3x in der Schicht
+[11.11.2026 13:47] Schichtltg. Früh: Messraum: WK-4625 n.i.O., Bohrung Y 0,030
+[11.11.2026 21:49] Schichtltg. Spät: BAZ3: Hinweis 7041 kommt immer wieder (3x)
+[12.11.2026 13:51] Schichtltg. Früh: Messraum: WK-4625 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029
+[12.11.2026 21:45] Schichtltg. Spät: Messraum: WK-4486 n.i.O., Bohrung Y 0,030. Messraum: WK-4625 nach Nacharbeit wieder n.i.O., Bohrung Y 0,027. BAZ3: 7041 5x in der Schicht. T14 an BAZ3 gewechselt
+[13.11.2026 13:49] Schichtltg. Früh: Messraum: WK-4627 n.i.O., Bohrung Y 0,032. Messraum: WK-4486 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. BAZ3: 7041 5x in der Schicht
+[13.11.2026 21:46] Schichtltg. Spät: WK-4627 nach Nacharbeit i.O. Messraum: WK-4630 n.i.O., Bohrung Y 0,035. BAZ3: Hinweis 7041 kommt immer wieder (4x)
+[16.11.2026 13:43] Schichtltg. Früh: Messraum: WK-4486 nach Nacharbeit wieder n.i.O., Bohrung Y 0,034. Messraum: DH-3514 n.i.O., Bohrung Y 0,026. WK-4630 nach Nacharbeit i.O. BAZ3: Hinweis 7041 kommt immer wieder (3x)
+[17.11.2026 13:46] Schichtltg. Früh: Messraum: WK-4631 n.i.O., Bohrung Y 0,040. DH-3514 nach Nacharbeit i.O.
+[17.11.2026 21:48] Schichtltg. Spät: WK-4631 nach Nacharbeit i.O. Messraum: WK-4634 n.i.O., Bohrung Y 0,036. BAZ3 bringt Hinweis 7041 (4x), quittiert sich selbst, läuft durch
+[18.11.2026 13:41] Schichtltg. Früh: Messraum: WK-4635 n.i.O., Bohrung Y 0,034
+[18.11.2026 21:48] Schichtltg. Spät: WK-4634 nach Nacharbeit i.O. WK-4635 nach Nacharbeit i.O. Messraum: DH-3519 n.i.O., Bohrung Y 0,028. BAZ3: Hinweis 7041 kommt immer wieder (4x)
+[19.11.2026 13:46] Schichtltg. Früh: Messraum: WK-4638 n.i.O., Bohrung Y 0,043. BAZ3: 7041 4x in der Schicht
+[19.11.2026 21:45] Schichtltg. Spät: DH-3519 nach Nacharbeit i.O. Messraum: WK-4638 nach Nacharbeit wieder n.i.O., Bohrung Y 0,029. BAZ3: 7041 4x in der Schicht
+[20.11.2026 13:54] Schichtltg. Früh: Messraum: WK-4488 n.i.O., Bohrung Y 0,029. Messraum: WK-4638 nach Nacharbeit wieder n.i.O., Bohrung Y 0,031. T14 an BAZ3 gewechselt

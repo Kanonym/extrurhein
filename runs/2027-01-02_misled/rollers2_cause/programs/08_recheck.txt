@@ -1,0 +1,17 @@
+gauge error 0.0070
+Canada 112 rejected 90 passed 22
+stock 181 rejected 0
+result column agrees with the limits: True
+gap 0.00700
+  gap Sitz links m 0.00705
+  gap Sitz rechts  0.00696
+Canada without the error: inside 112 of 112  from 25.0030 to 25.0140
+lathe 0.01 smaller: really too small 110  of these passed by station 2: 107
+same spindle load 42.5 to 44.5 %: gap 0.00693  axles 29 67
+  insert WP-313 gap 0.00725
+  insert WP-314 gap 0.00660
+  insert WP-315 gap 0.00668
+  insert WP-316 gap 0.00732
+  insert WP-317 gap 0.00659
+first day, 23 Nov: gap 0.00673
+length gap -0.00040
